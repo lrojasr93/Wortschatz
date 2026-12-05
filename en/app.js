@@ -4423,6 +4423,15 @@ function lvGain(m){
     '<p class="sub">'+GHINT[e[1]]+(e[1]==='verbs'&&!vCounts('past')?' En '+r.lv+' solo cuenta el presente.':'')+'</p>';
   var f=d.querySelector('.btn'); if(f) f.parentNode.insertBefore(b,f); else d.appendChild(b);
 }
+// Home "Tu nivel": rule practices passed at other levels count for those levels, not the current one.
+// Show them under the row so they don't look lost (e.g. A1 rules passed while the path is at B1).
+var lvRow0=lvRow;
+lvRow=function(){
+  var h=lvRow0(), cur=curLevel(); if(!h||!cur) return h;
+  var by=[]; LV.forEach(function(lv){if(lv===cur)return;var n=rpUnits(lv).filter(rpPassed).length;if(n)by.push(lv+': '+n)});
+  if(!by.length) return h;
+  return h+'<p class="sub lvox">Reglas aprobadas en otros niveles · '+by.join(' · ')+'. Cuentan para esos niveles; aquí solo suman las de '+cur+'.</p>';
+};
 var SB_CFG={"url":"https://xyprmvlgjfdvuwjgmutu.supabase.co","anonKey":"sb_publishable_K_Z1oV_FomxXzzc5YjbuiA_ZDvbsHvk","lib":"/app/vendor/supabase-2.117.2.js"};
 // ---- Web: free account and progress sync with Supabase (replaces the Claude account sync) ----
 // Inserted by tools/build.js into app.js. SB_CFG comes from tools/supabase.json; when it is empty the app
