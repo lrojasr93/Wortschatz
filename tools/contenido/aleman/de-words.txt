@@ -1,0 +1,188 @@
+# lv|cat|art|de|en|es|plural|ex|exEn|exEs
+A2|Food|die|Wurst|sausage|salchicha / vienesa|Würste|Die Wurst ist sehr scharf.|The sausage is very spicy.|La salchicha está muy picante.
+A2|Food|das|Getränk|drink|bebida|Getränke|Welches Getränk möchtest du?|Which drink would you like?|¿Qué bebida quieres?
+A2|Food|die|Flasche|bottle|botella|Flaschen|Ich kaufe eine Flasche Wasser.|I buy a bottle of water.|Compro una botella de agua.
+A2|Food|der|Salat|salad / lettuce|ensalada / lechuga|Salate|Zum Mittagessen esse ich einen Salat.|For lunch I eat a salad.|Al almuerzo como una ensalada.
+A2|Food|die|Erdbeere|strawberry|frutilla / fresa|Erdbeeren|Im Juni ist die Erdbeere besonders süß.|In June the strawberry is especially sweet.|En junio la frutilla es especialmente dulce.
+A2|Food|der|Joghurt|yogurt|yogur|Joghurts|Ich esse jeden Morgen einen Joghurt.|I eat a yogurt every morning.|Todas las mañanas me como un yogur.
+A2|Food|das|Öl|oil|aceite|Öle|Brate das Gemüse in etwas Öl.|Fry the vegetables in a little oil.|Fríe las verduras en un poco de aceite.
+A2|Home|das|Dach|roof|techo|Dächer|Das Dach ist undicht.|The roof is leaking.|El techo tiene goteras.
+A2|Home|der|Balkon|balcony|balcón|Balkone|Wir frühstücken auf dem Balkon.|We have breakfast on the balcony.|Desayunamos en el balcón.
+A2|Home|die|Heizung|heating|calefacción|Heizungen|Die Heizung funktioniert nicht.|The heating doesn’t work.|La calefacción no funciona.
+A2|Home|die|Waschmaschine|washing machine|lavadora|Waschmaschinen|Die Waschmaschine ist kaputt.|The washing machine is broken.|La lavadora está descompuesta.
+A2|Home|der|Müll|rubbish / trash|basura|-|Bringst du bitte den Müll raus?|Can you take out the trash, please?|¿Sacas la basura, por favor?
+A2|Travel|die|Unterkunft|accommodation|alojamiento|Unterkünfte|Wir suchen eine günstige Unterkunft.|We are looking for cheap accommodation.|Buscamos un alojamiento barato.
+A2|Travel|das|Gepäck|luggage|equipaje|-|Mein Gepäck ist noch nicht da.|My luggage isn’t here yet.|Mi equipaje todavía no llega.
+A2|Travel|die|Verspätung|delay|retraso / atraso|Verspätungen|Der Zug hat zehn Minuten Verspätung.|The train is ten minutes late.|El tren viene con diez minutos de atraso.
+A2|Travel|der|Ausflug|trip / outing|paseo / excursión|Ausflüge|Am Samstag machen wir einen Ausflug.|On Saturday we’re going on a trip.|El sábado salimos de paseo.
+A2|Travel|die|Sehenswürdigkeit|sight / attraction|atractivo turístico|Sehenswürdigkeiten|Welche Sehenswürdigkeit gefällt dir am besten?|Which sight do you like best?|¿Qué atractivo turístico te gusta más?
+A2|People|der|Gast|guest|invitado / huésped|Gäste|Heute Abend kommt ein Gast zum Essen.|A guest is coming to dinner tonight.|Esta noche viene un invitado a comer.
+A2|People|die|Hochzeit|wedding|matrimonio / boda|Hochzeiten|Die Hochzeit ist im Juni.|The wedding is in June.|El matrimonio es en junio.
+A2|People|der|Geburtstag|birthday|cumpleaños|Geburtstage|Wann hast du Geburtstag?|When is your birthday?|¿Cuándo es tu cumpleaños?
+A2|People|das|Geschenk|present / gift|regalo|Geschenke|Das Geschenk ist für dich.|The present is for you.|El regalo es para ti.
+A2|Body|der|Hals|neck / throat|cuello / garganta|Hälse|Mein Hals tut weh.|My throat hurts.|Me duele la garganta.
+A2|Body|die|Schulter|shoulder|hombro|Schultern|Seit gestern tut meine Schulter weh.|My shoulder has hurt since yesterday.|Me duele el hombro desde ayer.
+A2|Body|das|Knie|knee|rodilla|Knie|Er hat sich das Knie verletzt.|He hurt his knee.|Se lesionó la rodilla.
+A2|Clothes|der|Gürtel|belt|cinturón|Gürtel|Der Gürtel ist zu kurz.|The belt is too short.|El cinturón es demasiado corto.
+A2|Clothes|die|Größe|size|talla|Größen|Haben Sie diese Hose in Größe 40?|Do you have these trousers in size 40?|¿Tiene este pantalón en talla 40?
+A2|Clothes|der|Regenschirm|umbrella|paraguas|Regenschirme|Vergiss deinen Regenschirm nicht!|Don’t forget your umbrella!|¡No olvides tu paraguas!
+A2|Time|der|Feiertag|public holiday|feriado|Feiertage|Morgen ist ein Feiertag.|Tomorrow is a public holiday.|Mañana es feriado.
+A2|Time|die|Uhrzeit|time (of day)|hora|Uhrzeiten|Um welche Uhrzeit beginnt der Kurs?|At what time does the course start?|¿A qué hora empieza el curso?
+A2|Time|der|Frühling|spring|primavera|Frühlinge|Im Frühling blühen die Blumen.|In spring the flowers bloom.|En primavera florecen las flores.
+A2|Time|der|Herbst|autumn / fall|otoño|Herbste|Im Herbst fallen die Blätter.|In autumn the leaves fall.|En otoño caen las hojas.
+A2|Nature|die|Insel|island|isla|Inseln|Die Insel liegt im Norden.|The island is in the north.|La isla está en el norte.
+A2|Nature|der|Strand|beach|playa|Strände|Wir liegen den ganzen Tag am Strand.|We lie on the beach all day.|Pasamos todo el día en la playa.
+A2|Nature|das|Tier|animal|animal|Tiere|Welches Tier magst du am liebsten?|Which animal do you like best?|¿Qué animal te gusta más?
+A2|City|das|Rathaus|town hall|municipalidad|Rathäuser|Das Rathaus ist am Marktplatz.|The town hall is on the market square.|La municipalidad está en la plaza del mercado.
+A2|City|die|Bibliothek|library|biblioteca|Bibliotheken|Ich lerne oft in der Bibliothek.|I often study in the library.|A menudo estudio en la biblioteca.
+A2|Work|die|Ausbildung|vocational training|formación profesional|Ausbildungen|Sie macht eine Ausbildung als Köchin.|She’s training to be a cook.|Ella está estudiando para ser cocinera.
+A2|Verbs||mieten|to rent|arrendar / alquilar||Wir möchten eine Wohnung mieten.|We’d like to rent an apartment.|Queremos arrendar un departamento.
+A2|Verbs||umziehen|to move (house)|mudarse||Nächsten Monat wollen wir umziehen.|Next month we want to move.|El próximo mes queremos mudarnos.
+A2|Verbs||tanzen|to dance|bailar||Am Wochenende gehen wir tanzen.|At the weekend we go dancing.|El fin de semana vamos a bailar.
+A2|Adjectives||gefährlich|dangerous|peligroso||Die Straße ist gefährlich.|The street is dangerous.|La calle es peligrosa.
+A2|Adjectives||pünktlich|punctual / on time|puntual||Der Bus ist heute pünktlich.|The bus is on time today.|Hoy el bus llegó puntual.
+A2|Adjectives||bequem|comfortable|cómodo||Die Schuhe sind sehr bequem.|The shoes are very comfortable.|Los zapatos son muy cómodos.
+A2|Adjectives||fertig|ready / finished|listo / terminado||Bist du fertig?|Are you ready?|¿Estás listo?
+A2|Adjectives||allein|alone|solo||Er wohnt allein.|He lives alone.|Él vive solo.
+B1|Basics||trotzdem|nevertheless / anyway|igual / de todos modos||Es regnet, trotzdem gehen wir spazieren.|It’s raining, but we’re going for a walk anyway.|Está lloviendo, pero igual salimos a caminar.
+B1|Basics||deshalb|that’s why / therefore|por eso||Ich bin krank, deshalb bleibe ich zu Hause.|I’m ill, that’s why I’m staying at home.|Estoy enfermo, por eso me quedo en casa.
+B1|Basics||obwohl|although|aunque||Obwohl es kalt ist, trägt er keine Jacke.|Although it’s cold, he isn’t wearing a jacket.|Aunque hace frío, no lleva chaqueta.
+B1|Basics||außerdem|besides / moreover|además||Die Wohnung ist hell, außerdem ist sie günstig.|The flat is bright, and besides, it’s cheap.|El departamento es luminoso y además es barato.
+B1|Basics||ziemlich|quite / rather|bastante||Der Film war ziemlich langweilig.|The film was rather boring.|La película fue bastante aburrida.
+B1|Basics||eigentlich|actually|en realidad||Eigentlich wollte ich heute arbeiten.|Actually, I wanted to work today.|En realidad hoy quería trabajar.
+B1|Basics||sowieso|anyway|de todas formas||Ich gehe sowieso in die Stadt.|I’m going into town anyway.|De todas formas voy al centro.
+B1|People|die|Beziehung|relationship|relación|Beziehungen|Sie haben eine gute Beziehung.|They have a good relationship.|Tienen una buena relación.
+B1|People|die|Gesellschaft|society|sociedad|Gesellschaften|Die Gesellschaft verändert sich schnell.|Society is changing fast.|La sociedad cambia rápido.
+B1|People|die|Erziehung|upbringing|crianza|-|Die Erziehung der Kinder ist nicht einfach.|Bringing up children isn’t easy.|La crianza de los hijos no es fácil.
+B1|People|der|Streit|argument / quarrel|pelea / discusión|Streitigkeiten|Nach dem Streit haben sie lange nicht gesprochen.|After the argument they didn’t talk for a long time.|Después de la pelea no se hablaron por mucho tiempo.
+B1|People|das|Vertrauen|trust|confianza|-|Vertrauen ist sehr wichtig.|Trust is very important.|La confianza es muy importante.
+B1|People|die|Nachricht|message / news|mensaje / noticia|Nachrichten|Ich habe deine Nachricht gelesen.|I read your message.|Leí tu mensaje.
+B1|People|der|Verein|club / association|club / asociación|Vereine|Er spielt Fußball in einem Verein.|He plays football in a club.|Él juega fútbol en un club.
+B1|Work|die|Stelle|job / position|puesto / empleo|Stellen|Ich habe eine neue Stelle gefunden.|I found a new job.|Encontré un nuevo trabajo.
+B1|Work|der|Arbeitgeber|employer|empleador|Arbeitgeber|Mein Arbeitgeber bezahlt das Ticket.|My employer pays for the ticket.|Mi empleador paga el pasaje.
+B1|Work|die|Verantwortung|responsibility|responsabilidad|Verantwortungen|Sie trägt die Verantwortung für das Team.|She is responsible for the team.|Ella tiene la responsabilidad del equipo.
+B1|Work|die|Überstunde|hour of overtime|hora extra|Überstunden|Für jede Überstunde bekommst du mehr Geld.|You get more money for every hour of overtime.|Por cada hora extra recibes más dinero.
+B1|Work|die|Gewerkschaft|trade union|sindicato|Gewerkschaften|Die Gewerkschaft fordert höhere Löhne.|The union is demanding higher wages.|El sindicato exige sueldos más altos.
+B1|Work|der|Lohn|wage|sueldo / salario|Löhne|Der Lohn ist in diesem Jahr gestiegen.|Wages went up this year.|Este año subió el sueldo.
+B1|Work|die|Kündigung|notice / dismissal|despido / renuncia|Kündigungen|Er hat gestern die Kündigung bekommen.|He was given notice yesterday.|Ayer lo despidieron.
+B1|Work|das|Praktikum|internship|práctica profesional|Praktika|Im Sommer mache ich ein Praktikum.|In summer I’m doing an internship.|En verano hago una práctica.
+B1|Home|der|Vermieter|landlord|arrendador / dueño|Vermieter|Der Vermieter will die Miete erhöhen.|The landlord wants to raise the rent.|El dueño quiere subir el arriendo.
+B1|Home|die|Kaution|deposit|garantía (del arriendo)|Kautionen|Die Kaution beträgt zwei Monatsmieten.|The deposit is two months’ rent.|La garantía es de dos meses de arriendo.
+B1|Home|der|Haushalt|household / housework|hogar / quehaceres|Haushalte|Wir teilen uns die Arbeit im Haushalt.|We share the housework.|Nos repartimos los quehaceres de la casa.
+B1|Home|die|Steckdose|socket / outlet|enchufe|Steckdosen|Wo ist hier eine Steckdose?|Where is there a socket here?|¿Dónde hay un enchufe aquí?
+B1|City|das|Amt|public office / authority|oficina pública|Ämter|Ich muss morgen zum Amt.|I have to go to the authorities tomorrow.|Mañana tengo que ir a la oficina pública.
+B1|City|die|Anmeldung|registration|empadronamiento / inscripción|Anmeldungen|Für die Anmeldung brauchst du deinen Pass.|You need your passport for the registration.|Para el empadronamiento necesitas tu pasaporte.
+B1|City|das|Formular|form|formulario|Formulare|Bitte füllen Sie das Formular aus.|Please fill in the form.|Por favor, llene el formulario.
+B1|City|die|Gebühr|fee|tarifa / cobro|Gebühren|Die Gebühr beträgt zwanzig Euro.|The fee is twenty euros.|El cobro es de veinte euros.
+B1|City|der|Verkehr|traffic|tráfico / tránsito|-|Am Morgen gibt es viel Verkehr.|There’s a lot of traffic in the morning.|En la mañana hay mucho tráfico.
+B1|City|die|Umgebung|surroundings / area|alrededores|Umgebungen|Die Umgebung von Berlin ist sehr grün.|The area around Berlin is very green.|Los alrededores de Berlín son muy verdes.
+B1|Nature|die|Umwelt|environment|medio ambiente|-|Wir müssen die Umwelt schützen.|We must protect the environment.|Tenemos que proteger el medio ambiente.
+B1|Nature|das|Klima|climate|clima|Klimata|Das Klima wird wärmer.|The climate is getting warmer.|El clima se está poniendo más cálido.
+B1|Nature|die|Landschaft|landscape|paisaje|Landschaften|Die Landschaft in Bayern ist wunderschön.|The landscape in Bavaria is beautiful.|El paisaje de Baviera es precioso.
+B1|Nature|die|Pflanze|plant|planta|Pflanzen|Die Pflanze braucht mehr Licht.|The plant needs more light.|La planta necesita más luz.
+B1|Nature|das|Gewitter|thunderstorm|tormenta eléctrica|Gewitter|Heute Nacht kommt ein Gewitter.|A thunderstorm is coming tonight.|Esta noche viene una tormenta eléctrica.
+B1|Body|die|Gesundheit|health|salud|-|Die Gesundheit ist das Wichtigste.|Health is the most important thing.|La salud es lo más importante.
+B1|Body|die|Ernährung|diet / nutrition|alimentación|-|Eine gesunde Ernährung ist wichtig.|A healthy diet is important.|Una alimentación sana es importante.
+B1|Body|der|Muskel|muscle|músculo|Muskeln|Nach dem Training tut jeder Muskel weh.|After training every muscle hurts.|Después del entrenamiento me duele cada músculo.
+B1|Body|die|Haut|skin|piel|Häute|Im Winter ist meine Haut sehr trocken.|In winter my skin is very dry.|En invierno tengo la piel muy seca.
+B1|Travel|die|Buchung|booking|reserva|Buchungen|Die Buchung war ganz einfach.|The booking was really easy.|La reserva fue muy fácil.
+B1|Travel|die|Bestätigung|confirmation|confirmación|Bestätigungen|Bitte schicken Sie mir eine Bestätigung.|Please send me a confirmation.|Por favor, envíeme una confirmación.
+B1|Travel|der|Aufenthalt|stay|estadía|Aufenthalte|Wie lange dauert Ihr Aufenthalt?|How long is your stay?|¿Cuánto dura su estadía?
+B1|Travel|die|Rückfahrt|return journey|viaje de vuelta|Rückfahrten|Die Rückfahrt dauert drei Stunden.|The journey back takes three hours.|El viaje de vuelta dura tres horas.
+B1|Time|die|Zukunft|future|futuro|-|In der Zukunft möchte ich in Deutschland leben.|In the future I’d like to live in Germany.|En el futuro quiero vivir en Alemania.
+B1|Time|die|Vergangenheit|past|pasado|-|Das gehört zur Vergangenheit.|That belongs to the past.|Eso es parte del pasado.
+B1|Time|der|Zeitraum|period of time|período|Zeiträume|In diesem Zeitraum ist das Büro geschlossen.|The office is closed during this period.|En ese período la oficina está cerrada.
+B1|Food|die|Zutat|ingredient|ingrediente|Zutaten|Mir fehlt noch eine Zutat für den Kuchen.|I’m still missing one ingredient for the cake.|Todavía me falta un ingrediente para el pastel.
+B1|Food|das|Gericht|dish|plato (comida)|Gerichte|Das Gericht ist typisch für Bayern.|The dish is typical of Bavaria.|El plato es típico de Baviera.
+B1|Clothes|der|Stoff|fabric|tela|Stoffe|Der Stoff ist sehr weich.|The fabric is very soft.|La tela es muy suave.
+B1|Clothes|die|Mode|fashion|moda|Moden|Sie interessiert sich sehr für Mode.|She is very interested in fashion.|A ella le interesa mucho la moda.
+B1|Verbs||entscheiden|to decide|decidir||Du musst jetzt entscheiden.|You have to decide now.|Tienes que decidir ahora.
+B1|Verbs||erreichen|to reach / to achieve|lograr / alcanzar||Wir wollen unser Ziel erreichen.|We want to reach our goal.|Queremos lograr nuestro objetivo.
+B1|Verbs||verdienen|to earn|ganar (dinero)||Wie viel kann man in dem Job verdienen?|How much can you earn in that job?|¿Cuánto se puede ganar en ese trabajo?
+B1|Verbs||vermissen|to miss (someone)|extrañar||Ich werde dich vermissen.|I’ll miss you.|Te voy a extrañar.
+B1|Verbs||erlauben|to allow|permitir||Meine Eltern wollen es nicht erlauben.|My parents don’t want to allow it.|Mis papás no lo quieren permitir.
+B1|Verbs||verbessern|to improve|mejorar||Ich möchte mein Deutsch verbessern.|I want to improve my German.|Quiero mejorar mi alemán.
+B1|Verbs||beschreiben|to describe|describir||Kannst du den Mann beschreiben?|Can you describe the man?|¿Puedes describir al hombre?
+B1|Verbs||empfehlen|to recommend|recomendar||Können Sie mir ein Restaurant empfehlen?|Can you recommend a restaurant?|¿Me puede recomendar un restaurante?
+B1|Verbs||sparen|to save (money)|ahorrar||Wir müssen mehr Geld sparen.|We have to save more money.|Tenemos que ahorrar más dinero.
+B1|Verbs||ausgeben|to spend (money)|gastar||Wie viel willst du ausgeben?|How much do you want to spend?|¿Cuánto quieres gastar?
+B1|Adjectives||zufrieden|satisfied|satisfecho / conforme||Der Chef ist mit dem Ergebnis zufrieden.|The boss is satisfied with the result.|El jefe está conforme con el resultado.
+B1|Adjectives||ehrlich|honest|honesto / sincero||Sei bitte ehrlich zu mir.|Please be honest with me.|Por favor, sé sincero conmigo.
+B1|Adjectives||neugierig|curious|curioso||Ich bin neugierig auf das Ergebnis.|I’m curious about the result.|Tengo curiosidad por el resultado.
+B1|Adjectives||selbstständig|self-employed / independent|independiente||Sie arbeitet seit zwei Jahren selbstständig.|She has been self-employed for two years.|Ella trabaja de forma independiente hace dos años.
+B1|Adjectives||notwendig|necessary|necesario||Ist das wirklich notwendig?|Is that really necessary?|¿Es realmente necesario?
+B1|Adjectives||möglich|possible|posible||Ist es möglich, den Termin zu verschieben?|Is it possible to move the appointment?|¿Es posible cambiar la hora?
+B1|Adjectives||enttäuscht|disappointed|decepcionado||Ich bin von dem Film enttäuscht.|I’m disappointed with the film.|Me decepcionó la película.
+B1|Adjectives||stolz|proud|orgulloso||Meine Eltern sind stolz auf mich.|My parents are proud of me.|Mis papás están orgullosos de mí.
+B2|Basics||allerdings|however / though|aunque / eso sí||Das Hotel war schön, allerdings sehr teuer.|The hotel was nice, though very expensive.|El hotel era bonito, eso sí, muy caro.
+B2|Basics||dennoch|nevertheless|no obstante||Die Aufgabe war schwer, dennoch hat er sie gelöst.|The task was hard; nevertheless he solved it.|La tarea era difícil; no obstante, la resolvió.
+B2|Basics||folglich|consequently|por consiguiente||Die Nachfrage sinkt, folglich sinken die Preise.|Demand is falling; consequently prices are falling.|La demanda baja; por consiguiente, bajan los precios.
+B2|Basics||hingegen|whereas / on the other hand|en cambio||Er liebt die Stadt, sie hingegen lebt lieber auf dem Land.|He loves the city, whereas she prefers living in the country.|Él ama la ciudad; ella, en cambio, prefiere vivir en el campo.
+B2|Basics||inzwischen|by now / meanwhile|a estas alturas / mientras tanto||Inzwischen spreche ich fließend Deutsch.|By now I speak German fluently.|A estas alturas hablo alemán con fluidez.
+B2|Basics||keineswegs|by no means|de ninguna manera||Das ist keineswegs selbstverständlich.|That is by no means a given.|Eso de ninguna manera es obvio.
+B2|People|die|Regierung|government|gobierno|Regierungen|Die Regierung plant neue Gesetze.|The government is planning new laws.|El gobierno planea nuevas leyes.
+B2|People|das|Gesetz|law|ley|Gesetze|Das Gesetz tritt im Januar in Kraft.|The law comes into force in January.|La ley entra en vigor en enero.
+B2|People|die|Wahl|election / choice|elección|Wahlen|Die Wahl findet im Herbst statt.|The election takes place in autumn.|La elección es en otoño.
+B2|People|die|Meinung|opinion|opinión|Meinungen|Meiner Meinung nach hast du recht.|In my opinion you’re right.|En mi opinión, tienes razón.
+B2|People|die|Gleichberechtigung|equal rights / equality|igualdad de derechos|-|Gleichberechtigung ist ein wichtiges Thema.|Equality is an important issue.|La igualdad de derechos es un tema importante.
+B2|People|die|Bevölkerung|population|población|Bevölkerungen|Die Bevölkerung der Stadt wächst.|The city’s population is growing.|La población de la ciudad está creciendo.
+B2|People|der|Einwanderer|immigrant|inmigrante|Einwanderer|Mein Urgroßvater kam als Einwanderer nach Chile.|My great-grandfather came to Chile as an immigrant.|Mi bisabuelo llegó a Chile como inmigrante.
+B2|People|die|Herkunft|origin / background|origen|Herkünfte|Seine Herkunft spielt keine Rolle.|His background doesn’t matter.|Su origen no importa.
+B2|People|das|Vorurteil|prejudice|prejuicio|Vorurteile|Wir sollten jedes Vorurteil hinterfragen.|We should question every prejudice.|Deberíamos cuestionar cada prejuicio.
+B2|Work|die|Wirtschaft|economy|economía|Wirtschaften|Die Wirtschaft wächst langsam.|The economy is growing slowly.|La economía crece lentamente.
+B2|Work|der|Wettbewerb|competition|competencia|Wettbewerbe|Der Wettbewerb auf dem Markt ist hart.|Competition in the market is tough.|La competencia en el mercado es dura.
+B2|Work|die|Nachfrage|demand|demanda|-|Die Nachfrage nach Fachkräften ist hoch.|Demand for skilled workers is high.|La demanda de profesionales es alta.
+B2|Work|die|Fachkraft|skilled worker|profesional calificado|Fachkräfte|Wir suchen eine Fachkraft für Logistik.|We’re looking for a skilled logistics worker.|Buscamos un profesional calificado en logística.
+B2|Work|die|Herausforderung|challenge|desafío|Herausforderungen|Der neue Job ist eine große Herausforderung.|The new job is a big challenge.|El nuevo trabajo es un gran desafío.
+B2|Work|die|Voraussetzung|requirement / prerequisite|requisito|Voraussetzungen|Gutes Deutsch ist eine Voraussetzung für die Stelle.|Good German is a requirement for the job.|Un buen alemán es requisito para el puesto.
+B2|Work|die|Verhandlung|negotiation|negociación|Verhandlungen|Die Verhandlung dauerte den ganzen Tag.|The negotiation lasted all day.|La negociación duró todo el día.
+B2|Work|der|Zusammenhang|connection / context|relación / contexto|Zusammenhänge|Ich sehe keinen Zusammenhang zwischen den Zahlen.|I see no connection between the numbers.|No veo relación entre las cifras.
+B2|Work|die|Entwicklung|development|desarrollo|Entwicklungen|Die Entwicklung der Software dauert ein Jahr.|Developing the software takes a year.|El desarrollo del software dura un año.
+B2|Work|der|Fortschritt|progress|avance / progreso|Fortschritte|Jeder kleine Fortschritt zählt.|Every little bit of progress counts.|Cada pequeño avance cuenta.
+B2|Work|die|Ursache|cause|causa|Ursachen|Die Ursache des Problems ist noch unklar.|The cause of the problem is still unclear.|La causa del problema todavía no está clara.
+B2|Work|die|Folge|consequence|consecuencia|Folgen|Jede Entscheidung hat eine Folge.|Every decision has a consequence.|Toda decisión tiene una consecuencia.
+B2|Work|der|Vorteil|advantage|ventaja|Vorteile|Ein Vorteil der Stelle ist das flexible Arbeiten.|One advantage of the job is flexible working.|Una ventaja del puesto es el trabajo flexible.
+B2|Work|der|Nachteil|disadvantage|desventaja|Nachteile|Der größte Nachteil ist der lange Arbeitsweg.|The biggest disadvantage is the long commute.|La mayor desventaja es el largo trayecto al trabajo.
+B2|Nature|der|Klimawandel|climate change|cambio climático|-|Der Klimawandel betrifft uns alle.|Climate change affects us all.|El cambio climático nos afecta a todos.
+B2|Nature|die|Nachhaltigkeit|sustainability|sostenibilidad|-|Nachhaltigkeit ist der Firma wichtig.|Sustainability matters to the company.|A la empresa le importa la sostenibilidad.
+B2|Nature|die|Ressource|resource|recurso|Ressourcen|Wasser ist eine knappe Ressource.|Water is a scarce resource.|El agua es un recurso escaso.
+B2|Nature|der|Verbrauch|consumption|consumo|-|Der Verbrauch von Plastik muss sinken.|Plastic consumption has to fall.|El consumo de plástico tiene que bajar.
+B2|Nature|das|Erdbeben|earthquake|terremoto|Erdbeben|Das Erdbeben hat viele Häuser zerstört.|The earthquake destroyed many houses.|El terremoto destruyó muchas casas.
+B2|Nature|die|Dürre|drought|sequía|Dürren|Die Dürre bedroht die Ernte.|The drought threatens the harvest.|La sequía amenaza la cosecha.
+B2|Body|das|Wohlbefinden|well-being|bienestar|-|Sport steigert das Wohlbefinden.|Sport increases well-being.|El deporte aumenta el bienestar.
+B2|Body|die|Belastung|strain / pressure|carga / presión|Belastungen|Die Belastung im Job ist sehr hoch.|The pressure at work is very high.|La presión en el trabajo es muy alta.
+B2|Body|die|Erholung|rest / recovery|descanso / recuperación|-|Nach der Operation brauchst du Erholung.|After the operation you need rest.|Después de la operación necesitas descanso.
+B2|City|die|Ausstellung|exhibition|exposición|Ausstellungen|Die Ausstellung im Museum ist beeindruckend.|The exhibition at the museum is impressive.|La exposición del museo es impresionante.
+B2|City|die|Veranstaltung|event|evento|Veranstaltungen|Die Veranstaltung beginnt um 19 Uhr.|The event starts at 7 pm.|El evento empieza a las 19 horas.
+B2|City|die|Werbung|advertising|publicidad|-|Im Fernsehen gibt es zu viel Werbung.|There’s too much advertising on TV.|En la tele hay demasiada publicidad.
+B2|City|die|Zeitschrift|magazine|revista|Zeitschriften|Jede Woche lese ich eine Zeitschrift über Technik.|Every week I read a technology magazine.|Cada semana leo una revista de tecnología.
+B2|City|der|Bürger|citizen|ciudadano|Bürger|Jeder Bürger darf seine Meinung sagen.|Every citizen may say what they think.|Todo ciudadano puede dar su opinión.
+B2|Home|der|Mietvertrag|lease / rental contract|contrato de arriendo|Mietverträge|Lies den Mietvertrag genau durch.|Read the lease carefully.|Lee el contrato de arriendo con atención.
+B2|Home|die|Renovierung|renovation|remodelación|Renovierungen|Die Renovierung dauert länger als geplant.|The renovation is taking longer than planned.|La remodelación está durando más de lo planeado.
+B2|Time|der|Zeitpunkt|moment / point in time|momento|Zeitpunkte|Das ist kein guter Zeitpunkt für ein Gespräch.|This isn’t a good moment for a talk.|No es un buen momento para conversar.
+B2|Time|das|Jahrzehnt|decade|década|Jahrzehnte|Im letzten Jahrzehnt hat sich viel verändert.|A lot has changed in the last decade.|En la última década cambiaron muchas cosas.
+B2|Time|das|Jahrhundert|century|siglo|Jahrhunderte|Die Kirche stammt aus dem 12. Jahrhundert.|The church dates from the 12th century.|La iglesia es del siglo XII.
+B2|Travel|die|Sehnsucht|longing|añoranza / nostalgia|Sehnsüchte|Im Winter habe ich Sehnsucht nach dem Meer.|In winter I long for the sea.|En invierno extraño el mar.
+B2|Travel|die|Auswanderung|emigration|emigración|-|Die Auswanderung war eine schwere Entscheidung.|Emigrating was a hard decision.|Emigrar fue una decisión difícil.
+B2|Food|das|Lebensmittel|food item|alimento|Lebensmittel|Dieses Lebensmittel enthält viel Zucker.|This food contains a lot of sugar.|Este alimento contiene mucha azúcar.
+B2|Food|der|Geschmack|taste|sabor / gusto|Geschmäcker|Der Geschmack ist ungewöhnlich, aber gut.|The taste is unusual, but good.|El sabor es poco común, pero rico.
+B2|Verbs||behaupten|to claim|afirmar||Du kannst nicht einfach behaupten, dass das stimmt.|You can’t just claim that it’s true.|No puedes simplemente afirmar que es cierto.
+B2|Verbs||berücksichtigen|to take into account|tener en cuenta||Wir müssen auch die Kosten berücksichtigen.|We also have to take the costs into account.|También tenemos que tener en cuenta los costos.
+B2|Verbs||verhindern|to prevent|evitar / impedir||Wie können wir das Problem verhindern?|How can we prevent the problem?|¿Cómo podemos evitar el problema?
+B2|Verbs||überzeugen|to convince|convencer||Du musst den Chef überzeugen.|You have to convince the boss.|Tienes que convencer al jefe.
+B2|Verbs||beeinflussen|to influence|influir en||Das Wetter kann unsere Laune beeinflussen.|The weather can influence our mood.|El clima puede influir en nuestro ánimo.
+B2|Verbs||vermeiden|to avoid|evitar||Ich versuche, Zucker zu vermeiden.|I try to avoid sugar.|Intento evitar el azúcar.
+B2|Verbs||fördern|to promote / to support|fomentar / apoyar||Die Stadt will den Radverkehr fördern.|The city wants to promote cycling.|La ciudad quiere fomentar el uso de la bicicleta.
+B2|Verbs||ablehnen|to reject / to decline|rechazar||Ich muss das Angebot leider ablehnen.|Unfortunately I have to decline the offer.|Lamentablemente tengo que rechazar la oferta.
+B2|Verbs||zunehmen|to increase|aumentar||Die Zahl der Kunden wird weiter zunehmen.|The number of customers will keep increasing.|El número de clientes seguirá aumentando.
+B2|Verbs||abhängen|to depend|depender||Das wird vom Wetter abhängen.|That will depend on the weather.|Eso va a depender del clima.
+B2|Adjectives||nachhaltig|sustainable|sostenible||Das Konzept ist nicht nachhaltig.|The concept isn’t sustainable.|El concepto no es sostenible.
+B2|Adjectives||zuverlässig|reliable|confiable||Mein Kollege ist sehr zuverlässig.|My colleague is very reliable.|Mi colega es muy confiable.
+B2|Adjectives||umstritten|controversial|polémico||Das neue Gesetz ist umstritten.|The new law is controversial.|La nueva ley es polémica.
+B2|Adjectives||erheblich|considerable|considerable||Der Unterschied ist erheblich.|The difference is considerable.|La diferencia es considerable.
+B2|Adjectives||vorsichtig|careful|cuidadoso||Sei vorsichtig auf der Straße.|Be careful on the road.|Ten cuidado en la calle.
+B2|Adjectives||überzeugt|convinced|convencido||Ich bin davon überzeugt, dass es klappt.|I’m convinced it will work.|Estoy convencido de que va a funcionar.
+B2|Adjectives||gelassen|calm / relaxed|tranquilo / sereno||Trotz des Stresses bleibt sie gelassen.|Despite the stress she stays calm.|A pesar del estrés, ella se mantiene tranquila.
+B2|Adjectives||anspruchsvoll|demanding|exigente||Der Kurs ist sehr anspruchsvoll.|The course is very demanding.|El curso es muy exigente.
+B2|Adjectives||vielfältig|varied / diverse|variado / diverso||Das Angebot ist sehr vielfältig.|The range is very varied.|La oferta es muy variada.
+B2|Adjectives||zwangsläufig|inevitably|inevitablemente||Das führt zwangsläufig zu Problemen.|That inevitably leads to problems.|Eso inevitablemente trae problemas.

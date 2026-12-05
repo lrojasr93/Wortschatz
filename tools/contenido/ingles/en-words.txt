@@ -1,0 +1,171 @@
+# Food
+grape|uva|These grapes are very sweet.|Estas uvas están muy dulces.|A2
+lemon|limón|Add a little lemon to the fish.|Agrégale un poco de limón al pescado.|A2
+garlic|ajo|The sauce has too much garlic.|La salsa tiene demasiado ajo.|A2
+pepper|pimienta|Could you pass the pepper, please?|¿Me pasas la pimienta, por favor?|A2
+snack|colación, algo para picar|I always take a snack to work.|Siempre llevo una colación al trabajo.|A2
+dessert|postre|What would you like for dessert?|¿Qué te gustaría de postre?|A2
+fried|frito|I don’t eat fried food very often.|No como comida frita muy seguido.|A2
+onion|cebolla|Chop the onion into small pieces.|Pica la cebolla en trozos pequeños.|A2
+carrot|zanahoria|Rabbits love carrots.|A los conejos les encantan las zanahorias.|A2
+butter|mantequilla|I put butter on my toast.|Le pongo mantequilla a mi tostada.|A2
+plate|plato|Put the plates on the table, please.|Pon los platos en la mesa, por favor.|A2
+fork|tenedor|Can I have a fork, please?|¿Me da un tenedor, por favor?|A2
+knife|cuchillo|Be careful, the knife is sharp.|Cuidado, el cuchillo está afilado.|A2
+bottle|botella|I bought a bottle of water.|Compré una botella de agua.|A2
+# Home
+ceiling|techo (interior)|The ceiling in this room is very high.|El techo de esta pieza es muy alto.|A2
+roof|techo (exterior)|There’s a cat on the roof.|Hay un gato en el techo.|A2
+rubbish|basura|Please take out the rubbish.|Por favor, saca la basura.|A2
+pillow|almohada|I can’t sleep without my pillow.|No puedo dormir sin mi almohada.|A2
+blanket|frazada|It’s cold, take another blanket.|Hace frío, sácate otra frazada.|A2
+mirror|espejo|She looked in the mirror.|Ella se miró al espejo.|A2
+shelf|repisa, estante|The books are on the top shelf.|Los libros están en la repisa de arriba.|A2
+balcony|balcón|We have breakfast on the balcony.|Desayunamos en el balcón.|A2
+# Travel
+souvenir|recuerdo (de viaje)|I bought a souvenir for my mum.|Le compré un recuerdo a mi mamá.|A2
+# People
+guest|invitado, huésped|We have guests for dinner tonight.|Esta noche tenemos invitados a cenar.|A2
+wedding|matrimonio, boda|The wedding is in June.|El matrimonio es en junio.|A2
+couple|pareja|They are a lovely couple.|Son una pareja encantadora.|A2
+teenager|adolescente|My son is a teenager now.|Mi hijo ya es adolescente.|A2
+grandparents|abuelos|I visit my grandparents every Sunday.|Visito a mis abuelos todos los domingos.|A2
+# Body
+throat|garganta|I have a sore throat.|Me duele la garganta.|A2
+knee|rodilla|I hurt my knee playing football.|Me lesioné la rodilla jugando fútbol.|A2
+shoulder|hombro|My shoulder hurts after the gym.|Me duele el hombro después del gimnasio.|A2
+# Clothes
+belt|cinturón|This belt is too long.|Este cinturón es demasiado largo.|A2
+boots|botas|I need new boots for the winter.|Necesito botas nuevas para el invierno.|A2
+gloves|guantes|Wear gloves, it’s freezing.|Ponte guantes, hace un frío terrible.|A2
+scarf|bufanda|That scarf looks warm.|Esa bufanda se ve abrigadora.|A2
+# Time
+weekday|día de semana|The shop is open on weekdays.|La tienda abre los días de semana.|A2
+fortnight|dos semanas, quincena|I’ll be away for a fortnight.|Voy a estar fuera dos semanas.|A2
+midnight|medianoche|The party ended at midnight.|La fiesta terminó a medianoche.|A2
+noon|mediodía|Let’s meet at noon.|Juntémonos al mediodía.|A2
+# Nature
+island|isla|They live on a small island.|Viven en una isla pequeña.|A2
+desert|desierto|The Atacama is the driest desert in the world.|El Atacama es el desierto más seco del mundo.|A2
+hill|cerro, colina|We walked up the hill.|Subimos el cerro caminando.|A2
+field|campo|The cows are in the field.|Las vacas están en el campo.|A2
+animal|animal|What’s your favourite animal?|¿Cuál es tu animal favorito?|A2
+horse|caballo|She rides a horse every weekend.|Ella anda a caballo todos los fines de semana.|A2
+# City
+town hall|municipalidad|The town hall is next to the square.|La municipalidad está al lado de la plaza.|A2
+square|plaza|There’s a market in the square.|Hay una feria en la plaza.|A2
+bakery|panadería|The bakery opens at seven.|La panadería abre a las siete.|A2
+gym|gimnasio|I go to the gym after work.|Voy al gimnasio después del trabajo.|A2
+police station|comisaría|Where is the nearest police station?|¿Dónde está la comisaría más cercana?|A2
+# Verbs
+to lend|prestar|Could you lend me some money?|¿Me podrías prestar algo de plata?|A2
+to fix|arreglar|Can you fix my bike?|¿Puedes arreglar mi bicicleta?|A2
+to laugh|reírse|We laughed all evening.|Nos reímos toda la noche.|A2
+to cry|llorar|Don’t cry, everything will be fine.|No llores, todo va a estar bien.|A2
+to smile|sonreír|Smile for the photo!|¡Sonríe para la foto!|A2
+to hurry|apurarse|Hurry up, we’re late!|¡Apúrate, vamos tarde!|A2
+# Adjectives
+comfortable|cómodo|These shoes are really comfortable.|Estos zapatos son muy cómodos.|A2
+lonely|solo (sentimiento)|He felt lonely in the new city.|Se sentía solo en la nueva ciudad.|A2
+funny|divertido, gracioso|He’s really funny.|Él es muy gracioso.|A2
+careful|cuidadoso|Be careful on the stairs.|Ten cuidado en la escalera.|A2
+full|lleno|The bus is full.|El bus va lleno.|A2
+empty|vacío|The fridge is empty.|El refrigerador está vacío.|A2
+clean|limpio|The kitchen is clean now.|La cocina ya está limpia.|A2
+dirty|sucio|My shoes are dirty.|Mis zapatos están sucios.|A2
+strong|fuerte|This coffee is very strong.|Este café está muy cargado.|A2
+# Work
+redundancy|despido (por reducción de personal)|There were fifty redundancies at the factory.|Hubo cincuenta despidos en la fábrica.|B2
+budget|presupuesto|We’re over budget again.|Nos pasamos del presupuesto otra vez.|B2
+loan|préstamo|They took out a loan to buy a car.|Pidieron un préstamo para comprar un auto.|B2
+mortgage|crédito hipotecario|Our mortgage lasts twenty years.|Nuestro crédito hipotecario dura veinte años.|B2
+debt|deuda|He finally paid off his debt.|Por fin pagó su deuda.|B2
+refund|reembolso|I asked for a refund.|Pedí un reembolso.|B2
+warranty|garantía|The laptop is still under warranty.|El notebook todavía está en garantía.|B2
+complaint|reclamo|We received a complaint from a customer.|Recibimos un reclamo de un cliente.|B2
+# Society
+inequality|desigualdad|Inequality has grown in recent years.|La desigualdad ha aumentado en los últimos años.|B2
+welfare|bienestar social|The welfare system needs reform.|El sistema de bienestar social necesita una reforma.|B2
+election|elección|The election is next month.|La elección es el próximo mes.|B2
+government|gobierno|The government announced new measures.|El gobierno anunció nuevas medidas.|B2
+law|ley|The new law comes into force in May.|La nueva ley entra en vigor en mayo.|B2
+recession|recesión|The country is in a recession.|El país está en recesión.|B2
+inflation|inflación|Inflation has slowed down this year.|La inflación bajó este año.|B2
+# People
+self-conscious|cohibido, inseguro|He feels self-conscious about his accent.|Se siente cohibido por su acento.|B2
+flatmate|compañero de departamento|My flatmate cooks every Sunday.|Mi compañero de departamento cocina todos los domingos.|B2
+ambitious|ambicioso|She’s ambitious and wants to lead the team.|Es ambiciosa y quiere liderar el equipo.|B2
+cautious|cauteloso|Investors are being cautious.|Los inversionistas están siendo cautelosos.|B2
+generous|generoso|Thank you, that’s very generous.|Gracias, eres muy generoso.|B2
+rude|maleducado|It’s rude to interrupt.|Es de mala educación interrumpir.|B2
+# Adjectives
+noticeable|notorio, perceptible|There’s a noticeable improvement.|Hay una mejora notoria.|B2
+temporary|temporal|It’s only a temporary solution.|Es solo una solución temporal.|B2
+# Work
+leeway|margen de maniobra|We have some leeway on the budget.|Tenemos algo de margen con el presupuesto.|C1
+oversight|descuido|It was an oversight on my part.|Fue un descuido de mi parte.|C1
+groundwork|bases, trabajo preliminar|We laid the groundwork for the project.|Sentamos las bases del proyecto.|C1
+fallout|consecuencias (negativas)|The political fallout was huge.|Las consecuencias políticas fueron enormes.|C1
+backlog|trabajo acumulado|We have a backlog of two hundred tickets.|Tenemos doscientos tickets acumulados.|C1
+pitfall|escollo, error típico|Here are the most common pitfalls.|Estos son los errores más comunes.|C1
+setback|revés, contratiempo|The delay was a major setback.|El retraso fue un gran revés.|C1
+downside|desventaja|The downside is the long commute.|La desventaja es el largo trayecto.|C1
+track record|historial, trayectoria|She has an excellent track record.|Tiene una excelente trayectoria.|C1
+foresight|previsión, visión de futuro|Thanks to her foresight, we were ready.|Gracias a su previsión, estábamos listos.|C1
+# Adjectives
+far-reaching|de gran alcance|The decision will have far-reaching consequences.|La decisión tendrá consecuencias de gran alcance.|C1
+inconclusive|no concluyente|The results were inconclusive.|Los resultados no fueron concluyentes.|C1
+seamless|fluido, sin interrupciones|The move to the new system was seamless.|El cambio al nuevo sistema fue fluido.|C1
+viable|viable|Is this business model viable?|¿Es viable este modelo de negocio?|C1
+widespread|generalizado|There is widespread support for the reform.|Hay un apoyo generalizado a la reforma.|C1
+adept|hábil|He’s adept at handling difficult clients.|Es hábil manejando clientes difíciles.|C1
+conducive|propicio|The office isn’t conducive to concentration.|La oficina no es propicia para concentrarse.|C1
+prone|propenso|This old laptop is prone to crashing.|Este notebook viejo es propenso a colgarse.|C1
+robust|sólido, robusto|We need a more robust method.|Necesitamos un método más sólido.|C1
+prevalent|frecuente, extendido|The disease is more prevalent in winter.|La enfermedad es más frecuente en invierno.|C1
+# Basics
+nonetheless|no obstante|It was expensive; nonetheless, we bought it.|Era caro; no obstante, lo compramos.|C1
+# People
+rapport|buena sintonía|She quickly built a rapport with the clients.|Rápidamente creó buena sintonía con los clientes.|C1
+hindsight|retrospectiva|In hindsight, we should have waited.|En retrospectiva, deberíamos haber esperado.|C1
+# Adjectives
+pragmatic|pragmático|We need a pragmatic solution.|Necesitamos una solución pragmática.|C2
+cogent|sólido, convincente|He presented a cogent case.|Presentó un caso sólido.|C2
+salient|más relevante, destacado|Let me summarize the salient points.|Permítanme resumir los puntos más relevantes.|C2
+tangible|tangible, concreto|We need tangible results.|Necesitamos resultados concretos.|C2
+volatile|volátil|The market is extremely volatile.|El mercado es extremadamente volátil.|C2
+contentious|polémico|It’s a contentious issue.|Es un tema polémico.|C2
+discerning|exigente, perspicaz|Discerning customers notice the difference.|Los clientes exigentes notan la diferencia.|C2
+ostensible|aparente|The ostensible reason was the budget.|La razón aparente fue el presupuesto.|C2
+ephemeral|efímero|Fame on social media is often ephemeral.|La fama en redes sociales suele ser efímera.|C2
+innocuous|inocuo, inofensivo|It was an innocuous question.|Fue una pregunta inofensiva.|C2
+intractable|insoluble, muy difícil de resolver|It seemed an intractable problem.|Parecía un problema insoluble.|C2
+laconic|lacónico|His reply was laconic: “No.”|Su respuesta fue lacónica: “No”.|C2
+obsolete|obsoleto|The old software is now obsolete.|El software antiguo ya está obsoleto.|C2
+perfunctory|superficial, por cumplir|He gave a perfunctory apology.|Pidió disculpas solo por cumplir.|C2
+pertinent|pertinente|That’s a pertinent question.|Esa es una pregunta pertinente.|C2
+quintessential|por excelencia|It’s the quintessential English pub.|Es el pub inglés por excelencia.|C2
+untenable|insostenible|The situation has become untenable.|La situación se ha vuelto insostenible.|C2
+unwieldy|difícil de manejar|The spreadsheet has become unwieldy.|La planilla se ha vuelto difícil de manejar.|C2
+verbose|verboso, que usa demasiadas palabras|The report is far too verbose.|El informe tiene demasiada palabrería.|C2
+# Basics
+hitherto|hasta ahora|A hitherto unknown species was discovered.|Se descubrió una especie hasta ahora desconocida.|C2
+henceforth|de ahora en adelante|Henceforth, all reports must be checked twice.|De ahora en adelante, todos los informes deben revisarse dos veces.|C2
+inasmuch as|ya que, en tanto que|He is responsible, inasmuch as he approved it.|Él es responsable, ya que él lo aprobó.|C2
+conundrum|dilema, enigma|Pricing the product is a real conundrum.|Ponerle precio al producto es un verdadero dilema.|C2
+dichotomy|dicotomía|There’s a false dichotomy between speed and quality.|Hay una falsa dicotomía entre rapidez y calidad.|C2
+panacea|panacea|Technology is not a panacea.|La tecnología no es una panacea.|C2
+# Work
+caveat|salvedad|There is one important caveat.|Hay una salvedad importante.|C2
+paradigm shift|cambio de paradigma|Remote work was a paradigm shift.|El trabajo remoto fue un cambio de paradigma.|C2
+headwind|viento en contra, dificultad|The company faces strong economic headwinds.|La empresa enfrenta fuertes dificultades económicas.|C2
+due diligence|revisión exhaustiva (diligencia debida)|Do your due diligence before you invest.|Haz una revisión exhaustiva antes de invertir.|C2
+# Verbs
+to bolster|reforzar|The results bolster our argument.|Los resultados refuerzan nuestro argumento.|C2
+to curtail|recortar, restringir|The company curtailed travel spending.|La empresa recortó los gastos de viaje.|C2
+to dwindle|menguar|Our savings dwindled over the years.|Nuestros ahorros fueron menguando con los años.|C2
+to entail|implicar, conllevar|What does the job entail?|¿Qué implica el trabajo?|C2
+to hamper|dificultar|Bad weather hampered the rescue.|El mal tiempo dificultó el rescate.|C2
+to preclude|impedir|The rules preclude us from sharing the data.|Las reglas nos impiden compartir los datos.|C2
+to wane|decaer|Interest in the topic has waned.|El interés en el tema ha decaído.|C2
+to waver|vacilar|She never wavered in her support.|Ella nunca vaciló en su apoyo.|C2

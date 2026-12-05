@@ -1,0 +1,64 @@
+reg|mitigate|mitigar|mitigated|mitigated|C1|We need to mitigate the risks.|Tenemos que mitigar los riesgos.
+reg|leverage|aprovechar|leveraged|leveraged|C1|We can leverage our existing data.|Podemos aprovechar los datos que ya tenemos.
+reg|streamline|simplificar, optimizar|streamlined|streamlined|C1|They streamlined the approval process.|Simplificaron el proceso de aprobación.
+reg|undermine|socavar|undermined|undermined|C1|Constant changes undermine trust.|Los cambios constantes socavan la confianza.
+reg|advocate|abogar por|advocated|advocated|C1|She advocates for flexible working hours.|Ella aboga por horarios flexibles.
+reg|allocate|asignar|allocated|allocated|C1|We allocated more budget to marketing.|Asignamos más presupuesto a marketing.
+reg|anticipate|prever|anticipated|anticipated|C1|We didn’t anticipate such high demand.|No previmos una demanda tan alta.
+reg|clarify|aclarar|clarified|clarified|C1|Could you clarify what you mean?|¿Podrías aclarar a qué te refieres?
+reg|consolidate|consolidar|consolidated|consolidated|C1|We consolidated the three reports into one.|Consolidamos los tres informes en uno.
+reg|convey|transmitir|conveyed|conveyed|C1|The chart conveys the message clearly.|El gráfico transmite el mensaje con claridad.
+reg|endorse|respaldar|endorsed|endorsed|C1|The board endorsed the proposal.|El directorio respaldó la propuesta.
+reg|facilitate|facilitar, moderar|facilitated|facilitated|C1|She facilitated the workshop.|Ella moderó el taller.
+reg|hinder|obstaculizar|hindered|hindered|C1|Poor data quality hindered our progress.|La mala calidad de los datos obstaculizó nuestro avance.
+reg|reconcile|conciliar|reconciled|reconciled|C1|It’s hard to reconcile work and family life.|Es difícil conciliar el trabajo y la vida familiar.
+reg|scrutinize|examinar a fondo|scrutinized|scrutinized|C1|The auditors scrutinized every invoice.|Los auditores examinaron cada factura a fondo.
+reg|tackle|abordar|tackled|tackled|C1|Let’s tackle the biggest problem first.|Abordemos primero el problema más grande.
+reg|yield|dar, producir (resultados)|yielded|yielded|C1|The new method yielded better results.|El nuevo método dio mejores resultados.
+irr|outdo|superar|outdid|outdone|C1|She really outdid herself this time.|Esta vez sí que se superó a sí misma.
+irr|overtake|adelantar, superar|overtook|overtaken|C1|Online sales overtook store sales last year.|El año pasado las ventas en línea superaron a las de tienda.
+irr|withhold|retener, ocultar|withheld|withheld|C1|The company withheld important information.|La empresa ocultó información importante.
+irr|overhear|escuchar por casualidad|overheard|overheard|C1|I overheard their conversation in the lift.|Escuché su conversación por casualidad en el ascensor.
+irr|mislay|extraviar|mislaid|mislaid|C1|I’ve mislaid my glasses again.|Extravié mis lentes otra vez.
+irr|overdo|exagerar, pasarse|overdid|overdone|C1|Don’t overdo it at the gym.|No te pases en el gimnasio.
+irr|undo|deshacer|undid|undone|C1|You can undo the last change.|Puedes deshacer el último cambio.
+irr|forsake|abandonar|forsook|forsaken|C1|He would never forsake his friends.|Él nunca abandonaría a sus amigos.
+work|benchmark|comparar con un referente|benchmarked|benchmarked|C1|We benchmarked our model against the old one.|Comparamos nuestro modelo con el antiguo.
+work|deprecate|dejar obsoleto|deprecated|deprecated|C1|They deprecated the old API last year.|Dejaron obsoleta la API antigua el año pasado.
+work|onboard|incorporar (a alguien nuevo)|onboarded|onboarded|C1|We onboarded three new analysts this month.|Este mes incorporamos a tres analistas nuevos.
+irr|beset|acosar, plagar|beset|beset|C2|Delays beset the project from the start.|Los retrasos plagaron el proyecto desde el principio.
+irr|forswear|renunciar a|forswore|forsworn|C2|He forswore alcohol after the accident.|Renunció al alcohol después del accidente.
+irr|smite|golpear, flechar|smote|smitten|C2|She was smitten with him from the start.|Quedó flechada con él desde el principio.
+irr|slay|matar|slew|slain|C2|The knight slew the dragon.|El caballero mató al dragón.
+irr|strive|esforzarse|strove|striven|C2|We strive to deliver the best service.|Nos esforzamos por dar el mejor servicio.
+irr|befall|sucederle (algo malo)|befell|befallen|C2|A strange fate befell the expedition.|Un destino extraño le sucedió a la expedición.
+irr|underlie|subyacer|underlay|underlain|C2|Several factors underlie the decline.|Varios factores subyacen a la caída.
+irr|foretell|predecir|foretold|foretold|C2|No one could have foretold the crisis.|Nadie podría haber predicho la crisis.
+irr|forbear|abstenerse|forbore|forborne|C2|She forbore from commenting.|Se abstuvo de comentar.
+irr|rend|desgarrar|rent|rent|C2|The scandal rent the party in two.|El escándalo partió al partido en dos.
+irr|shear|esquilar|sheared|shorn|C2|The farmer shears the sheep every spring.|El granjero esquila las ovejas cada primavera.
+reg|thrive|prosperar|thrived|thrived|C2|Small businesses thrive in this area.|Las pequeñas empresas prosperan en esta zona.
+reg|exacerbate|agravar|exacerbated|exacerbated|C2|The heatwave exacerbated the drought.|La ola de calor agravó la sequía.
+reg|substantiate|fundamentar|substantiated|substantiated|C2|Can you substantiate that claim?|¿Puedes fundamentar esa afirmación?
+reg|circumvent|eludir|circumvented|circumvented|C2|They found a way to circumvent the rules.|Encontraron una forma de eludir las reglas.
+reg|corroborate|corroborar|corroborated|corroborated|C2|The new data corroborates her theory.|Los nuevos datos corroboran su teoría.
+reg|alleviate|aliviar|alleviated|alleviated|C2|The medicine alleviated the pain.|El medicamento alivió el dolor.
+reg|reiterate|reiterar|reiterated|reiterated|C2|Let me reiterate our main point.|Permítanme reiterar nuestro punto principal.
+reg|epitomize|personificar, ser el ejemplo de|epitomized|epitomized|C2|The building epitomizes modern design.|El edificio es el ejemplo perfecto del diseño moderno.
+reg|obfuscate|ofuscar, enredar|obfuscated|obfuscated|C2|The report obfuscates the real costs.|El informe enreda los costos reales.
+reg|placate|apaciguar|placated|placated|C2|He tried to placate the angry client.|Intentó apaciguar al cliente enojado.
+reg|relinquish|ceder, renunciar a|relinquished|relinquished|C2|She relinquished control of the company.|Cedió el control de la empresa.
+reg|galvanize|movilizar, impulsar|galvanized|galvanized|C2|The speech galvanized the whole team.|El discurso movilizó a todo el equipo.
+reg|extrapolate|extrapolar|extrapolated|extrapolated|C2|Don’t extrapolate from such a small sample.|No extrapoles a partir de una muestra tan pequeña.
+reg|juxtapose|yuxtaponer|juxtaposed|juxtaposed|C2|The exhibition juxtaposes old and new photos.|La exposición yuxtapone fotos antiguas y nuevas.
+work|operationalize|llevar a la práctica|operationalized|operationalized|C2|We need to operationalize the strategy.|Tenemos que llevar la estrategia a la práctica.
+reg|persuade|convencer, persuadir|persuaded|persuaded|B2|She persuaded me to apply for the job.|Me convenció de postular al trabajo.
+reg|appreciate|agradecer, valorar|appreciated|appreciated|B2|I really appreciate your help.|Te agradezco mucho tu ayuda.
+reg|obtain|obtener|obtained|obtained|B2|We obtained the data from a survey.|Obtuvimos los datos de una encuesta.
+reg|emphasize|enfatizar|emphasized|emphasized|B2|She emphasized the main risks.|Ella enfatizó los riesgos principales.
+reg|justify|justificar|justified|justified|B2|Can you justify the extra cost?|¿Puedes justificar el costo extra?
+reg|outweigh|pesar más que|outweighed|outweighed|B2|The benefits outweigh the costs.|Los beneficios pesan más que los costos.
+irr|bend|doblar|bent|bent|B2|Bend your knees when you lift something.|Dobla las rodillas al levantar algo.
+irr|sew|coser|sewed|sewn|B2|She sewed the button back on.|Volvió a coser el botón.
+irr|swing|balancearse, abrirse de golpe|swung|swung|B2|The door swung open.|La puerta se abrió de golpe.
+irr|sting|picar|stung|stung|B2|A bee stung me in the garden.|Me picó una abeja en el jardín.
