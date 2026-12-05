@@ -3036,8 +3036,8 @@ function rpBest(k){return (S.rp||{})[k]}
 function rpPassed(k){return (rpBest(k)||0)>=RPASS}
 function rpUnits(lv){return Object.keys(DRILLS).filter(function(k){return DRILLS[k].lv===lv})}
 function lvHead(lv,i,ci){
-  var u=rpUnits(lv), p=u.filter(rpPassed).length;
-  return '<h3 class="rt lvh"><span class="lvt'+(i>ci?' lock':'')+'">'+(i>ci?'🔒 ':'')+lv+'</span> '+(i<ci?tl('Earlier level'):i===ci?tl('Your level'):tl('Coming later'))+(u.length?'<span class="lvn">'+p+'/'+u.length+tl(' practices passed')+'</span>':'')+'</h3>';
+  var u=rpUnits(lv), p=u.filter(rpPassed).length, ip=u.filter(function(k){return rpBest(k)&&!rpPassed(k)}).length;
+  return '<h3 class="rt lvh"><span class="lvt'+(i>ci?' lock':'')+'">'+(i>ci?'🔒 ':'')+lv+'</span> '+(i<ci?tl('Earlier level'):i===ci?tl('Your level'):tl('Coming later'))+(u.length?'<span class="lvn">'+p+'/'+u.length+tl(' practices passed')+(ip?' · '+ip+' en camino':'')+'</span>':'')+'</h3>';
 }
 function rcard(k,inLesson){
   var u=DRILLS[k], b=rpBest(k), ok=rpPassed(k);
@@ -3107,7 +3107,7 @@ function lvRow(){
   var lv=curLevel(); if(!lv) return '';
   var name=function(go){return go==='write'?tl('Words'):go==='verbs'?tl('Verbs'):go==='case'?tl('Cases'):go==='rules'?tl('Rules'):go==='read'?tl('Stories'):tl('Conversations')};
   return '<div class="lvrow" role="group" aria-label="'+tl('Your level')+'"><span class="lvt">'+lv+'</span>'+pathGoals(lv).map(function(x){var ok=x.have>=x.need;
-    return '<button class="lvc'+(ok?' done':'')+'" data-a="go" data-v="'+x.go+'">'+name(x.go)+' '+(ok?'✓':Math.min(x.have,x.need)+'/'+x.need)+'</button>'}).join('')+'</div>';
+    return '<button class="lvc'+(ok?' done':'')+'" data-a="go" data-v="'+x.go+'">'+name(x.go)+' '+(ok?'✓':Math.min(x.have,x.need)+'/'+x.need)+(!ok&&x.prog?'<span class="lvip"> · '+x.prog+' en camino</span>':'')+(ok?'':gBar(x,'lvbar'))+'</button>'}).join('')+'</div>';
 }
 function todayStrip(){
   var n=doneToday(), g=goal(), nx=nextUp(), left=g-n;
@@ -3135,7 +3135,7 @@ function pathGoals(lv){
   ].filter(function(x,k){return k>1||(k===0?ws.length:vs.length)});
   if(C) g.push({t:C+tl(' right answers in Cases'),have:(S.csl||{})[lv]||0,need:C,go:'case'});
   var ru=rpUnits(lv).filter(function(k){return !(DRILLS[k].extra&&S.lvDone&&S.lvDone[lv])}); if(ru.length) g.push({t:tl('Pass the ')+lv+tl(' rule practices'),have:ru.filter(rpPassed).length,need:ru.length,go:'rules'});
-  return g.filter(function(x){return x.need>0});
+  return goalPart(lv,g.filter(function(x){return x.need>0}));
 }
 function levelDone(lv){var gg=pathGoals(lv);return gg.length>0&&gg.every(function(x){return x.have>=x.need})}
 function startIdx(){return S.place?LV.indexOf(S.place.lvl):0}
@@ -3385,7 +3385,7 @@ function vProg(){
   LV.forEach(function(lv,i){
     var gs=pathGoals(lv), done=levelDone(lv), skipped=i<si&&!done;
     h+='<details class="lvl'+(lv===cur?' cur':'')+'"'+(lv===cur?' open':'')+'><summary><b>'+lv+'</b><span>'+(done?tl('✓ Done'):skipped?tl('Passed in the test'):lv===cur?tl('You are here'):tl('Coming up'))+'</span></summary><div class="lvb">';
-    gs.forEach(function(x){var f=Math.min(1,x.have/x.need);h+='<button class="goalline" data-a="go" data-v="'+x.go+'"><span>'+(f>=1?'✓ ':'')+esc(x.t)+'</span><span class="gn">'+Math.min(x.have,x.need)+'/'+x.need+'</span><div class="prog"><i style="width:'+Math.round(f*100)+'%"></i></div></button>'});
+    gs.forEach(function(x){var f=Math.min(1,x.have/x.need);h+='<button class="goalline" data-a="go" data-v="'+x.go+'"><span>'+(f>=1?'✓ ':'')+esc(x.t)+'</span><span class="gn">'+Math.min(x.have,x.need)+'/'+x.need+'</span>'+gBar(x,'prog two')+(gProg(x)?'<span class="gip">'+gProg(x)+'</span>':'')+'</button>'});
     if(lv===cur){var hn=halfN();h+='<p class="sub" style="margin:8px 2px 0">'+tl('A word is mastered when you type it right, with its article, in Practice → Write the word on 2 different days. A wrong answer starts it over.')+(hn?' '+tl('Halfway now: ')+hn+tl(' words (right on one day).'):'')+'</p><p class="sub" style="margin:6px 2px 0">'+tl('A verb is mastered after 3 right answers in a row in Practice → Verb forms, the verb lessons or verb challenges. A wrong answer or a skip starts it over.')+(vCounts('past')?'':' '+tl('In A1 only the present tense counts.'))+'</p>'}
     h+='</div></details>';
   });
@@ -3513,7 +3513,7 @@ function render(){
   document.querySelectorAll('nav button').forEach(function(b){
     b.setAttribute('aria-current',b.dataset.tab===grp?'page':'false');
   });
-  stats(); unitCont(m); tipCard(m); lvCheck();
+  stats(); unitCont(m); lvGain(m); tipCard(m); lvCheck();
   m.querySelectorAll('.chips').forEach(function(c){var b=c.querySelector('[aria-pressed="true"]');if(b&&b.offsetLeft+b.offsetWidth>c.clientWidth+c.offsetLeft)c.scrollLeft=b.offsetLeft-c.offsetLeft-16});
   try{if(matchMedia('(pointer:fine)').matches){var inp=m.querySelector('#verb-in,#w-in,#gap-in,#tr-in,#cv-in,#wd-in,#dc-in');if(inp&&document.activeElement!==inp)inp.focus({preventScroll:true})}}catch(e){}
 }
@@ -4377,6 +4377,61 @@ Object.assign(A,{
     });
   }
 });
+// ---- Partial progress: what is on its way to a level goal, so practice shows right away ----
+// The mastery rules stay the same. "En camino" = a word right on 1 day, a verb with 1 or 2 right answers in a row,
+// a rule practice tried but under 8/10. The bar shows mastered items solid and partial credit lighter.
+function goalPart(lv,g){
+  g.forEach(function(x){
+    var prog=0, part=0;
+    if(x.go==='write') allWords().forEach(function(w){if(wLevel(w)!==lv||isMastered(w.id))return;var k=S.know&&S.know[w.id];if(k&&k.pd&&k.pd.length){prog++;part+=k.pd.length/MASTER_DAYS}});
+    else if(x.go==='verbs') VERBS.forEach(function(v){var b=vbox(v);if(vLevel(v)===lv&&b>0&&b<3){prog++;part+=b/3}});
+    else if(x.go==='rules') rpUnits(lv).forEach(function(k){var b=rpBest(k)||0;if(DRILLS[k].extra&&S.lvDone&&S.lvDone[lv])return;if(b>0&&b<RPASS){prog++;part+=b/RPASS}});
+    x.prog=prog; x.part=part;
+  });
+  return g;
+}
+function gBar(x,cls){
+  var a=Math.min(1,x.have/x.need), b=Math.max(0,Math.min(1,(x.have+(x.part||0))/x.need)-a);
+  return '<span class="'+cls+'"><i style="width:'+Math.round(a*100)+'%"></i><i class="pt" style="width:'+Math.round(b*100)+'%"></i></span>';
+}
+function gProg(x){return x.prog&&x.have<x.need?x.prog+' en camino':''}
+var GHINT={
+  write:'Una palabra queda dominada cuando la escribes bien en '+MASTER_DAYS+' días distintos (Practicar → Escribir la palabra). Las que van en camino ya están bien en 1 día: repásalas mañana.',
+  verbs:'Un verbo queda dominado con 3 aciertos seguidos. Los que van en camino ya tienen 1 o 2; un error los devuelve a 0.',
+  rules:'Una práctica se aprueba con '+RPASS+' de 10. Las que van en camino ya tienen un intento: repítelas para subir tu mejor puntaje.'
+};
+// On the done screen of verbs, rule practice and Write the word: how this level's goal moved
+function lvExNow(){
+  var t=ui.tab, q;
+  if(t==='verbs'&&ui.vq&&!ui.vq.learn) return [ui.vq,'verbs'];
+  if(t==='rules'&&ui.dr) return [ui.dr,'rules'];
+  if(t==='quiz'&&(q=ui.quiz)&&q.qs&&q.qs[0]&&q.qs[0].mode==='write') return [q,'write'];
+  return null;
+}
+function lvGoal(go){var lv=curLevel();if(!lv)return null;var x=pathGoals(lv).find(function(y){return y.go===go});return x?{lv:lv,x:x}:null}
+function lvGain(m){
+  var e=lvExNow(); if(!e) return;
+  var d=m.querySelector('.done'), r=lvGoal(e[1]); if(!r) return;
+  var x=r.x, sn=ui.lvSnap;
+  if(!d){if(!sn||sn.o!==e[0]) ui.lvSnap={o:e[0],have:x.have,prog:x.prog,pts:x.have+x.part};return}
+  var dh=sn&&sn.o===e[0]?x.have-sn.have:0, dp=sn&&sn.o===e[0]?x.prog-sn.prog:0, moved=sn&&sn.o===e[0]&&x.have+x.part>sn.pts+0.001;
+  var nm={write:'Palabras',verbs:'Verbos',rules:'Reglas'}[e[1]], un={write:' dominadas',verbs:' dominados',rules:' aprobadas'}[e[1]], u1={write:' dominada',verbs:' dominado',rules:' aprobada'}[e[1]];
+  var ch=[]; if(dh>0) ch.push('+'+dh+(dh===1?u1:un)); if(dp>0) ch.push('+'+dp+' en camino');
+  var b=document.createElement('div'); b.className='lvgain';
+  b.innerHTML='<div class="lgh"><b>Tu nivel '+r.lv+' · '+nm+'</b>'+(ch.length?'<span class="lgd">'+ch.join(' · ')+'</span>':moved?'<span class="lgd">Avanzaste</span>':'')+'</div>'+
+    '<div class="lgn">'+Math.min(x.have,x.need)+'/'+x.need+un+(gProg(x)?' · '+gProg(x):'')+'</div>'+gBar(x,'prog two')+
+    '<p class="sub">'+GHINT[e[1]]+(e[1]==='verbs'&&!vCounts('past')?' En '+r.lv+' solo cuenta el presente.':'')+'</p>';
+  var f=d.querySelector('.btn'); if(f) f.parentNode.insertBefore(b,f); else d.appendChild(b);
+}
+// Home "Tu nivel": rule practices passed at other levels count for those levels, not the current one.
+// Show them under the row so they don't look lost (e.g. A1 rules passed while the path is at B1).
+var lvRow0=lvRow;
+lvRow=function(){
+  var h=lvRow0(), cur=curLevel(); if(!h||!cur) return h;
+  var by=[]; LV.forEach(function(lv){if(lv===cur)return;var n=rpUnits(lv).filter(rpPassed).length;if(n)by.push(lv+': '+n)});
+  if(!by.length) return h;
+  return h+'<p class="sub lvox">Reglas aprobadas en otros niveles · '+by.join(' · ')+'. Cuentan para esos niveles; aquí solo suman las de '+cur+'.</p>';
+};
 var SB_CFG={"url":"https://xyprmvlgjfdvuwjgmutu.supabase.co","anonKey":"sb_publishable_K_Z1oV_FomxXzzc5YjbuiA_ZDvbsHvk","lib":"/app/vendor/supabase-2.117.2.js"};
 // ---- Web: free account and progress sync with Supabase (replaces the Claude account sync) ----
 // Inserted by tools/build.js into app.js. SB_CFG comes from tools/supabase.json; when it is empty the app
