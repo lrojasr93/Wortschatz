@@ -1,0 +1,1545 @@
+b0|Hello, is anybody home?|Hola, ¿hay alguien en casa?
+b0|Say hello to your sister for me.|Saluda a tu hermana de mi parte.
+b1|Thank you for the lovely dinner.|Gracias por la cena tan rica.
+b1|Thank you, that’s very kind of you.|Gracias, es muy amable de tu parte.
+b2|Please sit down.|Siéntese, por favor.
+b2|Can you help me, please?|¿Me puedes ayudar, por favor?
+b3|Excuse me, is this seat free?|Disculpe, ¿está libre este asiento?
+b3|Excuse me, what time is it?|Disculpe, ¿qué hora es?
+b4|I’m sorry, I forgot your birthday.|Lo siento, olvidé tu cumpleaños.
+b4|Sorry, can you repeat that?|Perdón, ¿puedes repetir eso?
+b5|Yes, I’m ready.|Sí, estoy listo.
+b5|Yes, that’s right.|Sí, es correcto.
+b6|No, I don’t have a car.|No, no tengo auto.
+b6|No problem at all.|No hay ningún problema.
+b7|Good morning! Did you sleep well?|¡Buenos días! ¿Dormiste bien?
+b7|Good morning, everyone.|Buenos días a todos.
+b8|Good night, see you tomorrow.|Buenas noches, nos vemos mañana.
+b8|Say good night to your dad.|Dale las buenas noches a tu papá.
+b9|Goodbye and thanks for everything.|Adiós y gracias por todo.
+b9|We said goodbye at the airport.|Nos despedimos en el aeropuerto.
+b10|I don’t understand this word.|No entiendo esta palabra.
+b10|I don’t understand why he’s angry.|No entiendo por qué está enojado.
+b11|You’re welcome, it was no problem.|De nada, no fue ningún problema.
+b11|You’re always welcome here.|Aquí siempre eres bienvenido.
+b12|How are you today?|¿Cómo estás hoy?
+b12|How are you feeling?|¿Cómo te sientes?
+b13|Everything is fine.|Todo está bien.
+b13|The weather is fine today.|Hoy hace buen tiempo.
+b14|It was nice to meet you.|Fue un gusto conocerte.
+b14|Nice to meet you too.|Igualmente, mucho gusto.
+b15|See you later at the office.|Nos vemos más tarde en la oficina.
+b15|OK, see you later!|¡Bueno, nos vemos!
+b16|My name is Luis.|Me llamo Luis.
+b16|I forgot her name.|Olvidé su nombre.
+b17|That’s a good question.|Es una buena pregunta.
+b17|Do you have any questions?|¿Tienen alguna pregunta?
+b18|Please answer the question.|Responde la pregunta, por favor.
+b18|I’m still waiting for an answer.|Todavía estoy esperando una respuesta.
+b19|I learn ten new words every day.|Aprendo diez palabras nuevas cada día.
+b19|How do you spell this word?|¿Cómo se escribe esta palabra?
+b20|How many languages do you speak?|¿Cuántos idiomas hablas?
+b20|Spanish is my first language.|El español es mi lengua materna.
+b21|Thanks for your help.|Gracias por tu ayuda.
+b21|Can I help you?|¿Le puedo ayudar?
+b22|Maybe it will rain later.|Quizás llueva más tarde.
+b22|Maybe you’re right.|Quizás tienes razón.
+b23|Of course I remember you!|¡Claro que me acuerdo de ti!
+b23|“Can I sit here?” “Of course.”|«¿Me puedo sentar aquí?» «Claro.»
+b24|I lost my keys again.|Perdí las llaves otra vez.
+b24|Let’s try again.|Intentémoslo de nuevo.
+b25|Drive slowly, the road is wet.|Maneja despacio, el camino está mojado.
+b25|He walks slowly because his leg hurts.|Camina despacio porque le duele la pierna.
+b26|The bread is still warm.|El pan todavía está caliente.
+b26|Can you buy some bread on the way home?|¿Puedes comprar pan de camino a casa?
+b27|I’d like a cheese sandwich.|Quisiera un sándwich de queso.
+b27|We need cheese for the pizza.|Necesitamos queso para la pizza.
+b28|The water is too cold to swim.|El agua está demasiado fría para nadar.
+b28|Drink more water.|Toma más agua.
+b29|This apple is very sweet.|Esta manzana es muy dulce.
+b29|We have apples and bananas.|Tenemos manzanas y plátanos.
+b30|We need milk and eggs.|Necesitamos leche y huevos.
+b30|I’m going to buy some milk.|Voy a comprar leche.
+b31|Let’s get a coffee.|Vamos por un café.
+b31|This coffee is too strong.|Este café está muy cargado.
+b32|I drink green tea in the afternoon.|Tomo té verde en la tarde.
+b32|The tea is still too hot.|El té todavía está muy caliente.
+b33|My mother makes great chicken soup.|Mi mamá hace una sopa de pollo buenísima.
+b33|I eat soup when I’m sick.|Como sopa cuando estoy enfermo.
+b34|The meat is a little dry.|La carne está un poco seca.
+b34|Do you eat meat or fish?|¿Comes carne o pescado?
+b35|The fish is very fresh.|El pescado está muy fresco.
+b35|He caught a big fish.|Pescó un pez grande.
+b36|We’re having chicken and rice.|Comemos pollo con arroz.
+b36|The chicken needs more salt.|Al pollo le falta sal.
+b37|The rice is ready.|El arroz está listo.
+b37|I cook rice twice a week.|Cocino arroz dos veces por semana.
+b38|How do you like your eggs?|¿Cómo te gustan los huevos?
+b38|We need six eggs for the cake.|Necesitamos seis huevos para el pastel.
+b39|Do you take sugar in your coffee?|¿Le pones azúcar al café?
+b39|Too much sugar is bad for your teeth.|Demasiada azúcar es mala para los dientes.
+b40|The soup needs more salt.|A la sopa le falta sal.
+b40|Don’t add salt, it’s already salty.|No le pongas sal, ya está salado.
+b41|I’m making mashed potatoes.|Estoy haciendo puré de papas.
+b41|Peel the potatoes, please.|Pela las papas, por favor.
+b42|I buy vegetables at the market.|Compro verduras en el mercado.
+b42|My kids don’t like vegetables.|A mis hijos no les gustan las verduras.
+b43|Fruit is good for you.|La fruta es buena para la salud.
+b43|There’s fruit in the kitchen.|Hay fruta en la cocina.
+b44|I don’t have time for breakfast.|No tengo tiempo para desayunar.
+b44|What do you eat for breakfast?|¿Qué comes al desayuno?
+b45|I have lunch at one.|Almuerzo a la una.
+b45|What did you have for lunch?|¿Qué almorzaste?
+b46|Dinner is ready!|¡La cena está lista!
+b46|Let’s go out for dinner tonight.|Salgamos a cenar esta noche.
+b47|I’ll pay the bill.|Yo pago la cuenta.
+b47|The bill is too high.|La cuenta es demasiado alta.
+b48|The menu is also in Spanish.|La carta también está en español.
+b48|What’s on the menu today?|¿Qué hay en el menú hoy?
+b49|The food was delicious, thank you.|La comida estuvo deliciosa, gracias.
+b49|This soup smells delicious.|Esta sopa huele delicioso.
+b50|Are you hungry?|¿Tienes hambre?
+b50|I’m not hungry yet.|Todavía no tengo hambre.
+b51|I’m thirsty, can I have some water?|Tengo sed, ¿me das agua?
+b51|Running makes me thirsty.|Correr me da sed.
+b52|I drink orange juice every morning.|Tomo jugo de naranja todas las mañanas.
+b52|The orange juice is fresh.|El jugo de naranja es natural.
+b53|Let’s have a beer after work.|Tomemos una cerveza después del trabajo.
+b53|The beer is very cold.|La cerveza está muy fría.
+b54|Chile makes very good wine.|Chile produce muy buen vino.
+b54|Would you like a glass of wine?|¿Quieres una copa de vino?
+b55|Who wants a piece of cake?|¿Quién quiere un pedazo de pastel?
+b55|We bought a cake for her birthday.|Compramos un pastel para su cumpleaños.
+b56|They’re building a new house.|Están construyendo una casa nueva.
+b56|Come to my house on Saturday.|Ven a mi casa el sábado.
+b57|The apartment has two bedrooms.|El departamento tiene dos dormitorios.
+b57|We’re looking for a bigger apartment.|Buscamos un departamento más grande.
+b58|Someone is at the door.|Hay alguien en la puerta.
+b58|Don’t forget to lock the door.|No olvides cerrar la puerta con llave.
+b59|Can you close the window, please?|¿Puedes cerrar la ventana, por favor?
+b59|I can see the sea from my window.|Veo el mar desde mi ventana.
+b60|We need a bigger table.|Necesitamos una mesa más grande.
+b60|Can you set the table?|¿Puedes poner la mesa?
+b61|Please take a chair.|Toma una silla, por favor.
+b61|There are four chairs in the kitchen.|Hay cuatro sillas en la cocina.
+b62|The kitchen is very small.|La cocina es muy pequeña.
+b62|Dad is cooking in the kitchen.|Papá está cocinando en la cocina.
+b63|The bedroom has a big window.|El dormitorio tiene una ventana grande.
+b63|The kids share a bedroom.|Los niños comparten dormitorio.
+b64|The bathroom is next to the kitchen.|El baño está al lado de la cocina.
+b64|Someone is in the bathroom.|Hay alguien en el baño.
+b65|The bed is too soft.|La cama es demasiado blanda.
+b65|The children are already in bed.|Los niños ya están en la cama.
+b66|Where did you put the car key?|¿Dónde dejaste la llave del auto?
+b66|I have a key to the office.|Tengo una llave de la oficina.
+b67|The lamp is next to the bed.|La lámpara está al lado de la cama.
+b67|We bought a new lamp for the living room.|Compramos una lámpara nueva para el living.
+b68|I’d like a room for two nights.|Quisiera una habitación por dos noches.
+b68|Clean your room!|¡Ordena tu pieza!
+b69|The living room is very bright.|La sala es muy luminosa.
+b69|We have a big sofa in the living room.|Tenemos un sofá grande en la sala.
+b70|The bathroom floor is wet.|El piso del baño está mojado.
+b70|We live on the third floor.|Vivimos en el tercer piso.
+b71|We painted the walls white.|Pintamos las paredes de blanco.
+b71|The clock is on the wall.|El reloj está en la pared.
+b72|There’s nothing in the fridge.|No hay nada en el refrigerador.
+b72|Put the butter back in the fridge.|Vuelve a poner la mantequilla en el refrigerador.
+b73|The shower is broken.|La ducha está descompuesta.
+b73|I sing in the shower.|Canto en la ducha.
+b74|He fell down the stairs.|Se cayó por la escalera.
+b74|The stairs are very steep.|La escalera es muy empinada.
+b75|We grow tomatoes in the garden.|Cultivamos tomates en el jardín.
+b75|The house has a small garden.|La casa tiene un jardín pequeño.
+b76|I pay the rent on the first of the month.|Pago el arriendo el primero de cada mes.
+b76|How much is the rent?|¿Cuánto es el arriendo?
+b77|Our neighbors have a dog.|Nuestros vecinos tienen un perro.
+b77|The neighbors are having a party.|Los vecinos están de fiesta.
+b78|Sit on the couch, please.|Siéntate en el sofá, por favor.
+b78|I fell asleep on the couch.|Me quedé dormido en el sofá.
+b79|The towels are in the bathroom.|Las toallas están en el baño.
+b79|Don’t forget your beach towel.|No olvides tu toalla de playa.
+b80|I go to work by train.|Voy al trabajo en tren.
+b80|The train is very crowded.|El tren está muy lleno.
+b81|I’ll meet you at the station.|Te veo en la estación.
+b81|How far is the bus station?|¿A qué distancia está el terminal de buses?
+b82|How much is a ticket to the city?|¿Cuánto cuesta un boleto al centro?
+b82|I bought the tickets online.|Compré los boletos por internet.
+b83|The airport is very big.|El aeropuerto es muy grande.
+b83|I’ll pick you up at the airport.|Te paso a buscar al aeropuerto.
+b84|The plane lands at ten.|El avión aterriza a las diez.
+b84|I can’t sleep on a plane.|No puedo dormir en el avión.
+b85|The hotel has a pool.|El hotel tiene piscina.
+b85|We stayed at a cheap hotel.|Nos quedamos en un hotel barato.
+b86|I need to pack my suitcase.|Tengo que hacer la maleta.
+b86|My suitcase didn’t arrive.|Mi maleta no llegó.
+b87|My passport expires next year.|Mi pasaporte vence el próximo año.
+b87|Can I see your passport, please?|¿Me muestra su pasaporte, por favor?
+b88|The bus is late again.|El bus viene atrasado otra vez.
+b88|Which bus goes to the center?|¿Qué bus va al centro?
+b89|We went there by car.|Fuimos en auto.
+b89|My car is in the garage.|Mi auto está en el taller.
+b90|Someone stole my bike.|Alguien me robó la bicicleta.
+b90|Can you ride a bike?|¿Sabes andar en bicicleta?
+b91|Look at the map.|Mira el mapa.
+b91|I use the map on my phone.|Uso el mapa del celular.
+b92|We’re planning a trip to Peru.|Estamos planeando un viaje a Perú.
+b92|Have a good trip!|¡Buen viaje!
+b93|I need a vacation.|Necesito vacaciones.
+b93|Where did you go on vacation?|¿Adónde fuiste de vacaciones?
+b94|The beach is very crowded today.|La playa está muy llena hoy.
+b94|We walked along the beach.|Caminamos por la playa.
+b95|The bank is on the left.|El banco está a la izquierda.
+b95|I write with my left hand.|Escribo con la mano izquierda.
+b96|Turn right at the corner.|Dobla a la derecha en la esquina.
+b96|The office is the second door on the right.|La oficina es la segunda puerta a la derecha.
+b97|Walk straight ahead for two blocks.|Camina derecho dos cuadras.
+b97|The station is straight ahead.|La estación está todo derecho.
+b98|I’d like to make a reservation.|Quisiera hacer una reserva.
+b98|Do you have a reservation?|¿Tiene reserva?
+b99|Sorry for the delay.|Perdón por el retraso.
+b99|The flight has a two-hour delay.|El vuelo tiene dos horas de retraso.
+b100|The train to Oxford is on platform 5.|El tren a Oxford está en el andén 5.
+b100|Wait for me on the platform.|Espérame en el andén.
+b101|You can take one piece of luggage.|Puede llevar una pieza de equipaje.
+b101|My luggage is too heavy.|Mi equipaje es demasiado pesado.
+b102|She studied abroad for a year.|Estudió en el extranjero durante un año.
+b102|Have you ever lived abroad?|¿Alguna vez has vivido en el extranjero?
+b103|The flight was very long.|El vuelo fue muy largo.
+b103|I booked a cheap flight to Madrid.|Reservé un vuelo barato a Madrid.
+b104|I have a big family.|Tengo una familia grande.
+b104|I spend Christmas with my family.|Paso la Navidad con mi familia.
+b105|My mother calls me every Sunday.|Mi mamá me llama todos los domingos.
+b105|She’s a mother of three.|Es madre de tres hijos.
+b106|My father taught me to cook.|Mi papá me enseñó a cocinar.
+b106|His father is a doctor.|Su padre es médico.
+b107|My brother lives in Santiago.|Mi hermano vive en Santiago.
+b107|Do you have any brothers or sisters?|¿Tienes hermanos?
+b108|My sister is getting married.|Mi hermana se va a casar.
+b108|I share a room with my sister.|Comparto la pieza con mi hermana.
+b109|My son is learning to swim.|Mi hijo está aprendiendo a nadar.
+b109|They have a son and a daughter.|Tienen un hijo y una hija.
+b110|Her daughter is a nurse.|Su hija es enfermera.
+b110|My daughter starts school in March.|Mi hija entra al colegio en marzo.
+b111|Every child needs love.|Todo niño necesita amor.
+b111|I lived in Spain as a child.|De niño viví en España.
+b112|The children are playing outside.|Los niños están jugando afuera.
+b112|We have three children.|Tenemos tres hijos.
+b113|I’m going out with friends tonight.|Esta noche salgo con amigos.
+b113|He’s a friend from work.|Es un amigo del trabajo.
+b114|The man at the door wants to talk to you.|El hombre de la puerta quiere hablar contigo.
+b114|He’s a very kind man.|Es un hombre muy amable.
+b115|That woman is my teacher.|Esa mujer es mi profesora.
+b115|A woman asked me for directions.|Una mujer me preguntó cómo llegar.
+b116|People here are very friendly.|La gente aquí es muy amable.
+b116|How many people are coming?|¿Cuántas personas vienen?
+b117|Her husband cooks every day.|Su esposo cocina todos los días.
+b117|This is my husband, Mark.|Él es mi esposo, Mark.
+b118|His wife is a lawyer.|Su esposa es abogada.
+b118|I met my wife at university.|Conocí a mi esposa en la universidad.
+b119|I call my parents every week.|Llamo a mis padres todas las semanas.
+b119|My parents live near the sea.|Mis padres viven cerca del mar.
+b120|The boy is ten years old.|El niño tiene diez años.
+b120|There are twelve boys in the class.|Hay doce niños en el curso.
+b121|The girl is reading a book.|La niña está leyendo un libro.
+b121|That little girl is my niece.|Esa niñita es mi sobrina.
+b122|The baby is sleeping now.|La guagua está durmiendo ahora.
+b122|They just had a baby.|Acaban de tener un bebé.
+b123|She’s going to Paris with her boyfriend.|Se va a París con su novio.
+b123|Do you have a boyfriend?|¿Tienes novio?
+b124|His girlfriend lives in London.|Su novia vive en Londres.
+b124|I bought flowers for my girlfriend.|Le compré flores a mi novia.
+b125|My grandmother makes the best bread.|Mi abuela hace el mejor pan.
+b125|I visit my grandmother on Sundays.|Visito a mi abuela los domingos.
+b126|My grandfather was a farmer.|Mi abuelo era agricultor.
+b126|My grandfather still drives.|Mi abuelo todavía maneja.
+b127|I have lots of cousins.|Tengo muchos primos.
+b127|My cousin is getting married in May.|Mi primo se casa en mayo.
+b128|He shook his head.|Negó con la cabeza.
+b128|Wear a hat on your head, it’s cold.|Ponte un gorro en la cabeza, hace frío.
+b129|Close your eyes.|Cierra los ojos.
+b129|My eyes are tired from the screen.|Tengo los ojos cansados de la pantalla.
+b130|I can’t hear well in my left ear.|No escucho bien del oído izquierdo.
+b130|The dog has long ears.|El perro tiene orejas largas.
+b131|My nose is running.|Me gotea la nariz.
+b131|Breathe through your nose.|Respira por la nariz.
+b132|Don’t talk with your mouth full.|No hables con la boca llena.
+b132|The baby put the toy in her mouth.|La bebé se metió el juguete a la boca.
+b133|Raise your hand if you know the answer.|Levanta la mano si sabes la respuesta.
+b133|Can you give me a hand?|¿Me echas una mano?
+b134|She took my arm.|Me tomó del brazo.
+b134|My arms are tired from swimming.|Tengo los brazos cansados de nadar.
+b135|He broke his leg skiing.|Se quebró la pierna esquiando.
+b135|The table has three legs.|La mesa tiene tres patas.
+b136|I hurt my foot playing soccer.|Me lastimé el pie jugando fútbol.
+b136|We went on foot.|Fuimos a pie.
+b137|Take your feet off the table!|¡Saca los pies de la mesa!
+b137|My feet hurt after the walk.|Me duelen los pies después de la caminata.
+b138|I need a haircut.|Necesito cortarme el pelo.
+b138|He has short black hair.|Tiene el pelo corto y negro.
+b139|I have a bad tooth.|Tengo una muela mala.
+b139|The baby has her first tooth.|La guagua tiene su primer diente.
+b140|Lie on your back.|Acuéstate de espaldas.
+b140|I’ll be back in five minutes.|Vuelvo en cinco minutos.
+b141|My stomach hurts.|Me duele el estómago.
+b141|Don’t swim on a full stomach.|No nades con el estómago lleno.
+b142|My heart is beating fast.|El corazón me late rápido.
+b142|She has a big heart.|Tiene un gran corazón.
+b143|I’ll never forget her face.|Nunca olvidaré su cara.
+b143|Why the long face?|¿Por qué esa cara larga?
+b144|She wears a ring on her finger.|Lleva un anillo en el dedo.
+b144|Don’t point your finger.|No apuntes con el dedo.
+b145|She’s sick in bed.|Está enferma en cama.
+b145|I feel sick.|Me siento mal.
+b146|The doctor says I need to rest.|El médico dice que necesito descansar.
+b146|I have a doctor’s appointment at four.|Tengo hora al médico a las cuatro.
+b147|Did you take your medicine?|¿Tomaste tu remedio?
+b147|This medicine makes me sleepy.|Este remedio me da sueño.
+b148|I have a high fever.|Tengo fiebre alta.
+b148|Her fever went down.|Le bajó la fiebre.
+b149|Drink tea for your cold.|Toma té para el resfriado.
+b149|I caught a cold last week.|Me resfrié la semana pasada.
+b150|This shirt is too small.|Esta camisa es demasiado chica.
+b150|He’s wearing a blue shirt.|Lleva una camisa azul.
+b151|I bought a T-shirt at the concert.|Compré una polera en el concierto.
+b151|Wear a T-shirt, it’s hot.|Ponte una polera, hace calor.
+b152|I need new pants for work.|Necesito pantalones nuevos para el trabajo.
+b152|These pants don’t fit me.|Estos pantalones no me quedan.
+b153|These jeans are too tight.|Estos jeans son demasiado apretados.
+b153|You can wear jeans to the party.|Puedes ir con jeans a la fiesta.
+b154|She bought a dress for the wedding.|Compró un vestido para la boda.
+b154|That dress looks great on you.|Ese vestido te queda genial.
+b155|She’s wearing a black skirt.|Lleva una falda negra.
+b155|Do you like this skirt?|¿Te gusta esta falda?
+b156|These shoes hurt my feet.|Estos zapatos me aprietan.
+b156|I need running shoes.|Necesito zapatillas para correr.
+b157|Where’s my jacket?|¿Dónde está mi chaqueta?
+b157|This jacket is waterproof.|Esta chaqueta es impermeable.
+b158|Hang your coat here.|Cuelga tu abrigo aquí.
+b158|Put on your coat, it’s freezing.|Ponte el abrigo, hace un frío tremendo.
+b159|I lost my hat on the bus.|Perdí mi sombrero en el bus.
+b159|Wear a hat in the sun.|Usa sombrero al sol.
+b160|I need clean socks.|Necesito calcetines limpios.
+b160|These socks are very warm.|Estos calcetines son muy abrigados.
+b161|My bag is very heavy.|Mi bolso es muy pesado.
+b161|Do you need a bag?|¿Necesita bolsa?
+b162|Where are my glasses?|¿Dónde están mis lentes?
+b162|She wears glasses to drive.|Usa lentes para manejar.
+b163|I’m wearing a sweater today.|Hoy llevo un suéter.
+b163|My grandmother knitted this sweater.|Mi abuela tejió este suéter.
+b164|Do you have this in a bigger size?|¿Tiene esto en una talla más grande?
+b164|What size shoes do you wear?|¿Qué número de zapatos usas?
+b165|Where can I try on this dress?|¿Dónde me puedo probar este vestido?
+b165|Try on the blue one.|Pruébate el azul.
+b166|What are you wearing to the party?|¿Qué te vas a poner para la fiesta?
+b166|She always wears red.|Siempre se viste de rojo.
+b167|I left my umbrella at the office.|Dejé el paraguas en la oficina.
+b167|Can I borrow your umbrella?|¿Me prestas tu paraguas?
+b168|It was a long day.|Fue un día largo.
+b168|I study English every day.|Estudio inglés todos los días.
+b169|See you next week.|Nos vemos la próxima semana.
+b169|I go swimming twice a week.|Voy a nadar dos veces por semana.
+b170|We’re moving next month.|Nos mudamos el próximo mes.
+b170|I pay the bills every month.|Pago las cuentas cada mes.
+b171|Happy New Year!|¡Feliz año nuevo!
+b171|I visit Chile every year.|Visito Chile todos los años.
+b172|What day is it today?|¿Qué día es hoy?
+b172|I’m not working today.|Hoy no trabajo.
+b173|I’ll call you tomorrow.|Te llamo mañana.
+b173|Tomorrow is a holiday.|Mañana es feriado.
+b174|I saw her yesterday.|La vi ayer.
+b174|Yesterday it rained all day.|Ayer llovió todo el día.
+b175|I have a meeting tomorrow morning.|Tengo una reunión mañana en la mañana.
+b175|Good morning, how can I help you?|Buenos días, ¿en qué le puedo ayudar?
+b176|I’ll call you in the afternoon.|Te llamo en la tarde.
+b176|We had a lazy Sunday afternoon.|Tuvimos una tarde de domingo tranquila.
+b177|What are you doing this evening?|¿Qué haces esta noche?
+b177|Good evening, ladies and gentlemen.|Buenas noches, señoras y señores.
+b178|We stayed up all night.|Nos quedamos despiertos toda la noche.
+b178|It’s cold at night.|Hace frío en la noche.
+b179|I’ll be there in an hour.|Llego en una hora.
+b179|I work eight hours a day.|Trabajo ocho horas al día.
+b180|The bus comes in five minutes.|El bus pasa en cinco minutos.
+b180|Do you have a minute?|¿Tienes un minuto?
+b181|The shop is closed on Monday.|La tienda está cerrada el lunes.
+b181|I hate Monday mornings.|Odio los lunes en la mañana.
+b182|We have English on Tuesday and Thursday.|Tenemos inglés el martes y el jueves.
+b182|Next Tuesday is my birthday.|El próximo martes es mi cumpleaños.
+b183|The meeting moved to Wednesday.|La reunión se cambió al miércoles.
+b183|On Wednesday I work from home.|El miércoles trabajo desde casa.
+b184|I play tennis on Thursday.|Juego tenis el jueves.
+b184|The package arrives on Thursday.|El paquete llega el jueves.
+b185|Thank God it’s Friday!|¡Por fin es viernes!
+b185|We finish early on Friday.|El viernes salimos temprano.
+b186|On Saturday we go to the market.|El sábado vamos al mercado.
+b186|The party is on Saturday night.|La fiesta es el sábado en la noche.
+b187|The shops are closed on Sunday.|Las tiendas están cerradas el domingo.
+b187|We have a family lunch every Sunday.|Almorzamos en familia todos los domingos.
+b188|Have a nice weekend!|¡Buen fin de semana!
+b188|I don’t work at the weekend.|No trabajo el fin de semana.
+b189|Where are you now?|¿Dónde estás ahora?
+b189|Let’s go now.|Vámonos ahora.
+b190|She’s always late.|Siempre llega tarde.
+b190|I always take the bus.|Siempre tomo el bus.
+b191|I’ve never been to Europe.|Nunca he estado en Europa.
+b191|It’s never too late to learn.|Nunca es tarde para aprender.
+b192|How often do you exercise?|¿Con qué frecuencia haces ejercicio?
+b192|It often rains in winter.|En invierno llueve a menudo.
+b193|Sometimes I forget my keys.|A veces olvido las llaves.
+b193|We sometimes eat out.|A veces comemos afuera.
+b194|We usually have dinner at eight.|Normalmente cenamos a las ocho.
+b194|She usually walks to work.|Normalmente camina al trabajo.
+b195|The shop opens early.|La tienda abre temprano.
+b195|We arrived too early.|Llegamos demasiado temprano.
+b196|It’s late, let’s go home.|Es tarde, vamos a casa.
+b196|I worked late last night.|Anoche trabajé hasta tarde.
+b197|The doctor will be here soon.|El médico llega pronto.
+b197|Get well soon!|¡Que te mejores pronto!
+b198|She left ten minutes ago.|Se fue hace diez minutos.
+b198|We met a long time ago.|Nos conocimos hace mucho tiempo.
+b199|It’s already dark.|Ya está oscuro.
+b199|I’ve already seen this movie.|Ya vi esta película.
+b200|I haven’t eaten yet.|Todavía no he comido.
+b200|Is he here yet?|¿Ya llegó?
+b201|The shop opens at ten o’clock.|La tienda abre a las diez.
+b201|I’ll see you at six o’clock.|Te veo a las seis.
+b202|Don’t look at the sun.|No mires el sol.
+b202|We sat in the sun all afternoon.|Estuvimos al sol toda la tarde.
+b203|It’s going to rain tomorrow.|Mañana va a llover.
+b203|We walked home in the rain.|Caminamos a casa bajo la lluvia.
+b204|The kids are playing in the snow.|Los niños están jugando en la nieve.
+b204|It snowed all night.|Nevó toda la noche.
+b205|The wind blew my hat away.|El viento se me llevó el sombrero.
+b205|There’s a cold wind from the south.|Hay un viento frío del sur.
+b206|The weather is terrible today.|Hoy hace un tiempo horrible.
+b206|What’s the weather like in London?|¿Cómo está el tiempo en Londres?
+b207|There are no clouds in the sky.|No hay nubes en el cielo.
+b207|The sky is gray today.|Hoy el cielo está gris.
+b208|The hotel has a view of the sea.|El hotel tiene vista al mar.
+b208|The sea is very calm today.|Hoy el mar está muy tranquilo.
+b209|The mountains are beautiful in winter.|Las montañas son preciosas en invierno.
+b209|We live near the mountains.|Vivimos cerca de la cordillera.
+b210|We swam in the river.|Nadamos en el río.
+b210|The city is on a river.|La ciudad está a orillas de un río.
+b211|The cat climbed the tree.|El gato se subió al árbol.
+b211|We planted a tree in the garden.|Plantamos un árbol en el jardín.
+b212|The flowers smell lovely.|Las flores huelen muy rico.
+b212|Don’t forget to water the flowers.|No olvides regar las flores.
+b213|I take my dog for a walk every morning.|Saco a pasear a mi perro todas las mañanas.
+b213|Is your dog friendly?|¿Tu perro es manso?
+b214|Our cat is called Luna.|Nuestra gata se llama Luna.
+b214|The cat is sleeping in the sun.|El gato está durmiendo al sol.
+b215|The birds sing in the morning.|Los pájaros cantan en la mañana.
+b215|There’s a bird on the window.|Hay un pájaro en la ventana.
+b216|We go to the beach every summer.|Vamos a la playa todos los veranos.
+b216|Summer is too hot here.|El verano aquí es demasiado caluroso.
+b217|I love winter evenings at home.|Me encantan las tardes de invierno en casa.
+b217|It snows a lot in winter.|En invierno nieva mucho.
+b218|Spring is coming.|Ya viene la primavera.
+b218|We got married in the spring.|Nos casamos en primavera.
+b219|Fall is my favorite season.|El otoño es mi estación favorita.
+b219|School starts in the fall.|Las clases empiezan en otoño.
+b220|Be careful, the plate is hot.|Cuidado, el plato está caliente.
+b220|I need a hot shower.|Necesito una ducha caliente.
+b221|Wear something warm.|Ponte algo abrigado.
+b221|The water is nice and warm.|El agua está tibiecita.
+b222|It’s cloudy, but it won’t rain.|Está nublado, pero no va a llover.
+b222|London is often cloudy.|Londres suele estar nublado.
+b223|It’s a sunny day.|Es un día soleado.
+b223|Our apartment is very sunny.|Nuestro departamento es muy soleado.
+b224|The lake is frozen.|El lago está congelado.
+b224|Let’s go swimming in the lake.|Vamos a nadar al lago.
+b225|There are bears in this forest.|En este bosque hay osos.
+b225|The house is next to a forest.|La casa está al lado de un bosque.
+b226|I walk to work.|Camino al trabajo.
+b226|I have a lot of work today.|Hoy tengo mucho trabajo.
+b227|She’s looking for a job.|Está buscando trabajo.
+b227|I love my job.|Me encanta mi trabajo.
+b228|I’m still at the office.|Todavía estoy en la oficina.
+b228|Our office is in the city center.|Nuestra oficina está en el centro.
+b229|I need to talk to my boss.|Tengo que hablar con mi jefe.
+b229|The boss wants to see you.|El jefe quiere verte.
+b230|I’m having lunch with a colleague.|Almuerzo con un colega.
+b230|My colleague helped me with the report.|Mi colega me ayudó con el informe.
+b231|The meeting is canceled.|La reunión está cancelada.
+b231|I’m in a meeting, I’ll call you later.|Estoy en una reunión, te llamo después.
+b232|Turn off the computer, please.|Apaga el computador, por favor.
+b232|I work on a computer all day.|Trabajo todo el día en el computador.
+b233|Did you get my email?|¿Recibiste mi correo?
+b233|I write a lot of emails at work.|Escribo muchos correos en el trabajo.
+b234|My phone is dead.|Mi celular se quedó sin batería.
+b234|Turn off your phone, please.|Apaga tu celular, por favor.
+b235|I’m saving money for a trip.|Estoy ahorrando dinero para un viaje.
+b235|Can you lend me some money?|¿Me prestas algo de plata?
+b236|The company has 200 employees.|La empresa tiene 200 empleados.
+b236|I started my own company.|Fundé mi propia empresa.
+b237|The teacher gave us homework.|El profesor nos dio tarea.
+b237|My mother was a math teacher.|Mi mamá era profesora de matemáticas.
+b238|The students are on vacation.|Los estudiantes están de vacaciones.
+b238|She’s a good student.|Es una buena alumna.
+b239|I walk to school.|Voy al colegio a pie.
+b239|School starts at eight.|El colegio empieza a las ocho.
+b240|She went to university in Madrid.|Fue a la universidad en Madrid.
+b240|The university library is open late.|La biblioteca de la universidad abre hasta tarde.
+b241|They offered me a higher salary.|Me ofrecieron un sueldo más alto.
+b241|My salary comes at the end of the month.|Mi sueldo llega a fin de mes.
+b242|How was the interview?|¿Cómo te fue en la entrevista?
+b242|I’m nervous about the interview.|Estoy nervioso por la entrevista.
+b243|We have a lot of customers today.|Hoy tenemos muchos clientes.
+b243|The customer wants a refund.|El cliente quiere un reembolso.
+b244|We missed the deadline.|No cumplimos el plazo.
+b244|Can we extend the deadline?|¿Podemos extender el plazo?
+b245|She’s the best player on the team.|Es la mejor jugadora del equipo.
+b245|We work well as a team.|Trabajamos bien en equipo.
+b246|The project is almost finished.|El proyecto está casi terminado.
+b246|Who’s in charge of the project?|¿Quién está a cargo del proyecto?
+b247|I have five years of experience.|Tengo cinco años de experiencia.
+b247|Traveling is a great experience.|Viajar es una gran experiencia.
+b248|The restaurant is always busy.|El restaurante siempre está lleno.
+b248|Sorry, I’m busy right now.|Perdón, ahora estoy ocupado.
+b249|I prefer the city to the countryside.|Prefiero la ciudad al campo.
+b249|The city center is very busy.|El centro de la ciudad tiene mucho movimiento.
+b250|The street is closed for repairs.|La calle está cerrada por reparaciones.
+b250|Look both ways before you cross the street.|Mira a ambos lados antes de cruzar la calle.
+b251|The shop on the corner sells fresh bread.|La tienda de la esquina vende pan fresco.
+b251|This shop is closed on Sundays.|Esta tienda cierra los domingos.
+b252|The supermarket is open until ten.|El supermercado está abierto hasta las diez.
+b252|I need to go to the supermarket.|Tengo que ir al supermercado.
+b253|I need to go to the bank.|Tengo que ir al banco.
+b253|They sat on a bank of the river.|Se sentaron a la orilla del río.
+b254|He’s still in the hospital.|Todavía está en el hospital.
+b254|The hospital is next to the park.|El hospital está al lado del parque.
+b255|The restaurant is full tonight.|El restaurante está lleno esta noche.
+b255|Do you know a good restaurant near here?|¿Conoces un buen restaurante cerca de aquí?
+b256|Let’s have a picnic in the park.|Hagamos un picnic en el parque.
+b256|The kids are playing in the park.|Los niños están jugando en el parque.
+b257|They got married in a small church.|Se casaron en una iglesia pequeña.
+b257|The church bells ring every hour.|Las campanas de la iglesia suenan cada hora.
+b258|We spent the morning at the museum.|Pasamos la mañana en el museo.
+b258|The museum has a famous painting.|El museo tiene un cuadro famoso.
+b259|The cinema is very cold.|El cine está muy helado.
+b259|We went to the cinema last night.|Anoche fuimos al cine.
+b260|The bridge is closed today.|El puente está cerrado hoy.
+b260|There’s an old bridge over the river.|Hay un puente antiguo sobre el río.
+b261|The pharmacy is open 24 hours.|La farmacia está abierta las 24 horas.
+b261|I bought cough medicine at the pharmacy.|Compré un jarabe para la tos en la farmacia.
+b262|I need to send a package from the post office.|Tengo que enviar un paquete desde el correo.
+b262|The post office closes at five.|El correo cierra a las cinco.
+b263|Turn left at the next corner.|Dobla a la izquierda en la próxima esquina.
+b263|He’s waiting at the corner.|Está esperando en la esquina.
+b264|The traffic was terrible this morning.|El tráfico estaba terrible esta mañana.
+b264|I was stuck in traffic for an hour.|Estuve atrapado en el tráfico una hora.
+b265|The library is quiet.|La biblioteca está tranquila.
+b265|I borrowed this book from the library.|Saqué este libro de la biblioteca.
+b266|The market is open on Saturday mornings.|El mercado abre los sábados en la mañana.
+b266|Fruit is cheaper at the market.|La fruta es más barata en el mercado.
+b267|We are at home.|Estamos en casa.
+b267|Where were you yesterday?|¿Dónde estabas ayer?
+b268|Do you have a pen?|¿Tienes un lápiz?
+b268|We had a great time.|Lo pasamos muy bien.
+b269|It’s time to go.|Es hora de irse.
+b269|Where did you go last weekend?|¿Adónde fuiste el fin de semana pasado?
+b270|Come here, please.|Ven aquí, por favor.
+b270|She comes from Mexico.|Ella es de México.
+b271|What do you want to eat?|¿Qué quieres comer?
+b271|We ate pizza last night.|Anoche comimos pizza.
+b272|What would you like to drink?|¿Qué te gustaría tomar?
+b272|He doesn’t drink alcohol.|No toma alcohol.
+b273|She speaks three languages.|Habla tres idiomas.
+b273|Can I speak to the manager?|¿Puedo hablar con el gerente?
+b274|Where do you live?|¿Dónde vives?
+b274|They live near the beach.|Viven cerca de la playa.
+b275|I work from home on Fridays.|Los viernes trabajo desde casa.
+b275|The elevator doesn’t work.|El ascensor no funciona.
+b276|I learn something new every day.|Aprendo algo nuevo todos los días.
+b276|She learned to drive at eighteen.|Aprendió a manejar a los dieciocho.
+b277|Do you like to read?|¿Te gusta leer?
+b277|I read the news on my phone.|Leo las noticias en el celular.
+b278|I write in my diary every night.|Escribo en mi diario todas las noches.
+b278|Can you write it down for me?|¿Me lo puedes anotar?
+b279|We bought a new car.|Compramos un auto nuevo.
+b279|Where did you buy that jacket?|¿Dónde compraste esa chaqueta?
+b280|How much did you pay for it?|¿Cuánto pagaste por eso?
+b280|I’ll pay for dinner.|Yo pago la cena.
+b281|Do you like Italian food?|¿Te gusta la comida italiana?
+b281|I don’t like getting up early.|No me gusta levantarme temprano.
+b282|What do you want for your birthday?|¿Qué quieres para tu cumpleaños?
+b282|I want to learn English.|Quiero aprender inglés.
+b283|We need more time.|Necesitamos más tiempo.
+b283|Do you need anything from the shop?|¿Necesitas algo de la tienda?
+b284|Do you know where the station is?|¿Sabes dónde está la estación?
+b284|I know her from school.|La conozco del colegio.
+b285|I can’t see without my glasses.|No veo sin mis lentes.
+b285|See you on Monday!|¡Nos vemos el lunes!
+b286|Watch out!|¡Cuidado!
+b286|I watched the game on TV.|Vi el partido en la tele.
+b287|I listen to podcasts in the car.|Escucho podcasts en el auto.
+b287|Are you listening to me?|¿Me estás escuchando?
+b288|Did you sleep well?|¿Dormiste bien?
+b288|The baby sleeps a lot.|La guagua duerme mucho.
+b289|The bank opens at nine.|El banco abre a las nueve.
+b289|Can you open this jar?|¿Puedes abrir este frasco?
+b290|Close your eyes and relax.|Cierra los ojos y relájate.
+b290|Please close the window.|Cierra la ventana, por favor.
+b291|Thank you for helping me.|Gracias por ayudarme.
+b291|I help my dad in the garden.|Ayudo a mi papá en el jardín.
+b292|Who’s cooking tonight?|¿Quién cocina esta noche?
+b292|My husband cooks better than me.|Mi esposo cocina mejor que yo.
+b293|Do you play an instrument?|¿Tocas algún instrumento?
+b293|The kids are playing outside.|Los niños están jugando afuera.
+b294|Don’t make so much noise.|No hagas tanto ruido.
+b294|She made a cake for us.|Nos hizo un pastel.
+b295|I do my homework after dinner.|Hago la tarea después de cenar.
+b295|Can you do me a favor?|¿Me haces un favor?
+b296|What time do you get up?|¿A qué hora te levantas?
+b296|I got up late this morning.|Hoy me levanté tarde.
+b297|When do you start your new job?|¿Cuándo empiezas tu nuevo trabajo?
+b297|It started to rain.|Empezó a llover.
+b298|Did you finish your homework?|¿Terminaste la tarea?
+b298|The game finished at ten.|El partido terminó a las diez.
+b299|I’m waiting for the bus.|Estoy esperando el bus.
+b299|We waited for an hour.|Esperamos una hora.
+b300|Ask the teacher.|Pregúntale al profesor.
+b300|She asked me for help.|Me pidió ayuda.
+b301|I don’t understand the question.|No entiendo la pregunta.
+b301|Do you understand Spanish?|¿Entiendes español?
+b302|What do you think about the plan?|¿Qué piensas del plan?
+b302|I’m thinking about you.|Estoy pensando en ti.
+b303|Call me when you arrive.|Llámame cuando llegues.
+b303|What do you call this in English?|¿Cómo se llama esto en inglés?
+b304|I sent the file this morning.|Envié el archivo esta mañana.
+b304|Send my love to your family.|Dale cariños a tu familia.
+b305|I forgot my password again.|Olvidé mi contraseña otra vez.
+b305|I’ll never forget this trip.|Nunca olvidaré este viaje.
+b306|Do you remember me?|¿Te acuerdas de mí?
+b306|Remember to buy milk.|Acuérdate de comprar leche.
+b307|Try this cake, it’s delicious.|Prueba este pastel, está delicioso.
+b307|I’m trying to learn Python.|Estoy intentando aprender Python.
+b308|We traveled across Chile by bus.|Recorrimos Chile en bus.
+b308|She travels a lot for work.|Viaja mucho por trabajo.
+b309|Come and visit us in the summer.|Ven a visitarnos en el verano.
+b309|We visited the museum yesterday.|Ayer visitamos el museo.
+b310|Did you find your keys?|¿Encontraste tus llaves?
+b310|I found a great apartment.|Encontré un departamento genial.
+b311|Don’t lose your ticket.|No pierdas tu boleto.
+b311|We lost the game.|Perdimos el partido.
+b312|Who won the election?|¿Quién ganó las elecciones?
+b312|She won a prize.|Ganó un premio.
+b313|You can choose any seat.|Puede elegir cualquier asiento.
+b313|It’s hard to choose.|Es difícil elegir.
+b314|Let me explain.|Déjame explicarte.
+b314|The teacher explained the rule.|El profesor explicó la regla.
+b315|I borrowed my brother’s car.|Le pedí prestado el auto a mi hermano.
+b315|Can I borrow some money?|¿Me prestas algo de dinero?
+b316|What are you looking for?|¿Qué estás buscando?
+b316|We’re looking for a cheap hotel.|Buscamos un hotel barato.
+b317|You speak very good English.|Hablas muy buen inglés.
+b317|Good luck with your exam!|¡Suerte en el examen!
+b318|I have bad news.|Tengo malas noticias.
+b318|Smoking is bad for you.|Fumar te hace mal.
+b319|That’s a big problem.|Ese es un gran problema.
+b319|My brother is big and strong.|Mi hermano es grande y fuerte.
+b320|We have a small garden.|Tenemos un jardín pequeño.
+b320|These shoes are too small.|Estos zapatos son demasiado pequeños.
+b321|I love your new haircut.|Me encanta tu nuevo corte de pelo.
+b321|She’s new here.|Ella es nueva aquí.
+b322|How old are you?|¿Cuántos años tienes?
+b322|I gave my old clothes away.|Regalé mi ropa vieja.
+b323|You’re never too young to learn.|Nunca eres demasiado joven para aprender.
+b323|When I was young, I lived in Peru.|Cuando era joven, viví en Perú.
+b324|Happy birthday!|¡Feliz cumpleaños!
+b324|Are you happy with your new job?|¿Estás contento con tu nuevo trabajo?
+b325|It’s a very sad movie.|Es una película muy triste.
+b325|I was sad when she left.|Me puse triste cuando se fue.
+b326|You look tired.|Te ves cansado.
+b326|I’m tired of waiting.|Estoy cansado de esperar.
+b327|The test was easy.|La prueba fue fácil.
+b327|Take it easy!|¡Tómalo con calma!
+b328|It’s difficult to say no.|Es difícil decir que no.
+b328|The exam was very difficult.|El examen fue muy difícil.
+b329|The bus is cheaper than the train.|El bus es más barato que el tren.
+b329|I found a cheap flight.|Encontré un vuelo barato.
+b330|That watch looks expensive.|Ese reloj se ve caro.
+b330|Eating out is expensive here.|Comer afuera es caro aquí.
+b331|You have a beautiful garden.|Tienes un jardín precioso.
+b331|The view is beautiful.|La vista es preciosa.
+b332|She has long black hair.|Tiene el pelo largo y negro.
+b332|It was a long week.|Fue una semana larga.
+b333|I’m short of money this month.|Este mes ando corto de plata.
+b333|He’s short and has a beard.|Es bajo y tiene barba.
+b334|She’s a fast runner.|Corre muy rápido.
+b334|Don’t drive so fast!|¡No manejes tan rápido!
+b335|The service here is very slow.|El servicio aquí es muy lento.
+b335|My computer is so slow.|Mi computador es lentísimo.
+b336|I like hot chocolate.|Me gusta el chocolate caliente.
+b336|It’s too hot to work.|Hace demasiado calor para trabajar.
+b337|My hands are cold.|Tengo las manos frías.
+b337|Would you like a cold drink?|¿Quieres algo frío para tomar?
+b338|The door is open.|La puerta está abierta.
+b338|The pool is open in summer.|La piscina abre en verano.
+b339|The road is closed.|El camino está cerrado.
+b339|The bank is closed on Sundays.|El banco está cerrado los domingos.
+b340|You’re right.|Tienes razón.
+b340|Is this the right bus?|¿Es este el bus correcto?
+b341|What’s wrong?|¿Qué pasa?
+b341|You took the wrong train.|Tomaste el tren equivocado.
+b342|It’s important to sleep well.|Es importante dormir bien.
+b342|I have an important meeting today.|Hoy tengo una reunión importante.
+b343|That’s an interesting idea.|Es una idea interesante.
+b343|Her job sounds really interesting.|Su trabajo suena muy interesante.
+b344|The light is red.|El semáforo está en rojo.
+b344|She’s wearing a red dress.|Lleva un vestido rojo.
+b345|I have blue eyes.|Tengo los ojos azules.
+b345|My car is dark blue.|Mi auto es azul oscuro.
+b346|Wait for the green light.|Espera la luz verde.
+b346|I drink green tea.|Tomo té verde.
+b347|She always wears black.|Siempre se viste de negro.
+b347|I have a black cat.|Tengo un gato negro.
+b348|I’d like white wine, please.|Quisiera vino blanco, por favor.
+b348|The walls are white.|Las paredes son blancas.
+b349|My favorite color is yellow.|Mi color favorito es el amarillo.
+b349|The taxis in New York are yellow.|Los taxis de Nueva York son amarillos.
+b350|I’m busy all week.|Estoy ocupado toda la semana.
+b350|The phone line is busy.|La línea está ocupada.
+b351|Please be quiet, the baby is sleeping.|Silencio, por favor, la guagua está durmiendo.
+b351|It’s very quiet here at night.|Aquí en la noche es muy tranquilo.
+b352|Our neighbors are very loud.|Nuestros vecinos son muy ruidosos.
+b352|Can you read it out loud?|¿Lo puedes leer en voz alta?
+b353|Our new neighbors are friendly.|Nuestros nuevos vecinos son simpáticos.
+b353|The hotel staff was very friendly.|El personal del hotel fue muy amable.
+b354|Why are you angry?|¿Por qué estás enojado?
+b354|My dad was angry with me.|Mi papá estaba enojado conmigo.
+b355|The kids get bored on long trips.|Los niños se aburren en los viajes largos.
+b355|I was bored in the meeting.|Me aburrí en la reunión.
+b356|The class was so boring.|La clase fue muy aburrida.
+b356|My job isn’t boring at all.|Mi trabajo no es nada aburrido.
+b357|It’s dangerous to swim here.|Es peligroso nadar aquí.
+b357|Is this city dangerous at night?|¿Es peligrosa esta ciudad de noche?
+b358|She has a very healthy lifestyle.|Tiene un estilo de vida muy sano.
+b358|Vegetables are healthy.|Las verduras son sanas.
+b359|We have different opinions.|Tenemos opiniones distintas.
+b359|This city is very different from Santiago.|Esta ciudad es muy distinta a Santiago.
+b360|We were born on the same day.|Nacimos el mismo día.
+b360|I’ll have the same, please.|Para mí lo mismo, por favor.
+b361|Dinner is ready.|La cena está lista.
+b361|I’m not ready yet.|Todavía no estoy listo.
+b362|Actually, I’m from Chile, not Spain.|En realidad, soy de Chile, no de España.
+b362|What did he actually say?|¿Qué dijo exactamente?
+b363|It was expensive, but I bought it anyway.|Era caro, pero igual lo compré.
+b363|Anyway, how was your weekend?|En fin, ¿cómo estuvo tu fin de semana?
+b364|Although he’s rich, he lives simply.|Aunque es rico, vive con sencillez.
+b364|I enjoyed the trip, although it rained a lot.|Disfruté el viaje, aunque llovió mucho.
+b365|I like the job. However, the pay is low.|Me gusta el trabajo. Sin embargo, el sueldo es bajo.
+b365|However hard I try, I can’t sleep.|Por más que lo intento, no puedo dormir.
+b366|Don’t call me unless it’s urgent.|No me llames a menos que sea urgente.
+b366|You can’t enter unless you have a ticket.|No puedes entrar a menos que tengas entrada.
+b367|Let’s walk instead of taking the bus.|Caminemos en vez de tomar el bus.
+b367|I had tea instead of coffee.|Tomé té en vez de café.
+b368|It will probably rain tomorrow.|Probablemente llueva mañana.
+b368|She’s probably at work.|Probablemente está en el trabajo.
+b369|Apparently, he quit his job.|Al parecer, renunció a su trabajo.
+b369|The shop is closed, apparently.|Parece que la tienda está cerrada.
+b370|By the way, I love your shoes.|Por cierto, me encantan tus zapatos.
+b370|By the way, the meeting is at three.|Por cierto, la reunión es a las tres.
+b371|It depends on the weather.|Depende del clima.
+b371|“Do you like spicy food?” “It depends.”|«¿Te gusta la comida picante?» «Depende.»
+b372|Did you leave the door open on purpose?|¿Dejaste la puerta abierta a propósito?
+b372|I’m sorry, it wasn’t on purpose.|Perdón, no fue a propósito.
+b373|He says he’s tired. In fact, he’s just lazy.|Dice que está cansado. En realidad, es flojo.
+b373|In fact, the test was easier than I thought.|De hecho, la prueba fue más fácil de lo que pensaba.
+b374|He loves coffee, whereas I can’t stand it.|A él le encanta el café, mientras que yo no lo soporto.
+b375|The hotel was old. Nevertheless, it was comfortable.|El hotel era antiguo. Aun así, era cómodo.
+b376|The flat is central. Furthermore, it’s cheap.|El departamento es céntrico. Además, es barato.
+b377|I missed the bus; therefore, I was late.|Perdí el bus; por lo tanto, llegué tarde.
+b378|She went to work regardless of her cold.|Fue a trabajar a pesar del resfriado.
+b379|Write it down, otherwise you’ll forget.|Anótalo; si no, se te va a olvidar.
+b380|I’m somewhat tired today.|Hoy estoy algo cansado.
+b381|We hardly ever go out.|Casi nunca salimos.
+b382|Can you send me the recipe?|¿Me mandas la receta?
+b382|I followed the recipe exactly.|Seguí la receta al pie de la letra.
+b383|What’s the secret ingredient?|¿Cuál es el ingrediente secreto?
+b383|Buy fresh ingredients at the market.|Compra ingredientes frescos en el mercado.
+b384|Boil the eggs for ten minutes.|Cuece los huevos diez minutos.
+b384|The water is boiling.|El agua está hirviendo.
+b385|Fry the onions until they’re golden.|Fríe la cebolla hasta que esté dorada.
+b385|I don’t eat fried food.|No como frituras.
+b386|Do you like spicy food?|¿Te gusta la comida picante?
+b386|Mexican food can be very spicy.|La comida mexicana puede ser muy picante.
+b387|The street food was really tasty.|La comida callejera estaba muy rica.
+b387|She makes tasty salads.|Hace ensaladas muy ricas.
+b388|Put the leftovers in the fridge.|Guarda las sobras en el refrigerador.
+b388|I’m taking the leftovers to work.|Me llevo las sobras al trabajo.
+b389|Is the tip included?|¿Está incluida la propina?
+b389|In Chile we usually leave a ten percent tip.|En Chile normalmente dejamos un diez por ciento de propina.
+b390|My sister has been vegetarian for years.|Mi hermana es vegetariana hace años.
+b390|The restaurant has a vegetarian menu.|El restaurante tiene un menú vegetariano.
+b391|The alarm went off at six.|La alarma sonó a las seis.
+b392|Pregnant women often have strange cravings.|Las embarazadas suelen tener antojos raros.
+b393|Hospital food is usually bland.|La comida de hospital suele ser insípida.
+b394|Our landlord lives upstairs.|Nuestro arrendador vive en el piso de arriba.
+b394|I called the landlord about the leak.|Llamé al arrendador por la filtración.
+b395|The apartment comes with furniture.|El departamento viene amoblado.
+b395|We need to move the furniture.|Tenemos que mover los muebles.
+b396|When can we move in?|¿Cuándo nos podemos cambiar?
+b396|My girlfriend moved in with me.|Mi novia se vino a vivir conmigo.
+b397|Turn the heating down, please.|Baja la calefacción, por favor.
+b397|Heating is expensive in winter.|La calefacción es cara en invierno.
+b398|Put the towels in the washing machine.|Mete las toallas a la lavadora.
+b398|The washing machine is very noisy.|La lavadora es muy ruidosa.
+b399|Your room is a mess!|¡Tu pieza es un desastre!
+b399|I made a mess in the kitchen.|Dejé la cocina hecha un desastre.
+b400|Let’s tidy up before the guests arrive.|Ordenemos antes de que lleguen los invitados.
+b400|I tidied up my desk.|Ordené mi escritorio.
+b401|I hate doing housework.|Odio hacer las tareas de la casa.
+b401|He does most of the housework.|Él hace la mayoría de las tareas de la casa.
+b402|We signed a one-year lease.|Firmamos un contrato de arriendo por un año.
+b403|We paid a deposit of one month’s rent.|Pagamos una garantía de un mes de arriendo.
+b404|The roof has a leak.|El techo tiene una gotera.
+b405|The hotel was refurbished last year.|El hotel fue renovado el año pasado.
+b406|Have a safe journey!|¡Que tengas un buen viaje!
+b406|The journey to work takes an hour.|El trayecto al trabajo dura una hora.
+b407|Did you book the hotel?|¿Reservaste el hotel?
+b407|The flight is fully booked.|El vuelo está completo.
+b408|We checked in at the airport two hours early.|Hicimos el check-in en el aeropuerto dos horas antes.
+b408|What time can we check in?|¿A qué hora podemos registrarnos?
+b409|We did some sightseeing in the morning.|En la mañana recorrimos la ciudad.
+b409|Sightseeing in Paris is expensive.|Hacer turismo en París es caro.
+b410|Bali is a popular destination.|Bali es un destino popular.
+b410|We arrived at our destination at midnight.|Llegamos a nuestro destino a medianoche.
+b411|I missed my flight.|Perdí el vuelo.
+b411|If you don’t hurry, you’ll miss the bus.|Si no te apuras, vas a perder el bus.
+b412|I missed my connection in Lima.|Perdí mi conexión en Lima.
+b412|The internet connection is bad.|La conexión a internet es mala.
+b413|You have to go through customs.|Tienes que pasar por aduana.
+b413|Customs checked my suitcase.|En la aduana revisaron mi maleta.
+b414|A round trip is cheaper than two one-way tickets.|Un boleto de ida y vuelta es más barato que dos de ida.
+b414|How much is a round trip to Valparaíso?|¿Cuánto cuesta un boleto de ida y vuelta a Valparaíso?
+b415|I had to cancel my appointment.|Tuve que cancelar mi cita.
+b415|The concert was cancelled because of the rain.|El concierto se canceló por la lluvia.
+b416|Our itinerary includes three cities.|Nuestro itinerario incluye tres ciudades.
+b417|We have a two-hour layover in Miami.|Tenemos una escala de dos horas en Miami.
+b418|We found a small beach off the beaten track.|Encontramos una playa pequeña lejos de las rutas turísticas.
+b419|We’re staying with relatives in Spain.|Nos quedamos con unos parientes en España.
+b419|Is she a relative of yours?|¿Es pariente tuya?
+b420|A stranger helped me with my bags.|Un desconocido me ayudó con las maletas.
+b420|I felt like a stranger in my own city.|Me sentí un extraño en mi propia ciudad.
+b421|I feel confident about the exam.|Me siento seguro con el examen.
+b421|Speak slowly and sound confident.|Habla despacio y con seguridad.
+b422|Don’t be shy, come in!|¡No seas tímido, pasa!
+b422|She’s too shy to sing in public.|Es demasiado tímida para cantar en público.
+b423|My old car isn’t very reliable.|Mi auto viejo no es muy confiable.
+b423|We need reliable data.|Necesitamos datos confiables.
+b424|I feel lazy today.|Hoy ando flojo.
+b424|My cat is fat and lazy.|Mi gato es gordo y flojo.
+b425|Thank you for being honest.|Gracias por ser honesto.
+b425|Give me your honest opinion.|Dame tu opinión sincera.
+b426|Do you get along with your brother?|¿Te llevas bien con tu hermano?
+b426|The two dogs don’t get along.|Los dos perros no se llevan bien.
+b427|You can’t rely on the weather here.|Aquí no se puede confiar en el clima.
+b427|I rely on my phone too much.|Dependo demasiado de mi celular.
+b428|Where did you grow up?|¿Dónde te criaste?
+b428|Kids grow up so fast.|Los niños crecen muy rápido.
+b429|Don’t be so stubborn!|¡No seas tan terco!
+b430|Outgoing people make friends easily.|Las personas extrovertidas hacen amigos fácilmente.
+b431|I met an old acquaintance at the station.|Me encontré con un viejo conocido en la estación.
+b432|Who do you look up to?|¿A quién admiras?
+b433|I won’t put up with this anymore.|No voy a aguantar esto más.
+b434|Too much screen time gives me a headache.|Demasiado tiempo frente a la pantalla me da dolor de cabeza.
+b434|Do you have something for a headache?|¿Tienes algo para el dolor de cabeza?
+b435|The player is out with an injury.|El jugador está fuera por una lesión.
+b435|Luckily, there were no injuries.|Por suerte, no hubo heridos.
+b436|Where does it hurt?|¿Dónde te duele?
+b436|I hurt my hand at work.|Me lastimé la mano en el trabajo.
+b437|I need to make an appointment.|Tengo que pedir una hora.
+b437|I’m late for my appointment.|Voy atrasado a mi cita.
+b438|The doctor gave me a prescription.|El médico me dio una receta.
+b438|Can I get this without a prescription?|¿Puedo comprar esto sin receta?
+b439|Are you allergic to anything?|¿Eres alérgico a algo?
+b439|She’s allergic to nuts.|Es alérgica a los frutos secos.
+b440|He recovered quickly after the operation.|Se recuperó rápido después de la operación.
+b440|It took me a week to recover.|Me demoré una semana en recuperarme.
+b441|She sprained her wrist playing tennis.|Se torció la muñeca jugando tenis.
+b442|The symptoms started yesterday.|Los síntomas empezaron ayer.
+b442|A fever is a common symptom of the flu.|La fiebre es un síntoma común de la gripe.
+b443|After the hike we were exhausted.|Después de la caminata estábamos agotados.
+b443|You look exhausted, go to bed.|Te ves agotado, ve a acostarte.
+b444|Fashion changes every year.|La moda cambia cada año.
+b444|Long coats are in fashion again.|Los abrigos largos están de moda otra vez.
+b445|Short hair really suits you.|El pelo corto te queda muy bien.
+b445|Does Friday suit you?|¿Te acomoda el viernes?
+b446|The jacket fits perfectly.|La chaqueta queda perfecta.
+b446|Will the suitcase fit in the car?|¿Cabrá la maleta en el auto?
+b447|We had a casual dinner at home.|Tuvimos una cena informal en casa.
+b447|I wear casual clothes on Fridays.|Los viernes me visto informal.
+b448|Hurry up and get dressed!|¡Apúrate y vístete!
+b448|It takes her an hour to get dressed.|Se demora una hora en vestirse.
+b449|The plane took off on time.|El avión despegó a la hora.
+b449|Take off your coat and sit down.|Sácate el abrigo y siéntate.
+b450|We bought a second-hand car.|Compramos un auto usado.
+b451|What outfit are you wearing tonight?|¿Qué tenida te vas a poner esta noche?
+b451|She changed her outfit three times.|Se cambió de ropa tres veces.
+b452|Have you seen any good films recently?|¿Has visto alguna buena película últimamente?
+b452|She recently started a new job.|Hace poco empezó un trabajo nuevo.
+b453|Have you talked to Ana lately?|¿Has hablado con Ana últimamente?
+b453|It’s been very cold lately.|Ha hecho mucho frío últimamente.
+b454|Nowadays people work from home more.|Hoy en día la gente trabaja más desde casa.
+b454|Nowadays I rarely watch TV.|Hoy en día casi no veo tele.
+b455|I was cooking. Meanwhile, the kids set the table.|Yo cocinaba. Mientras tanto, los niños pusieron la mesa.
+b455|Meanwhile, back at the office…|Mientras tanto, en la oficina…
+b456|Eventually, he agreed with us.|Al final, estuvo de acuerdo con nosotros.
+b456|Eventually, you’ll get used to it.|Con el tiempo te vas a acostumbrar.
+b457|Please be on time for the meeting.|Por favor, llega a la hora a la reunión.
+b457|The bus is never on time.|El bus nunca llega a la hora.
+b458|Pay in advance and save ten percent.|Paga por adelantado y ahorra un diez por ciento.
+b458|Thanks in advance for your help.|Gracias de antemano por tu ayuda.
+b459|From now on, I’m going to exercise every day.|De ahora en adelante, voy a hacer ejercicio todos los días.
+b460|Learning English pays off in the long run.|Aprender inglés vale la pena a largo plazo.
+b461|How do you like London so far?|¿Qué te ha parecido Londres hasta ahora?
+b461|So far, we’ve sold two hundred tickets.|Hasta ahora hemos vendido doscientas entradas.
+b462|Plastic is bad for the environment.|El plástico es malo para el medio ambiente.
+b462|I work in a friendly environment.|Trabajo en un ambiente agradable.
+b463|Pollution is worse in winter.|La contaminación es peor en invierno.
+b463|Cars are the main cause of pollution here.|Los autos son la principal causa de contaminación aquí.
+b464|Climate change is making summers hotter.|El cambio climático hace los veranos más calurosos.
+b464|What can we do about climate change?|¿Qué podemos hacer contra el cambio climático?
+b465|Do you recycle at home?|¿Reciclas en casa?
+b465|This bottle can be recycled.|Esta botella se puede reciclar.
+b466|There’s a storm coming.|Se viene una tormenta.
+b466|The storm knocked down several trees.|La tormenta botó varios árboles.
+b467|The earthquake woke me up at night.|El temblor me despertó en la noche.
+b467|Buildings in Chile are built for earthquakes.|Los edificios en Chile están hechos para los terremotos.
+b468|We saw a lot of wildlife on the trip.|Vimos mucha fauna en el viaje.
+b468|Please don’t feed the wildlife.|Por favor, no alimente a los animales silvestres.
+b469|Farmers are worried about the drought.|Los agricultores están preocupados por la sequía.
+b470|The country wants more renewable energy.|El país quiere más energía renovable.
+b471|Stop wasting time!|¡Deja de perder el tiempo!
+b471|We waste too much food.|Desperdiciamos demasiada comida.
+b472|Is this product sustainable?|¿Es sostenible este producto?
+b472|Cycling is a sustainable way to travel.|Andar en bicicleta es una forma sostenible de moverse.
+b473|He changed careers at forty.|Cambió de carrera a los cuarenta.
+b473|This job is good for my career.|Este trabajo es bueno para mi carrera.
+b474|She applied for a visa.|Solicitó una visa.
+b474|I’m applying for a master’s program.|Estoy postulando a un magíster.
+b475|Update your CV before you apply.|Actualiza tu currículum antes de postular.
+b475|Keep your CV to one page.|Deja tu currículum en una sola página.
+b476|Communication skills are very important.|Las habilidades de comunicación son muy importantes.
+b476|I want to improve my writing skills.|Quiero mejorar mi redacción.
+b477|Who’s in charge here?|¿Quién está a cargo aquí?
+b477|She’s in charge of the budget.|Ella está a cargo del presupuesto.
+b478|He’s hoping for a promotion this year.|Espera un ascenso este año.
+b478|The promotion came with a higher salary.|El ascenso vino con un sueldo más alto.
+b479|If you’re late again, you’ll get fired.|Si llegas tarde otra vez, te van a despedir.
+b479|Three people got fired today.|Hoy despidieron a tres personas.
+b480|Is this a full-time position?|¿Es un puesto de jornada completa?
+b480|She studies full-time.|Estudia a tiempo completo.
+b481|I work part-time at a café.|Trabajo media jornada en un café.
+b481|Many students have part-time jobs.|Muchos estudiantes tienen trabajos de medio tiempo.
+b482|When do you want to retire?|¿Cuándo te quieres jubilar?
+b482|She retired after forty years of teaching.|Se jubiló después de cuarenta años enseñando.
+b483|I signed a two-year contract.|Firmé un contrato por dos años.
+b483|My contract ends in March.|Mi contrato termina en marzo.
+b484|You should always negotiate your salary.|Siempre deberías negociar tu sueldo.
+b485|I can’t take on more work; my workload is full.|No puedo asumir más trabajo; tengo la carga llena.
+b486|I delegated the report to a colleague.|Le delegué el informe a un colega.
+b487|Remote work gives me more time with my family.|El trabajo remoto me da más tiempo con mi familia.
+b488|She took a month off to recover from burnout.|Se tomó un mes libre para recuperarse del agotamiento.
+b489|The hotel didn’t meet our expectations.|El hotel no cumplió nuestras expectativas.
+b490|Every decision involves a trade-off.|Toda decisión implica ceder en algo.
+b491|We moved to a nicer neighbourhood.|Nos cambiamos a un barrio más bonito.
+b491|There’s a good bakery in my neighbourhood.|Hay una buena panadería en mi barrio.
+b492|The beach was too crowded.|La playa estaba demasiado llena.
+b492|I don’t like crowded places.|No me gustan los lugares llenos de gente.
+b493|The trains are full during rush hour.|Los trenes van llenos en hora punta.
+b493|I leave home early to avoid rush hour.|Salgo temprano para evitar la hora punta.
+b494|Let’s meet downtown for lunch.|Juntémonos en el centro a almorzar.
+b494|Parking downtown is expensive.|Estacionar en el centro es caro.
+b495|I use public transport every day.|Uso el transporte público todos los días.
+b495|Public transport is free for students.|El transporte público es gratis para estudiantes.
+b496|The car didn’t stop for the pedestrian.|El auto no se detuvo por el peatón.
+b496|Pedestrians have the right of way here.|Aquí los peatones tienen preferencia.
+b497|Houses are cheaper in the suburbs.|Las casas son más baratas en las afueras.
+b498|The city is building cheap housing.|La ciudad está construyendo viviendas económicas.
+b499|The new metro line will improve infrastructure.|La nueva línea de metro mejorará la infraestructura.
+b500|She achieved a lot in a short time.|Logró mucho en poco tiempo.
+b500|What do you want to achieve this year?|¿Qué quieres lograr este año?
+b501|I try to avoid the city center on Saturdays.|Trato de evitar el centro los sábados.
+b501|We left early to avoid the traffic.|Salimos temprano para evitar el tráfico.
+b502|Don’t compare yourself to others.|No te compares con los demás.
+b502|We compared three different phones.|Comparamos tres celulares distintos.
+b503|The neighbors complained about the noise.|Los vecinos se quejaron por el ruido.
+b503|Stop complaining and help me.|Deja de quejarte y ayúdame.
+b504|The weather improved in the afternoon.|El tiempo mejoró en la tarde.
+b504|I want to improve my pronunciation.|Quiero mejorar mi pronunciación.
+b505|Can you suggest a good restaurant?|¿Me puedes sugerir un buen restaurante?
+b505|The doctor suggested more rest.|El médico sugirió más descanso.
+b506|We agreed to meet at six.|Quedamos en vernos a las seis.
+b506|I don’t agree with that decision.|No estoy de acuerdo con esa decisión.
+b507|She manages a team of ten people.|Dirige un equipo de diez personas.
+b507|Don’t worry, I’ll manage.|No te preocupes, me las arreglo.
+b508|I didn’t realize it was so late.|No me di cuenta de que era tan tarde.
+b508|Do you realize what you’ve done?|¿Te das cuenta de lo que hiciste?
+b509|Can you turn down the music?|¿Puedes bajar la música?
+b509|He turned down a job in New York.|Rechazó un trabajo en Nueva York.
+b510|I gave up sugar for a month.|Dejé el azúcar por un mes.
+b510|She never gives up.|Nunca se rinde.
+b511|Let’s find out what happened.|Averigüemos qué pasó.
+b511|How did you find out about the job?|¿Cómo te enteraste del trabajo?
+b512|I’m looking forward to the weekend.|Tengo muchas ganas de que llegue el fin de semana.
+b512|We’re looking forward to seeing you.|Tenemos muchas ganas de verte.
+b513|The car ran out of gas.|Al auto se le acabó la bencina.
+b513|I’m running out of time.|Se me está acabando el tiempo.
+b514|She deals with angry customers every day.|Trata con clientes enojados todos los días.
+b515|I finally figured out how it works.|Por fin entendí cómo funciona.
+b516|We need to come up with a plan.|Tenemos que idear un plan.
+b517|She pointed out that the shop was closed.|Hizo notar que la tienda estaba cerrada.
+b518|The tests were carried out in the lab.|Las pruebas se realizaron en el laboratorio.
+b519|The report takes into account the new prices.|El informe toma en cuenta los nuevos precios.
+b520|The city relies heavily on tourism.|La ciudad depende mucho del turismo.
+b521|The company acknowledged the problem.|La empresa reconoció el problema.
+b522|The teacher assesses our progress every month.|El profesor evalúa nuestro avance cada mes.
+b523|She brought up an interesting point.|Planteó un punto interesante.
+b524|The report is available online.|El informe está disponible en internet.
+b524|Are you available on Thursday?|¿Estás disponible el jueves?
+b525|Don’t look so worried.|No pongas esa cara de preocupación.
+b525|My mom gets worried when I travel.|Mi mamá se preocupa cuando viajo.
+b526|We were disappointed by the ending.|Nos decepcionó el final.
+b526|He looked disappointed.|Se veía decepcionado.
+b527|I was so embarrassed when I fell.|Me dio tanta vergüenza cuando me caí.
+b527|Don’t be embarrassed, everyone makes mistakes.|No te avergüences, todos se equivocan.
+b528|She was surprised by the gift.|La sorprendió el regalo.
+b528|I’m not surprised at all.|No me sorprende para nada.
+b529|Thanks, that’s very useful.|Gracias, eso es muy útil.
+b529|Is it useful to learn Latin?|¿Es útil aprender latín?
+b530|This map is useless.|Este mapa no sirve para nada.
+b530|I feel useless when I’m sick.|Me siento inútil cuando estoy enfermo.
+b531|You look amazing!|¡Te ves increíble!
+b531|We had an amazing time in Peru.|Lo pasamos increíble en Perú.
+b532|I feel awful today.|Hoy me siento pésimo.
+b532|The food was awful.|La comida estaba horrible.
+b533|The hotel is in a convenient location.|El hotel está en una ubicación conveniente.
+b533|Online shopping is very convenient.|Comprar por internet es muy práctico.
+b534|That sounds reasonable.|Eso suena razonable.
+b534|Be reasonable, please.|Sé razonable, por favor.
+b535|Is this information accurate?|¿Es exacta esta información?
+b536|Learning a language is challenging but fun.|Aprender un idioma es desafiante pero entretenido.
+b537|The instructions are pretty straightforward.|Las instrucciones son bastante sencillas.
+b538|Moving to a new country can be overwhelming.|Mudarse a otro país puede ser abrumador.
+b539|I’m reluctant to lend him money.|No me animo a prestarle plata.
+b540|The doctor gave me a thorough check-up.|El médico me hizo un chequeo completo.
+b541|The article is clearly biased.|El artículo está claramente sesgado.
+b542|There’s a significant difference in price.|Hay una diferencia importante de precio.
+b543|The hotel is too far. Moreover, it’s expensive.|El hotel está muy lejos. Además, es caro.
+b544|The road was closed, hence the delay.|El camino estaba cerrado; de ahí el retraso.
+b545|She is arguably the best player in the world.|Podría decirse que es la mejor jugadora del mundo.
+b546|Living abroad made me more self-confident.|Vivir en el extranjero me dio más seguridad en mí mismo.
+b547|My upbringing in the countryside was simple.|Mi crianza en el campo fue sencilla.
+b548|We need to keep all stakeholders informed.|Tenemos que mantener informadas a todas las partes interesadas.
+b549|Nobody can predict the outcome of the election.|Nadie puede predecir el resultado de la elección.
+b550|The real bottleneck is the approval process.|El verdadero cuello de botella es el proceso de aprobación.
+b551|Turning forty is a big milestone.|Cumplir cuarenta es un gran hito.
+b552|Don’t make assumptions about people.|No hagas suposiciones sobre la gente.
+b553|The book gives an insight into life in Berlin.|El libro da una idea de la vida en Berlín.
+b554|We all have unconscious biases.|Todos tenemos sesgos inconscientes.
+b555|Politicians must be held accountable.|Los políticos deben rendir cuentas.
+b556|It’s not feasible to finish by Friday.|No es factible terminar para el viernes.
+b557|Her resignation surprised everyone.|Su renuncia sorprendió a todos.
+b558|Heavy rain caused floods in the south.|Las lluvias fuertes causaron inundaciones en el sur.
+b559|There’s a shortage of doctors in rural areas.|Faltan médicos en las zonas rurales.
+b560|The landscape changes after the mountains.|El paisaje cambia después de la cordillera.
+b561|I read on my commute.|Leo en el trayecto al trabajo.
+b562|The airport is on the outskirts of town.|El aeropuerto está en las afueras de la ciudad.
+b563|She copes well with pressure.|Maneja bien la presión.
+b564|I keep putting off going to the dentist.|Sigo postergando ir al dentista.
+b565|I can’t get rid of this cold.|No me puedo sacar este resfriado.
+b566|Who will take over when you leave?|¿Quién se hará cargo cuando te vayas?
+b567|I walk fast, but I can’t keep up with you.|Camino rápido, pero no te alcanzo.
+b568|It’s worthwhile visiting the old town.|Vale la pena visitar el casco antiguo.
+b569|The headline is very misleading.|El titular es muy engañoso.
+b570|Try to be consistent with your study.|Trata de ser constante con tu estudio.
+b571|Change is inevitable.|El cambio es inevitable.
+b572|The kids were eager to open their presents.|Los niños estaban ansiosos por abrir sus regalos.
+b573|The museum is currently closed.|El museo está cerrado actualmente.
+b573|What are you currently reading?|¿Qué estás leyendo ahora?
+b574|My sister is pregnant with twins.|Mi hermana está embarazada de mellizos.
+b574|Pregnant women shouldn’t drink alcohol.|Las mujeres embarazadas no deberían tomar alcohol.
+b575|The nurse assisted the doctor.|La enfermera asistió al médico.
+b575|How may I assist you?|¿En qué le puedo ayudar?
+b576|Over a hundred people attended the meeting.|Más de cien personas asistieron a la reunión.
+b576|My kids attend a bilingual school.|Mis hijos van a un colegio bilingüe.
+b577|I bought this novel in a second-hand bookshop.|Compré esta novela en una librería de libros usados.
+b577|The bookshop also sells coffee.|La librería también vende café.
+b578|She didn’t realise how late it was.|No se dio cuenta de lo tarde que era.
+b578|I realised I’d left my wallet at home.|Me di cuenta de que había dejado la billetera en casa.
+b579|Wear sensible shoes for the hike.|Usa zapatos cómodos para la caminata.
+b579|She’s a very sensible person.|Es una persona muy sensata.
+b580|He’s very sensitive about his age.|Es muy sensible con el tema de su edad.
+b580|This is sensitive information.|Esta es información confidencial.
+b581|Which team do you support?|¿De qué equipo eres hincha?
+b581|Thanks for your support.|Gracias por tu apoyo.
+b582|I can’t stand waiting in line.|No soporto hacer fila.
+b582|Please stand here.|Párese aquí, por favor.
+b583|It’s twenty degrees outside.|Afuera hace veinte grados.
+b583|She has a degree in law.|Tiene un título en derecho.
+b584|Remove the pan from the heat.|Saca la sartén del fuego.
+b584|How do I remove this app?|¿Cómo borro esta app?
+b585|Cotton is a natural fabric.|El algodón es una tela natural.
+b585|I need some fabric for the curtains.|Necesito tela para las cortinas.
+b586|The factory closed last year.|La fábrica cerró el año pasado.
+b586|We visited a chocolate factory.|Visitamos una fábrica de chocolate.
+b587|He introduced me to his parents.|Me presentó a sus padres.
+b587|They introduced a new rule.|Introdujeron una nueva regla.
+b588|Take the second exit.|Toma la segunda salida.
+b588|The emergency exit is at the back.|La salida de emergencia está atrás.
+b589|Hard work is the key to success.|El trabajo duro es la clave del éxito.
+b589|The party was a huge success.|La fiesta fue un gran éxito.
+b590|Eat more fiber if you’re constipated.|Come más fibra si estás estreñido.
+b591|She has a cold and stayed home.|Está resfriada y se quedó en casa.
+b592|The topic is open for discussion.|El tema está abierto a discusión.
+b593|That’s a good argument.|Ese es un buen argumento.
+b594|The game was called off because of the rain.|El partido se suspendió por la lluvia.
+b595|They carried on working after dinner.|Siguieron trabajando después de la cena.
+b596|I came across this article yesterday.|Ayer me encontré con este artículo.
+b597|Our holiday plans fell through.|Nuestros planes de vacaciones se cayeron.
+b598|Did you follow up with the client?|¿Hiciste el seguimiento con el cliente?
+b599|He couldn’t get his point across.|No logró hacerse entender.
+b600|Can we go over the plan once more?|¿Podemos repasar el plan una vez más?
+b601|Hold off on buying a car until prices drop.|Espera para comprar auto hasta que bajen los precios.
+b602|Many factories laid off workers during the crisis.|Muchas fábricas despidieron trabajadores durante la crisis.
+b603|The police are looking into the case.|La policía está investigando el caso.
+b604|Nothing can make up for lost time.|Nada compensa el tiempo perdido.
+b605|Let’s narrow down the list to five.|Reduzcamos la lista a cinco.
+b606|Kids pick up on everything.|Los niños se dan cuenta de todo.
+b607|The doctor ruled out anything serious.|El médico descartó algo grave.
+b608|The contract sets out the terms clearly.|El contrato establece las condiciones claramente.
+b609|We need to sort out this mess.|Tenemos que solucionar este desorden.
+b610|Bright colors stand out.|Los colores vivos destacan.
+b611|She stepped down as team leader.|Dejó el cargo de jefa de equipo.
+b612|I can’t take on any more work.|No puedo asumir más trabajo.
+b613|The party started to wind down after midnight.|La fiesta empezó a decaer después de medianoche.
+b614|Always back up your files.|Siempre haz respaldo de tus archivos.
+b615|I’m brushing up on my English before the trip.|Estoy repasando mi inglés antes del viaje.
+b616|We ironed out the last details.|Resolvimos los últimos detalles.
+b617|Don’t gloss over the problems.|No pases por alto los problemas.
+b618|He tried to fob me off with a cheap phone.|Trató de encajarme un celular barato.
+b619|You can bank on her to be on time.|Puedes contar con que llegue a la hora.
+b620|The trial dragged on for months.|El juicio se alargó durante meses.
+b621|If everyone chips in, we can buy a cake.|Si todos ponemos, podemos comprar una torta.
+b622|The factory churns out thousands of cars a day.|La fábrica produce miles de autos al día.
+b623|Plastic bags are being phased out.|Las bolsas plásticas se están eliminando gradualmente.
+b624|The government played down the risks.|El gobierno minimizó los riesgos.
+b625|Most of my stress stems from work.|La mayor parte de mi estrés viene del trabajo.
+b626|A game is a good way to break the ice.|Un juego es una buena forma de romper el hielo.
+b627|Before we start, are we all on the same page?|Antes de empezar, ¿estamos todos de acuerdo?
+b628|The builders cut corners and the roof leaks.|Los constructores hicieron todo a la rápida y el techo gotea.
+b629|Driving on the left is hard until you get the hang of it.|Manejar por la izquierda cuesta hasta que le agarras la mano.
+b630|“The problem is the data.” “You’ve hit the nail on the head.”|«El problema son los datos.» «Diste en el clavo.»
+b631|I’ll keep you posted on the trip.|Te mantengo al tanto del viaje.
+b632|We sent the proposal, so the ball is in their court.|Mandamos la propuesta, así que ahora depende de ellos.
+b633|The date of the wedding is still up in the air.|La fecha de la boda todavía está en el aire.
+b634|I’m tired, I’m calling it a day.|Estoy cansado, por hoy lo dejo.
+b635|Don’t worry, the interview will be a piece of cake.|No te preocupes, la entrevista va a ser pan comido.
+b636|The hotel staff went the extra mile for us.|El personal del hotel se esforzó más de la cuenta por nosotros.
+b637|Politicians often beat around the bush.|Los políticos a menudo se andan con rodeos.
+b638|We see each other once in a blue moon.|Nos vemos muy de vez en cuando.
+b639|You’ll be in hot water if Mom finds out.|Te vas a meter en un lío si la mamá se entera.
+b640|Don’t bite off more than you can chew this semester.|No te eches más de lo que puedes este semestre.
+b641|Nobody mentioned the elephant in the room: the layoffs.|Nadie mencionó el tema que todos evitaban: los despidos.
+b642|Every time I finish, the boss moves the goalposts.|Cada vez que termino, el jefe cambia las reglas del juego.
+b643|The rain was a blessing in disguise; we found a great café.|La lluvia fue una bendición disfrazada; encontramos un café genial.
+b644|She can’t help you now; she has a lot on her plate.|No te puede ayudar ahora; tiene muchas cosas encima.
+b645|Stop sitting on the fence and pick one.|Deja de estar entre dos aguas y elige uno.
+b646|If you read between the lines, he wants to quit.|Si lees entre líneas, quiere renunciar.
+b647|We don’t have much time, so let me cut to the chase.|No tenemos mucho tiempo, así que voy al grano.
+b648|The hotel was a far cry from the photos.|El hotel no se parecía en nada a las fotos.
+b649|He passed the exam by the skin of his teeth.|Aprobó el examen por un pelo.
+b650|It’s hard to make a decision when you’re tired.|Es difícil tomar una decisión cuando estás cansado.
+b651|I made a mistake in the email.|Cometí un error en el correo.
+b652|Do some research before you buy a car.|Investiga un poco antes de comprar un auto.
+b653|You look tired, take a break.|Te ves cansado, toma un descanso.
+b654|Nobody paid attention to the warning.|Nadie prestó atención a la advertencia.
+b655|The article raises questions about safety.|El artículo plantea preguntas sobre la seguridad.
+b656|What conclusion did you draw from the data?|¿Qué conclusión sacaste de los datos?
+b657|I always meet my deadlines.|Siempre cumplo mis plazos.
+b658|The two countries reached an agreement on trade.|Los dos países llegaron a un acuerdo comercial.
+b659|Bear in mind that shops close early on Sundays.|Ten en cuenta que las tiendas cierran temprano los domingos.
+b660|If you don’t save your work, you run the risk of losing it.|Si no guardas tu trabajo, corres el riesgo de perderlo.
+b661|Set a goal of ten new words a day.|Ponte la meta de diez palabras nuevas al día.
+b662|Expect heavy traffic on the highway this weekend.|Se espera mucho tráfico en la carretera este fin de semana.
+b663|There’s a strong argument for working from home.|Hay un argumento sólido a favor del teletrabajo.
+b664|It’s highly unlikely that he’ll come.|Es muy poco probable que venga.
+b665|The fans were bitterly disappointed.|Los hinchas quedaron muy decepcionados.
+b666|Rising sea levels pose a threat to coastal cities.|El aumento del nivel del mar es una amenaza para las ciudades costeras.
+b667|Can you shed some light on what happened?|¿Puedes aclarar un poco lo que pasó?
+b668|The new manager made sweeping changes.|El nuevo gerente hizo cambios radicales.
+b669|Thank you for your time. I look forward to hearing from you.|Gracias por su tiempo. Quedo atento a su respuesta.
+b670|Please find attached my CV and cover letter.|Adjunto mi currículum y carta de presentación.
+b671|I reached out to an old friend on LinkedIn.|Contacté a un viejo amigo por LinkedIn.
+b672|Please send me the agenda before the meeting.|Mándame la agenda antes de la reunión, por favor.
+b673|I’ll send the minutes after the meeting.|Mando el acta después de la reunión.
+b674|Each action item needs an owner.|Cada tarea pendiente necesita un responsable.
+b675|The team’s headcount doubled this year.|La dotación del equipo se duplicó este año.
+b676|We should leverage our contacts in Spain.|Deberíamos aprovechar nuestros contactos en España.
+b677|Let’s agree on the scope before we start.|Acordemos el alcance antes de empezar.
+b678|The conflict escalated quickly.|El conflicto escaló rápidamente.
+b679|The product roadmap is on the shared drive.|La hoja de ruta del producto está en la carpeta compartida.
+b680|Without buy-in from the team, the change will fail.|Sin el apoyo del equipo, el cambio va a fracasar.
+b681|The deliverables are due at the end of March.|Los entregables vencen a fines de marzo.
+b682|I’ll touch base with you after my holiday.|Te contacto después de mis vacaciones.
+b683|The new policy met strong pushback from staff.|La nueva política encontró fuerte resistencia del personal.
+b684|The app streamlines the booking process.|La app simplifica el proceso de reserva.
+b685|Notwithstanding the rain, the event was a success.|A pesar de la lluvia, el evento fue un éxito.
+b686|The hotel was nice, albeit a bit small.|El hotel era bonito, aunque un poco pequeño.
+b687|She trained hard, thereby improving her time.|Entrenó duro, mejorando así su tiempo.
+b688|We have an agreement whereby we share the costs.|Tenemos un acuerdo por el cual compartimos los costos.
+b689|I’ll help, insofar as I can.|Ayudaré en la medida en que pueda.
+b690|To some extent, it was our fault.|En cierta medida, fue culpa nuestra.
+b691|By and large, people here are friendly.|En general, la gente aquí es amable.
+b692|On the whole, I enjoyed the course.|En general, disfruté el curso.
+b693|Admittedly, I should have called earlier.|Lo reconozco, debí haber llamado antes.
+b694|Presumably, the train is delayed.|Supongo que el tren viene atrasado.
+b695|He keeps meticulous records of his expenses.|Lleva un registro minucioso de sus gastos.
+b696|His answer was deliberately ambiguous.|Su respuesta fue ambigua a propósito.
+b697|Her excuse sounded plausible.|Su excusa sonaba creíble.
+b698|The journey was long and tedious.|El viaje fue largo y tedioso.
+b699|The city faced an unprecedented heat wave.|La ciudad enfrentó una ola de calor sin precedentes.
+b700|The film tells a compelling story.|La película cuenta una historia muy atrapante.
+b701|The amount of paperwork was daunting.|La cantidad de trámites era intimidante.
+b702|The local economy proved resilient.|La economía local resultó resistente.
+b703|We made tentative plans for Saturday.|Hicimos planes provisorios para el sábado.
+b704|It was a blatant attempt to avoid tax.|Fue un intento descarado de evadir impuestos.
+b705|Coffee shops are ubiquitous in this city.|Las cafeterías están en todas partes en esta ciudad.
+b706|The old suitcase was heavy and cumbersome.|La maleta vieja era pesada y engorrosa.
+b707|The smell of smoke was pervasive.|El olor a humo lo impregnaba todo.
+b708|Sleep was elusive the night before the exam.|El sueño no llegaba la noche antes del examen.
+b709|Let me be candid with you: I’m not convinced.|Seré franco contigo: no estoy convencido.
+b710|She is scrupulously honest.|Es de una honestidad escrupulosa.
+b711|A trade-off analysis helped us choose the vendor.|Un análisis de costo-beneficio nos ayudó a elegir al proveedor.
+b712|This phone sets a new benchmark for battery life.|Este celular marca un nuevo estándar en duración de batería.
+b713|The company has an annual turnover of ten million.|La empresa factura diez millones al año.
+b714|The hospital faces a shortfall of nurses.|Al hospital le faltan enfermeras.
+b715|Working from home cuts overhead.|Trabajar desde casa reduce los gastos generales.
+b716|The pilot briefed the crew before the flight.|El piloto informó a la tripulación antes del vuelo.
+b717|Many companies outsource their IT.|Muchas empresas externalizan su informática.
+b718|Tickets for the final are very sought-after.|Las entradas para la final son muy codiciadas.
+b719|Trust underpins every good relationship.|La confianza sostiene toda buena relación.
+b720|Students spearheaded the campaign.|Los estudiantes encabezaron la campaña.
+b721|I don’t understand the rationale for the new rule.|No entiendo el fundamento de la nueva regla.
+b722|Always have a contingency plan when you travel.|Siempre ten un plan de contingencia cuando viajes.
+b723|I can empathise with how you feel.|Entiendo cómo te sientes.
+b724|Journalists must act with integrity.|Los periodistas deben actuar con integridad.
+b725|Constant criticism undermines motivation.|Las críticas constantes socavan la motivación.
+b726|We cherish every moment with our kids.|Atesoramos cada momento con nuestros hijos.
+b727|He resents having to work on weekends.|Le molesta tener que trabajar los fines de semana.
+b728|Life is too short to hold grudges.|La vida es demasiado corta para guardar rencor.
+b729|Teenagers care a lot about what their peers think.|A los adolescentes les importa mucho lo que piensan sus pares.
+b730|Mothers bond with their babies quickly.|Las madres crean un vínculo rápido con sus bebés.
+b731|After winning, the team got complacent.|Después de ganar, el equipo se confió.
+b732|Gregarious people love big parties.|A las personas sociables les encantan las fiestas grandes.
+b733|He kept an aloof silence during dinner.|Mantuvo un silencio distante durante la cena.
+b734|Flights produce a lot of carbon emissions.|Los vuelos generan muchas emisiones de carbono.
+b735|Fishing has depleted the ocean’s stocks.|La pesca ha agotado las reservas del océano.
+b736|Forests are essential for biodiversity.|Los bosques son esenciales para la biodiversidad.
+b737|Trees mitigate the effects of heat in cities.|Los árboles mitigan los efectos del calor en las ciudades.
+b738|The decision is irreversible.|La decisión es irreversible.
+b739|Some people thrive under pressure.|Algunas personas rinden mejor bajo presión.
+b740|The scarcity of housing pushes prices up.|La escasez de viviendas sube los precios.
+b741|Arguing will only exacerbate the problem.|Discutir solo va a empeorar el problema.
+b742|Gentrification is changing the old neighbourhood.|La gentrificación está cambiando el barrio antiguo.
+b743|Nasal congestion kept me awake.|La congestión nasal no me dejó dormir.
+b744|Urban sprawl means longer commutes.|La expansión urbana significa trayectos más largos.
+b745|Kindly acknowledge receipt of the documents.|Le ruego acusar recibo de los documentos.
+b746|The group advocates for cleaner air.|El grupo aboga por un aire más limpio.
+b747|All products comply with EU standards.|Todos los productos cumplen las normas de la UE.
+b748|The photo conveys a sense of calm.|La foto transmite una sensación de calma.
+b749|In the fog I could barely discern the road.|Con la neblina apenas distinguía el camino.
+b750|The singer endorses a sports brand.|El cantante es la imagen de una marca deportiva.
+b751|Teachers should foster curiosity.|Los profesores deberían fomentar la curiosidad.
+b752|The snow hindered the rescue.|La nieve dificultó el rescate.
+b753|The guide outlined the main rules.|La guía resumió las reglas principales.
+b754|I need to refine my CV.|Tengo que pulir mi currículum.
+b755|The city is tackling air pollution.|La ciudad está enfrentando la contaminación del aire.
+b756|The situation doesn’t warrant panic.|La situación no justifica el pánico.
+b757|The journalist couldn’t substantiate the story.|El periodista no pudo respaldar la historia.
+b758|Some apps circumvent the privacy settings.|Algunas apps eluden la configuración de privacidad.
+b759|A walk can alleviate stress.|Una caminata puede aliviar el estrés.
+b760|Two witnesses corroborated her story.|Dos testigos corroboraron su relato.
+b761|The crisis galvanised the community into action.|La crisis movilizó a la comunidad.
+b762|She relinquished her seat on the board.|Renunció a su puesto en el directorio.
+b763|Read the contract and scrutinise every clause.|Lee el contrato y examina cada cláusula.
+b764|The two friends finally reconciled.|Los dos amigos por fin se reconciliaron.
+b765|The film offers a nuanced view of immigration.|La película ofrece una mirada matizada de la inmigración.
+b766|The rules seem completely arbitrary.|Las reglas parecen totalmente arbitrarias.
+b767|The guidebook is very comprehensive.|La guía es muy completa.
+b768|The sign was placed in a conspicuous spot.|El letrero estaba en un lugar muy visible.
+b769|Too much screen time is detrimental to sleep.|Demasiado tiempo de pantalla perjudica el sueño.
+b770|His behavior has been erratic lately.|Su comportamiento ha sido errático últimamente.
+b771|Students learn to be frugal.|Los estudiantes aprenden a ser austeros.
+b772|Risk is inherent in any investment.|El riesgo es inherente a toda inversión.
+b773|The carpet has an intricate design.|La alfombra tiene un diseño intrincado.
+b774|Even mundane chores can be relaxing.|Hasta las tareas más rutinarias pueden ser relajantes.
+b775|Picasso was a prolific artist.|Picasso fue un artista prolífico.
+b776|Ignore spurious claims on social media.|Ignora las afirmaciones falsas en redes sociales.
+b777|Her speech was succinct and powerful.|Su discurso fue breve y potente.
+b778|His grasp of the facts was tenuous.|Su conocimiento de los hechos era endeble.
+b779|Wine is made from grapes.|El vino se hace con uvas.
+b779|Wash the grapes before you eat them.|Lava las uvas antes de comerlas.
+b780|I drink hot water with lemon.|Tomo agua caliente con limón.
+b780|This lemon is very sour.|Este limón está muy ácido.
+b781|I don’t like garlic.|No me gusta el ajo.
+b781|Fry the garlic for one minute.|Fríe el ajo un minuto.
+b782|Add salt and pepper.|Agrega sal y pimienta.
+b782|Red peppers are sweet.|Los pimentones rojos son dulces.
+b783|We had a snack before the movie.|Comimos algo antes de la película.
+b783|Nuts are a healthy snack.|Los frutos secos son un snack sano.
+b784|I’m full, no dessert for me.|Estoy lleno, para mí nada de postre.
+b784|Ice cream is my favorite dessert.|El helado es mi postre favorito.
+b785|I’d like fried eggs, please.|Quisiera huevos fritos, por favor.
+b785|Fried chicken is not very healthy.|El pollo frito no es muy sano.
+b786|Onions make me cry.|La cebolla me hace llorar.
+b786|No onions on my burger, please.|Sin cebolla en mi hamburguesa, por favor.
+b787|Carrots are good for your eyes.|Las zanahorias son buenas para la vista.
+b787|Cut the carrots into small pieces.|Corta las zanahorias en trozos pequeños.
+b788|The butter is too hard.|La mantequilla está muy dura.
+b788|Use butter, not oil.|Usa mantequilla, no aceite.
+b789|My plate is empty.|Mi plato está vacío.
+b789|She broke a plate.|Quebró un plato.
+b790|I eat pasta with a fork.|Como la pasta con tenedor.
+b790|The fork goes on the left.|El tenedor va a la izquierda.
+b791|I need a knife to cut the bread.|Necesito un cuchillo para cortar el pan.
+b791|Pass me the knife, please.|Pásame el cuchillo, por favor.
+b792|We drank a bottle of wine.|Nos tomamos una botella de vino.
+b792|Recycle the plastic bottles.|Recicla las botellas plásticas.
+b793|There’s a spider on the ceiling.|Hay una araña en el techo.
+b793|We painted the ceiling white.|Pintamos el techo de blanco.
+b794|The roof needs repairs.|El techo necesita reparaciones.
+b794|There’s snow on the roof.|Hay nieve en el techo.
+b795|Don’t throw rubbish in the street.|No botes basura en la calle.
+b795|The rubbish is collected on Tuesday.|La basura se retira el martes.
+b796|This pillow is too soft.|Esta almohada es demasiado blanda.
+b796|Can I have an extra pillow?|¿Me da una almohada extra?
+b797|The baby is under a blanket.|La guagua está tapada con una manta.
+b797|I sleep with two blankets in winter.|En invierno duermo con dos frazadas.
+b798|The mirror is in the hall.|El espejo está en el pasillo.
+b798|He looked at himself in the mirror.|Se miró en el espejo.
+b799|Put the cups on the shelf.|Pon las tazas en la repisa.
+b799|The shelf is full of books.|La repisa está llena de libros.
+b800|Our apartment has a small balcony.|Nuestro departamento tiene un balcón pequeño.
+b800|I grow herbs on the balcony.|Cultivo hierbas en el balcón.
+b801|This magnet is a souvenir from Rome.|Este imán es un recuerdo de Roma.
+b801|The souvenir shop is next to the museum.|La tienda de recuerdos está al lado del museo.
+b802|The hotel has a hundred guests.|El hotel tiene cien huéspedes.
+b802|Be my guest!|¡Adelante, por favor!
+b803|We met at a friend’s wedding.|Nos conocimos en la boda de un amigo.
+b803|What should I wear to the wedding?|¿Qué me pongo para la boda?
+b804|I’ll be ready in a couple of minutes.|Estoy listo en un par de minutos.
+b804|A young couple lives next door.|Al lado vive una pareja joven.
+b805|Teenagers sleep a lot.|Los adolescentes duermen mucho.
+b805|As a teenager, I played the guitar.|De adolescente, tocaba guitarra.
+b806|My grandparents live in the countryside.|Mis abuelos viven en el campo.
+b806|My grandparents met at a dance.|Mis abuelos se conocieron en un baile.
+b807|My throat hurts when I swallow.|Me duele la garganta al tragar.
+b807|Clear your throat before you speak.|Aclárate la garganta antes de hablar.
+b808|My knees hurt when I run.|Me duelen las rodillas cuando corro.
+b808|The child sat on my knee.|El niño se sentó en mi rodilla.
+b809|She put her hand on my shoulder.|Me puso la mano en el hombro.
+b809|I carry my bag on my shoulder.|Llevo el bolso al hombro.
+b810|Fasten your seat belt.|Abróchate el cinturón.
+b810|I need a new leather belt.|Necesito un cinturón de cuero nuevo.
+b811|Take off your boots at the door.|Sácate las botas en la puerta.
+b811|These boots are waterproof.|Estas botas son impermeables.
+b812|I lost one of my gloves.|Perdí uno de mis guantes.
+b812|Wear gloves when you clean.|Usa guantes cuando limpies.
+b813|My grandmother knitted me a scarf.|Mi abuela me tejió una bufanda.
+b813|Don’t forget your scarf.|No olvides tu bufanda.
+b814|I get up at six on weekdays.|Los días de semana me levanto a las seis.
+b814|The museum is quieter on weekdays.|El museo está más tranquilo entre semana.
+b815|We’re going to Spain for a fortnight.|Vamos a España por dos semanas.
+b815|I get paid every fortnight.|Me pagan cada quince días.
+b816|The shop is open until midnight.|La tienda abre hasta la medianoche.
+b816|We arrived at midnight.|Llegamos a medianoche.
+b817|Check-out is at noon.|La salida del hotel es a mediodía.
+b817|It’s hot at noon.|A mediodía hace calor.
+b818|We took a boat to the island.|Tomamos un bote a la isla.
+b818|Easter Island is part of Chile.|Isla de Pascua es parte de Chile.
+b819|It almost never rains in the desert.|En el desierto casi nunca llueve.
+b819|The desert is cold at night.|El desierto es frío en la noche.
+b820|Our house is on a hill.|Nuestra casa está en un cerro.
+b820|Valparaíso is a city of hills.|Valparaíso es una ciudad de cerros.
+b821|The children run across the field.|Los niños corren por el campo.
+b821|What field do you work in?|¿En qué área trabajas?
+b822|Do you have any animals at home?|¿Tienes animales en casa?
+b822|Please don’t feed the animals.|Por favor, no alimente a los animales.
+b823|The horse is eating grass.|El caballo está comiendo pasto.
+b823|I fell off a horse as a child.|De niño me caí de un caballo.
+b824|We got married at the town hall.|Nos casamos en la municipalidad.
+b824|The town hall is closed on weekends.|La municipalidad cierra los fines de semana.
+b825|Let’s meet in the main square.|Juntémonos en la plaza principal.
+b825|The square is full of pigeons.|La plaza está llena de palomas.
+b826|I buy bread at the bakery every morning.|Compro pan en la panadería todas las mañanas.
+b826|The bakery smells wonderful.|La panadería huele increíble.
+b827|The gym is open 24 hours.|El gimnasio abre las 24 horas.
+b827|I joined a gym near my office.|Me inscribí en un gimnasio cerca de la oficina.
+b828|I reported the theft at the police station.|Denuncié el robo en la comisaría.
+b828|The police station is on Main Street.|La comisaría está en la calle principal.
+b829|I lent her my car.|Le presté mi auto.
+b829|Can you lend me your pen?|¿Me prestas tu lápiz?
+b830|The plumber fixed the leak.|El gasfíter arregló la filtración.
+b830|My phone screen needs fixing.|Hay que arreglar la pantalla de mi celular.
+b831|Don’t laugh at me!|¡No te rías de mí!
+b831|The film made me laugh.|La película me hizo reír.
+b832|The baby cried all night.|La guagua lloró toda la noche.
+b832|I cried at the end of the movie.|Lloré al final de la película.
+b833|She smiled at me.|Me sonrió.
+b833|He never smiles in photos.|Nunca sonríe en las fotos.
+b834|There’s no need to hurry.|No hay apuro.
+b834|I was in a hurry this morning.|Esta mañana andaba apurado.
+b835|Make yourself comfortable.|Ponte cómodo.
+b835|The hotel bed was very comfortable.|La cama del hotel era muy cómoda.
+b836|Old people often feel lonely.|Las personas mayores a menudo se sienten solas.
+b836|It’s a lonely road at night.|Es un camino solitario de noche.
+b837|That’s not funny.|Eso no es gracioso.
+b837|She told a funny story.|Contó una historia graciosa.
+b838|Be careful with that glass.|Cuidado con ese vaso.
+b838|She’s a careful driver.|Es una conductora cuidadosa.
+b839|I’m full, thank you.|Estoy lleno, gracias.
+b839|The glass is full.|El vaso está lleno.
+b840|The streets are empty at night.|Las calles están vacías de noche.
+b840|Empty your pockets, please.|Vacíe sus bolsillos, por favor.
+b841|I need clean clothes.|Necesito ropa limpia.
+b841|Keep your room clean.|Mantén tu pieza limpia.
+b842|Don’t put dirty dishes in the sink.|No dejes los platos sucios en el lavaplatos.
+b842|Your hands are dirty.|Tienes las manos sucias.
+b843|He’s very strong.|Es muy fuerte.
+b843|There’s a strong wind today.|Hoy hay viento fuerte.
+b844|He took voluntary redundancy.|Se acogió al retiro voluntario.
+b845|We’re on a tight budget this month.|Este mes tenemos un presupuesto ajustado.
+b846|The bank refused our loan.|El banco rechazó nuestro préstamo.
+b847|We pay the mortgage every month.|Pagamos el crédito hipotecario cada mes.
+b848|Many students are in debt.|Muchos estudiantes están endeudados.
+b849|The shop gave me a full refund.|La tienda me devolvió todo el dinero.
+b850|The warranty doesn’t cover water damage.|La garantía no cubre daños por agua.
+b851|I want to make a complaint.|Quiero poner un reclamo.
+b852|Education can reduce inequality.|La educación puede reducir la desigualdad.
+b853|The welfare of the children comes first.|El bienestar de los niños es lo primero.
+b854|Who do you think will win the election?|¿Quién crees que va a ganar la elección?
+b855|The government raised taxes.|El gobierno subió los impuestos.
+b856|Wearing a seat belt is the law.|Usar cinturón de seguridad es obligatorio por ley.
+b857|Many people lost their jobs in the recession.|Mucha gente perdió su trabajo en la recesión.
+b858|High inflation makes everything more expensive.|La inflación alta encarece todo.
+b859|I feel self-conscious when I speak in public.|Me siento cohibido cuando hablo en público.
+b860|My flatmate never washes the dishes.|Mi compañero de departamento nunca lava los platos.
+b861|The plan is very ambitious.|El plan es muy ambicioso.
+b862|Be cautious when you drive in the snow.|Sé prudente al manejar con nieve.
+b863|My grandparents are very generous.|Mis abuelos son muy generosos.
+b864|The waiter was really rude to us.|El mesero fue muy grosero con nosotros.
+b865|Her English has improved noticeably.|Su inglés ha mejorado notablemente.
+b866|I found a temporary job for the summer.|Encontré un trabajo temporal para el verano.
+b867|The schedule gives us a bit of leeway.|El calendario nos da algo de margen.
+b868|Due to an oversight, your order was not sent.|Por un descuido, su pedido no se envió.
+b869|The first meeting laid the groundwork for the deal.|La primera reunión sentó las bases del acuerdo.
+b870|The fallout from the scandal lasted months.|Las consecuencias del escándalo duraron meses.
+b871|I have a backlog of emails after my holiday.|Tengo correos acumulados después de mis vacaciones.
+b872|Avoid the pitfalls of buying a used car.|Evita los errores típicos al comprar un auto usado.
+b873|Despite the setback, we finished on time.|A pesar del contratiempo, terminamos a tiempo.
+b874|The only downside is the price.|La única desventaja es el precio.
+b875|The airline has a poor safety track record.|La aerolínea tiene un mal historial de seguridad.
+b876|He had the foresight to save money.|Tuvo la previsión de ahorrar dinero.
+b877|The reforms were far-reaching.|Las reformas fueron de gran alcance.
+b878|The police investigation was inconclusive.|La investigación policial no fue concluyente.
+b879|The app offers a seamless experience.|La app ofrece una experiencia fluida.
+b880|Solar energy is a viable option here.|La energía solar es una opción viable aquí.
+b881|The storm caused widespread damage.|La tormenta causó daños generalizados.
+b882|She’s adept at learning languages.|Tiene facilidad para aprender idiomas.
+b883|A quiet room is conducive to sleep.|Una pieza tranquila favorece el sueño.
+b884|I’m prone to colds in winter.|Soy propenso a resfriarme en invierno.
+b885|This bike is light but robust.|Esta bicicleta es liviana pero resistente.
+b886|This attitude is prevalent among young people.|Esta actitud es frecuente entre los jóvenes.
+b887|The task was hard. Nonetheless, we finished it.|La tarea era difícil. Aun así, la terminamos.
+b888|A good teacher builds rapport with students.|Un buen profesor crea una buena relación con sus alumnos.
+b889|Hindsight is twenty-twenty.|Después de que pasan las cosas, todo es obvio.
+b890|My father is very pragmatic.|Mi padre es muy pragmático.
+b891|She wrote a cogent essay on migration.|Escribió un ensayo convincente sobre la migración.
+b892|The salient feature of the design is its simplicity.|El rasgo más destacado del diseño es su simpleza.
+b893|There was a tangible sense of excitement.|Había una emoción palpable.
+b894|He has a volatile temper.|Tiene un carácter explosivo.
+b895|The new tax is highly contentious.|El nuevo impuesto es muy polémico.
+b896|She has a discerning taste in wine.|Tiene un gusto refinado para el vino.
+b897|His ostensible aim was to help.|Su objetivo aparente era ayudar.
+b898|Youth is ephemeral.|La juventud es efímera.
+b899|The pills look innocuous but are strong.|Las pastillas parecen inofensivas, pero son fuertes.
+b900|The conflict remains intractable.|El conflicto sigue sin solución.
+b901|My grandfather was a laconic man.|Mi abuelo era un hombre de pocas palabras.
+b902|Typewriters are obsolete.|Las máquinas de escribir están obsoletas.
+b903|The guard gave my bag a perfunctory glance.|El guardia le echó una mirada superficial a mi bolso.
+b904|Please keep your comments pertinent.|Por favor, que sus comentarios sean pertinentes.
+b905|Fish and chips is the quintessential British meal.|El fish and chips es la comida británica por excelencia.
+b906|His position as manager became untenable.|Su cargo de gerente se volvió insostenible.
+b907|The old sofa was too unwieldy to carry upstairs.|El sofá viejo era demasiado difícil de subir.
+b908|His emails are long and verbose.|Sus correos son largos y verbosos.
+b909|The singer revealed hitherto unknown details.|El cantante reveló detalles hasta ahora desconocidos.
+b910|Henceforth, the office will close at six.|De aquí en adelante, la oficina cerrará a las seis.
+b911|The plan failed, inasmuch as nobody followed it.|El plan fracasó, en la medida en que nadie lo siguió.
+b912|Where to live is a real conundrum for us.|Dónde vivir es un verdadero dilema para nosotros.
+b913|The dichotomy between city and country is fading.|La dicotomía entre ciudad y campo se está desdibujando.
+b914|Exercise is good, but it’s not a panacea.|El ejercicio es bueno, pero no es una solución mágica.
+b915|The offer comes with a caveat: you must sign today.|La oferta tiene una condición: hay que firmar hoy.
+b916|The smartphone caused a paradigm shift in communication.|El smartphone provocó un cambio de paradigma en la comunicación.
+b917|The cyclists rode into a strong headwind.|Los ciclistas pedalearon contra un fuerte viento en contra.
+b918|The lawyers carried out due diligence on the company.|Los abogados hicieron la debida diligencia de la empresa.
+b919|A good night’s sleep bolsters your immune system.|Dormir bien fortalece el sistema inmune.
+b920|The storm curtailed our holiday.|La tormenta acortó nuestras vacaciones.
+b921|The number of visitors dwindled in winter.|El número de visitantes disminuyó en invierno.
+b922|Moving abroad entails a lot of paperwork.|Mudarse al extranjero implica mucho papeleo.
+b923|The injury hampered his performance.|La lesión perjudicó su rendimiento.
+b924|His age doesn’t preclude him from applying.|Su edad no le impide postular.
+b925|The moon is waning.|La luna está menguando.
+b926|He wavered between the two job offers.|Dudó entre las dos ofertas de trabajo.
+jdata0|We cleaned the dataset before the analysis.|Limpiamos el conjunto de datos antes del análisis.
+jdata1|The model predicts which customers will leave.|El modelo predice qué clientes se van a ir.
+jdata2|We trained the model on last year’s data.|Entrenamos el modelo con los datos del año pasado.
+jdata3|Accuracy isn’t the only metric that matters.|La exactitud no es la única métrica que importa.
+jdata4|We added three new features to the model.|Agregamos tres variables nuevas al modelo.
+jdata5|How should we handle the missing values?|¿Cómo deberíamos tratar los valores faltantes?
+jdata6|One outlier can change the whole average.|Un valor atípico puede cambiar todo el promedio.
+jdata7|A bar chart is easier to read.|Un gráfico de barras es más fácil de leer.
+jdata8|The sales forecast was too optimistic.|El pronóstico de ventas fue demasiado optimista.
+jdata9|On average, customers buy twice a month.|En promedio, los clientes compran dos veces al mes.
+jdata10|The sample isn’t representative.|La muestra no es representativa.
+jdata11|We need to check the model for bias.|Tenemos que revisar si el modelo tiene sesgo.
+jdata12|I don’t have access to the production database.|No tengo acceso a la base de datos de producción.
+jdata13|Can you run this query for me?|¿Puedes correr esta consulta por mí?
+jdata14|The dashboard updates every hour.|El dashboard se actualiza cada hora.
+jdata15|Can you share the key insights in one slide?|¿Puedes compartir los hallazgos clave en una diapositiva?
+jdata16|Some stakeholders want weekly updates.|Algunas partes interesadas quieren reportes semanales.
+jdata17|The pipeline failed last night.|El pipeline falló anoche.
+jdata18|I spent the whole day cleaning data.|Pasé todo el día limpiando datos.
+jdata19|The trend is clear after six months.|La tendencia es clara después de seis meses.
+joffice0|The project is behind schedule.|El proyecto está atrasado.
+joffice1|I’ll schedule a call for tomorrow morning.|Voy a agendar una llamada para mañana en la mañana.
+joffice2|Let’s stick to the agenda.|Ciñámonos a la agenda.
+joffice3|The report is due on Friday.|El informe es para el viernes.
+joffice4|The budget for next year is smaller.|El presupuesto del próximo año es más chico.
+joffice5|The invoice hasn’t been paid yet.|La factura todavía no se ha pagado.
+joffice6|I’m following up on my email from last week.|Hago seguimiento a mi correo de la semana pasada.
+joffice7|The attachment is too big to send.|El archivo adjunto es demasiado grande para enviarlo.
+joffice8|Sorry for the late reply.|Perdón por la demora en responder.
+joffice9|I need to talk to my manager about a raise.|Tengo que hablar con mi jefe sobre un aumento.
+joffice10|They hired a new designer.|Contrataron a un diseñador nuevo.
+joffice11|I’m thinking of quitting my job.|Estoy pensando en renunciar a mi trabajo.
+joffice12|I need a day off to rest.|Necesito un día libre para descansar.
+joffice13|What are your goals for this quarter?|¿Cuáles son tus metas para este trimestre?
+joffice14|I’d love some feedback on my presentation.|Me encantaría recibir comentarios sobre mi presentación.
+u0|Don’t worry, the test is a piece of cake.|No te preocupes, la prueba es pan comido.
+u1|A good question can break the ice.|Una buena pregunta puede romper el hielo.
+u2|She’s feeling under the weather, so she stayed home.|Se siente medio enferma, así que se quedó en casa.
+u3|We can’t go out, it’s raining cats and dogs.|No podemos salir, está lloviendo a cántaros.
+u4|Fixing the car cost an arm and a leg.|Arreglar el auto costó un ojo de la cara.
+u5|Exams start Monday, so I’m hitting the books.|Los exámenes empiezan el lunes, así que me pongo a estudiar.
+u6|Break a leg tonight at the concert!|¡Mucha suerte esta noche en el concierto!
+u7|We’ve done enough, let’s call it a day.|Ya hicimos suficiente, dejémoslo por hoy.
+u8|My brother calls me once in a blue moon.|Mi hermano me llama muy de vez en cuando.
+u9|After the meeting, we were all on the same page.|Después de la reunión, todos estábamos de acuerdo.
+u10|He always beats around the bush when he’s nervous.|Siempre se va por las ramas cuando está nervioso.
+u11|I got cold feet and didn’t apply.|Me eché para atrás y no postulé.
+u12|Living near the city and the beach gives us the best of both worlds.|Vivir cerca de la ciudad y la playa nos da lo mejor de ambos mundos.
+u13|Keep an eye on the soup while I’m out.|Vigila la sopa mientras salgo.
+u14|Who spilled the beans about the party?|¿Quién reveló lo de la fiesta?
