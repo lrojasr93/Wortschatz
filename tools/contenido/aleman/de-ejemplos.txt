@@ -1,0 +1,1318 @@
+b0|Hallo, ich bin neu hier.|Hello, I’m new here.|Hola, soy nuevo aquí.
+b0|Sag mal Hallo zu deiner Oma!|Say hello to your grandma!|¡Saluda a tu abuela!
+b1|Danke, das ist sehr nett.|Thanks, that’s very kind.|Gracias, es muy amable.
+b1|Vielen Dank für das Geschenk!|Thank you very much for the gift!|¡Muchas gracias por el regalo!
+b2|Bitte schön, hier ist Ihr Tee.|Here you go, here is your tea.|Aquí tiene, este es su té.
+b2|Kannst du mir bitte helfen?|Can you help me, please?|¿Me puedes ayudar, por favor?
+b3|Entschuldigung, ist hier noch frei?|Excuse me, is this seat free?|Disculpe, ¿está libre este asiento?
+b3|Entschuldigung, das war mein Fehler.|Sorry, that was my mistake.|Perdón, fue mi error.
+b4|Ja, das stimmt.|Yes, that’s right.|Sí, es correcto.
+b4|Ja, ich komme mit.|Yes, I’m coming along.|Sí, voy contigo.
+b5|Nein, das ist nicht mein Koffer.|No, that’s not my suitcase.|No, esa no es mi maleta.
+b5|Nein, heute habe ich keine Zeit.|No, I don’t have time today.|No, hoy no tengo tiempo.
+b6|Guten Morgen! Hast du gut geschlafen?|Good morning! Did you sleep well?|¡Buenos días! ¿Dormiste bien?
+b6|Wir sagen Guten Morgen bis etwa zehn Uhr.|We say good morning until about ten o’clock.|Decimos buenos días hasta las diez aproximadamente.
+b7|Gute Nacht und träum was Schönes!|Good night and sweet dreams!|¡Buenas noches y que sueñes bonito!
+b7|Ich sage den Kindern Gute Nacht.|I say good night to the children.|Les doy las buenas noches a los niños.
+b8|Auf Wiedersehen, Herr Müller!|Goodbye, Mr. Müller!|¡Adiós, señor Müller!
+b8|Am Telefon sagt man „Auf Wiederhören“, nicht „Auf Wiedersehen“.|On the phone you say “Auf Wiederhören”, not “Auf Wiedersehen”.|Por teléfono se dice «Auf Wiederhören», no «Auf Wiedersehen».
+b9|Entschuldigung, ich verstehe nicht.|Sorry, I don’t understand.|Perdón, no entiendo.
+b9|Ich verstehe nicht, was du meinst.|I don’t understand what you mean.|No entiendo lo que quieres decir.
+b10|Das Brot ist noch warm.|The bread is still warm.|El pan todavía está caliente.
+b10|Wir essen Brot mit Käse.|We eat bread with cheese.|Comemos pan con queso.
+b11|Ich esse gern Käse zum Frühstück.|I like eating cheese for breakfast.|Me gusta comer queso en el desayuno.
+b11|Der Käse kommt aus der Schweiz.|The cheese comes from Switzerland.|El queso viene de Suiza.
+b12|Ich trinke viel Wasser.|I drink a lot of water.|Tomo mucha agua.
+b12|Das Wasser im See ist sauber.|The water in the lake is clean.|El agua del lago está limpia.
+b13|Der Apfel ist rot und süß.|The apple is red and sweet.|La manzana es roja y dulce.
+b13|Möchtest du einen Apfel?|Would you like an apple?|¿Quieres una manzana?
+b14|Die Milch ist im Kühlschrank.|The milk is in the fridge.|La leche está en el refrigerador.
+b14|Ich trinke Kaffee mit Milch.|I drink coffee with milk.|Tomo café con leche.
+b15|Der Kaffee ist zu stark.|The coffee is too strong.|El café está demasiado cargado.
+b15|Wollen wir einen Kaffee trinken?|Shall we have a coffee?|¿Tomamos un café?
+b16|Ich koche eine Suppe.|I’m making a soup.|Estoy haciendo una sopa.
+b16|Im Winter esse ich gern Suppe.|In winter I like eating soup.|En invierno me gusta comer sopa.
+b17|Das Fleisch ist zu salzig.|The meat is too salty.|La carne está demasiado salada.
+b17|Isst du gern Fleisch?|Do you like eating meat?|¿Te gusta comer carne?
+b18|Heute essen wir Fisch.|Today we’re having fish.|Hoy comemos pescado.
+b18|Der Fisch schwimmt im Wasser.|The fish swims in the water.|El pez nada en el agua.
+b19|Die Kartoffeln sind noch hart.|The potatoes are still hard.|Las papas todavía están duras.
+b19|Ich koche Kartoffeln mit Salz.|I boil potatoes with salt.|Cuezo papas con sal.
+b20|Das Ei ist hart gekocht.|The egg is hard-boiled.|El huevo está duro.
+b20|Wir brauchen sechs Eier für den Kuchen.|We need six eggs for the cake.|Necesitamos seis huevos para el pastel.
+b21|Nimmst du Zucker in den Tee?|Do you take sugar in your tea?|¿Le echas azúcar al té?
+b21|Zu viel Zucker ist nicht gesund.|Too much sugar isn’t healthy.|Demasiada azúcar no es sana.
+b22|Die Rechnung ist sehr hoch.|The bill is very high.|La cuenta es muy alta.
+b22|Kann ich die Rechnung mit Karte bezahlen?|Can I pay the bill by card?|¿Puedo pagar la cuenta con tarjeta?
+b23|Wir wohnen in einem kleinen Haus.|We live in a small house.|Vivimos en una casa pequeña.
+b23|Ich gehe jetzt nach Hause.|I’m going home now.|Ahora me voy a casa.
+b24|Die Tür ist zu.|The door is closed.|La puerta está cerrada.
+b24|Jemand klopft an die Tür.|Someone is knocking at the door.|Alguien golpea la puerta.
+b25|Mach bitte das Fenster auf.|Please open the window.|Abre la ventana, por favor.
+b25|Vom Fenster sehe ich den Park.|From the window I can see the park.|Desde la ventana veo el parque.
+b26|Das Essen steht auf dem Tisch.|The food is on the table.|La comida está en la mesa.
+b26|Wir brauchen einen größeren Tisch.|We need a bigger table.|Necesitamos una mesa más grande.
+b27|Der Stuhl ist kaputt.|The chair is broken.|La silla está rota.
+b27|Hier ist noch ein Stuhl frei.|There’s still a free chair here.|Aquí todavía hay una silla libre.
+b28|Die Küche ist klein, aber hell.|The kitchen is small but bright.|La cocina es pequeña, pero luminosa.
+b28|Der Kaffee steht in der Küche.|The coffee is in the kitchen.|El café está en la cocina.
+b29|Ich gehe früh ins Bett.|I go to bed early.|Me acuesto temprano.
+b29|Das Kind liegt schon im Bett.|The child is already in bed.|El niño ya está en la cama.
+b30|Ich habe meinen Schlüssel vergessen.|I forgot my key.|Olvidé mi llave.
+b30|Der Schlüssel liegt auf dem Tisch.|The key is on the table.|La llave está sobre la mesa.
+b31|Mach bitte die Lampe an.|Please turn on the lamp.|Enciende la lámpara, por favor.
+b31|Die Lampe steht neben dem Bett.|The lamp is next to the bed.|La lámpara está al lado de la cama.
+b32|Das Zimmer hat ein großes Fenster.|The room has a big window.|La habitación tiene una ventana grande.
+b32|Ich räume mein Zimmer auf.|I’m tidying my room.|Estoy ordenando mi habitación.
+b33|Ich warte am Bahnhof auf dich.|I’ll wait for you at the train station.|Te espero en la estación de tren.
+b33|Der Bahnhof ist nicht weit.|The train station isn’t far.|La estación de tren no está lejos.
+b34|Der Zug nach München ist voll.|The train to Munich is full.|El tren a Múnich está lleno.
+b34|Wir fahren mit dem Zug.|We’re going by train.|Vamos en tren.
+b35|Wo kann ich eine Fahrkarte kaufen?|Where can I buy a ticket?|¿Dónde puedo comprar un boleto?
+b35|Die Fahrkarte kostet zehn Euro.|The ticket costs ten euros.|El boleto cuesta diez euros.
+b36|Wie komme ich zum Flughafen?|How do I get to the airport?|¿Cómo llego al aeropuerto?
+b36|Ich hole dich am Flughafen ab.|I’ll pick you up at the airport.|Te recojo en el aeropuerto.
+b37|Das Hotel liegt im Zentrum.|The hotel is in the center.|El hotel está en el centro.
+b37|Wir bleiben drei Nächte im Hotel.|We’re staying three nights at the hotel.|Nos quedamos tres noches en el hotel.
+b38|Ich wohne in dieser Straße.|I live on this street.|Vivo en esta calle.
+b38|Geh nicht bei Rot über die Straße!|Don’t cross the street on red!|¡No cruces la calle con luz roja!
+b39|Ich packe meinen Koffer.|I’m packing my suitcase.|Estoy haciendo la maleta.
+b39|Der Koffer ist noch im Auto.|The suitcase is still in the car.|La maleta todavía está en el auto.
+b40|Ich wohne in einer kleinen Stadt.|I live in a small town.|Vivo en una ciudad pequeña.
+b40|Die Stadt hat einen schönen Park.|The city has a nice park.|La ciudad tiene un parque bonito.
+b41|Ich fahre mit dem Bus zur Arbeit.|I take the bus to work.|Voy al trabajo en bus.
+b41|Der Bus ist heute sehr voll.|The bus is very full today.|El bus está muy lleno hoy.
+b42|Mein Reisepass ist abgelaufen.|My passport has expired.|Mi pasaporte está vencido.
+b42|Zeigen Sie bitte Ihren Reisepass.|Please show your passport.|Muestre su pasaporte, por favor.
+b43|Ich besuche am Sonntag meine Familie.|I visit my family on Sunday.|El domingo visito a mi familia.
+b43|Wir sind eine große Familie.|We’re a big family.|Somos una familia grande.
+b44|Ich treffe heute einen Freund.|I’m meeting a friend today.|Hoy me junto con un amigo.
+b44|Mein Freund heißt Tom.|My boyfriend is called Tom.|Mi novio se llama Tom.
+b45|Sie geht mit ihrer Freundin ins Kino.|She’s going to the cinema with her friend.|Va al cine con su amiga.
+b45|Hast du eine Freundin?|Do you have a girlfriend?|¿Tienes novia?
+b46|Meine Mutter ruft mich jeden Tag an.|My mother calls me every day.|Mi madre me llama todos los días.
+b46|Die Mutter bringt das Kind zur Schule.|The mother takes the child to school.|La madre lleva al niño al colegio.
+b47|Mein Vater ist Ingenieur.|My father is an engineer.|Mi padre es ingeniero.
+b47|Der Vater liest dem Kind vor.|The father reads to the child.|El padre le lee al niño.
+b48|Das Kind ist drei Jahre alt.|The child is three years old.|El niño tiene tres años.
+b48|Wir haben zwei Kinder.|We have two children.|Tenemos dos hijos.
+b49|Mein Bruder wohnt in Santiago.|My brother lives in Santiago.|Mi hermano vive en Santiago.
+b49|Hast du einen Bruder?|Do you have a brother?|¿Tienes un hermano?
+b50|Meine Schwester ist zwanzig.|My sister is twenty.|Mi hermana tiene veinte años.
+b50|Ich telefoniere mit meiner Schwester.|I’m on the phone with my sister.|Estoy hablando por teléfono con mi hermana.
+b51|Der Mann wartet auf den Bus.|The man is waiting for the bus.|El hombre espera el bus.
+b51|Wer ist der Mann dort?|Who is the man over there?|¿Quién es el hombre de allá?
+b52|Die Frau trägt eine rote Jacke.|The woman is wearing a red jacket.|La mujer lleva una chaqueta roja.
+b52|Das ist meine Frau, Maria.|This is my wife, Maria.|Ella es mi esposa, María.
+b53|Unser Lehrer kommt aus Österreich.|Our teacher comes from Austria.|Nuestro profesor viene de Austria.
+b53|Ich frage den Lehrer.|I’ll ask the teacher.|Le pregunto al profesor.
+b54|Wir sind im Büro.|We’re at the office.|Estamos en la oficina.
+b54|Bist du schon zu Hause?|Are you home yet?|¿Ya estás en casa?
+b55|Hast du Geschwister?|Do you have siblings?|¿Tienes hermanos?
+b55|Wir haben einen Hund.|We have a dog.|Tenemos un perro.
+b56|Ich gehe heute ins Kino.|I’m going to the cinema today.|Hoy voy al cine.
+b56|Gehst du mit?|Are you coming along?|¿Vienes?
+b57|Ich komme aus Chile.|I come from Chile.|Vengo de Chile.
+b57|Der Bus kommt in fünf Minuten.|The bus comes in five minutes.|El bus llega en cinco minutos.
+b58|Was machst du am Wochenende?|What are you doing at the weekend?|¿Qué haces el fin de semana?
+b58|Ich mache meine Hausaufgaben.|I’m doing my homework.|Hago mis tareas.
+b59|Wir lernen jeden Tag zehn Wörter.|We learn ten words every day.|Aprendemos diez palabras cada día.
+b59|Wo hast du Deutsch gelernt?|Where did you learn German?|¿Dónde aprendiste alemán?
+b60|Was essen wir heute?|What are we eating today?|¿Qué comemos hoy?
+b60|Ich esse kein Fleisch.|I don’t eat meat.|No como carne.
+b61|Was möchtest du trinken?|What would you like to drink?|¿Qué quieres tomar?
+b61|Wir trinken ein Glas Wein.|We’re having a glass of wine.|Tomamos una copa de vino.
+b62|Ich spreche ein bisschen Deutsch.|I speak a little German.|Hablo un poco de alemán.
+b62|Bitte sprechen Sie langsam.|Please speak slowly.|Por favor, hable despacio.
+b63|Wo wohnst du?|Where do you live?|¿Dónde vives?
+b63|Ich wohne seit einem Jahr in Berlin.|I’ve been living in Berlin for a year.|Vivo en Berlín desde hace un año.
+b64|Ich sehe dich morgen.|I’ll see you tomorrow.|Te veo mañana.
+b64|Siehst du das Schild?|Do you see the sign?|¿Ves el letrero?
+b65|Brauchst du Hilfe?|Do you need help?|¿Necesitas ayuda?
+b65|Wir brauchen noch Milch.|We still need milk.|Todavía necesitamos leche.
+b66|Mein Bruder ist sehr groß.|My brother is very tall.|Mi hermano es muy alto.
+b66|Berlin ist eine große Stadt.|Berlin is a big city.|Berlín es una ciudad grande.
+b67|Ich habe eine kleine Wohnung.|I have a small apartment.|Tengo un departamento pequeño.
+b67|Das Zimmer ist zu klein.|The room is too small.|La habitación es demasiado pequeña.
+b68|Das ist mein neuer Kollege.|This is my new colleague.|Este es mi nuevo colega.
+b68|Die Schuhe sind ganz neu.|The shoes are brand new.|Los zapatos son completamente nuevos.
+b69|Wie alt bist du?|How old are you?|¿Cuántos años tienes?
+b69|Mein Auto ist schon alt.|My car is already old.|Mi auto ya está viejo.
+b70|Du hast eine schöne Wohnung.|You have a nice apartment.|Tienes un departamento bonito.
+b70|Schöne Grüße an deine Familie!|Best wishes to your family!|¡Saludos a tu familia!
+b71|Er läuft sehr schnell.|He runs very fast.|Corre muy rápido.
+b71|Komm schnell, der Film fängt an!|Come quickly, the film is starting!|¡Ven rápido, la película empieza!
+b72|Der Computer ist sehr langsam.|The computer is very slow.|El computador está muy lento.
+b72|Fahr bitte langsam.|Please drive slowly.|Maneja despacio, por favor.
+b73|Das Restaurant ist sehr teuer.|The restaurant is very expensive.|El restaurante es muy caro.
+b73|Die Miete in München ist teuer.|Rent in Munich is expensive.|El alquiler en Múnich es caro.
+b74|Im Supermarkt ist das Obst günstig.|The fruit is cheap at the supermarket.|En el supermercado la fruta es barata.
+b74|Ich suche eine günstige Wohnung.|I’m looking for an affordable apartment.|Busco un departamento barato.
+b75|Nach der Arbeit bin ich müde.|After work I’m tired.|Después del trabajo estoy cansado.
+b75|Bist du müde?|Are you tired?|¿Estás cansado?
+b76|Guten Tag, ich habe einen Termin.|Good afternoon, I have an appointment.|Buenas tardes, tengo una cita.
+b76|Guten Tag, was darf es sein?|Hello, what can I get you?|Buenas, ¿qué desea?
+b77|Guten Abend, einen Tisch für zwei, bitte.|Good evening, a table for two, please.|Buenas noches, una mesa para dos, por favor.
+b77|Guten Abend, meine Damen und Herren!|Good evening, ladies and gentlemen!|¡Buenas noches, señoras y señores!
+b78|Tschüss, Mama!|Bye, Mom!|¡Chao, mamá!
+b78|Ich sage Tschüss und gehe.|I say bye and leave.|Digo chao y me voy.
+b79|Bis später, ich rufe dich an.|See you later, I’ll call you.|Hasta luego, te llamo.
+b79|Bis später im Büro!|See you later at the office!|¡Hasta luego en la oficina!
+b80|Herr Braun, wie geht es Ihnen heute?|Mr. Braun, how are you today?|Señor Braun, ¿cómo está hoy?
+b80|Wie geht es Ihnen nach der Reise?|How are you after the trip?|¿Cómo está después del viaje?
+b81|Mir geht es gut, und dir?|I’m fine, and you?|Estoy bien, ¿y tú?
+b81|Heute geht es mir gut.|Today I’m feeling good.|Hoy me siento bien.
+b82|Wie heißt du eigentlich?|What’s your name, actually?|¿Y cómo te llamas?
+b82|Wie heißt du mit Nachnamen?|What’s your last name?|¿Cuál es tu apellido?
+b83|Ich heiße Anna und komme aus Peru.|My name is Anna and I come from Peru.|Me llamo Anna y soy de Perú.
+b83|Hallo, ich heiße Tom. Und du?|Hi, my name is Tom. And you?|Hola, me llamo Tom. ¿Y tú?
+b84|Woher kommst du genau?|Where exactly are you from?|¿De dónde eres exactamente?
+b84|Woher kommst du gerade?|Where are you coming from right now?|¿De dónde vienes ahora?
+b85|Freut mich, Herr Wagner.|Nice to meet you, Mr. Wagner.|Mucho gusto, señor Wagner.
+b85|Freut mich, dass du da bist.|I’m glad you’re here.|Me alegra que estés aquí.
+b86|Keine Ahnung, frag Lisa.|No idea, ask Lisa.|Ni idea, pregúntale a Lisa.
+b86|Ich habe keine Ahnung, wie das geht.|I have no idea how that works.|No tengo idea de cómo funciona.
+b87|Danke! – Kein Problem.|Thanks! – No problem.|¡Gracias! – No hay problema.
+b87|Das ist kein Problem für mich.|That’s no problem for me.|Eso no es problema para mí.
+b88|Alles klar, ich verstehe.|All right, I understand.|De acuerdo, entiendo.
+b88|Ist alles klar?|Is everything clear?|¿Está todo claro?
+b89|Vielleicht regnet es morgen.|Maybe it will rain tomorrow.|Quizás llueva mañana.
+b89|Vielleicht hast du recht.|Maybe you’re right.|Quizás tienes razón.
+b90|Natürlich helfe ich dir.|Of course I’ll help you.|Claro que te ayudo.
+b90|Hast du Zeit? – Natürlich!|Do you have time? – Of course!|¿Tienes tiempo? – ¡Claro!
+b91|Wie viel kostet das Brot?|How much is the bread?|¿Cuánto cuesta el pan?
+b91|Wie viel kostet das Ticket nach Berlin?|How much is the ticket to Berlin?|¿Cuánto cuesta el boleto a Berlín?
+b92|Entschuldigung, sprechen Sie Englisch?|Excuse me, do you speak English?|Disculpe, ¿habla inglés?
+b92|Sprechen Sie Englisch oder Spanisch?|Do you speak English or Spanish?|¿Habla inglés o español?
+b93|Das habe ich nicht verstanden. Noch einmal, bitte.|I didn’t understand that. Once more, please.|No entendí. Otra vez, por favor.
+b93|Noch einmal, bitte, ich schreibe es auf.|Once more, please, I’ll write it down.|Otra vez, por favor, lo anoto.
+b94|Ich esse Brot mit Butter.|I eat bread with butter.|Como pan con mantequilla.
+b94|Für den Kuchen brauchen wir Butter.|We need butter for the cake.|Para el pastel necesitamos mantequilla.
+b95|Ich hole Brötchen beim Bäcker.|I’ll get bread rolls at the bakery.|Compro panecillos a la panadería.
+b95|Die Brötchen sind noch warm.|The rolls are still warm.|Los panecillos todavía están calientes.
+b96|Der Tee ist noch zu heiß.|The tea is still too hot.|El té todavía está muy caliente.
+b96|Ich trinke Tee mit Zitrone.|I drink tea with lemon.|Tomo té con limón.
+b97|Ein Apfelsaft, bitte.|An apple juice, please.|Un jugo de manzana, por favor.
+b97|Der Saft ist sehr süß.|The juice is very sweet.|El jugo es muy dulce.
+b98|Das Bier ist kalt.|The beer is cold.|La cerveza está fría.
+b98|Trinkst du Bier oder Wein?|Do you drink beer or wine?|¿Tomas cerveza o vino?
+b99|Ein Glas Rotwein, bitte.|A glass of red wine, please.|Una copa de vino tinto, por favor.
+b99|Chile hat sehr guten Wein.|Chile has very good wine.|Chile tiene muy buen vino.
+b100|Der Reis ist noch nicht fertig.|The rice isn’t ready yet.|El arroz todavía no está listo.
+b100|Ich koche Reis mit Hähnchen.|I’m cooking rice with chicken.|Cocino arroz con pollo.
+b101|Ich kaufe Gemüse auf dem Markt.|I buy vegetables at the market.|Compro verduras en el mercado.
+b101|Kinder essen oft kein Gemüse.|Children often don’t eat vegetables.|Los niños a menudo no comen verduras.
+b102|Das Obst ist sehr frisch.|The fruit is very fresh.|La fruta está muy fresca.
+b102|Ich esse jeden Tag Obst.|I eat fruit every day.|Como fruta todos los días.
+b103|Die Banane ist noch grün.|The banana is still green.|El plátano todavía está verde.
+b103|Ich esse eine Banane zum Frühstück.|I eat a banana for breakfast.|Como un plátano al desayuno.
+b104|Ich mache einen Salat mit Tomaten.|I’m making a salad with tomatoes.|Hago una ensalada con tomates.
+b104|Die Tomate ist sehr reif.|The tomato is very ripe.|El tomate está muy maduro.
+b105|Die Zwiebel macht mich zum Weinen.|The onion makes me cry.|La cebolla me hace llorar.
+b105|Ohne Zwiebeln, bitte.|Without onions, please.|Sin cebolla, por favor.
+b106|Die Suppe braucht mehr Salz.|The soup needs more salt.|A la sopa le falta sal.
+b106|Zu viel Salz ist ungesund.|Too much salt is unhealthy.|Demasiada sal es poco saludable.
+b107|Salz und Pfeffer stehen auf dem Tisch.|Salt and pepper are on the table.|La sal y la pimienta están en la mesa.
+b107|Der Pfeffer ist sehr scharf.|The pepper is very hot.|La pimienta es muy picante.
+b108|Ich backe einen Kuchen.|I’m baking a cake.|Estoy haciendo un pastel.
+b108|Möchtest du noch ein Stück Kuchen?|Would you like another piece of cake?|¿Quieres otro pedazo de pastel?
+b109|Die Schokolade ist sehr süß.|The chocolate is very sweet.|El chocolate es muy dulce.
+b109|Ich trinke eine heiße Schokolade.|I’m having a hot chocolate.|Me tomo un chocolate caliente.
+b110|Das Hähnchen ist sehr lecker.|The chicken is very tasty.|El pollo está muy rico.
+b110|Ich kaufe ein Hähnchen im Supermarkt.|I buy a chicken at the supermarket.|Compro un pollo en el supermercado.
+b111|Die Nudeln sind fertig.|The pasta is ready.|Los fideos están listos.
+b111|Heute koche ich Nudeln mit Tomatensoße.|Today I’m cooking pasta with tomato sauce.|Hoy cocino fideos con salsa de tomate.
+b112|Was isst du zum Frühstück?|What do you eat for breakfast?|¿Qué comes al desayuno?
+b112|Das Frühstück im Hotel ist inklusive.|Breakfast at the hotel is included.|El desayuno del hotel está incluido.
+b113|Wir treffen uns zum Mittagessen.|We’re meeting for lunch.|Nos vemos para almorzar.
+b113|Das Mittagessen war sehr gut.|Lunch was very good.|El almuerzo estuvo muy bueno.
+b114|Was gibt es zum Abendessen?|What’s for dinner?|¿Qué hay de comida?
+b114|Ich lade dich zum Abendessen ein.|I’m inviting you to dinner.|Te invito a cenar.
+b115|Kann ich die Speisekarte sehen?|Can I see the menu?|¿Puedo ver la carta?
+b115|Die Speisekarte gibt es auch auf Englisch.|The menu is also available in English.|La carta también está en inglés.
+b116|Wir gehen heute ins Restaurant.|We’re going to a restaurant today.|Hoy vamos a un restaurante.
+b116|Das Restaurant macht um sechs auf.|The restaurant opens at six.|El restaurante abre a las seis.
+b117|Hast du schon Hunger?|Are you hungry yet?|¿Ya tienes hambre?
+b117|Ich habe keinen Hunger mehr.|I’m not hungry anymore.|Ya no tengo hambre.
+b118|Ich habe großen Durst.|I’m very thirsty.|Tengo mucha sed.
+b118|Trink Wasser, wenn du Durst hast.|Drink water when you’re thirsty.|Toma agua cuando tengas sed.
+b119|Die Wohnung ist im dritten Stock.|The apartment is on the third floor.|El departamento está en el tercer piso.
+b119|Wir suchen eine neue Wohnung.|We’re looking for a new apartment.|Buscamos un departamento nuevo.
+b120|Ich bin im Bad.|I’m in the bathroom.|Estoy en el baño.
+b120|Das Bad hat eine Dusche.|The bathroom has a shower.|El baño tiene ducha.
+b121|Das Schlafzimmer ist oben.|The bedroom is upstairs.|El dormitorio está arriba.
+b121|Im Schlafzimmer steht ein großes Bett.|There’s a big bed in the bedroom.|En el dormitorio hay una cama grande.
+b122|Das Wohnzimmer ist sehr hell.|The living room is very bright.|La sala es muy luminoso.
+b122|Der Fernseher steht im Wohnzimmer.|The TV is in the living room.|La tele está en la sala.
+b123|Im Garten wachsen Tomaten.|Tomatoes grow in the garden.|En el jardín crecen tomates.
+b123|Die Kinder spielen im Garten.|The children play in the garden.|Los niños juegan en el jardín.
+b124|Ich schlafe heute auf dem Sofa.|I’m sleeping on the sofa tonight.|Hoy duermo en el sofá.
+b124|Wir kaufen ein neues Sofa.|We’re buying a new sofa.|Compramos un sofá nuevo.
+b125|Der Schrank ist voll.|The wardrobe is full.|El armario está lleno.
+b125|Meine Jacke hängt im Schrank.|My jacket is hanging in the wardrobe.|Mi chaqueta está colgada en el armario.
+b126|Stell die Milch in den Kühlschrank.|Put the milk in the fridge.|Pon la leche en el refrigerador.
+b126|Der Kühlschrank ist kaputt.|The fridge is broken.|El refrigerador está descompuesto.
+b127|Der Herd ist noch heiß.|The stove is still hot.|La cocina todavía está caliente.
+b127|Mach bitte den Herd aus.|Please turn off the stove.|Apaga la cocina, por favor.
+b128|Ich gehe die Treppe hoch.|I’m going up the stairs.|Subo la escalera.
+b128|Der Aufzug ist kaputt, wir nehmen die Treppe.|The elevator is broken, we’ll take the stairs.|El ascensor está descompuesto, tomamos la escalera.
+b129|Die Wände sind weiß.|The walls are white.|Las paredes son blancas.
+b129|Das Sofa steht an der Wand.|The sofa is against the wall.|El sofá está junto a la pared.
+b130|Das Buch liegt auf dem Boden.|The book is on the floor.|El libro está en el suelo.
+b130|Der Boden ist nass.|The floor is wet.|El piso está mojado.
+b131|Ich male ein Bild.|I’m painting a picture.|Estoy pintando un cuadro.
+b131|Schau dir dieses Bild an!|Look at this picture!|¡Mira esta foto!
+b132|Sie schaut in den Spiegel.|She looks in the mirror.|Se mira al espejo.
+b132|Der Spiegel ist zu klein.|The mirror is too small.|El espejo es demasiado pequeño.
+b133|Ein Glas Saft, bitte.|A glass of juice, please.|Un vaso de jugo, por favor.
+b133|Vorsicht, das Glas ist zerbrochen.|Careful, the glass is broken.|Cuidado, el vaso está roto.
+b134|Stell die Teller auf den Tisch.|Put the plates on the table.|Pon los platos en la mesa.
+b134|Mein Teller ist leer.|My plate is empty.|Mi plato está vacío.
+b135|Die Tasse ist heiß.|The cup is hot.|La taza está caliente.
+b135|Ich trinke eine Tasse Tee.|I’m having a cup of tea.|Me tomo una taza de té.
+b136|Kannst du mir das Messer geben?|Can you pass me the knife?|¿Me pasas el cuchillo?
+b136|Ich schneide das Brot mit dem Messer.|I cut the bread with the knife.|Corto el pan con el cuchillo.
+b137|Die Gabel liegt links vom Teller.|The fork goes to the left of the plate.|El tenedor va a la izquierda del plato.
+b137|Ich esse Nudeln mit der Gabel.|I eat pasta with a fork.|Como fideos con tenedor.
+b138|Ich esse die Suppe mit dem Löffel.|I eat the soup with a spoon.|Como la sopa con cuchara.
+b138|Ein Löffel Zucker, bitte.|A spoonful of sugar, please.|Una cucharada de azúcar, por favor.
+b139|Ich bezahle die Miete am Monatsanfang.|I pay the rent at the start of the month.|Pago el alquiler a principio de mes.
+b139|Wie hoch ist die Miete?|How much is the rent?|¿Cuánto es el alquiler?
+b140|Mein Nachbar hat einen Hund.|My neighbor has a dog.|Mi vecino tiene un perro.
+b140|Die Nachbarn sind sehr laut.|The neighbors are very loud.|Los vecinos son muy ruidosos.
+b141|Wir fahren mit dem Auto nach Hamburg.|We’re driving to Hamburg.|Vamos en auto a Hamburgo.
+b141|Mein Auto ist in der Werkstatt.|My car is at the garage.|Mi auto está en el taller.
+b142|Mein Fahrrad ist kaputt.|My bike is broken.|Mi bicicleta está rota.
+b142|In Berlin fahren viele Leute Fahrrad.|In Berlin many people ride bikes.|En Berlín mucha gente anda en bicicleta.
+b143|Das Flugzeug hat Verspätung.|The plane is delayed.|El avión viene atrasado.
+b143|Ich fliege mit dem Flugzeug nach Chile.|I’m flying to Chile by plane.|Vuelo a Chile en avión.
+b144|Die U-Bahn fährt alle fünf Minuten.|The subway runs every five minutes.|El metro pasa cada cinco minutos.
+b144|Ich fahre mit der U-Bahn zur Uni.|I take the subway to university.|Voy a la universidad en metro.
+b145|Das Taxi wartet vor dem Hotel.|The taxi is waiting in front of the hotel.|El taxi espera frente al hotel.
+b145|Wir nehmen ein Taxi zum Bahnhof.|We’re taking a taxi to the station.|Tomamos un taxi a la estación.
+b146|Wo ist die nächste Haltestelle?|Where is the nearest stop?|¿Dónde está el parada más cercano?
+b146|Ich warte an der Haltestelle.|I’m waiting at the stop.|Espero en el parada.
+b147|Auf welchem Gleis fährt der Zug?|Which platform does the train leave from?|¿De qué andén sale el tren?
+b147|Der Zug kommt heute auf Gleis fünf an.|The train arrives on platform five today.|Hoy el tren llega al andén cinco.
+b148|Die Reise war lang, aber schön.|The trip was long but nice.|El viaje fue largo, pero bonito.
+b148|Wir planen eine Reise nach Italien.|We’re planning a trip to Italy.|Planeamos un viaje a Italia.
+b149|Ich brauche dringend Urlaub.|I really need a vacation.|Necesito vacaciones urgente.
+b149|Wo machst du dieses Jahr Urlaub?|Where are you going on vacation this year?|¿Dónde vas de vacaciones este año?
+b150|Kann ich mit Karte zahlen?|Can I pay by card?|¿Puedo pagar con tarjeta?
+b150|Ich schreibe dir eine Karte aus dem Urlaub.|I’ll write you a postcard from my vacation.|Te escribo una postal desde las vacaciones.
+b151|Ist das der richtige Weg zum Bahnhof?|Is this the right way to the station?|¿Es este el camino correcto a la estación?
+b151|Der Weg ist zu weit zu Fuß.|It’s too far to walk.|Es muy lejos para ir a pie.
+b152|An der Ecke ist eine Bäckerei.|There’s a bakery on the corner.|En la esquina hay una panadería.
+b152|Biegen Sie an der nächsten Ecke links ab.|Turn left at the next corner.|Doble a la izquierda en la próxima esquina.
+b153|An der Ampel gehen Sie rechts.|Turn right at the traffic light.|En el semáforo doble a la derecha.
+b153|Warte, bis die Ampel grün ist.|Wait until the light is green.|Espera hasta que el semáforo esté en verde.
+b154|Die Brücke ist sehr alt.|The bridge is very old.|El puente es muy antiguo.
+b154|Unter der Brücke fließt ein Fluss.|A river flows under the bridge.|Bajo el puente pasa un río.
+b155|Die Abfahrt verschiebt sich um zehn Minuten.|The departure is delayed by ten minutes.|La salida se atrasa diez minutos.
+b155|Wir treffen uns eine Stunde vor der Abfahrt.|We’ll meet an hour before departure.|Nos vemos una hora antes de la salida.
+b156|Die Ankunft ist um 18 Uhr.|Arrival is at 6 p.m.|La llegada es a las 18 horas.
+b156|Bei der Ankunft rufe ich dich an.|I’ll call you when I arrive.|Te llamo cuando llegue.
+b157|An der Grenze zeigen wir unsere Pässe.|We show our passports at the border.|En la frontera mostramos los pasaportes.
+b157|Die Stadt liegt nah an der Grenze.|The town is close to the border.|La ciudad está cerca de la frontera.
+b158|Das Bad ist links.|The bathroom is on the left.|El baño está a la izquierda.
+b158|Biegen Sie an der Ampel links ab.|Turn left at the traffic light.|Doble a la izquierda en el semáforo.
+b159|Gehen Sie die zweite Straße rechts.|Take the second street on the right.|Tome la segunda calle a la derecha.
+b159|Rechts sehen Sie den Dom.|On the right you can see the cathedral.|A la derecha ve la catedral.
+b160|Fahren Sie geradeaus bis zur Ampel.|Drive straight ahead to the traffic light.|Siga derecho hasta el semáforo.
+b160|Der Bahnhof ist hier geradeaus.|The station is straight ahead from here.|La estación está derecho por aquí.
+b161|Meine Eltern besuchen mich im Mai.|My parents are visiting me in May.|Mis padres me visitan en mayo.
+b161|Ich telefoniere jeden Sonntag mit meinen Eltern.|I call my parents every Sunday.|Hablo con mis padres todos los domingos.
+b162|Mein Sohn spielt Gitarre.|My son plays the guitar.|Mi hijo toca guitarra.
+b162|Sie haben einen Sohn und eine Tochter.|They have a son and a daughter.|Tienen un hijo y una hija.
+b163|Unsere Tochter studiert in Köln.|Our daughter studies in Cologne.|Nuestra hija estudia en Colonia.
+b163|Die Tochter sieht aus wie die Mutter.|The daughter looks like her mother.|La hija se parece a la madre.
+b164|Am Wochenende besuche ich meine Oma.|At the weekend I visit my grandma.|El fin de semana visito a mi abuela.
+b164|Meine Oma ist achtzig Jahre alt.|My grandma is eighty years old.|Mi abuela tiene ochenta años.
+b165|Mein Opa war Lehrer.|My grandpa was a teacher.|Mi abuelo era profesor.
+b165|Der Opa geht mit dem Hund spazieren.|Grandpa takes the dog for a walk.|El abuelo sale a pasear con el perro.
+b166|Mein Onkel hat einen Bauernhof.|My uncle has a farm.|Mi tío tiene una granja.
+b166|Mein Onkel ist der Bruder meiner Mutter.|My uncle is my mother’s brother.|Mi tío es el hermano de mi mamá.
+b167|Meine Tante kommt zu Besuch.|My aunt is coming to visit.|Mi tía viene de visita.
+b167|Ich habe drei Tanten.|I have three aunts.|Tengo tres tías.
+b168|Das Baby weint.|The baby is crying.|El bebé está llorando.
+b168|Sie bekommt im März ein Baby.|She’s having a baby in March.|Va a tener un bebé en marzo.
+b169|Das Mädchen heißt Lena.|The girl is called Lena.|La niña se llama Lena.
+b169|Das Mädchen liest ein Buch.|The girl is reading a book.|La niña lee un libro.
+b170|Der Junge ist zehn Jahre alt.|The boy is ten years old.|El niño tiene diez años.
+b170|Der Junge fährt Fahrrad.|The boy is riding a bike.|El niño anda en bicicleta.
+b171|Jeder Mensch ist anders.|Every person is different.|Cada persona es distinta.
+b171|In der Stadt leben viele Menschen.|Many people live in the city.|En la ciudad vive mucha gente.
+b172|Die Leute hier sind sehr freundlich.|The people here are very friendly.|La gente aquí es muy amable.
+b172|Am Wochenende sind viele Leute im Park.|At the weekend there are lots of people in the park.|El fin de semana hay mucha gente en el parque.
+b173|Der Arzt sagt, ich soll mich ausruhen.|The doctor says I should rest.|El médico dice que debo descansar.
+b173|Ich habe morgen einen Termin beim Arzt.|I have a doctor’s appointment tomorrow.|Mañana tengo cita con el médico.
+b174|Meine Ärztin heißt Dr. Klein.|My doctor is called Dr. Klein.|Mi doctora se llama Dra. Klein.
+b174|Die Ärztin gibt mir ein Rezept.|The doctor gives me a prescription.|La doctora me da una receta.
+b175|Mein Kollege ist heute krank.|My colleague is sick today.|Mi colega está enfermo hoy.
+b175|Ich esse mit einem Kollegen zu Mittag.|I’m having lunch with a colleague.|Almuerzo con un colega.
+b176|Meine Kollegin spricht vier Sprachen.|My colleague speaks four languages.|Mi colega habla cuatro idiomas.
+b176|Die neue Kollegin ist sehr nett.|The new colleague is very nice.|La nueva colega es muy simpática.
+b177|Mein Chef ist im Urlaub.|My boss is on vacation.|Mi jefe está de vacaciones.
+b177|Ich muss mit dem Chef sprechen.|I need to talk to the boss.|Tengo que hablar con el jefe.
+b178|Mein Name ist Luis Rojas.|My name is Luis Rojas.|Mi nombre es Luis Rojas.
+b178|Schreiben Sie Ihren Namen hier.|Write your name here.|Escriba su nombre aquí.
+b179|Ich habe Kopfschmerzen.|I have a headache.|Tengo dolor de cabeza.
+b179|Er schüttelt den Kopf.|He shakes his head.|Mueve la cabeza.
+b180|Mach die Augen zu.|Close your eyes.|Cierra los ojos.
+b180|Meine Augen sind müde.|My eyes are tired.|Tengo los ojos cansados.
+b181|Ich höre auf dem linken Ohr schlecht.|I can’t hear well in my left ear.|Escucho mal del oído izquierdo.
+b181|Der Hund hat lange Ohren.|The dog has long ears.|El perro tiene orejas largas.
+b182|Meine Nase läuft.|My nose is running.|Me gotea la nariz.
+b182|Er hat eine große Nase.|He has a big nose.|Tiene una nariz grande.
+b183|Mit vollem Mund spricht man nicht.|You don’t talk with your mouth full.|No se habla con la boca llena.
+b183|Sie hat einen kleinen Mund.|She has a small mouth.|Tiene una boca pequeña.
+b184|Mir tut ein Zahn weh.|One of my teeth hurts.|Me duele una muela.
+b184|Ich gehe zum Zahnarzt.|I’m going to the dentist.|Voy al dentista.
+b185|Sie hat lange, schwarze Haare.|She has long black hair.|Tiene el pelo largo y negro.
+b185|Ich wasche mir die Haare.|I’m washing my hair.|Me lavo el pelo.
+b186|Sie hat ein freundliches Gesicht.|She has a friendly face.|Tiene una cara amable.
+b186|Sein Gesicht ist ganz rot.|His face is completely red.|Tiene la cara toda roja.
+b187|Wasch dir die Hände!|Wash your hands!|¡Lávate las manos!
+b187|Ich schreibe mit der linken Hand.|I write with my left hand.|Escribo con la mano izquierda.
+b188|Sie nimmt das Baby in den Arm.|She takes the baby in her arms.|Toma al bebé en brazos.
+b188|Mein rechter Arm tut weh.|My right arm hurts.|Me duele el brazo derecho.
+b189|Ich habe mir das Bein gebrochen.|I broke my leg.|Me quebré la pierna.
+b189|Der Tisch hat vier Beine.|The table has four legs.|La mesa tiene cuatro patas.
+b190|Meine Füße sind kalt.|My feet are cold.|Tengo los pies fríos.
+b190|Zum Bahnhof sind es zehn Minuten zu Fuß.|It’s ten minutes on foot to the station.|A la estación son diez minutos a pie.
+b191|Mein Rücken tut weh.|My back hurts.|Me duele la espalda.
+b191|Ich schlafe auf dem Rücken.|I sleep on my back.|Duermo de espaldas.
+b192|Ich habe Bauchschmerzen.|I have a stomachache.|Tengo dolor de estómago.
+b192|Das Baby schläft auf dem Bauch.|The baby sleeps on its tummy.|El bebé duerme boca abajo.
+b193|Sie hat ein gutes Herz.|She has a good heart.|Tiene buen corazón.
+b193|Mein Herz klopft vor Angst.|My heart is pounding with fear.|El corazón me late de miedo.
+b194|Ein Ring an jedem Finger!|A ring on every finger!|¡Un anillo en cada dedo!
+b194|Die Hand hat fünf Finger.|The hand has five fingers.|La mano tiene cinco dedos.
+b195|Mein Sohn ist krank und bleibt zu Hause.|My son is sick and stays at home.|Mi hijo está enfermo y se queda en casa.
+b195|Ich melde mich heute krank.|I’m calling in sick today.|Hoy aviso que estoy enfermo.
+b196|Bleib gesund!|Stay healthy!|¡Cuídate!
+b196|Ich esse gesund und mache Sport.|I eat healthily and do sports.|Como sano y hago deporte.
+b197|Die Kleidung ist im Schrank.|The clothes are in the wardrobe.|La ropa está en el armario.
+b197|Im Sommer trage ich leichte Kleidung.|In summer I wear light clothes.|En verano uso ropa liviana.
+b198|Ich bügle mein Hemd.|I’m ironing my shirt.|Estoy planchando mi camisa.
+b198|Er trägt ein blaues Hemd.|He’s wearing a blue shirt.|Lleva una camisa azul.
+b199|Ich suche eine schwarze Hose.|I’m looking for black trousers.|Busco un pantalón negro.
+b199|Die Hose passt mir nicht.|The trousers don’t fit me.|El pantalón no me queda.
+b200|Der Rock ist zu kurz.|The skirt is too short.|La falda es demasiado corta.
+b200|Im Sommer trägt sie gern einen Rock.|In summer she likes wearing a skirt.|En verano le gusta llevar falda.
+b201|Sie kauft ein Kleid für die Hochzeit.|She’s buying a dress for the wedding.|Compra un vestido para la boda.
+b201|Das blaue Kleid steht dir gut.|The blue dress suits you.|El vestido azul te queda bien.
+b202|Meine Jacke ist zu dünn.|My jacket is too thin.|Mi chaqueta es demasiado delgada.
+b202|Zieh deine Jacke an, es ist kalt.|Put your jacket on, it’s cold.|Ponte la chaqueta, hace frío.
+b203|Der Mantel hängt an der Tür.|The coat is hanging on the door.|El abrigo está colgado en la puerta.
+b203|Ich brauche einen warmen Mantel.|I need a warm coat.|Necesito un abrigo grueso.
+b204|Ich ziehe meine Schuhe aus.|I take my shoes off.|Me saco los zapatos.
+b204|Diese Schuhe sind sehr bequem.|These shoes are very comfortable.|Estos zapatos son muy cómodos.
+b205|Ich kaufe neue Socken.|I’m buying new socks.|Compro calcetines nuevos.
+b205|Die Socken liegen in der Schublade.|The socks are in the drawer.|Los calcetines están en el cajón.
+b206|Mein Opa trägt immer einen Hut.|My grandpa always wears a hat.|Mi abuelo siempre lleva sombrero.
+b206|Nimm einen Hut gegen die Sonne mit.|Take a hat against the sun.|Lleva un sombrero para el sol.
+b207|Die Mütze ist aus Wolle.|The beanie is made of wool.|El gorro es de lana.
+b207|Ich habe meine Mütze im Bus vergessen.|I left my beanie on the bus.|Olvidé mi gorro en el bus.
+b208|Ich trage einen dicken Pullover.|I’m wearing a thick sweater.|Llevo un suéter grueso.
+b208|Meine Oma strickt mir einen Pullover.|My grandma is knitting me a sweater.|Mi abuela me teje un suéter.
+b209|Das Handy ist in meiner Tasche.|The phone is in my bag.|El celular está en mi bolso.
+b209|Kannst du meine Tasche tragen?|Can you carry my bag?|¿Puedes llevar mi bolso?
+b210|Ohne Brille sehe ich nichts.|Without glasses I can’t see anything.|Sin lentes no veo nada.
+b210|Die Brille liegt neben dem Bett.|The glasses are next to the bed.|Los lentes están al lado de la cama.
+b211|Wie viel Uhr ist es?|What time is it?|¿Qué hora es?
+b211|Die Uhr an der Wand geht falsch.|The clock on the wall is wrong.|El reloj de la pared está mal.
+b212|Heute ist ein schöner Tag.|Today is a beautiful day.|Hoy es un día bonito.
+b212|Ich lerne jeden Tag Deutsch.|I study German every day.|Estudio alemán todos los días.
+b213|Die Woche war sehr anstrengend.|The week was very tiring.|La semana fue muy agotadora.
+b213|Ich gehe zweimal pro Woche schwimmen.|I go swimming twice a week.|Voy a nadar dos veces por semana.
+b214|Nächsten Monat ziehe ich um.|Next month I’m moving.|El próximo mes me mudo.
+b214|Ich bezahle jeden Monat die Miete.|I pay the rent every month.|Pago el alquiler todos los meses.
+b215|Das Jahr hat zwölf Monate.|The year has twelve months.|El año tiene doce meses.
+b215|Frohes neues Jahr!|Happy New Year!|¡Feliz año nuevo!
+b216|Ich warte schon eine Stunde.|I’ve been waiting for an hour.|Ya llevo una hora esperando.
+b216|Der Kurs dauert eine Stunde.|The class lasts an hour.|La clase dura una hora.
+b217|Der Bus kommt in zehn Minuten.|The bus comes in ten minutes.|El bus llega en diez minutos.
+b217|Hast du eine Minute für mich?|Do you have a minute for me?|¿Tienes un minuto para mí?
+b218|Ich habe heute keine Zeit.|I don’t have time today.|Hoy no tengo tiempo.
+b218|Die Zeit vergeht so schnell.|Time flies so fast.|El tiempo pasa muy rápido.
+b219|Der Morgen ist sonnig.|The morning is sunny.|La mañana está soleada.
+b219|Ich arbeite am liebsten am Morgen.|I prefer working in the morning.|Prefiero trabajar en la mañana.
+b220|Was machst du heute Abend?|What are you doing tonight?|¿Qué haces esta noche?
+b220|Am Abend gehe ich spazieren.|In the evening I go for a walk.|En la tarde salgo a caminar.
+b221|Ich habe die ganze Nacht geschlafen.|I slept through the whole night.|Dormí toda la noche.
+b221|In der Nacht ist es hier sehr ruhig.|At night it’s very quiet here.|En la noche aquí es muy tranquilo.
+b222|Am Wochenende schlafe ich lange.|At the weekend I sleep in.|El fin de semana duermo hasta tarde.
+b222|Was hast du am Wochenende gemacht?|What did you do at the weekend?|¿Qué hiciste el fin de semana?
+b223|Am Montag beginnt der Kurs.|The course starts on Monday.|El curso empieza el lunes.
+b223|Montags gehe ich ins Fitnessstudio.|On Mondays I go to the gym.|Los lunes voy al gimnasio.
+b224|Endlich ist Freitag!|Finally it’s Friday!|¡Por fin es viernes!
+b224|Am Freitag arbeite ich nur bis zwölf.|On Friday I only work until twelve.|El viernes trabajo solo hasta las doce.
+b225|Am Sonntag frühstücken wir lange.|On Sunday we have a long breakfast.|El domingo desayunamos con calma.
+b225|Sonntags besuche ich meine Eltern.|On Sundays I visit my parents.|Los domingos visito a mis padres.
+b226|Im Sommer fahren wir ans Meer.|In summer we go to the sea.|En verano vamos al mar.
+b226|Der Sommer war dieses Jahr sehr kurz.|Summer was very short this year.|Este año el verano fue muy corto.
+b227|Der Winter in Berlin ist lang.|Winter in Berlin is long.|El invierno en Berlín es largo.
+b227|Im Winter trinke ich viel Tee.|In winter I drink a lot of tea.|En invierno tomo mucho té.
+b228|Heute regnet es.|It’s raining today.|Hoy llueve.
+b228|Was kochen wir heute?|What are we cooking today?|¿Qué cocinamos hoy?
+b229|Morgen habe ich frei.|Tomorrow I’m off.|Mañana tengo el día libre.
+b229|Ich rufe dich morgen an.|I’ll call you tomorrow.|Te llamo mañana.
+b230|Gestern war es sehr kalt.|Yesterday it was very cold.|Ayer hizo mucho frío.
+b230|Gestern habe ich lange gearbeitet.|Yesterday I worked late.|Ayer trabajé hasta tarde.
+b231|Jetzt verstehe ich es.|Now I understand it.|Ahora lo entiendo.
+b231|Wir müssen jetzt los.|We have to go now.|Tenemos que irnos ahora.
+b232|Sie ist immer freundlich.|She’s always friendly.|Siempre es amable.
+b232|Ich trinke immer Wasser beim Essen.|I always drink water with meals.|Siempre tomo agua con la comida.
+b233|Ich war noch nie in Wien.|I’ve never been to Vienna.|Nunca he estado en Viena.
+b233|Er hat nie Zeit.|He never has time.|Nunca tiene tiempo.
+b234|Wie oft gehst du ins Kino?|How often do you go to the cinema?|¿Con qué frecuencia vas al cine?
+b234|Im Herbst regnet es oft.|It often rains in autumn.|En otoño llueve a menudo.
+b235|Manchmal habe ich keine Lust.|Sometimes I don’t feel like it.|A veces no tengo ganas.
+b235|Manchmal fahre ich mit dem Rad zur Arbeit.|Sometimes I cycle to work.|A veces voy al trabajo en bici.
+b236|Der Zug fährt sehr früh.|The train leaves very early.|El tren sale muy temprano.
+b236|Wir sind zu früh angekommen.|We arrived too early.|Llegamos demasiado temprano.
+b237|Entschuldigung, ich bin zu spät.|Sorry, I’m late.|Perdón, llegué tarde.
+b237|Wie spät ist es?|What time is it?|¿Qué hora es?
+b238|Das Wetter ist heute schön.|The weather is nice today.|Hoy hace buen tiempo.
+b238|Bei schlechtem Wetter bleiben wir zu Hause.|In bad weather we stay at home.|Con mal tiempo nos quedamos en casa.
+b239|Die Sonne geht um sechs Uhr auf.|The sun rises at six o’clock.|El sol sale a las seis.
+b239|Wir sitzen in der Sonne.|We’re sitting in the sun.|Estamos sentados al sol.
+b240|Nach dem Regen kommt die Sonne.|After the rain comes the sun.|Después de la lluvia sale el sol.
+b240|Im Regen werde ich nass.|I get wet in the rain.|Me mojo con la lluvia.
+b241|Die Kinder spielen im Schnee.|The children play in the snow.|Los niños juegan en la nieve.
+b241|In den Bergen liegt schon Schnee.|There’s already snow in the mountains.|En la montaña ya hay nieve.
+b242|Heute weht ein kalter Wind.|A cold wind is blowing today.|Hoy sopla un viento frío.
+b242|Der Wind kommt aus dem Norden.|The wind comes from the north.|El viento viene del norte.
+b243|Am Himmel sind keine Wolken.|There are no clouds in the sky.|No hay nubes en el cielo.
+b243|Nachts sieht man die Sterne am Himmel.|At night you can see the stars in the sky.|De noche se ven las estrellas en el cielo.
+b244|Vor dem Haus steht ein großer Baum.|There’s a big tree in front of the house.|Frente a la casa hay un árbol grande.
+b244|Im Herbst verlieren die Bäume ihre Blätter.|In autumn the trees lose their leaves.|En otoño los árboles pierden sus hojas.
+b245|Ich schenke dir Blumen.|I’m giving you flowers.|Te regalo flores.
+b245|Die Blume braucht Wasser.|The flower needs water.|La flor necesita agua.
+b246|Der Berg ist über 2000 Meter hoch.|The mountain is over 2,000 meters high.|La montaña mide más de 2000 metros.
+b246|Im Winter fahren wir in die Berge.|In winter we go to the mountains.|En invierno vamos a la montaña.
+b247|Ich schwimme gern im Meer.|I like swimming in the sea.|Me gusta nadar en el mar.
+b247|Das Hotel liegt direkt am Meer.|The hotel is right by the sea.|El hotel está justo frente al mar.
+b248|Der See ist im Sommer warm.|The lake is warm in summer.|El lago está tibio en verano.
+b248|Um den See führt ein schöner Weg.|A nice path goes around the lake.|Alrededor del lago hay un camino bonito.
+b249|Der Rhein ist ein großer Fluss.|The Rhine is a big river.|El Rin es un río grande.
+b249|Die Stadt liegt an einem Fluss.|The city is on a river.|La ciudad está a orillas de un río.
+b250|Im Wald ist es kühl.|It’s cool in the forest.|En el bosque hace fresco.
+b250|Wir sammeln Pilze im Wald.|We collect mushrooms in the forest.|Recogemos hongos en el bosque.
+b251|Ich gehe mit dem Hund spazieren.|I’m walking the dog.|Saco a pasear al perro.
+b251|Hast du Angst vor Hunden?|Are you afraid of dogs?|¿Tienes miedo a los perros?
+b252|Die Katze trinkt Milch.|The cat drinks milk.|El gato toma leche.
+b252|Unsere Katze heißt Mimi.|Our cat is called Mimi.|Nuestra gata se llama Mimi.
+b253|Der Vogel sitzt auf dem Dach.|The bird is sitting on the roof.|El pájaro está sobre el techo.
+b253|Am Morgen höre ich die Vögel.|In the morning I hear the birds.|En la mañana escucho los pájaros.
+b254|Sie reitet jeden Samstag ein Pferd.|She rides a horse every Saturday.|Monta a caballo todos los sábados.
+b254|Das Pferd frisst Gras.|The horse is eating grass.|El caballo come pasto.
+b255|Die Suppe ist noch warm.|The soup is still warm.|La sopa todavía está tibia.
+b255|Zieh dich warm an!|Dress warmly!|¡Abrígate bien!
+b256|Mir ist kalt.|I’m cold.|Tengo frío.
+b256|Im Januar ist es sehr kalt.|In January it’s very cold.|En enero hace mucho frío.
+b257|Die Arbeit macht mir Spaß.|I enjoy my work.|Me gusta mi trabajo.
+b257|Ich suche eine neue Arbeit.|I’m looking for a new job.|Busco un trabajo nuevo.
+b258|Ich bin noch im Büro.|I’m still at the office.|Todavía estoy en la oficina.
+b258|Heute arbeite ich nicht im Büro, sondern zu Hause.|Today I’m not working at the office but at home.|Hoy no trabajo en la oficina, sino en casa.
+b259|Mein Beruf ist sehr interessant.|My job is very interesting.|Mi profesión es muy interesante.
+b259|Was sind Sie von Beruf?|What do you do for a living?|¿A qué se dedica?
+b260|Ich arbeite bei einer kleinen Firma.|I work for a small company.|Trabajo en una empresa pequeña.
+b260|Die Firma sucht neue Mitarbeiter.|The company is looking for new employees.|La empresa busca nuevos empleados.
+b261|Ich spare Geld für den Urlaub.|I’m saving money for the vacation.|Ahorro dinero para las vacaciones.
+b261|Kannst du mir Geld leihen?|Can you lend me money?|¿Me puedes prestar dinero?
+b262|Ich arbeite den ganzen Tag am Computer.|I work at the computer all day.|Trabajo todo el día en el computador.
+b262|Mach bitte den Computer aus.|Please turn off the computer.|Apaga el computador, por favor.
+b263|Ruf mich auf dem Handy an.|Call me on my cell phone.|Llámame al celular.
+b263|Mach bitte dein Handy aus.|Please turn off your phone.|Apaga tu celular, por favor.
+b264|Hast du meine E-Mail bekommen?|Did you get my email?|¿Recibiste mi correo?
+b264|Ich lese meine E-Mails am Morgen.|I read my emails in the morning.|Leo mis correos en la mañana.
+b265|Ich muss den Termin verschieben.|I have to postpone the appointment.|Tengo que cambiar la cita.
+b265|Der Termin beim Arzt ist um drei.|The doctor’s appointment is at three.|La cita con el médico es a las tres.
+b266|Die Besprechung dauert eine Stunde.|The meeting lasts an hour.|La reunión dura una hora.
+b266|Ich bin gerade in einer Besprechung.|I’m in a meeting right now.|Estoy en una reunión ahora.
+b267|Die Schule beginnt um acht.|School starts at eight.|El colegio empieza a las ocho.
+b267|Mein Sohn geht gern zur Schule.|My son likes going to school.|A mi hijo le gusta ir al colegio.
+b268|Die Universität ist im Zentrum.|The university is in the center.|La universidad está en el centro.
+b268|Ich habe an der Universität Mathematik studiert.|I studied math at university.|Estudié matemáticas en la universidad.
+b269|Ich lese gerade ein Buch auf Deutsch.|I’m reading a book in German.|Estoy leyendo un libro en alemán.
+b269|Kannst du mir das Buch leihen?|Can you lend me the book?|¿Me prestas el libro?
+b270|Darf ich eine Frage stellen?|May I ask a question?|¿Puedo hacer una pregunta?
+b270|Das ist eine gute Frage.|That’s a good question.|Es una buena pregunta.
+b271|Ich warte noch auf eine Antwort.|I’m still waiting for an answer.|Todavía espero una respuesta.
+b271|Ich weiß die Antwort nicht.|I don’t know the answer.|No sé la respuesta.
+b272|Ich spreche drei Sprachen.|I speak three languages.|Hablo tres idiomas.
+b272|Welche Sprache sprecht ihr zu Hause?|Which language do you speak at home?|¿Qué idioma hablan en casa?
+b273|Der Supermarkt ist bis 22 Uhr offen.|The supermarket is open until 10 p.m.|El supermercado está abierto hasta las 22.
+b273|Im Supermarkt kaufe ich Obst und Milch.|At the supermarket I buy fruit and milk.|En el supermercado compro fruta y leche.
+b274|Ich hole Medikamente in der Apotheke.|I’m getting medicine at the pharmacy.|Compro remedios en la farmacia.
+b274|Wo ist die nächste Apotheke?|Where is the nearest pharmacy?|¿Dónde está la farmacia más cercana?
+b275|Ich muss Geld von der Bank holen.|I have to get money from the bank.|Tengo que sacar dinero del banco.
+b275|Wir sitzen auf einer Bank im Park.|We’re sitting on a bench in the park.|Estamos sentados en una banca del parque.
+b276|Die Post kommt jeden Morgen.|The mail comes every morning.|El correo llega todas las mañanas.
+b276|Ist heute Post für mich da?|Is there any mail for me today?|¿Hay correo para mí hoy?
+b277|Das Krankenhaus ist in der Nähe.|The hospital is nearby.|El hospital está cerca.
+b277|Meine Schwester arbeitet im Krankenhaus.|My sister works at the hospital.|Mi hermana trabaja en el hospital.
+b278|Am Sonntag gehen sie in die Kirche.|On Sunday they go to church.|El domingo van a la iglesia.
+b278|Die Kirche steht mitten im Dorf.|The church stands in the middle of the village.|La iglesia está en el centro del pueblo.
+b279|Wir besuchen heute ein Museum.|We’re visiting a museum today.|Hoy visitamos un museo.
+b279|Der Eintritt ins Museum ist frei.|Admission to the museum is free.|La entrada al museo es gratis.
+b280|Im Kino läuft ein neuer Film.|There’s a new film at the cinema.|En el cine dan una película nueva.
+b280|Das Kino ist heute voll.|The cinema is full today.|El cine está lleno hoy.
+b281|Ich jogge jeden Morgen im Park.|I jog in the park every morning.|Corro todas las mañanas en el parque.
+b281|Der Park ist sehr grün.|The park is very green.|El parque es muy verde.
+b282|Auf dem Markt ist das Gemüse frisch.|At the market the vegetables are fresh.|En el mercado la verdura está fresca.
+b282|Wir gehen am Samstag auf den Markt.|We go to the market on Saturday.|El sábado vamos al mercado.
+b283|Das Geschäft hat am Sonntag zu.|The shop is closed on Sunday.|La tienda está cerrada el domingo.
+b283|In diesem Geschäft gibt es schöne Schuhe.|This shop has nice shoes.|En esta tienda hay zapatos bonitos.
+b284|Die Polizei kommt sofort.|The police are coming right away.|La policía viene de inmediato.
+b284|Die Polizei sucht den Dieb.|The police are looking for the thief.|La policía busca al ladrón.
+b285|Wir treffen uns auf dem Platz vor der Kirche.|We meet on the square in front of the church.|Nos vemos en la plaza frente a la iglesia.
+b285|Nehmen Sie bitte Platz.|Please take a seat.|Tome asiento, por favor.
+b286|Das Café hat leckeren Kuchen.|The café has tasty cake.|El café tiene pasteles ricos.
+b286|Ich arbeite manchmal im Café.|I sometimes work in a café.|A veces trabajo en un café.
+b287|Wo arbeitest du?|Where do you work?|¿Dónde trabajas?
+b287|Ich arbeite heute von zu Hause.|I’m working from home today.|Hoy trabajo desde casa.
+b288|Hast du gut geschlafen?|Did you sleep well?|¿Dormiste bien?
+b288|Ich schlafe acht Stunden pro Nacht.|I sleep eight hours a night.|Duermo ocho horas por noche.
+b289|Spielst du ein Instrument?|Do you play an instrument?|¿Tocas algún instrumento?
+b289|Wir spielen am Abend Karten.|We play cards in the evening.|En la tarde jugamos cartas.
+b290|Was kaufst du im Supermarkt?|What are you buying at the supermarket?|¿Qué compras en el supermercado?
+b290|Ich habe ein neues Fahrrad gekauft.|I bought a new bike.|Me compré una bicicleta nueva.
+b291|Ich bezahle bar.|I’m paying cash.|Pago en efectivo.
+b291|Heute bezahle ich das Essen.|Today I’m paying for the meal.|Hoy pago yo la comida.
+b292|Wir fahren am Wochenende ans Meer.|We’re driving to the sea at the weekend.|El fin de semana vamos al mar.
+b292|Kannst du Auto fahren?|Can you drive a car?|¿Sabes manejar?
+b293|Der Vogel fliegt über das Haus.|The bird flies over the house.|El pájaro vuela sobre la casa.
+b293|Wir fliegen im Sommer nach Spanien.|We’re flying to Spain in summer.|En verano volamos a España.
+b294|Ich lese jeden Morgen die Zeitung.|I read the newspaper every morning.|Leo el diario todas las mañanas.
+b294|Liest du gern?|Do you like reading?|¿Te gusta leer?
+b295|Schreib mir eine Nachricht.|Send me a message.|Escríbeme un mensaje.
+b295|Wie schreibt man das?|How do you spell that?|¿Cómo se escribe eso?
+b296|Hörst du mich?|Can you hear me?|¿Me escuchas?
+b296|Ich höre gern Radio beim Kochen.|I like listening to the radio while cooking.|Me gusta escuchar la radio mientras cocino.
+b297|Kannst du das noch einmal sagen?|Can you say that again?|¿Puedes decir eso otra vez?
+b297|Sie sagt, sie kommt später.|She says she’s coming later.|Dice que viene más tarde.
+b298|Frag doch den Lehrer.|Just ask the teacher.|Pregúntale al profesor.
+b298|Er fragt mich nach dem Weg.|He asks me for directions.|Me pregunta por el camino.
+b299|Sie antwortet nicht auf meine E-Mail.|She doesn’t answer my email.|No responde mi correo.
+b299|Antworten Sie bitte auf Deutsch.|Please answer in German.|Responda en alemán, por favor.
+b300|Verstehst du, was ich meine?|Do you understand what I mean?|¿Entiendes lo que quiero decir?
+b300|Ich verstehe die Frage nicht.|I don’t understand the question.|No entiendo la pregunta.
+b301|Weißt du, wo der Bahnhof ist?|Do you know where the station is?|¿Sabes dónde está la estación?
+b301|Das weiß ich schon.|I already know that.|Eso ya lo sé.
+b302|Ich kenne ihn seit zehn Jahren.|I’ve known him for ten years.|Lo conozco desde hace diez años.
+b302|Kennst du ein gutes Restaurant?|Do you know a good restaurant?|¿Conoces un buen restaurante?
+b303|Was denkst du darüber?|What do you think about it?|¿Qué piensas de eso?
+b303|Ich denke, das ist eine gute Idee.|I think that’s a good idea.|Creo que es una buena idea.
+b304|Ich glaube dir.|I believe you.|Te creo.
+b304|Glaubst du, er kommt noch?|Do you think he’s still coming?|¿Crees que todavía viene?
+b305|Ich finde das Buch sehr gut.|I think the book is very good.|El libro me parece muy bueno.
+b305|Wo finde ich die Toiletten?|Where can I find the toilets?|¿Dónde encuentro los baños?
+b306|Was suchst du?|What are you looking for?|¿Qué buscas?
+b306|Wir suchen einen Parkplatz.|We’re looking for a parking space.|Buscamos estacionamiento.
+b307|Kannst du mir deine Nummer geben?|Can you give me your number?|¿Me das tu número?
+b307|Es gibt heute Fisch.|There’s fish today.|Hoy hay pescado.
+b308|Ich nehme die Suppe.|I’ll have the soup.|Yo quiero la sopa.
+b308|Nimm doch einen Regenschirm mit.|Take an umbrella with you.|Llévate un paraguas.
+b309|Ich bringe dich zum Bahnhof.|I’ll take you to the station.|Te llevo a la estación.
+b309|Der Kellner bringt die Rechnung.|The waiter brings the bill.|El mesero trae la cuenta.
+b310|Ich helfe dir beim Umzug.|I’ll help you with the move.|Te ayudo con la mudanza.
+b310|Kann ich Ihnen helfen?|Can I help you?|¿Le puedo ayudar?
+b311|Warte bitte auf mich!|Please wait for me!|¡Espérame, por favor!
+b311|Wir warten schon zwanzig Minuten.|We’ve been waiting for twenty minutes.|Ya llevamos veinte minutos esperando.
+b312|Bleib noch ein bisschen!|Stay a little longer!|¡Quédate un poco más!
+b312|Wie lange bleibst du in Berlin?|How long are you staying in Berlin?|¿Cuánto tiempo te quedas en Berlín?
+b313|Mein Vater kocht sehr gut.|My father cooks very well.|Mi padre cocina muy bien.
+b313|Wer kocht heute?|Who’s cooking today?|¿Quién cocina hoy?
+b314|Die Bank öffnet um neun Uhr.|The bank opens at nine o’clock.|El banco abre a las nueve.
+b314|Kannst du die Flasche öffnen?|Can you open the bottle?|¿Puedes abrir la botella?
+b315|Schließ bitte die Tür.|Please close the door.|Cierra la puerta, por favor.
+b315|Das Museum schließt um 18 Uhr.|The museum closes at 6 p.m.|El museo cierra a las 18.
+b316|Der Film beginnt um acht.|The film starts at eight.|La película empieza a las ocho.
+b316|Wann beginnt die Arbeit?|When does work start?|¿A qué hora empieza el trabajo?
+b317|Ich liebe meine Familie.|I love my family.|Amo a mi familia.
+b317|Sie liebt das Meer.|She loves the sea.|Le encanta el mar.
+b318|Magst du Schokolade?|Do you like chocolate?|¿Te gusta el chocolate?
+b318|Ich mag keinen Kaffee.|I don’t like coffee.|No me gusta el café.
+b319|Kannst du gut kochen?|Can you cook well?|¿Cocinas bien?
+b319|Ich kann heute nicht kommen.|I can’t come today.|Hoy no puedo venir.
+b320|Du musst mehr Wasser trinken.|You have to drink more water.|Tienes que tomar más agua.
+b320|Wir müssen um sieben aufstehen.|We have to get up at seven.|Tenemos que levantarnos a las siete.
+b321|Ich will Deutsch lernen.|I want to learn German.|Quiero aprender alemán.
+b321|Was willst du essen?|What do you want to eat?|¿Qué quieres comer?
+b322|Hier darf man nicht parken.|You’re not allowed to park here.|Aquí no se puede estacionar.
+b322|Darf ich das Fenster öffnen?|May I open the window?|¿Puedo abrir la ventana?
+b323|Ich möchte ein Zimmer reservieren.|I’d like to book a room.|Quisiera reservar una habitación.
+b323|Möchtest du etwas trinken?|Would you like something to drink?|¿Quieres tomar algo?
+b324|Ich werde Lehrer.|I’m going to be a teacher.|Voy a ser profesor.
+b324|Sie wird morgen dreißig.|She turns thirty tomorrow.|Mañana cumple treinta.
+b325|Wir laufen zum Bahnhof.|We’re walking to the station.|Caminamos a la estación.
+b325|Er läuft jeden Sonntag zehn Kilometer.|He runs ten kilometers every Sunday.|Corre diez kilómetros cada domingo.
+b326|Wir reisen im Sommer nach Portugal.|We’re traveling to Portugal in summer.|En verano viajamos a Portugal.
+b326|Reist du lieber allein oder mit Freunden?|Do you prefer traveling alone or with friends?|¿Prefieres viajar solo o con amigos?
+b327|Ich besuche dich nächste Woche.|I’ll visit you next week.|Te visito la próxima semana.
+b327|Wir besuchen das Schloss.|We’re visiting the castle.|Visitamos el castillo.
+b328|Vergiss den Schlüssel nicht!|Don’t forget the key!|¡No olvides la llave!
+b328|Ich vergesse immer neue Wörter.|I always forget new words.|Siempre olvido las palabras nuevas.
+b329|Zeig mir deine Fotos!|Show me your photos!|¡Muéstrame tus fotos!
+b329|Ich zeige dir die Stadt.|I’ll show you the city.|Te muestro la ciudad.
+b330|Wir verkaufen unsere Wohnung.|We’re selling our apartment.|Vendemos nuestro departamento.
+b330|Der Bäcker verkauft frisches Brot.|The baker sells fresh bread.|El panadero vende pan fresco.
+b331|Wann stehst du auf?|When do you get up?|¿A qué hora te levantas?
+b331|Am Sonntag stehe ich spät auf.|On Sunday I get up late.|El domingo me levanto tarde.
+b332|Ruf mich bitte heute Abend an.|Please call me tonight.|Llámame esta noche, por favor.
+b332|Ich rufe meine Mutter jeden Tag an.|I call my mother every day.|Llamo a mi madre todos los días.
+b333|Du sprichst gut Deutsch!|You speak German well!|¡Hablas bien alemán!
+b333|Gute Idee!|Good idea!|¡Buena idea!
+b334|Mir ist schlecht.|I feel sick.|Me siento mal.
+b334|Das ist keine schlechte Idee.|That’s not a bad idea.|No es mala idea.
+b335|Meine Eltern sind noch jung.|My parents are still young.|Mis padres todavía son jóvenes.
+b335|Als ich jung war, habe ich viel gelesen.|When I was young, I read a lot.|Cuando era joven, leía mucho.
+b336|Sie hat lange Haare.|She has long hair.|Tiene el pelo largo.
+b336|Die Reise dauert sehr lang.|The trip takes a very long time.|El viaje es muy largo.
+b337|Ich habe nur kurz Zeit.|I only have a moment.|Solo tengo un momento.
+b337|Die Hose ist zu kurz.|The trousers are too short.|El pantalón es demasiado corto.
+b338|Heute ist es sehr heiß.|It’s very hot today.|Hoy hace mucho calor.
+b338|Vorsicht, der Teller ist heiß!|Careful, the plate is hot!|¡Cuidado, el plato está caliente!
+b339|Der Koffer ist ganz leicht.|The suitcase is very light.|La maleta es muy liviana.
+b339|Das ist leicht zu verstehen.|That’s easy to understand.|Es fácil de entender.
+b340|Die Prüfung war schwer.|The exam was difficult.|El examen fue difícil.
+b340|Die Tasche ist zu schwer.|The bag is too heavy.|El bolso es demasiado pesado.
+b341|Die Kinder sind glücklich.|The children are happy.|Los niños están felices.
+b341|Wir sind sehr glücklich hier.|We’re very happy here.|Somos muy felices aquí.
+b342|Der Film ist sehr traurig.|The film is very sad.|La película es muy triste.
+b342|Sei nicht traurig!|Don’t be sad!|¡No estés triste!
+b343|Das ist sehr nett von dir.|That’s very kind of you.|Es muy amable de tu parte.
+b343|Unsere Nachbarn sind nett.|Our neighbors are nice.|Nuestros vecinos son simpáticos.
+b344|Die Verkäuferin ist sehr freundlich.|The saleswoman is very friendly.|La vendedora es muy amable.
+b344|Mit freundlichen Grüßen|Kind regards|Saludos cordiales
+b345|Das Essen war sehr lecker.|The food was very tasty.|La comida estuvo muy rica.
+b345|Hmm, das riecht lecker!|Mmm, that smells delicious!|¡Mmm, qué rico huele!
+b346|Das Glas ist halb voll.|The glass is half full.|El vaso está medio lleno.
+b346|Ich bin satt, mein Bauch ist voll.|I’m full, my belly is full.|Estoy satisfecho, tengo la barriga llena.
+b347|Der Kühlschrank ist fast leer.|The fridge is almost empty.|El refrigerador está casi vacío.
+b347|Die Straßen sind am Sonntag leer.|The streets are empty on Sunday.|Las calles están vacías el domingo.
+b348|Ist die Bank heute offen?|Is the bank open today?|¿Está abierto el banco hoy?
+b348|Das Fenster bleibt offen.|The window stays open.|La ventana queda abierta.
+b349|Die Tür ist geschlossen.|The door is closed.|La puerta está cerrada.
+b349|Am Feiertag ist alles geschlossen.|On the holiday everything is closed.|En el feriado todo está cerrado.
+b350|Das Hotelzimmer ist sauber.|The hotel room is clean.|La habitación del hotel está limpia.
+b350|Ich mache die Wohnung sauber.|I’m cleaning the apartment.|Limpio el departamento.
+b351|Das Geschirr ist noch schmutzig.|The dishes are still dirty.|Los platos todavía están sucios.
+b351|Mein Auto ist sehr schmutzig.|My car is very dirty.|Mi auto está muy sucio.
+b352|Bleib ruhig!|Stay calm!|¡Mantén la calma!
+b352|Ich suche ein ruhiges Zimmer.|I’m looking for a quiet room.|Busco una habitación tranquila.
+b353|Bitte sprich nicht so laut.|Please don’t speak so loudly.|Por favor, no hables tan fuerte.
+b353|Die Straße ist sehr laut.|The street is very noisy.|La calle es muy ruidosa.
+b354|Du hast richtig geantwortet.|You answered correctly.|Respondiste bien.
+b354|Ist das der richtige Bus?|Is this the right bus?|¿Es este el bus correcto?
+b355|Ich habe die falsche Nummer gewählt.|I dialed the wrong number.|Marqué el número equivocado.
+b355|Das ist falsch geschrieben.|That’s spelled wrong.|Eso está mal escrito.
+b356|Die Familie ist mir sehr wichtig.|Family is very important to me.|La familia es muy importante para mí.
+b356|Ich habe eine wichtige Besprechung.|I have an important meeting.|Tengo una reunión importante.
+b357|Das ist eine interessante Idee.|That’s an interesting idea.|Es una idea interesante.
+b357|Der Vortrag war sehr interessant.|The talk was very interesting.|La charla fue muy interesante.
+b358|Ihr Gesicht wird rot.|Her face turns red.|Se le pone roja la cara.
+b358|Ich trinke lieber Rotwein.|I prefer red wine.|Prefiero el vino tinto.
+b359|Der Himmel ist heute ganz blau.|The sky is completely blue today.|Hoy el cielo está completamente azul.
+b359|Mein Auto ist blau.|My car is blue.|Mi auto es azul.
+b360|Im Frühling ist alles grün.|In spring everything is green.|En primavera todo está verde.
+b360|Die Ampel ist grün, wir können gehen.|The light is green, we can go.|El semáforo está en verde, podemos pasar.
+b361|Er trägt einen schwarzen Anzug.|He’s wearing a black suit.|Lleva un traje negro.
+b361|Die Katze ist ganz schwarz.|The cat is completely black.|El gato es completamente negro.
+b362|Im Winter ist alles weiß.|In winter everything is white.|En invierno todo está blanco.
+b362|Ich trinke lieber Weißwein.|I prefer white wine.|Prefiero el vino blanco.
+b363|Ich esse eine Wurst mit Senf.|I’m eating a sausage with mustard.|Como una salchicha con mostaza.
+b363|In Bayern isst man Weißwurst.|In Bavaria people eat white sausage.|En Baviera se come salchicha blanca.
+b364|Die Getränke sind im Kühlschrank.|The drinks are in the fridge.|Las bebidas están en el refrigerador.
+b364|Getränke kosten extra.|Drinks cost extra.|Las bebidas se cobran aparte.
+b365|Bring bitte eine Flasche Wein mit.|Please bring a bottle of wine.|Trae una botella de vino, por favor.
+b365|Wir trinken eine Flasche Wein.|We’re drinking a bottle of wine.|Tomamos una botella de vino.
+b366|Der Salat ist sehr frisch.|The salad is very fresh.|La ensalada está muy fresca.
+b366|Möchtest du Salat oder Suppe?|Would you like salad or soup?|¿Quieres ensalada o sopa?
+b367|Die Erdbeeren sind sehr süß.|The strawberries are very sweet.|Las fresas están muy dulces.
+b367|Ich esse gern Erdbeeren mit Sahne.|I like eating strawberries with cream.|Me gustan las fresas con crema.
+b368|Der Joghurt ist im Kühlschrank.|The yogurt is in the fridge.|El yogur está en el refrigerador.
+b368|Ich esse Joghurt mit Obst.|I eat yogurt with fruit.|Como yogur con fruta.
+b369|Ich koche mit Olivenöl.|I cook with olive oil.|Cocino con aceite de oliva.
+b369|Wir brauchen noch Öl.|We still need oil.|Todavía necesitamos aceite.
+b370|Auf dem Dach liegt Schnee.|There’s snow on the roof.|Hay nieve en el techo.
+b370|Die Katze sitzt auf dem Dach.|The cat is sitting on the roof.|El gato está sentado en el techo.
+b371|Die Wohnung hat einen großen Balkon.|The apartment has a big balcony.|El departamento tiene un balcón grande.
+b371|Ich habe Blumen auf dem Balkon.|I have flowers on the balcony.|Tengo flores en el balcón.
+b372|Mach bitte die Heizung an.|Please turn on the heating.|Enciende la calefacción, por favor.
+b372|Die Heizung ist im Winter teuer.|Heating is expensive in winter.|La calefacción es cara en invierno.
+b373|Die Waschmaschine ist im Keller.|The washing machine is in the basement.|La lavadora está en el sótano.
+b373|Ich stecke die Wäsche in die Waschmaschine.|I put the laundry in the washing machine.|Meto la ropa en la lavadora.
+b374|In Deutschland trennt man den Müll.|In Germany people separate their trash.|En Alemania se separa la basura.
+b374|Der Müll stinkt.|The trash stinks.|La basura huele mal.
+b375|Die Unterkunft ist sehr sauber.|The accommodation is very clean.|El alojamiento es muy limpio.
+b375|Die Unterkunft ist im Preis inbegriffen.|Accommodation is included in the price.|El alojamiento está incluido en el precio.
+b376|Wo kann ich mein Gepäck lassen?|Where can I leave my luggage?|¿Dónde puedo dejar mi equipaje?
+b376|Ich habe nur wenig Gepäck.|I only have a little luggage.|Tengo poco equipaje.
+b377|Entschuldige die Verspätung!|Sorry for being late!|¡Perdón por el retraso!
+b377|Das Flugzeug hat eine Stunde Verspätung.|The plane is an hour late.|El avión tiene una hora de retraso.
+b378|Der Ausflug war wunderschön.|The trip was wonderful.|La excursión fue preciosa.
+b378|Wir machen einen Ausflug an den See.|We’re taking a trip to the lake.|Hacemos una excursión al lago.
+b379|Das Brandenburger Tor ist eine berühmte Sehenswürdigkeit.|The Brandenburg Gate is a famous sight.|La Puerta de Brandeburgo es un lugar turístico famoso.
+b379|Wir besichtigen die Sehenswürdigkeiten der Stadt.|We’re seeing the sights of the city.|Visitamos los lugares de interés de la ciudad.
+b380|Unsere Gäste kommen um sieben.|Our guests are coming at seven.|Nuestros invitados llegan a las siete.
+b380|Der Gast bestellt einen Kaffee.|The guest orders a coffee.|El cliente pide un café.
+b381|Wir sind zur Hochzeit eingeladen.|We’re invited to the wedding.|Estamos invitados a la boda.
+b381|Die Hochzeit war wunderschön.|The wedding was beautiful.|La boda fue preciosa.
+b382|Alles Gute zum Geburtstag!|Happy birthday!|¡Feliz cumpleaños!
+b382|Ich feiere meinen Geburtstag am Samstag.|I’m celebrating my birthday on Saturday.|Celebro mi cumpleaños el sábado.
+b383|Ich kaufe ein Geschenk für meine Mutter.|I’m buying a present for my mother.|Compro un regalo para mi madre.
+b383|Vielen Dank für das schöne Geschenk!|Thank you for the lovely present!|¡Muchas gracias por el lindo regalo!
+b384|Ich habe Halsschmerzen.|I have a sore throat.|Me duele la garganta.
+b384|Sie trägt eine Kette um den Hals.|She’s wearing a necklace around her neck.|Lleva un collar en el cuello.
+b385|Er legt die Hand auf meine Schulter.|He puts his hand on my shoulder.|Pone la mano en mi hombro.
+b385|Ich trage die Tasche auf der Schulter.|I carry the bag on my shoulder.|Llevo el bolso al hombro.
+b386|Mein Knie tut beim Laufen weh.|My knee hurts when I run.|Me duele la rodilla al correr.
+b386|Das Kind sitzt auf meinem Knie.|The child is sitting on my knee.|El niño está sentado en mi rodilla.
+b387|Ich brauche einen neuen Gürtel.|I need a new belt.|Necesito un cinturón nuevo.
+b387|Der Gürtel ist aus Leder.|The belt is made of leather.|El cinturón es de cuero.
+b388|Welche Größe haben Sie?|What size are you?|¿Qué talla usa?
+b388|Die Schuhe gibt es nur in Größe 42.|The shoes only come in size 42.|Los zapatos solo están en talla 42.
+b389|Es regnet, nimm einen Regenschirm mit.|It’s raining, take an umbrella.|Está lloviendo, lleva un paraguas.
+b389|Mein Regenschirm ist kaputt.|My umbrella is broken.|Mi paraguas está roto.
+b390|Am Feiertag sind die Geschäfte zu.|On the public holiday the shops are closed.|En el feriado las tiendas están cerradas.
+b390|Der 3. Oktober ist ein Feiertag in Deutschland.|October 3 is a public holiday in Germany.|El 3 de octubre es feriado en Alemania.
+b391|Zu welcher Uhrzeit treffen wir uns?|At what time are we meeting?|¿A qué hora nos vemos?
+b391|Die Uhrzeit steht auf der Fahrkarte.|The time is on the ticket.|La hora está en el boleto.
+b392|Der Frühling ist meine Lieblingsjahreszeit.|Spring is my favorite season.|La primavera es mi estación favorita.
+b392|Im Frühling wird es wärmer.|In spring it gets warmer.|En primavera hace más calor.
+b393|Der Herbst ist sehr bunt.|Autumn is very colorful.|El otoño es muy colorido.
+b393|Im Herbst regnet es viel.|It rains a lot in autumn.|En otoño llueve mucho.
+b394|Wir machen Urlaub auf einer Insel.|We’re vacationing on an island.|Vamos de vacaciones a una isla.
+b394|Die Insel ist nur mit dem Schiff erreichbar.|The island can only be reached by boat.|A la isla solo se llega en barco.
+b395|Der Strand ist voller Leute.|The beach is full of people.|La playa está llena de gente.
+b395|Wir gehen am Strand spazieren.|We’re walking on the beach.|Caminamos por la playa.
+b396|Im Zoo gibt es viele Tiere.|There are many animals at the zoo.|En el zoológico hay muchos animales.
+b396|Hast du ein Haustier?|Do you have a pet?|¿Tienes mascota?
+b397|Ich muss mich im Rathaus anmelden.|I have to register at the town hall.|Tengo que registrarme en el ayuntamiento.
+b397|Das Rathaus ist sehr alt.|The town hall is very old.|El ayuntamiento es muy antiguo.
+b398|In der Bibliothek muss man leise sein.|You have to be quiet in the library.|En la biblioteca hay que estar en silencio.
+b398|Ich leihe Bücher in der Bibliothek aus.|I borrow books from the library.|Pido libros prestados en la biblioteca.
+b399|Die Ausbildung dauert drei Jahre.|The training takes three years.|La formación dura tres años.
+b399|Nach der Ausbildung möchte ich in Deutschland arbeiten.|After my training I’d like to work in Germany.|Después de la formación quiero trabajar en Alemania.
+b400|Ich miete ein Auto für eine Woche.|I’m renting a car for a week.|Alquilo un auto por una semana.
+b400|Kann man hier Fahrräder mieten?|Can you rent bikes here?|¿Se pueden alquilar bicicletas aquí?
+b401|Wir sind letztes Jahr nach Hamburg umgezogen.|We moved to Hamburg last year.|Nos mudamos a Hamburgo el año pasado.
+b401|Wann ziehst du um?|When are you moving?|¿Cuándo te mudas?
+b402|Tanzt du gern?|Do you like dancing?|¿Te gusta bailar?
+b402|Sie tanzt seit zehn Jahren Salsa.|She has been dancing salsa for ten years.|Baila salsa desde hace diez años.
+b403|Schwimmen im Fluss ist gefährlich.|Swimming in the river is dangerous.|Nadar en el río es peligroso.
+b403|Ist diese Gegend nachts gefährlich?|Is this area dangerous at night?|¿Es peligrosa esta zona de noche?
+b404|Bitte sei pünktlich.|Please be on time.|Por favor, sé puntual.
+b404|In Deutschland sind die Leute meistens pünktlich.|In Germany people are usually punctual.|En Alemania la gente suele ser puntual.
+b405|Das Bett im Hotel war nicht bequem.|The bed at the hotel wasn’t comfortable.|La cama del hotel no era cómoda.
+b405|Mach es dir bequem!|Make yourself comfortable!|¡Ponte cómodo!
+b406|Das Essen ist gleich fertig.|The food is almost ready.|La comida está casi lista.
+b406|Ich bin mit der Arbeit fertig.|I’m done with work.|Terminé el trabajo.
+b407|Ich reise gern allein.|I like traveling alone.|Me gusta viajar solo.
+b407|Lass mich bitte allein.|Please leave me alone.|Déjame solo, por favor.
+b408|Ich bin müde, trotzdem lerne ich noch.|I’m tired, but I’m still studying.|Estoy cansado, pero igual sigo estudiando.
+b408|Das Essen war teuer, aber trotzdem gut.|The food was expensive but good anyway.|La comida era cara, pero igual buena.
+b409|Es regnet, deshalb nehmen wir den Bus.|It’s raining, so we’re taking the bus.|Llueve, por eso tomamos el bus.
+b409|Ich will in Berlin arbeiten, deshalb lerne ich Deutsch.|I want to work in Berlin, that’s why I’m learning German.|Quiero trabajar en Berlín, por eso aprendo alemán.
+b410|Obwohl ich müde bin, gehe ich zum Sport.|Although I’m tired, I’m going to the gym.|Aunque estoy cansado, voy a hacer deporte.
+b410|Er kommt, obwohl er keine Zeit hat.|He’s coming although he has no time.|Viene aunque no tiene tiempo.
+b411|Das Hotel ist zentral, außerdem gibt es Frühstück.|The hotel is central, and breakfast is included too.|El hotel es céntrico y además hay desayuno.
+b411|Ich habe keine Zeit, außerdem bin ich krank.|I don’t have time, and besides, I’m sick.|No tengo tiempo y además estoy enfermo.
+b412|Es ist ziemlich kalt heute.|It’s rather cold today.|Hoy hace bastante frío.
+b412|Sie spricht ziemlich gut Deutsch.|She speaks German quite well.|Habla alemán bastante bien.
+b413|Was willst du eigentlich?|What do you actually want?|¿Qué quieres en realidad?
+b413|Eigentlich mag ich keinen Fisch.|Actually, I don’t like fish.|En realidad no me gusta el pescado.
+b414|Du kannst mitkommen, ich fahre sowieso dorthin.|You can come along, I’m going there anyway.|Puedes venir, igual voy para allá.
+b414|Das ist sowieso zu spät.|It’s too late anyway.|De todas formas ya es muy tarde.
+b415|Die Beziehung zu meinen Eltern ist eng.|My relationship with my parents is close.|La relación con mis padres es cercana.
+b415|Sie sind seit drei Jahren in einer Beziehung.|They’ve been in a relationship for three years.|Llevan tres años de relación.
+b416|Die Gesellschaft wird immer älter.|Society is getting older and older.|La sociedad está cada vez más envejecida.
+b416|Wir leben in einer offenen Gesellschaft.|We live in an open society.|Vivimos en una sociedad abierta.
+b417|Die Großeltern helfen bei der Erziehung.|The grandparents help with the upbringing.|Los abuelos ayudan con la crianza.
+b417|Gute Erziehung beginnt zu Hause.|Good manners start at home.|La buena educación empieza en casa.
+b418|Sie hatten einen Streit über Geld.|They had an argument about money.|Tuvieron una pelea por dinero.
+b418|Ich will keinen Streit mit dir.|I don’t want to argue with you.|No quiero pelear contigo.
+b419|Ich habe Vertrauen zu dir.|I trust you.|Confío en ti.
+b419|Vertrauen braucht Zeit.|Trust takes time.|La confianza necesita tiempo.
+b420|Hast du die Nachrichten gehört?|Did you hear the news?|¿Escuchaste las noticias?
+b420|Schick mir eine Nachricht, wenn du ankommst.|Send me a message when you arrive.|Mándame un mensaje cuando llegues.
+b421|Ich bin Mitglied in einem Sportverein.|I’m a member of a sports club.|Soy socio de un club deportivo.
+b421|In Deutschland gibt es für alles einen Verein.|In Germany there’s a club for everything.|En Alemania hay un club para todo.
+b422|Die Stelle ist noch frei.|The position is still open.|El puesto todavía está libre.
+b422|Ich bewerbe mich auf eine Stelle in Berlin.|I’m applying for a job in Berlin.|Me postulo a un puesto en Berlín.
+b423|Der Arbeitgeber zahlt die Hälfte der Versicherung.|The employer pays half of the insurance.|El empleador paga la mitad del seguro.
+b423|Mein Arbeitgeber ist sehr flexibel.|My employer is very flexible.|Mi empleador es muy flexible.
+b424|Eltern haben eine große Verantwortung.|Parents have a big responsibility.|Los padres tienen una gran responsabilidad.
+b424|Ich übernehme die Verantwortung für den Fehler.|I take responsibility for the mistake.|Asumo la responsabilidad del error.
+b425|Diese Woche habe ich viele Überstunden gemacht.|This week I worked a lot of overtime.|Esta semana hice muchas horas extra.
+b425|Überstunden werden bei uns nicht bezahlt.|Overtime isn’t paid where we work.|Aquí no se pagan las horas extra.
+b426|Bist du in der Gewerkschaft?|Are you in the union?|¿Estás en el sindicato?
+b426|Die Gewerkschaft ruft zum Streik auf.|The union is calling for a strike.|El sindicato convoca a huelga.
+b427|Der Lohn kommt am Monatsende.|The wages come at the end of the month.|El sueldo llega a fin de mes.
+b427|Sie verhandelt über einen höheren Lohn.|She’s negotiating a higher wage.|Negocia un sueldo más alto.
+b428|Die Kündigungsfrist beträgt drei Monate.|The notice period is three months.|El plazo de preaviso es de tres meses.
+b428|Sie hat ihre Kündigung geschrieben.|She wrote her resignation.|Escribió su renuncia.
+b429|Das Praktikum dauert sechs Monate.|The internship lasts six months.|Las prácticas duran seis meses.
+b429|Ich suche ein Praktikum in einer Bank.|I’m looking for an internship at a bank.|Busco prácticas en un banco.
+b430|Der Vermieter wohnt im selben Haus.|The landlord lives in the same building.|El arrendador vive en el mismo edificio.
+b430|Ich rufe den Vermieter wegen der Heizung an.|I’m calling the landlord about the heating.|Llamo al arrendador por la calefacción.
+b431|Ich bekomme die Kaution zurück.|I’m getting my deposit back.|Me devuelven el depósito.
+b431|Die Kaution zahlt man vor dem Einzug.|You pay the deposit before moving in.|El depósito se paga antes de mudarse.
+b432|Er hilft viel im Haushalt.|He helps a lot with the housework.|Ayuda mucho en las tareas de la casa.
+b432|In unserem Haushalt leben vier Personen.|Four people live in our household.|En nuestro hogar viven cuatro personas.
+b433|Mein Handy hängt an der Steckdose.|My phone is plugged into the socket.|Mi celular está conectado al enchufe.
+b433|Im Zimmer gibt es nur eine Steckdose.|There’s only one socket in the room.|En la habitación hay solo un enchufe.
+b434|Das Amt ist nur vormittags geöffnet.|The office is only open in the morning.|La oficina pública solo abre en la mañana.
+b434|Auf dem Amt muss man oft lange warten.|At public offices you often have to wait a long time.|En las oficinas públicas a menudo hay que esperar mucho.
+b435|Die Anmeldung beim Bürgeramt ist Pflicht.|Registering at the citizens’ office is mandatory.|El registro en la oficina municipal es obligatorio.
+b435|Die Anmeldung für den Kurs ist online.|Registration for the course is online.|La inscripción al curso es en línea.
+b436|Ich verstehe dieses Formular nicht.|I don’t understand this form.|No entiendo este formulario.
+b436|Unterschreiben Sie das Formular hier unten.|Sign the form down here.|Firme el formulario aquí abajo.
+b437|Für die Karte zahlt man keine Gebühr.|There’s no fee for the card.|Por la tarjeta no se paga comisión.
+b437|Die Gebühren sind gestiegen.|The fees have gone up.|Las tarifas subieron.
+b438|Im Verkehr stehe ich jeden Tag eine Stunde.|I spend an hour in traffic every day.|Paso una hora en el tráfico cada día.
+b438|Der Verkehr in der Innenstadt ist schlimm.|Traffic downtown is terrible.|El tráfico en el centro es terrible.
+b439|In der Umgebung gibt es viele Seen.|There are many lakes in the area.|En los alrededores hay muchos lagos.
+b439|Kennst du ein gutes Café in der Umgebung?|Do you know a good café nearby?|¿Conoces un buen café por aquí?
+b440|Fahrradfahren ist gut für die Umwelt.|Cycling is good for the environment.|Andar en bicicleta es bueno para el medio ambiente.
+b440|Plastik schadet der Umwelt.|Plastic harms the environment.|El plástico daña el medio ambiente.
+b441|Das Klima in Chile ist sehr unterschiedlich.|The climate in Chile varies a lot.|El clima en Chile es muy variado.
+b441|Ich mag das Klima hier.|I like the climate here.|Me gusta el clima de aquí.
+b442|Vom Zug aus sieht man eine schöne Landschaft.|From the train you can see a beautiful landscape.|Desde el tren se ve un paisaje precioso.
+b442|Die Landschaft ist flach und grün.|The landscape is flat and green.|El paisaje es plano y verde.
+b443|Ich gieße die Pflanzen jeden Tag.|I water the plants every day.|Riego las plantas todos los días.
+b443|Diese Pflanze wächst sehr schnell.|This plant grows very fast.|Esta planta crece muy rápido.
+b444|Bei Gewitter bleiben wir drinnen.|During a thunderstorm we stay inside.|Con tormenta nos quedamos adentro.
+b444|Das Gewitter war sehr laut.|The thunderstorm was very loud.|La tormenta fue muy fuerte.
+b445|Rauchen schadet der Gesundheit.|Smoking damages your health.|Fumar daña la salud.
+b445|Auf deine Gesundheit!|To your health!|¡Salud!
+b446|Er achtet sehr auf seine Ernährung.|He pays a lot of attention to his diet.|Cuida mucho su alimentación.
+b446|Die Ernährung von Kindern ist wichtig.|Children’s nutrition is important.|La alimentación de los niños es importante.
+b447|Sport stärkt die Muskeln.|Exercise strengthens the muscles.|El deporte fortalece los músculos.
+b447|Ich habe mir einen Muskel gezerrt.|I pulled a muscle.|Me desgarré un músculo.
+b448|Die Sonne ist schlecht für die Haut.|The sun is bad for the skin.|El sol es malo para la piel.
+b448|Sie hat sehr helle Haut.|She has very fair skin.|Tiene la piel muy clara.
+b449|Ich habe die Buchung storniert.|I cancelled the booking.|Cancelé la reserva.
+b449|Hier ist meine Buchungsnummer.|Here’s my booking number.|Aquí está mi número de reserva.
+b450|Ich habe noch keine Bestätigung bekommen.|I haven’t received a confirmation yet.|Todavía no recibo la confirmación.
+b450|Die Bestätigung kommt per E-Mail.|The confirmation comes by email.|La confirmación llega por correo.
+b451|Wir wünschen Ihnen einen schönen Aufenthalt.|We wish you a pleasant stay.|Le deseamos una estadía agradable.
+b451|Während meines Aufenthalts in Wien habe ich viel gelernt.|During my stay in Vienna I learned a lot.|Durante mi estadía en Viena aprendí mucho.
+b452|Auf der Rückfahrt habe ich geschlafen.|I slept on the way back.|En el viaje de regreso dormí.
+b452|Die Rückfahrt ist am Sonntag.|The return journey is on Sunday.|El regreso es el domingo.
+b453|Niemand kennt die Zukunft.|No one knows the future.|Nadie conoce el futuro.
+b453|Was planst du für die Zukunft?|What are you planning for the future?|¿Qué planeas para el futuro?
+b454|In der Vergangenheit war alles anders.|In the past everything was different.|En el pasado todo era distinto.
+b454|Wir lernen aus der Vergangenheit.|We learn from the past.|Aprendemos del pasado.
+b455|Der Zeitraum ist zu kurz für das Projekt.|The period is too short for the project.|El período es demasiado corto para el proyecto.
+b455|In welchem Zeitraum sind Sie im Urlaub?|During which period are you on vacation?|¿En qué período está de vacaciones?
+b456|Alle Zutaten sind frisch.|All the ingredients are fresh.|Todos los ingredientes son frescos.
+b456|Welche Zutaten brauchen wir für die Suppe?|What ingredients do we need for the soup?|¿Qué ingredientes necesitamos para la sopa?
+b457|Mein Lieblingsgericht ist Lasagne.|My favorite dish is lasagna.|Mi plato favorito es la lasaña.
+b457|Das Restaurant hat viele vegetarische Gerichte.|The restaurant has many vegetarian dishes.|El restaurante tiene muchos platos vegetarianos.
+b458|Der Stoff ist aus Baumwolle.|The fabric is made of cotton.|La tela es de algodón.
+b458|Für das Kleid brauche ich zwei Meter Stoff.|I need two meters of fabric for the dress.|Para el vestido necesito dos metros de tela.
+b459|Die Mode ändert sich jedes Jahr.|Fashion changes every year.|La moda cambia cada año.
+b459|Lange Mäntel sind wieder in Mode.|Long coats are in fashion again.|Los abrigos largos vuelven a estar de moda.
+b460|Ich kann mich nicht entscheiden.|I can’t decide.|No me puedo decidir.
+b460|Wir haben uns für die kleinere Wohnung entschieden.|We decided on the smaller apartment.|Nos decidimos por el departamento más pequeño.
+b461|Ich erreiche dich am besten per Handy.|The best way to reach me is by phone.|La mejor forma de contactarme es por celular.
+b461|Wir haben den Zug gerade noch erreicht.|We just caught the train.|Alcanzamos el tren justo a tiempo.
+b462|Sie verdient gut.|She earns well.|Gana bien.
+b462|Er verdient sein Geld als Taxifahrer.|He earns his money as a taxi driver.|Se gana la vida como taxista.
+b463|Ich vermisse meine Familie.|I miss my family.|Extraño a mi familia.
+b463|Vermisst du Chile?|Do you miss Chile?|¿Extrañas Chile?
+b464|Hier ist Rauchen nicht erlaubt.|Smoking isn’t allowed here.|Aquí no se permite fumar.
+b464|Erlauben Sie, dass ich mich setze?|Do you mind if I sit down?|¿Me permite sentarme?
+b465|Die Firma will ihre Produkte verbessern.|The company wants to improve its products.|La empresa quiere mejorar sus productos.
+b465|Wie kann ich meine Aussprache verbessern?|How can I improve my pronunciation?|¿Cómo puedo mejorar mi pronunciación?
+b466|Beschreib mir deine Wohnung.|Describe your apartment to me.|Descríbeme tu departamento.
+b466|Das ist schwer zu beschreiben.|That’s hard to describe.|Es difícil de describir.
+b467|Ich empfehle dir dieses Buch.|I recommend this book to you.|Te recomiendo este libro.
+b467|Was empfehlen Sie heute?|What do you recommend today?|¿Qué recomienda hoy?
+b468|Ich spare für ein neues Auto.|I’m saving for a new car.|Ahorro para un auto nuevo.
+b468|Mit dem Rad spart man viel Geld.|By bike you save a lot of money.|En bici se ahorra mucho dinero.
+b469|Ich gebe zu viel Geld für Kleidung aus.|I spend too much money on clothes.|Gasto demasiado dinero en ropa.
+b469|Im Urlaub haben wir viel ausgegeben.|We spent a lot on vacation.|En las vacaciones gastamos mucho.
+b470|Ich bin mit meiner Wohnung zufrieden.|I’m happy with my apartment.|Estoy conforme con mi departamento.
+b470|Sind Sie mit dem Service zufrieden?|Are you satisfied with the service?|¿Está satisfecho con el servicio?
+b471|Ehrlich gesagt, ich weiß es nicht.|To be honest, I don’t know.|Sinceramente, no lo sé.
+b471|Er ist ein ehrlicher Mensch.|He’s an honest person.|Es una persona honesta.
+b472|Kinder sind sehr neugierig.|Children are very curious.|Los niños son muy curiosos.
+b472|Sei nicht so neugierig!|Don’t be so nosy!|¡No seas tan curioso!
+b473|Er macht sich bald selbstständig.|He’s going to be self-employed soon.|Pronto va a independizarse.
+b473|Die Kinder werden immer selbstständiger.|The children are becoming more and more independent.|Los niños son cada vez más independientes.
+b474|Für das Visum ist ein Pass notwendig.|A passport is necessary for the visa.|Para la visa se necesita pasaporte.
+b474|Das ist nicht notwendig, danke.|That’s not necessary, thanks.|No es necesario, gracias.
+b475|So schnell wie möglich, bitte.|As soon as possible, please.|Lo antes posible, por favor.
+b475|Alles ist möglich.|Anything is possible.|Todo es posible.
+b476|Sie ist enttäuscht, weil er nicht gekommen ist.|She’s disappointed because he didn’t come.|Está decepcionada porque él no vino.
+b476|Die Fans sind enttäuscht vom Ergebnis.|The fans are disappointed with the result.|Los aficionados están decepcionados con el resultado.
+b477|Ich bin stolz auf dich.|I’m proud of you.|Estoy orgulloso de ti.
+b477|Er ist stolz auf seine Arbeit.|He’s proud of his work.|Está orgulloso de su trabajo.
+b478|Ich komme mit, allerdings nur kurz.|I’ll come, but only for a little while.|Voy contigo, aunque solo un rato.
+b478|Die Wohnung ist schön, allerdings etwas laut.|The apartment is nice, though a bit noisy.|El departamento es bonito, aunque algo ruidoso.
+b479|Er war krank, dennoch kam er zur Arbeit.|He was sick, yet he came to work.|Estaba enfermo; sin embargo, vino a trabajar.
+b479|Es ist spät, dennoch bin ich nicht müde.|It’s late, yet I’m not tired.|Es tarde; sin embargo, no estoy cansado.
+b480|Er hat nicht gelernt, folglich hat er die Prüfung nicht bestanden.|He didn’t study; consequently, he failed the exam.|No estudió; por consiguiente, reprobó el examen.
+b480|Es regnete stark, folglich fiel das Konzert aus.|It rained heavily; consequently, the concert was cancelled.|Llovió fuerte; por consiguiente, se canceló el concierto.
+b481|Ich trinke Kaffee, mein Mann hingegen nur Tee.|I drink coffee, whereas my husband only drinks tea.|Yo tomo café; mi marido, en cambio, solo té.
+b481|Der Norden ist flach, der Süden hingegen bergig.|The north is flat, whereas the south is mountainous.|El norte es plano; el sur, en cambio, es montañoso.
+b482|Inzwischen ist es dunkel geworden.|It has got dark in the meantime.|Mientras tanto, se ha hecho de noche.
+b482|Er wohnt inzwischen in München.|He lives in Munich now.|Ahora vive en Múnich.
+b483|Ich bin keineswegs müde.|I’m by no means tired.|No estoy cansado en absoluto.
+b483|Das Problem ist keineswegs gelöst.|The problem is by no means solved.|El problema no está resuelto de ninguna manera.
+b484|Die Regierung hat die Steuern erhöht.|The government has raised taxes.|El gobierno subió los impuestos.
+b484|Die neue Regierung ist seit Mai im Amt.|The new government has been in office since May.|El nuevo gobierno está en funciones desde mayo.
+b485|Das ist gegen das Gesetz.|That’s against the law.|Eso es ilegal.
+b485|Das Parlament hat ein neues Gesetz beschlossen.|Parliament passed a new law.|El parlamento aprobó una nueva ley.
+b486|Ich habe keine andere Wahl.|I have no other choice.|No tengo otra opción.
+b486|Gehst du zur Wahl?|Are you going to vote?|¿Vas a votar?
+b487|Was ist deine Meinung?|What’s your opinion?|¿Cuál es tu opinión?
+b487|Ich habe meine Meinung geändert.|I changed my mind.|Cambié de opinión.
+b488|Die Firma setzt sich für Gleichberechtigung ein.|The company is committed to equality.|La empresa promueve la igualdad.
+b488|Gleichberechtigung steht im Grundgesetz.|Equal rights are in the Basic Law.|La igualdad de derechos está en la Ley Fundamental.
+b489|Ein Viertel der Bevölkerung ist über 60.|A quarter of the population is over 60.|Un cuarto de la población tiene más de 60 años.
+b489|Die Bevölkerung wurde nicht gefragt.|The population wasn’t asked.|No se le preguntó a la población.
+b490|Viele Einwanderer lernen Deutsch an der Volkshochschule.|Many immigrants learn German at adult education centers.|Muchos inmigrantes aprenden alemán en la Volkshochschule.
+b490|Die Stadt wurde von Einwanderern geprägt.|The city was shaped by immigrants.|La ciudad fue marcada por los inmigrantes.
+b491|Die Herkunft der Produkte steht auf dem Etikett.|The origin of the products is on the label.|El origen de los productos está en la etiqueta.
+b491|Sie spricht offen über ihre Herkunft.|She speaks openly about her background.|Habla abiertamente de su origen.
+b492|Vorurteile entstehen oft aus Unwissen.|Prejudices often come from ignorance.|Los prejuicios suelen nacer de la ignorancia.
+b492|Er hat keine Vorurteile gegen Ausländer.|He has no prejudices against foreigners.|No tiene prejuicios contra los extranjeros.
+b493|Die Wirtschaft braucht mehr Fachkräfte.|The economy needs more skilled workers.|La economía necesita más trabajadores calificados.
+b493|Sie studiert Wirtschaft in Köln.|She studies economics in Cologne.|Estudia economía en Colonia.
+b494|Sie hat den Wettbewerb gewonnen.|She won the competition.|Ganó el concurso.
+b494|Der Wettbewerb senkt die Preise.|Competition lowers prices.|La competencia baja los precios.
+b495|Die Nachfrage nach Wohnungen ist riesig.|The demand for apartments is huge.|La demanda de departamentos es enorme.
+b495|Angebot und Nachfrage bestimmen den Preis.|Supply and demand determine the price.|La oferta y la demanda determinan el precio.
+b496|Deutschland sucht Fachkräfte aus dem Ausland.|Germany is looking for skilled workers from abroad.|Alemania busca trabajadores calificados del extranjero.
+b496|Als Fachkraft bekommt man schneller ein Visum.|As a skilled worker you get a visa faster.|Como trabajador calificado se obtiene la visa más rápido.
+b497|Deutsch zu lernen ist eine Herausforderung.|Learning German is a challenge.|Aprender alemán es un desafío.
+b497|Ich mag neue Herausforderungen.|I like new challenges.|Me gustan los desafíos nuevos.
+b498|Welche Voraussetzungen brauche ich für das Studium?|What requirements do I need for the degree?|¿Qué requisitos necesito para estudiar?
+b498|Ein B1-Zertifikat ist eine Voraussetzung.|A B1 certificate is a requirement.|Un certificado B1 es un requisito.
+b499|Die Verhandlungen waren schwierig.|The negotiations were difficult.|Las negociaciones fueron difíciles.
+b499|Nach langer Verhandlung haben wir uns geeinigt.|After a long negotiation we reached an agreement.|Tras una larga negociación llegamos a un acuerdo.
+b500|In diesem Zusammenhang ist das wichtig.|In this context, that’s important.|En este contexto, eso es importante.
+b500|Gibt es einen Zusammenhang zwischen Schlaf und Stress?|Is there a connection between sleep and stress?|¿Hay relación entre el sueño y el estrés?
+b501|Die Entwicklung der Stadt war sehr schnell.|The city’s development was very fast.|El desarrollo de la ciudad fue muy rápido.
+b501|Ich arbeite in der Entwicklung.|I work in development.|Trabajo en desarrollo.
+b502|Du machst große Fortschritte im Deutschen.|You’re making great progress in German.|Estás avanzando mucho en alemán.
+b502|Der technische Fortschritt ist enorm.|Technological progress is enormous.|El progreso tecnológico es enorme.
+b503|Was ist die Ursache für den Unfall?|What’s the cause of the accident?|¿Cuál es la causa del accidente?
+b503|Keine Ursache!|You’re welcome! / Don’t mention it!|¡De nada!
+b504|Die Folgen des Klimawandels sind sichtbar.|The consequences of climate change are visible.|Las consecuencias del cambio climático son visibles.
+b504|Das hat ernste Folgen.|That has serious consequences.|Eso tiene consecuencias graves.
+b505|Ein Vorteil der Stadt ist der gute Nahverkehr.|One advantage of the city is good public transport.|Una ventaja de la ciudad es el buen transporte público.
+b505|Das hat Vor- und Nachteile.|That has pros and cons.|Eso tiene ventajas y desventajas.
+b506|Ein Nachteil ist der Preis.|One drawback is the price.|Una desventaja es el precio.
+b506|Das Leben auf dem Land hat auch Nachteile.|Life in the countryside has disadvantages too.|La vida en el campo también tiene desventajas.
+b507|Der Klimawandel macht die Sommer heißer.|Climate change is making summers hotter.|El cambio climático hace los veranos más calurosos.
+b507|Wir müssen etwas gegen den Klimawandel tun.|We have to do something about climate change.|Tenemos que hacer algo contra el cambio climático.
+b508|Beim Einkaufen achte ich auf Nachhaltigkeit.|When shopping I pay attention to sustainability.|Al comprar me fijo en la sostenibilidad.
+b508|Nachhaltigkeit ist ein großes Thema in Deutschland.|Sustainability is a big topic in Germany.|La sostenibilidad es un gran tema en Alemania.
+b509|Wir müssen sparsam mit Ressourcen umgehen.|We have to use resources sparingly.|Tenemos que usar los recursos con moderación.
+b509|Dem Team fehlen die Ressourcen.|The team lacks the resources.|Al equipo le faltan recursos.
+b510|Der Verbrauch von Strom ist gestiegen.|Electricity consumption has risen.|El consumo de electricidad aumentó.
+b510|Das Auto hat einen niedrigen Verbrauch.|The car has low fuel consumption.|El auto tiene un consumo bajo.
+b511|In Chile gibt es oft Erdbeben.|There are often earthquakes in Chile.|En Chile hay terremotos a menudo.
+b511|Beim Erdbeben hat das Haus gewackelt.|The house shook during the earthquake.|Con el terremoto la casa se movió.
+b512|Wegen der Dürre gibt es wenig Wasser.|Because of the drought there’s little water.|Por la sequía hay poca agua.
+b512|Die Dürre dauert schon drei Jahre.|The drought has already lasted three years.|La sequía ya dura tres años.
+b513|Yoga ist gut für das Wohlbefinden.|Yoga is good for well-being.|El yoga es bueno para el bienestar.
+b513|Das Wohlbefinden der Mitarbeiter ist wichtig.|The employees’ well-being is important.|El bienestar de los empleados es importante.
+b514|Die Pflege ist eine große Belastung für die Familie.|Caregiving is a big strain on the family.|El cuidado es una gran carga para la familia.
+b514|Lärm ist eine Belastung für die Gesundheit.|Noise is a strain on health.|El ruido es una carga para la salud.
+b515|Ich brauche dringend Erholung.|I urgently need a rest.|Necesito descansar urgente.
+b515|Gute Erholung!|Get some good rest!|¡Que descanses!
+b516|Die Ausstellung ist bis März zu sehen.|The exhibition can be seen until March.|La exposición se puede ver hasta marzo.
+b516|Wir gehen zur Eröffnung der Ausstellung.|We’re going to the exhibition opening.|Vamos a la inauguración de la exposición.
+b517|Die Veranstaltung ist kostenlos.|The event is free.|El evento es gratuito.
+b517|Wegen Regen fällt die Veranstaltung aus.|The event is cancelled due to rain.|El evento se suspende por la lluvia.
+b518|Ich klicke nie auf Werbung.|I never click on ads.|Nunca hago clic en la publicidad.
+b518|Sie arbeitet in der Werbung.|She works in advertising.|Trabaja en publicidad.
+b519|Die Zeitschrift erscheint monatlich.|The magazine comes out monthly.|La revista sale mensualmente.
+b519|Beim Arzt lese ich alte Zeitschriften.|At the doctor’s I read old magazines.|En el médico leo revistas viejas.
+b520|Die Bürger wählen einen neuen Bürgermeister.|The citizens are electing a new mayor.|Los ciudadanos eligen un nuevo alcalde.
+b520|Das Bürgeramt hilft den Bürgern.|The citizens’ office helps the citizens.|La oficina municipal ayuda a los ciudadanos.
+b521|Der Mietvertrag ist unbefristet.|The lease is open-ended.|El contrato de alquiler es indefinido.
+b521|Ich habe den Mietvertrag unterschrieben.|I signed the lease.|Firmé el contrato de alquiler.
+b522|Wegen der Renovierung ist das Hotel geschlossen.|The hotel is closed for renovation.|Por la renovación el hotel está cerrado.
+b522|Die Renovierung der Küche war teuer.|The kitchen renovation was expensive.|La renovación de la cocina fue cara.
+b523|Zu diesem Zeitpunkt war ich noch in Chile.|At that time I was still in Chile.|En ese momento todavía estaba en Chile.
+b523|Der Zeitpunkt ist perfekt.|The timing is perfect.|El momento es perfecto.
+b524|Er lebt seit einem Jahrzehnt in Deutschland.|He has lived in Germany for a decade.|Vive en Alemania desde hace una década.
+b524|Das war das wärmste Jahrzehnt seit langem.|It was the warmest decade in a long time.|Fue la década más cálida en mucho tiempo.
+b525|Wir leben im 21. Jahrhundert.|We live in the 21st century.|Vivimos en el siglo XXI.
+b525|Das Haus ist über ein Jahrhundert alt.|The house is over a century old.|La casa tiene más de un siglo.
+b526|Er hat Sehnsucht nach seiner Heimat.|He longs for his home country.|Siente nostalgia por su tierra.
+b526|Die Sehnsucht nach dem Sommer ist groß.|The longing for summer is strong.|Las ganas de que llegue el verano son grandes.
+b527|Die Auswanderung nach Deutschland braucht Planung.|Emigrating to Germany takes planning.|Emigrar a Alemania requiere planificación.
+b527|Nach der Auswanderung hat sie eine neue Sprache gelernt.|After emigrating she learned a new language.|Después de emigrar aprendió un idioma nuevo.
+b528|Lebensmittel sind teurer geworden.|Food has become more expensive.|Los alimentos se han encarecido.
+b528|Wir kaufen Lebensmittel für die ganze Woche.|We buy food for the whole week.|Compramos alimentos para toda la semana.
+b529|Über Geschmack kann man nicht streiten.|There’s no accounting for taste.|Sobre gustos no hay nada escrito.
+b529|Die Suppe hat keinen Geschmack.|The soup has no taste.|La sopa no tiene sabor.
+b530|Er behauptet, er war zu Hause.|He claims he was at home.|Afirma que estaba en casa.
+b530|Die Firma behauptet, das Produkt sei sicher.|The company claims the product is safe.|La empresa afirma que el producto es seguro.
+b531|Bitte berücksichtigen Sie meine Wünsche.|Please take my wishes into account.|Por favor, tenga en cuenta mis deseos.
+b531|Das Wetter haben wir nicht berücksichtigt.|We didn’t take the weather into account.|No tuvimos en cuenta el clima.
+b532|Der Helm kann schwere Verletzungen verhindern.|The helmet can prevent serious injuries.|El casco puede evitar lesiones graves.
+b532|Wir konnten den Fehler nicht verhindern.|We couldn’t prevent the mistake.|No pudimos evitar el error.
+b533|Das Argument hat mich überzeugt.|The argument convinced me.|El argumento me convenció.
+b533|Sie hat im Vorstellungsgespräch überzeugt.|She made a strong impression in the job interview.|Convenció en la entrevista de trabajo.
+b534|Die Medien beeinflussen unsere Meinung.|The media influence our opinion.|Los medios influyen en nuestra opinión.
+b534|Lass dich nicht von anderen beeinflussen.|Don’t let others influence you.|No te dejes influenciar por otros.
+b535|Ich vermeide Stress am Wochenende.|I avoid stress at the weekend.|Evito el estrés el fin de semana.
+b535|Diesen Fehler kann man leicht vermeiden.|This mistake is easy to avoid.|Este error se puede evitar fácilmente.
+b536|Die Firma fördert junge Talente.|The company supports young talent.|La empresa apoya a los talentos jóvenes.
+b536|Lesen fördert die Fantasie.|Reading fosters imagination.|Leer fomenta la imaginación.
+b537|Mein Antrag wurde abgelehnt.|My application was rejected.|Mi solicitud fue rechazada.
+b537|Sie hat die Einladung höflich abgelehnt.|She politely declined the invitation.|Rechazó la invitación con amabilidad.
+b538|Im Winter nehme ich immer zu.|I always put on weight in winter.|En invierno siempre subo de peso.
+b538|Der Verkehr nimmt jedes Jahr zu.|Traffic increases every year.|El tráfico aumenta cada año.
+b539|Es hängt davon ab, wie viel es kostet.|It depends on how much it costs.|Depende de cuánto cueste.
+b539|Viel hängt von dieser Entscheidung ab.|A lot depends on this decision.|Mucho depende de esta decisión.
+b540|Wir kaufen nachhaltige Kleidung.|We buy sustainable clothing.|Compramos ropa sostenible.
+b540|Die Firma will nachhaltiger produzieren.|The company wants to produce more sustainably.|La empresa quiere producir de forma más sostenible.
+b541|Der Zug ist nicht sehr zuverlässig.|The train isn’t very reliable.|El tren no es muy confiable.
+b541|Ich brauche einen zuverlässigen Partner.|I need a reliable partner.|Necesito un socio confiable.
+b542|Das Thema ist sehr umstritten.|The topic is very controversial.|El tema es muy polémico.
+b542|Die Entscheidung des Schiedsrichters war umstritten.|The referee’s decision was controversial.|La decisión del árbitro fue polémica.
+b543|Die Kosten sind erheblich gestiegen.|The costs have risen considerably.|Los costos han subido considerablemente.
+b543|Es gab erhebliche Probleme mit der Software.|There were considerable problems with the software.|Hubo problemas considerables con el software.
+b544|Vorsichtig, der Boden ist glatt!|Careful, the floor is slippery!|¡Cuidado, el piso está resbaloso!
+b544|Fahr vorsichtig, es schneit.|Drive carefully, it’s snowing.|Maneja con cuidado, está nevando.
+b545|Sie ist von ihrer Idee überzeugt.|She’s convinced of her idea.|Está convencida de su idea.
+b545|Ich bin nicht ganz überzeugt.|I’m not quite convinced.|No estoy del todo convencido.
+b546|Er reagiert immer gelassen.|He always reacts calmly.|Siempre reacciona con calma.
+b546|Im Urlaub bin ich viel gelassener.|On vacation I’m much more relaxed.|En vacaciones estoy mucho más relajado.
+b547|Die Kunden sind sehr anspruchsvoll.|The customers are very demanding.|Los clientes son muy exigentes.
+b547|Das ist eine anspruchsvolle Aufgabe.|That’s a demanding task.|Es una tarea exigente.
+b548|Die Küche in Berlin ist sehr vielfältig.|The food in Berlin is very diverse.|La gastronomía de Berlín es muy variada.
+b548|Seine Aufgaben sind vielfältig.|His tasks are varied.|Sus tareas son variadas.
+b549|Mehr Autos bedeuten zwangsläufig mehr Verkehr.|More cars inevitably mean more traffic.|Más autos significan inevitablemente más tráfico.
+b549|Wer viel arbeitet, macht zwangsläufig auch Fehler.|Whoever works a lot inevitably makes mistakes too.|Quien trabaja mucho inevitablemente también comete errores.
+jdata0|Datenwissenschaft verbindet Statistik und Programmierung.|Data science combines statistics and programming.|La ciencia de datos combina estadística y programación.
+jdata1|Wir suchen einen Datenwissenschaftler mit Python-Erfahrung.|We’re looking for a data scientist with Python experience.|Buscamos un científico de datos con experiencia en Python.
+jdata2|Die Datenwissenschaftlerin präsentiert ihre Ergebnisse.|The data scientist presents her results.|La científica de datos presenta sus resultados.
+jdata3|Wir sammeln die Daten jeden Tag.|We collect the data every day.|Recopilamos los datos todos los días.
+jdata4|Jeder Datensatz hat eine eindeutige ID.|Every record has a unique ID.|Cada registro tiene un ID único.
+jdata5|Ich habe keinen Zugriff auf die Datenbank.|I don’t have access to the database.|No tengo acceso a la base de datos.
+jdata6|Schick mir bitte die Tabelle als CSV.|Please send me the table as a CSV.|Mándame la tabla como CSV, por favor.
+jdata7|Wir fügen eine neue Spalte hinzu.|We’re adding a new column.|Agregamos una columna nueva.
+jdata8|Die erste Zeile enthält die Überschriften.|The first row contains the headers.|La primera fila contiene los encabezados.
+jdata9|Fehlende Werte ersetzen wir durch den Median.|We replace missing values with the median.|Reemplazamos los valores faltantes por la mediana.
+jdata10|Wir berechnen den Mittelwert pro Gruppe.|We calculate the mean for each group.|Calculamos la media por grupo.
+jdata11|Der Median des Einkommens ist gestiegen.|The median income has risen.|La mediana del ingreso subió.
+jdata12|Eine kleine Standardabweichung bedeutet wenig Streuung.|A small standard deviation means little spread.|Una desviación estándar pequeña significa poca dispersión.
+jdata13|Die Daten folgen einer Normalverteilung.|The data follow a normal distribution.|Los datos siguen una distribución normal.
+jdata14|Mit welcher Wahrscheinlichkeit kündigt der Kunde?|How likely is the customer to cancel?|¿Con qué probabilidad se va el cliente?
+jdata15|Wir ziehen eine zufällige Stichprobe.|We draw a random sample.|Sacamos una muestra aleatoria.
+jdata16|Laut Statistik regnet es hier oft im April.|According to statistics it often rains here in April.|Según las estadísticas, aquí llueve a menudo en abril.
+jdata17|Die Daten bestätigen unsere Hypothese nicht.|The data don’t confirm our hypothesis.|Los datos no confirman nuestra hipótesis.
+jdata18|Zwischen Preis und Nachfrage gibt es eine negative Korrelation.|There’s a negative correlation between price and demand.|Hay una correlación negativa entre precio y demanda.
+jdata19|Die Regression erklärt siebzig Prozent der Varianz.|The regression explains seventy percent of the variance.|La regresión explica el setenta por ciento de la varianza.
+jdata20|Wir vergleichen zwei Modelle.|We’re comparing two models.|Comparamos dos modelos.
+jdata21|Maschinelles Lernen braucht viele Daten.|Machine learning needs a lot of data.|El aprendizaje automático necesita muchos datos.
+jdata22|Die künstliche Intelligenz schreibt erste Entwürfe.|Artificial intelligence writes first drafts.|La inteligencia artificial escribe primeros borradores.
+jdata23|Wir haben einen besseren Algorithmus gefunden.|We found a better algorithm.|Encontramos un algoritmo mejor.
+jdata24|Die Vorhersage für morgen ist Regen.|The forecast for tomorrow is rain.|El pronóstico para mañana es lluvia.
+jdata25|Wir müssen die Genauigkeit verbessern.|We need to improve the accuracy.|Tenemos que mejorar la precisión.
+jdata26|Ich habe einen Fehler im Code gefunden.|I found a bug in the code.|Encontré un error en el código.
+jdata27|Die Zielvariable ist der Umsatz.|The target variable is revenue.|La variable objetivo son las ventas.
+jdata28|Das Alter ist ein wichtiges Merkmal.|Age is an important feature.|La edad es una característica importante.
+jdata29|Wir brauchen mehr Trainingsdaten.|We need more training data.|Necesitamos más datos de entrenamiento.
+jdata30|Auf den Testdaten ist das Modell schlechter.|The model does worse on the test data.|Con los datos de prueba el modelo es peor.
+jdata31|Mehr Daten helfen gegen Überanpassung.|More data helps against overfitting.|Más datos ayudan contra el sobreajuste.
+jdata32|Ich erstelle ein Diagramm für die Präsentation.|I’m making a chart for the presentation.|Hago un gráfico para la presentación.
+jdata33|Die Grafik ist schwer zu lesen.|The graphic is hard to read.|El gráfico es difícil de leer.
+jdata34|Die Auswertung der Umfrage ist fertig.|The survey analysis is finished.|La evaluación de la encuesta está lista.
+jdata35|Ich schicke dir die Analyse morgen.|I’ll send you the analysis tomorrow.|Te mando el análisis mañana.
+jdata36|Das Muster wiederholt sich jede Woche.|The pattern repeats every week.|El patrón se repite cada semana.
+jdata37|Ein einziger Ausreißer verändert den Mittelwert stark.|A single outlier changes the mean a lot.|Un solo valor atípico cambia mucho la media.
+jdata38|Ich schreibe eine SQL-Abfrage.|I’m writing an SQL query.|Escribo una consulta SQL.
+jdata39|Der Code ist gut dokumentiert.|The code is well documented.|El código está bien documentado.
+jdata40|Die wichtigste Kennzahl ist die Kundenzufriedenheit.|The most important metric is customer satisfaction.|La métrica más importante es la satisfacción del cliente.
+jdata41|Die Ergebnisse überraschen uns.|The results surprise us.|Los resultados nos sorprenden.
+jdata42|Wir werten die Daten jede Woche aus.|We analyze the data every week.|Analizamos los datos cada semana.
+jdata43|Das Bereinigen der Daten dauert am längsten.|Cleaning the data takes the longest.|Limpiar los datos es lo que más tarda.
+jdata44|Das Training dauert drei Stunden.|Training takes three hours.|El entrenamiento dura tres horas.
+jdata45|Niemand kann die Zukunft genau vorhersagen.|No one can predict the future exactly.|Nadie puede predecir el futuro con exactitud.
+jdata46|Das Ergebnis ist nicht signifikant.|The result isn’t significant.|El resultado no es significativo.
+jmedicine0|Der Patient darf heute nach Hause.|The patient can go home today.|El paciente puede irse a casa hoy.
+jmedicine1|Die Patientin hat keine Schmerzen mehr.|The patient has no more pain.|La paciente ya no tiene dolor.
+jmedicine2|Die Praxis ist am Mittwochnachmittag geschlossen.|The practice is closed on Wednesday afternoon.|La consulta está cerrada el miércoles en la tarde.
+jmedicine3|Das Wartezimmer ist heute voll.|The waiting room is full today.|La sala de espera está llena hoy.
+jmedicine4|Die Krankenschwester gibt mir eine Decke.|The nurse gives me a blanket.|La enfermera me da una manta.
+jmedicine5|Der Krankenpfleger hat Nachtdienst.|The nurse is on night shift.|El enfermero tiene turno de noche.
+jmedicine6|Für die Untersuchung müssen Sie nüchtern sein.|You must have an empty stomach for the examination.|Para el examen tiene que estar en ayunas.
+jmedicine7|Der Arzt erklärt mir die Diagnose.|The doctor explains the diagnosis to me.|El médico me explica el diagnóstico.
+jmedicine8|Die Behandlung zahlt die Krankenkasse.|Health insurance pays for the treatment.|El seguro médico paga el tratamiento.
+jmedicine9|Nach der Therapie geht es ihr besser.|After the therapy she’s feeling better.|Después de la terapia se siente mejor.
+jmedicine10|Dieses Medikament macht müde.|This medicine makes you tired.|Este medicamento da sueño.
+jmedicine11|Ohne Rezept bekommen Sie das nicht.|You can’t get that without a prescription.|Sin receta no se lo pueden dar.
+jmedicine12|Die Tabletten sind gegen Kopfschmerzen.|The pills are for headaches.|Las pastillas son para el dolor de cabeza.
+jmedicine13|Ich habe Angst vor Spritzen.|I’m afraid of injections.|Me dan miedo las inyecciones.
+jmedicine14|Hast du schon die Impfung gegen Grippe?|Have you had the flu vaccine yet?|¿Ya te pusiste la vacuna contra la gripe?
+jmedicine15|Die Krankheit ist heilbar.|The disease is curable.|La enfermedad tiene cura.
+jmedicine16|Die Symptome sind nach drei Tagen weg.|The symptoms are gone after three days.|Los síntomas desaparecen a los tres días.
+jmedicine17|Ich habe 39 Grad Fieber.|I have a fever of 39 degrees.|Tengo 39 de fiebre.
+jmedicine18|Der Schmerz ist stechend.|The pain is stabbing.|El dolor es punzante.
+jmedicine19|Gegen Husten hilft Tee mit Honig.|Tea with honey helps against a cough.|Para la tos sirve el té con miel.
+jmedicine20|Die Erkältung dauert meistens eine Woche.|A cold usually lasts a week.|El resfriado suele durar una semana.
+jmedicine21|Im Winter haben viele Leute Grippe.|In winter many people have the flu.|En invierno mucha gente tiene gripe.
+jmedicine22|Ich habe eine Entzündung im Hals.|I have an inflammation in my throat.|Tengo una inflamación en la garganta.
+jmedicine23|Er hat sich beim Fußball eine Verletzung zugezogen.|He got injured playing soccer.|Se lesionó jugando fútbol.
+jmedicine24|Ich messe jeden Morgen meinen Blutdruck.|I measure my blood pressure every morning.|Me tomo la presión todas las mañanas.
+jmedicine25|Blut spenden kann Leben retten.|Donating blood can save lives.|Donar sangre puede salvar vidas.
+jmedicine26|Im Notfall rufen Sie 112 an.|In an emergency call 112.|En caso de emergencia llame al 112.
+jmedicine27|In der Notaufnahme wartet man oft lange.|You often wait a long time in the emergency room.|En urgencias se suele esperar mucho.
+jmedicine28|Vor der Operation darf er nichts essen.|He can’t eat anything before the operation.|Antes de la operación no puede comer nada.
+jmedicine29|Die Chirurgin hat zehn Jahre Erfahrung.|The surgeon has ten years of experience.|La cirujana tiene diez años de experiencia.
+jmedicine30|Ich habe eine Allergie gegen Nüsse.|I’m allergic to nuts.|Tengo alergia a los frutos secos.
+jmedicine31|Die Krankenversicherung ist in Deutschland Pflicht.|Health insurance is mandatory in Germany.|El seguro médico es obligatorio en Alemania.
+jmedicine32|Die Krankmeldung schicke ich an die Personalabteilung.|I send the sick note to HR.|Envío la licencia médica a recursos humanos.
+jmedicine33|Ich muss meinen Termin beim Arzt absagen.|I have to cancel my doctor’s appointment.|Tengo que cancelar mi cita con el médico.
+jmedicine34|Lassen Sie sich regelmäßig untersuchen.|Get yourself checked regularly.|Hágase chequeos con regularidad.
+jmedicine35|Welcher Arzt behandelt Sie?|Which doctor is treating you?|¿Qué médico lo atiende?
+jmedicine36|Mir tut der Rücken weh.|My back hurts.|Me duele la espalda.
+jmedicine37|Atmen Sie tief ein.|Breathe in deeply.|Respire hondo.
+jit0|Wir testen die neue Software.|We’re testing the new software.|Probamos el software nuevo.
+jit1|Die Anwendung gibt es für Android und iPhone.|The app is available for Android and iPhone.|La aplicación está disponible para Android y iPhone.
+jit2|Welches Programm benutzt du für Fotos?|Which program do you use for photos?|¿Qué programa usas para las fotos?
+jit3|Unser Entwickler arbeitet aus Spanien.|Our developer works from Spain.|Nuestro desarrollador trabaja desde España.
+jit4|Die Entwicklerin hat die App gebaut.|The developer built the app.|La desarrolladora construyó la app.
+jit5|Der Server läuft in Frankfurt.|The server runs in Frankfurt.|El servidor funciona en Fráncfort.
+jit6|Ich bin nicht mit dem Netzwerk verbunden.|I’m not connected to the network.|No estoy conectado a la red.
+jit7|Wir bauen eine neue Schnittstelle für die Kunden.|We’re building a new interface for the customers.|Construimos una nueva interfaz para los clientes.
+jit8|Die Datei ist zu groß für eine E-Mail.|The file is too big for an email.|El archivo es demasiado grande para un correo.
+jit9|Ich erstelle einen neuen Ordner.|I’m creating a new folder.|Creo una carpeta nueva.
+jit10|Ich habe mein Passwort vergessen.|I forgot my password.|Olvidé mi contraseña.
+jit11|Jeder Benutzer hat eigene Rechte.|Each user has their own permissions.|Cada usuario tiene sus propios permisos.
+jit12|Die Sicherheit der Daten ist wichtig.|Data security is important.|La seguridad de los datos es importante.
+jit13|Nach der Aktualisierung läuft alles schneller.|After the update everything runs faster.|Después de la actualización todo funciona más rápido.
+jit14|Die neue Version kommt nächste Woche.|The new version comes out next week.|La nueva versión sale la próxima semana.
+jit15|Was steht in der Fehlermeldung?|What does the error message say?|¿Qué dice el mensaje de error?
+jit16|Mein Handy hat zu wenig Speicher.|My phone doesn’t have enough storage.|Mi celular tiene muy poca memoria.
+jit17|Ich speichere meine Fotos in der Cloud.|I store my photos in the cloud.|Guardo mis fotos en la nube.
+jit18|Auf der deutschen Tastatur sind Y und Z vertauscht.|On the German keyboard Y and Z are swapped.|En el teclado alemán la Y y la Z están cambiadas.
+jit19|Ich arbeite mit zwei Bildschirmen.|I work with two screens.|Trabajo con dos pantallas.
+jit20|Ich brauche eine neue Maus.|I need a new mouse.|Necesito un mouse nuevo.
+jit21|Der Drucker druckt nur schwarz-weiß.|The printer only prints black and white.|La impresora solo imprime en blanco y negro.
+jit22|Wer leitet das Projekt?|Who is leading the project?|¿Quién dirige el proyecto?
+jit23|Ich habe die Datei nicht gespeichert.|I didn’t save the file.|No guardé el archivo.
+jit24|Kann ich das Dokument herunterladen?|Can I download the document?|¿Puedo descargar el documento?
+jit25|Bitte lade deine Fotos bis Freitag hoch.|Please upload your photos by Friday.|Sube tus fotos antes del viernes, por favor.
+jit26|Ich muss das Programm neu installieren.|I have to reinstall the program.|Tengo que reinstalar el programa.
+jit27|Ich kann mich nicht anmelden.|I can’t log in.|No puedo iniciar sesión.
+jit28|Sie programmiert Apps für Banken.|She programs apps for banks.|Programa apps para bancos.
+jit29|Die App stürzt beim Start ab.|The app crashes on start-up.|La app se cae al abrirla.
+joffice0|Das Unternehmen wurde 1990 gegründet.|The company was founded in 1990.|La empresa se fundó en 1990.
+joffice1|Die Mitarbeiter arbeiten zwei Tage im Homeoffice.|The employees work from home two days a week.|Los empleados trabajan dos días desde casa.
+joffice2|Unsere Mitarbeiterin spricht fließend Spanisch.|Our employee speaks fluent Spanish.|Nuestra empleada habla español con fluidez.
+joffice3|Welche Abteilung ist dafür zuständig?|Which department is responsible for that?|¿Qué departamento se encarga de eso?
+joffice4|Die Sitzung dauert länger als geplant.|The meeting is taking longer than planned.|La reunión está durando más de lo previsto.
+joffice5|Der erste Punkt auf der Tagesordnung ist das Budget.|The first item on the agenda is the budget.|El primer punto del orden del día es el presupuesto.
+joffice6|Die Präsentation hat zwanzig Folien.|The presentation has twenty slides.|La presentación tiene veinte diapositivas.
+joffice7|Ich schreibe einen Bericht über das Projekt.|I’m writing a report on the project.|Escribo un informe sobre el proyecto.
+joffice8|Das Dokument liegt im gemeinsamen Ordner.|The document is in the shared folder.|El documento está en la carpeta compartida.
+joffice9|Ich habe den Vertrag noch nicht unterschrieben.|I haven’t signed the contract yet.|Todavía no firmo el contrato.
+joffice10|Der Kunde hat sich beschwert.|The customer complained.|El cliente se quejó.
+joffice11|Die Kundin möchte den Chef sprechen.|The customer wants to speak to the manager.|La clienta quiere hablar con el jefe.
+joffice12|Das Angebot gilt bis Ende des Monats.|The offer is valid until the end of the month.|La oferta es válida hasta fin de mes.
+joffice13|Bitte schicken Sie uns die Rechnung per E-Mail.|Please send us the invoice by email.|Envíenos la factura por correo, por favor.
+joffice14|Der Umsatz im Dezember ist am höchsten.|Revenue is highest in December.|Las ventas son más altas en diciembre.
+joffice15|Die Firma macht keinen Gewinn.|The company isn’t making a profit.|La empresa no tiene ganancias.
+joffice16|Die Kosten für das Projekt sind zu hoch.|The costs of the project are too high.|Los costos del proyecto son demasiado altos.
+joffice17|Wie hoch ist das Gehalt?|How high is the salary?|¿Cuánto es el sueldo?
+joffice18|Wir haben die Frist verpasst.|We missed the deadline.|Se nos pasó el plazo.
+joffice19|Wir haben unser Ziel erreicht.|We reached our goal.|Alcanzamos nuestro objetivo.
+joffice20|Das ist keine leichte Aufgabe.|That’s not an easy task.|No es una tarea fácil.
+joffice21|Danke für Ihre Bewerbung.|Thank you for your application.|Gracias por su postulación.
+joffice22|Ich bin nervös vor dem Vorstellungsgespräch.|I’m nervous before the job interview.|Estoy nervioso antes de la entrevista de trabajo.
+joffice23|Der Lebenslauf sollte nicht länger als zwei Seiten sein.|A CV shouldn’t be longer than two pages.|El currículum no debería tener más de dos páginas.
+joffice24|Sie hat viel Erfahrung im Verkauf.|She has a lot of experience in sales.|Tiene mucha experiencia en ventas.
+joffice25|Nach Feierabend gehe ich joggen.|After work I go jogging.|Después del trabajo salgo a correr.
+joffice26|Hast du den Vertrag schon unterschrieben?|Have you signed the contract yet?|¿Ya firmaste el contrato?
+joffice27|Die Sitzung wird auf Donnerstag verschoben.|The meeting is being moved to Thursday.|La reunión se pasa al jueves.
+joffice28|Wir haben einen Preis vereinbart.|We agreed on a price.|Acordamos un precio.
+joffice29|Ich möchte zum Monatsende kündigen.|I’d like to resign at the end of the month.|Quiero renunciar a fin de mes.
+jengineering0|Mein Vater ist Ingenieur bei Siemens.|My father is an engineer at Siemens.|Mi padre es ingeniero en Siemens.
+jengineering1|Die Ingenieurin berechnet die Kosten.|The engineer calculates the costs.|La ingeniera calcula los costos.
+jengineering2|Die Maschine ist zu alt.|The machine is too old.|La máquina es demasiado antigua.
+jengineering3|Das Werkzeug liegt in der Kiste.|The tool is in the box.|La herramienta está en la caja.
+jengineering4|Die neue Anlage spart viel Energie.|The new plant saves a lot of energy.|La nueva instalación ahorra mucha energía.
+jengineering5|In der Fabrik arbeiten 300 Menschen.|300 people work in the factory.|En la fábrica trabajan 300 personas.
+jengineering6|Die Produktion läuft wieder.|Production is running again.|La producción está funcionando de nuevo.
+jengineering7|Wir bestellen neue Bauteile.|We’re ordering new components.|Pedimos componentes nuevos.
+jengineering8|Der Motor startet nicht.|The engine won’t start.|El motor no arranca.
+jengineering9|Die Maschine bringt volle Leistung.|The machine delivers full power.|La máquina rinde a plena potencia.
+jengineering10|Solarenergie wird immer günstiger.|Solar energy is getting cheaper and cheaper.|La energía solar es cada vez más barata.
+jengineering11|Der Strom kommt aus Windkraft.|The electricity comes from wind power.|La electricidad viene de la energía eólica.
+jengineering12|Vorsicht, die Leitung steht unter Spannung!|Careful, the wire is live!|¡Cuidado, el cable tiene tensión!
+jengineering13|Wir messen den Druck im Reifen.|We measure the pressure in the tire.|Medimos la presión del neumático.
+jengineering14|Die Temperatur darf nicht über 80 Grad steigen.|The temperature mustn’t rise above 80 degrees.|La temperatura no debe pasar de 80 grados.
+jengineering15|Das Gewicht des Bauteils beträgt zwei Kilo.|The component weighs two kilos.|El componente pesa dos kilos.
+jengineering16|Wir wiederholen die Messung.|We’re repeating the measurement.|Repetimos la medición.
+jengineering17|Wir halten uns an den Plan.|We’re sticking to the plan.|Nos atenemos al plan.
+jengineering18|Die Zeichnung zeigt alle Maße.|The drawing shows all the dimensions.|El plano muestra todas las medidas.
+jengineering19|Nach der Wartung läuft die Maschine besser.|After maintenance the machine runs better.|Después de el mantenimiento la máquina funciona mejor.
+jengineering20|Wer die Sicherheitsvorschriften nicht beachtet, riskiert Unfälle.|Anyone who ignores the safety rules risks accidents.|Quien no respeta las normas de seguridad arriesga accidentes.
+jengineering21|Die Qualität der Teile ist sehr gut.|The quality of the parts is very good.|La calidad de las piezas es muy buena.
+jengineering22|Welches Material nehmen wir für das Gehäuse?|Which material shall we use for the casing?|¿Qué material usamos para la carcasa?
+jengineering23|Stahl ist stabil, aber schwer.|Steel is strong but heavy.|El acero es resistente, pero pesado.
+jengineering24|Die Baustelle ist am Wochenende geschlossen.|The construction site is closed at the weekend.|La obra está cerrada el fin de semana.
+jengineering25|Wie misst man die Spannung?|How do you measure the voltage?|¿Cómo se mide el voltaje?
+jengineering26|Der Techniker repariert die Heizung.|The technician is repairing the heating.|El técnico repara la calefacción.
+jengineering27|Die Firma entwickelt Elektroautos.|The company develops electric cars.|La empresa desarrolla autos eléctricos.
+jengineering28|Hier wird eine neue Schule gebaut.|A new school is being built here.|Aquí se está construyendo un nuevo colegio.
+jengineering29|Bitte prüfen Sie die Rechnung.|Please check the invoice.|Revise la factura, por favor.
+jteaching0|Die Lehrerin lobt die Klasse.|The teacher praises the class.|La profesora felicita al curso.
+jteaching1|Der Schüler kommt immer zu spät.|The pupil is always late.|El alumno siempre llega tarde.
+jteaching2|Die Schülerin liest sehr gut vor.|The pupil reads aloud very well.|La alumna lee muy bien en voz alta.
+jteaching3|Viele Studenten jobben neben dem Studium.|Many students work alongside their studies.|Muchos estudiantes trabajan mientras estudian.
+jteaching4|Unsere Klasse macht einen Ausflug.|Our class is going on a trip.|Nuestro curso sale de excursión.
+jteaching5|Im Klassenzimmer gibt es einen Beamer.|There’s a projector in the classroom.|En la sala de clases hay un proyector.
+jteaching6|Heute fällt der Unterricht aus.|Class is cancelled today.|Hoy no hay clases.
+jteaching7|Welches Fach unterrichten Sie?|Which subject do you teach?|¿Qué asignatura enseña?
+jteaching8|Die Hausaufgabe ist für Montag.|The homework is for Monday.|La tarea es para el lunes.
+jteaching9|Ich lerne für die Prüfung.|I’m studying for the exam.|Estudio para el examen.
+jteaching10|In Deutschland ist die Eins die beste Note.|In Germany a one is the best grade.|En Alemania el uno es la mejor nota.
+jteaching11|Sie hat ein sehr gutes Zeugnis.|She has a very good report card.|Tiene muy buenas notas en el boletín.
+jteaching12|Der Lehrer wischt die Tafel ab.|The teacher wipes the board.|El profesor borra la pizarra.
+jteaching13|Ich habe mein Heft zu Hause vergessen.|I left my notebook at home.|Olvidé mi cuaderno en casa.
+jteaching14|Der Stift schreibt nicht mehr.|The pen doesn’t write anymore.|El lápiz ya no escribe.
+jteaching15|Diese Übung ist zu leicht.|This exercise is too easy.|Este ejercicio es demasiado fácil.
+jteaching16|Wir machen eine kurze Pause.|We’re taking a short break.|Hacemos una pausa corta.
+jteaching17|Am Dienstag habe ich laut Stundenplan Sport.|According to the timetable I have PE on Tuesday.|Según el horario, el martes tengo educación física.
+jteaching18|Im nächsten Semester mache ich ein Praktikum.|Next semester I’m doing an internship.|El próximo semestre hago la práctica.
+jteaching19|Die Vorlesung fängt um zehn an.|The lecture starts at ten.|La clase empieza a las diez.
+jteaching20|Schlag das Wort im Wörterbuch nach.|Look the word up in the dictionary.|Busca la palabra en el diccionario.
+jteaching21|Wir wiederholen heute die Grammatik.|Today we’re reviewing the grammar.|Hoy repasamos la gramática.
+jteaching22|Er unterrichtet an einer Grundschule.|He teaches at a primary school.|Enseña en una escuela primaria.
+jteaching23|Kannst du mir erklären, wie das funktioniert?|Can you explain to me how it works?|¿Me puedes explicar cómo funciona?
+jteaching24|Übung macht den Meister.|Practice makes perfect.|La práctica hace al maestro.
+jteaching25|Kannst du den Satz wiederholen?|Can you repeat the sentence?|¿Puedes repetir la frase?
+jteaching26|Bitte korrigier meine Fehler.|Please correct my mistakes.|Corrige mis errores, por favor.
+jteaching27|Hast du die Fahrprüfung bestanden?|Did you pass your driving test?|¿Aprobaste el examen de manejo?
+u0|Er spricht so schnell, ich verstehe nur Bahnhof.|He speaks so fast, it’s all Greek to me.|Habla tan rápido que no entiendo nada.
+u1|Du hast wohl Tomaten auf den Augen, das Schild ist doch riesig!|You must be blind, the sign is huge!|¡Parece que no ves, si el letrero es enorme!
+u2|Das ist nicht mein Bier, frag den Chef.|That’s not my problem, ask the boss.|No es asunto mío, pregúntale al jefe.
+u3|Ich drücke dir die Daumen für die Prüfung.|I’ll keep my fingers crossed for your exam.|Cruzo los dedos por tu examen.
+u4|Wir haben Schwein gehabt, es hat erst danach geregnet.|We were lucky, it only rained afterwards.|Tuvimos suerte, llovió recién después.
+u5|Auf der Party gestern hat der Bär gesteppt.|The party yesterday was buzzing.|La fiesta de ayer estuvo buenísima.
+u6|Ich habe die Nase voll von dieser Baustelle.|I’m fed up with this construction site.|Estoy harto de esta obra.
+u7|Alles hat ein Ende, nur die Wurst hat zwei – auch dieser Kurs.|Everything comes to an end – this course too.|Todo tiene un final – también este curso.
+u8|Wenn du denkst, ich mache das allein, bist du auf dem Holzweg.|If you think I’ll do it alone, you’re barking up the wrong tree.|Si crees que lo haré solo, estás equivocado.
+u9|Sein ständiges Jammern geht mir auf den Keks.|His constant whining gets on my nerves.|Sus quejas constantes me sacan de quicio.
+u10|Der Bus kommt pünktlich? Ich glaube, mein Schwein pfeift!|The bus is on time? I don’t believe it!|¿El bus llega puntual? ¡No lo puedo creer!
+u11|Eine Wohnung ohne Besichtigung? Das ist die Katze im Sack kaufen.|An apartment without a viewing? That’s buying a pig in a poke.|¿Un departamento sin visitarlo? Eso es comprar a ciegas.
+u12|Hör auf, um den heißen Brei zu reden.|Stop beating around the bush.|Deja de darle vueltas al asunto.
+u13|Ob wir heute oder morgen fahren, ist mir Wurst.|Whether we go today or tomorrow, I don’t care.|Me da igual si vamos hoy o mañana.
+u14|Ich bin beim Essen ins Fettnäpfchen getreten.|I put my foot in it at dinner.|Metí la pata en la cena.
