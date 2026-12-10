@@ -65,8 +65,8 @@ swap("try{ if(window.claude&&claude.use) claude.use('sample')", "try{ if(false) 
 const SB_LIB = 'vendor/supabase-2.117.2.js';
 const sbCfg = Object.assign(JSON.parse(fs.readFileSync(path.join(__dirname, 'supabase.json'), 'utf8')), { lib: SB_LIB });
 swap('\ncloudInit();', '\nvar SB_CFG=' + JSON.stringify(sbCfg) + ';\n' + fs.readFileSync(path.join(__dirname, 'cloud-web.js'), 'utf8') + '\ncloudInit();');
-swap("(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+'</p>'",
-     "(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+'</p>'+(SAMPLE?'':'<p class=\"note\">'+tl('Coming soon: AI that corrects each reply.')+'</p>')");
+swap("(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+' '+tl('It counts as done when 75% of your replies are right.')+'</p>'",
+     "(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+' '+tl('It counts as done when 75% of your replies are right.')+'</p>'+(SAMPLE?'':'<p class=\"note\">'+tl('Coming soon: AI that corrects each reply.')+'</p>')");
 swap("    if(SAMPLE) h+=tl('<div class=\"story\"><b>A new story with your words</b>",
      "    if(!SAMPLE) h+='<div class=\"story\"><b>'+tl('A new story with your words')+'</b><span class=\"exen\">'+tl('Coming soon: new stories written by AI with the words you are learning.')+'</span></div>';\n    if(SAMPLE) h+=tl('<div class=\"story\"><b>A new story with your words</b>");
 // Install card (tools/install-web.js): on Hoy after two days of practice, and always in Yo. INST_PLAY = Google Play link once the app is live there.
