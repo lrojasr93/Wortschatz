@@ -17,6 +17,17 @@ Haz los pasos en este orden. El orden de 1 y 2 importa: si pones el repo en priv
 6. Abre rumboalemania.com, /app y /en en el móvil y revisa que todo cargue. Avísame y lo reviso yo también.
 7. En GitHub: repo → **Settings → Pages** → Source: **None** (apaga GitHub Pages).
 
+## 1b. Email propio con Resend (después del paso 1.3, unos 20 minutos)
+
+1. Resend → **Domains → Add domain** → `rumboalemania.com` (región: Ireland / eu-west-1).
+2. Resend te muestra varios registros (MX, TXT de SPF y TXT de DKIM). Cópialos en **Cloudflare → rumboalemania.com → DNS → Records → Add record**, uno por uno, con el proxy (nube naranja) **apagado**. Luego en Resend toca **Verify**.
+3. Resend → **API Keys → Create API key** → permiso **Sending access**, dominio rumboalemania.com. Cópiala (solo se ve una vez).
+4. Supabase → **Authentication → Emails → SMTP Settings** → Enable custom SMTP:
+   - Sender email: `hola@rumboalemania.com` · Sender name: `Rumbo Alemania`
+   - Host: `smtp.resend.com` · Port: `465` · Username: `resend` · Password: la API key
+5. Supabase → **Authentication → Rate Limits**: sube "emails per hour" a 30 o más.
+6. Prueba: entra a rumboalemania.com/app con otro email tuyo y revisa que llegue el código.
+
 ## 2. Poner el repositorio en privado (2 minutos)
 
 GitHub → repo → **Settings → General → Danger Zone → Change visibility → Private**. Cloudflare sigue publicando igual.
