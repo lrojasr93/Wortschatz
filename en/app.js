@@ -11,6 +11,7 @@ Object.assign(ES,LANG==='es'?{"Not passed yet":"Todavía no está aprobada","Not
 function passN(n){return Math.ceil(n*0.75)}
 function needTxt(s,n){return tl(s).replace('{n}',passN(n)).replace('{m}',n)}
 function tl(s){return LANG==='es'&&ES.hasOwnProperty(s)?ES[s]:s}
+Object.assign(ES,LANG==='es'?{"Mute all sounds and vibration":"Silenciar todos los sonidos y la vibración","Silences pronunciation, answer sounds and vibration in this app, whether your phone is on sound, vibrate or silent.":"Silencia la pronunciación, los sonidos de respuesta y la vibración en esta app, tengas el celular con sonido, vibración o en silencio.","Sound is off. Turn it on in Me → Progress.":"El sonido está silenciado. Actívalo en Yo → Progreso.","All sounds muted":"Todos los sonidos silenciados","Sounds on":"Sonidos activados","Muted":"Silenciado","Sounds for right and wrong answers":"Sonidos para respuestas correctas e incorrectas"}:{});
 function PL(n,a,b,c,d){return LANG==='es'?(n===1?c:d):(n===1?a:b)}
 function catL(c){return LANG==='es'&&CATL[c]||c}
 function applyLang(){
@@ -1060,6 +1061,7 @@ function shownStreak(){
   return (g<=0||(S.streak&&g<=((S.ch&&S.ch.freeze)||0)))?S.streak:0;
 }
 function speak(text){
+  if(S.mute){var now=Date.now();if(now-(speak._t||0)>4000){speak._t=now;toast(tl('Sound is off. Turn it on in Me → Progress.'))}return}
   try{
     var u=new SpeechSynthesisUtterance(text);
     u.lang=voiceLang(); u.rate=voiceRate(); var vv=pickVoice(u.lang); if(vv) u.voice=vv;
@@ -4460,7 +4462,7 @@ function fbk(ok,ans){return '<div class="fbk '+(ok?'ok':'bad')+'" role="status">
 var _ac=null;
 function sfx(ok){
   exAns(ok);
-  if(S.sfx===false) return;
+  if(S.sfx===false||S.mute) return;
   try{
     _ac=_ac||new (window.AudioContext||window.webkitAudioContext)();
     var t=_ac.currentTime, notes=ok?[[660,0],[880,.09]]:[[220,0],[196,.12]];
@@ -4547,8 +4549,8 @@ function lvShow(){
     (nx?tl('You met every LV goal. Next stop: NX.').replace('LV',lv).replace('NX',nx):tl('You finished the whole path up to B2. Wahnsinn!'))+'</p>'+
     '<button class="btn wide big" data-a="lvupx">'+(nx?tl('On to NX').replace('NX',nx)+' →':tl('Continue'))+'</button></div>';
   document.body.appendChild(d); gc('level-'+lv,1);
-  if(S.sfx!==false){try{_ac=_ac||new (window.AudioContext||window.webkitAudioContext)();var t=_ac.currentTime;[[523,0],[659,.12],[784,.24],[1047,.4]].forEach(function(n){var o=_ac.createOscillator(),g=_ac.createGain();o.type='triangle';o.frequency.value=n[0];g.gain.setValueAtTime(0.0001,t+n[1]);g.gain.exponentialRampToValueAtTime(0.18,t+n[1]+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+n[1]+(n[1]>.3?0.6:0.2));o.connect(g);g.connect(_ac.destination);o.start(t+n[1]);o.stop(t+n[1]+0.7)})}catch(e){}}
-  try{if(navigator.vibrate)navigator.vibrate([60,40,60,40,120])}catch(e){}
+  if(S.sfx!==false&&!S.mute){try{_ac=_ac||new (window.AudioContext||window.webkitAudioContext)();var t=_ac.currentTime;[[523,0],[659,.12],[784,.24],[1047,.4]].forEach(function(n){var o=_ac.createOscillator(),g=_ac.createGain();o.type='triangle';o.frequency.value=n[0];g.gain.setValueAtTime(0.0001,t+n[1]);g.gain.exponentialRampToValueAtTime(0.18,t+n[1]+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t+n[1]+(n[1]>.3?0.6:0.2));o.connect(g);g.connect(_ac.destination);o.start(t+n[1]);o.stop(t+n[1]+0.7)})}catch(e){}}
+  try{if(!S.mute&&navigator.vibrate)navigator.vibrate([60,40,60,40,120])}catch(e){}
   var b=d.querySelector('button'); if(b) b.focus();
 }
 function curLevel(){for(var i=startIdx();i<LV.length;i++) if(!levelDone(LV[i])) return LV[i]; return null}
@@ -4769,7 +4771,8 @@ function vProg(){
   h+='<div class="panel"><div class="goalrow">'+ring(n,g,72)+'<div><h2 style="margin:0">'+Math.min(n,g)+' / '+g+tl('</h2><p class="sub" style="margin:0">answers today · streak ')+shownStreak()+PL(shownStreak(),' day',' days',' día',' días')+'</p></div></div>';
   h+=tl('<p class="qlabel" style="margin-top:14px">Daily goal</p><div class="lvls" role="group" aria-label="Daily goal">')+GOALS.map(function(x){return '<button data-a="setgoal" data-v="'+x+'" aria-pressed="'+(g===x)+'">'+x+'</button>'}).join('')+'</div>';
   h+=tl('<p class="sub" style="margin:0">Every answer counts: cards, quizzes, sentences, verbs, conversations and stories.</p>');
-  h+=tl('<div class="sfx"><span>Sounds for right and wrong answers</span><button class="chip" data-a="sfxt" aria-pressed="')+(S.sfx!==false)+'">'+(S.sfx!==false?tl('On'):tl('Off'))+'</button></div>'+
+  h+='<div class="sfx"><span>'+tl('Mute all sounds and vibration')+'</span><button class="chip" data-a="mutet" aria-pressed="'+!!S.mute+'">'+(S.mute?tl('On'):tl('Off'))+'</button></div><p class="ghint" style="margin:0 0 6px">'+tl('Silences pronunciation, answer sounds and vibration in this app, whether your phone is on sound, vibrate or silent.')+'</p>';
+  h+=(S.mute?'<div class="sfx"><span>'+tl('Sounds for right and wrong answers')+'</span><button class="chip" disabled aria-disabled="true">'+tl('Muted')+'</button></div>':tl('<div class="sfx"><span>Sounds for right and wrong answers</span><button class="chip" data-a="sfxt" aria-pressed="')+(S.sfx!==false)+'">'+(S.sfx!==false?tl('On'):tl('Off'))+'</button></div>')+
     '<div class="sfx"><span>'+tl('Short tips before exercises')+'</span><button class="chip" data-a="tipoff" aria-pressed="'+!S.tipsOff+'">'+(!S.tipsOff?tl('On'):tl('Off'))+'</button></div>'+vAudioSet()+'</div>';
   var cur=curLevel(), si=startIdx();
   h+=tl('<h3 class="rt" style="margin:18px 0 4px">Your path</h3>');
@@ -5254,6 +5257,7 @@ var A={
   tipx:function(){render()},
   tipoff:function(){S.tipsOff=!S.tipsOff;save();render()},
   sfxt:function(){S.sfx=S.sfx===false;save();render();if(S.sfx)sfx(true)},
+  mutet:function(){S.mute=!S.mute;if(S.mute){try{speechSynthesis.cancel()}catch(e){}}save();render();toast(S.mute?tl('All sounds muted'):tl('Sounds on'))},
   setgoal:function(d){S.goal=+d.v;save();render()},
   drgo:function(d){var k=d.v||'contr';ui.dr={k:k,qs:freshFirst(DRILLS[k].items,function(c){return 'dr:'+k+':'+c[0]}).slice(0,10).map(function(c){return {q:c[0],ans:c[1],opts:shuffle([c[1]].concat(c[2])),why:c[3]}}),i:0,ok:0,picked:null};ui.tab=ui.msub='rules';render();document.getElementById('main').scrollTop=0},
   drpick:function(d){var q=ui.dr;if(!q||q.picked!==null)return;q.picked=d.v;var c=q.qs[q.i];var ok=d.v===c.ans;seenMark('dr:'+q.k+':'+c.q);sfx(ok);if(ok)q.ok++;tick();save();render()},
@@ -5596,7 +5600,7 @@ function dcPlay(slow){var q=ui.dc;if(!q||q.i>=q.qs.length)return;RATE_MUL=slow?.
 function vDict(){
   var q=ui.dc, h='';
   if(!q){
-    h+='<div class="panel"><h2>Dictado</h2><p class="sub">Escuchas una frase en inglés y la escribes tal cual. Entrena el oído para el inglés hablado rápido y con distintos acentos.</p>'+vAudioSet()+
+    h+='<div class="panel"><h2>Dictado</h2><p class="sub">Escuchas una frase en inglés y la escribes tal cual. Entrena el oído para el inglés hablado rápido y con distintos acentos.</p>'+(S.mute?'<div class="gres a-die"><p>Tienes todos los sonidos silenciados y el dictado necesita audio.</p><button class="btn ghost" data-a="mutet">Activar sonidos</button></div>':'')+vAudioSet()+
       '<p class="ghint" style="margin-top:10px">Frases hasta tu nivel'+(curLevel()?', '+curLevel():'')+'. Desde B1 también salen frases de las historias.</p>'+
       '<button class="btn wide" data-a="dcstart">Empezar</button></div>';
     return h;
