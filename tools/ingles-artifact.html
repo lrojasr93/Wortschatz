@@ -528,6 +528,10 @@ var ES={"All":"Todos","Separable":"Separables","No ge-":"Sin ge-","Perfect tense
 var ESD={w:{},v:{},c:{},s:{},p:{}};
 var CATL={"All":"Todas","My job":"Mi trabajo","Idioms":"Modismos","Basics":"Básico","Food":"Comida","Home":"Casa","Travel":"Viajes","People":"Personas","Body":"Cuerpo","Clothes":"Ropa","Time":"Tiempo","Nature":"Naturaleza","Work":"Trabajo","City":"Ciudad","Verbs":"Verbos","Adjectives":"Adjetivos","Data science":"Ciencia de datos","Medicine":"Medicina","IT / Software":"TI / Software","Business / Office":"Negocios / Oficina","Engineering":"Ingeniería","Teaching":"Docencia"};
 var NAVL={"today":"Hoy","path":"Aprender","practice":"Practicar","chal":"Desafíos","me":"Yo"};
+Object.assign(ES,LANG==='es'?{"Not passed yet":"Todavía no está aprobada","Not learned yet":"Todavía no están aprendidos","You need {n} of {m} to pass. Use fewer hints and try again.":"Necesitas {n} de {m} para aprobar. Usa menos pistas e inténtalo de nuevo.","You need {n} of {m} to pass. Read it once more and listen again.":"Necesitas {n} de {m} para aprobar. Léela una vez más y vuelve a escucharla.","You need {n} of {m} to learn them. Study the 5 verbs again and retry.":"Necesitas {n} de {m} para darlos por aprendidos. Estudia los 5 verbos de nuevo y vuelve a intentarlo.","Try again":"Intentar de nuevo","It counts as done when 75% of your replies are right.":"Cuenta como hecha cuando aciertas el 75 % de tus respuestas.","Conversation done":"Conversación terminada","Do it again":"Repetir","Choose another":"Elegir otra","More stories":"Más historias","Study these 5 again":"Estudiar estos 5 otra vez","Back to verbs":"Volver a verbos"}:{});
+// Minimum to pass a conversation, story or verb lesson: 75% (3/4, 3/3, 8/10)
+function passN(n){return Math.ceil(n*0.75)}
+function needTxt(s,n){return tl(s).replace('{n}',passN(n)).replace('{m}',n)}
 function tl(s){return LANG==='es'&&ES.hasOwnProperty(s)?ES[s]:s}
 function PL(n,a,b,c,d){return LANG==='es'?(n===1?c:d):(n===1?a:b)}
 function catL(c){return LANG==='es'&&CATL[c]||c}
@@ -2709,7 +2713,7 @@ function vConv(){
   var h='', q=ui.cv;
   if(!q){
     var done=S.conv||{};
-    h+=tl('<div class="panel"><h2>Conversation</h2><p class="sub">Chat in German. Read what the other person says, then write your reply. Use the hints if you get stuck. ')+(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+'</p>';
+    h+=tl('<div class="panel"><h2>Conversation</h2><p class="sub">Chat in German. Read what the other person says, then write your reply. Use the hints if you get stuck. ')+(SAMPLE?tl('Claude checks each reply and corrects it.'):tl('Your reply is compared with a model answer and its key words.'))+' '+tl('It counts as done when 75% of your replies are right.')+'</p>';
     h+=tl('<div class="lvls" role="group" aria-label="Level" style="grid-template-columns:repeat(')+convLevels().length+',1fr)">'+convLevels().map(function(l){return '<button data-a="cvl" data-v="'+l+'" aria-pressed="'+(ui.cvl===l)+'">'+l+'</button>'}).join('')+'</div>';
     h+='<p class="sub" style="margin-bottom:10px">'+{A1:tl('Beginner: short, simple sentences.'),A2:tl('Elementary: everyday situations, past tense.'),B1:tl('Intermediate: work and opinions, linking words.'),B2:tl('Upper intermediate: arguing, explaining results, polite complaints.'),C1:'Avanzado: entrevistas, reuniones, presentaciones y reclamos formales.',C2:'Maestría: convencer, dar malas noticias y mediar.'}[ui.cvl]+'</p>';
     h+='<div class="opts">'+CONVS.filter(function(c){return c.lv===ui.cvl}).map(function(c){return '<button class="opt" data-a="cvstart" data-v="'+c.id+'">'+(done[c.id]?tl('<span class="tick" aria-label="done">✓</span>'):'')+'<b>'+esc(c.t)+'</b><span class="exen">'+esc(c.set)+'</span></button>'}).join('')+'</div></div>';
@@ -2718,7 +2722,8 @@ function vConv(){
   if(q.i>=q.items.length){
     var sc=Math.round(q.score*10)/10;
     if(q.review) return h+doneReview(sc,q.items.length);
-    return h+tl('<div class="done"><h2>Conversation done</h2><div class="score">')+sc+'/'+q.items.length+'</div><p class="sub">'+(sc>=q.items.length*0.75?tl('Great chat. Try the next one or a higher level.'):tl('Good practice. Try it again with fewer hints.'))+'</p><button class="btn wide" data-a="cvstart" data-v="'+q.items[0].c.id+tl('">Do it again</button><button class="btn ghost wide" data-a="cvexit">Choose another</button></div>');
+    var cpass=sc>=passN(q.items.length);
+    return h+'<div class="done"><h2>'+(cpass?tl('Conversation done'):tl('Not passed yet'))+'</h2><div class="score">'+sc+'/'+q.items.length+'</div><p class="sub">'+(cpass?tl('Great chat. Try the next one or a higher level.'):esc(needTxt('You need {n} of {m} to pass. Use fewer hints and try again.',q.items.length)))+'</p><button class="btn wide" data-a="cvstart" data-v="'+q.items[0].c.id+'">'+(cpass?tl('Do it again'):tl('Try again'))+'</button><button class="btn ghost wide" data-a="cvexit">'+tl('Choose another')+'</button></div>';
   }
   var it=q.items[q.i], c=it.c, t=c.turns[it.i], r=q.res;
   h+=tl('<div class="qtop"><button class="link exit" data-a="cvexit">✕ Exit</button></div><div class="prog"><i style="width:')+Math.round(q.i/q.items.length*100)+'%"></i></div>';
@@ -2959,6 +2964,7 @@ function vVerbs(){
   if(q.i>=q.qs.length){
     if(q.ch) return chDone(q);
     if(q.review) return doneReview(q.score,q.qs.length);
+    if(q.learn&&q.score<passN(q.qs.length)) return '<div class="done"><h2>'+tl('Not learned yet')+'</h2><div class="score">'+q.score+'/'+q.qs.length+'</div><p class="sub">'+esc(needTxt('You need {n} of {m} to learn them. Study the 5 verbs again and retry.',q.qs.length))+'</p><button class="btn wide" data-a="vlstudy">'+tl('Study these 5 again')+'</button><button class="btn ghost wide" data-a="vexit">'+tl('Back to verbs')+'</button></div>';
     if(q.learn) return tl('<div class="done"><h2>5 verbs studied</h2><div class="score">')+q.score+'/'+q.qs.length+'</div><p class="sub">'+q.learn.map(function(v){return v.inf}).join(', ')+tl(' are now part of your Practice rounds.</p>')+(vlPool().length?tl('<button class="btn wide" data-a="vlstart">Next 5 verbs</button>'):'')+tl('<button class="btn ghost wide" data-a="vlstudy">Study these 5 again</button><button class="btn ghost wide" data-a="vexit">Back to verbs</button></div>');
     if(q.les!=null) return '<div class="done"><h2>'+tl('Lesson practice done')+'</h2><div class="score">'+q.score+'/'+q.qs.length+'</div><p class="sub">'+(q.score===q.qs.length?tl('Perfect run.'):q.score>=7?tl('Solid. Keep going.'):tl('Read the lesson again, then try once more.'))+'</p><button class="btn wide" data-a="vlpr" data-v="'+q.les+'">'+tl('Practice again')+'</button><button class="btn ghost wide" data-a="vlback" data-v="'+q.les+'">'+tl('Back to the lesson')+'</button></div>';
     return tl('<div class="done"><h2>Verbs done</h2><div class="score">')+q.score+'/'+q.qs.length+'</div><p class="sub">'+(q.score===q.qs.length?tl('Perfect run.'):q.score>=7?tl('Solid. Keep going.'):tl('Irregular verbs take time. Try again.'))+tl('</p><button class="btn wide" data-a="vstart">10 more</button><button class="btn ghost wide" data-a="vreset">Change settings</button></div>');
@@ -4591,7 +4597,8 @@ function vRead(){
   });
   if(got===all){
     var sc=r.qs.filter(function(q,k){return r.picks[k]===q.ans}).length;
-    h+='<div class="done" style="margin-top:16px"><h2>'+sc+' / '+all+'</h2><p class="sub">'+(sc===all?tl('You understood everything.'):tl('Read it once more and listen again.'))+tl('</p><button class="btn wide" data-a="rdexit">More stories</button></div>');
+    var rpass=sc>=passN(all);
+    h+='<div class="done" style="margin-top:16px"><h2>'+sc+' / '+all+'</h2><p class="sub">'+(sc===all?tl('You understood everything.'):rpass?tl('Read it once more and listen again.'):esc(needTxt('You need {n} of {m} to pass. Read it once more and listen again.',all)))+'</p>'+(rpass||s.gen?'':'<button class="btn wide" data-a="rdgo" data-v="'+s.id+'"'+(r.listen?' data-l="1"':'')+'>'+tl('Try again')+'</button>')+'<button class="btn '+(rpass||s.gen?'':'ghost ')+'wide" data-a="rdexit">'+tl('More stories')+'</button></div>';
   }
   return h;
 }
@@ -5183,7 +5190,7 @@ var A={
   rden:function(){ui.rd.en=true;render()},
   rdshow:function(){ui.rd.show=true;render()},
   rdpick:function(d){var r=ui.rd;if(!r||r.picks[d.k]!==undefined)return;r.picks[d.k]=d.v;sfx(d.v===r.qs[+d.k].ans);tick();
-    if(Object.keys(r.picks).length===r.qs.length&&!r.s.gen){S.read=S.read||{};S.read[r.s.id]=1;save()}
+    if(Object.keys(r.picks).length===r.qs.length&&!r.s.gen&&r.qs.filter(function(x,k){return r.picks[k]===x.ans}).length>=passN(r.qs.length)){S.read=S.read||{};S.read[r.s.id]=1;save()}
     var y=document.getElementById('main').scrollTop;render();document.getElementById('main').scrollTop=y},
   rdexit:function(){try{speechSynthesis.cancel()}catch(e){};ui.rd=null;render();document.getElementById('main').scrollTop=0},
   rdnew:function(){
@@ -5255,7 +5262,7 @@ var A={
     var q=ui.cv, it=q.items[q.i], t=it.c.turns[it.i], r=q.res;
     q.log.push({u:q.ans||t.m,c:r.skip||!q.ans?t.m:(r.ai&&r.corrected?r.corrected:q.ans)});
     q.i++; q.res=null; q.ans=''; q.hint={}; q.en=false;
-    if(q.i>=q.items.length&&!q.review){S.conv=S.conv||{};S.conv[it.c.id]=1;save()}
+    if(q.i>=q.items.length&&!q.review&&q.score>=passN(q.items.length)){S.conv=S.conv||{};S.conv[it.c.id]=1;save()}
     render(); document.getElementById('main').scrollTop=0;
   },
   cat:function(d){ui.cat=d.v;ui.fopen=false;ui.pickJob=false;ui.tr=null;ui.trMsg='';ui.session=null;ui.quiz=null;ui.msg='';render()},
@@ -5385,7 +5392,7 @@ var A={
   vlprev:function(){ui.vl.i--;render();document.getElementById('main').scrollTop=0},
   vlexit:function(){ui.vl=null;render();document.getElementById('main').scrollTop=0},
   vlprac:function(){var vs=ui.vl.vs;ui.vl=null;startVlPractice(vs);render();document.getElementById('main').scrollTop=0},
-  vnext:function(){ui.vq.i++;ui.vq.res=null;if(ui.vq.learn&&ui.vq.i>=ui.vq.qs.length){S.vlearn=S.vlearn||{};ui.vq.learn.forEach(function(v){S.vlearn[v.inf]=1});save()}render();document.getElementById('main').scrollTop=0},
+  vnext:function(){ui.vq.i++;ui.vq.res=null;if(ui.vq.learn&&ui.vq.i>=ui.vq.qs.length&&ui.vq.score>=passN(ui.vq.qs.length)){S.vlearn=S.vlearn||{};ui.vq.learn.forEach(function(v){S.vlearn[v.inf]=1});save()}render();document.getElementById('main').scrollTop=0},
   qnext:function(){ui.quiz.i++;ui.quiz.picked=null;render()},
   qreset:function(){ui.quiz=null;render()},
   qart:function(){ui.tab='quiz';ui.mode='article';ui.quiz=null;ui.msg='';render();document.getElementById('main').scrollTop=0},
