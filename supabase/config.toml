@@ -1,0 +1,6 @@
+# Only the settings this repo needs; the rest stays as in the Supabase dashboard.
+project_id = "xyprmvlgjfdvuwjgmutu"
+
+[functions.polar-webhook]
+# Polar signs its requests itself (checked in the function); it has no Supabase login.
+verify_jwt = false
