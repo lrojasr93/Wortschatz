@@ -516,6 +516,7 @@ body.onbm nav,body.onbm #stats{display:none}
 .vgvs{flex-wrap:wrap;overflow:visible}
 .vgvs .chip{white-space:nowrap}
 .vgback{margin:2px 0 10px}
+.vghint{margin:0 0 6px}
 .vginfo{margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -2805,6 +2806,14 @@ function vgTable(v,t){
   });
   return h+'</tbody></table><p class="vcap">'+gx(['Tap a form to hear it. <span class="vi">Marked</span> forms are irregular.','Toca una forma para escucharla. Las formas <span class="vi">marcadas</span> son irregulares.'])+'</p></div>';
 }
+function vgMulti(vs,t){
+  var h='<div class="vtw"><table class="vt"><thead><tr><th></th>'+vs.map(function(v){return '<th class="on">'+esc(v.inf)+'</th>'}).join('')+'</tr></thead><tbody>';
+  ['ich','du','er/sie/es','wir','ihr','sie/Sie'].forEach(function(pp,k){
+    h+='<tr><th>'+pp+'</th>'+vs.map(function(v){var x=vIrr(v),F=t==='pres'?v.pres:t==='past'?pastForms(v):perfForms(v),irr=t==='pres'?x.pres[k]:t==='past'?x.past:x.strong;
+      return '<td class="'+(irr?'vi':'')+'"><button class="vcell" data-a="vsay" data-t="'+esc(pp.split('/')[0]+' '+F[k])+'" aria-label="'+esc(pp.split('/')[0]+' '+F[k])+'">'+esc(F[k])+'</button></td>'}).join('')+'</tr>';
+  });
+  return h+'</tbody></table><p class="vcap">'+esc(TNAME[t])+' · '+gx(['Tap a form to hear it. <span class="vi">Marked</span> forms are irregular.','Toca una forma para escucharla. Las formas <span class="vi">marcadas</span> son irregulares.'])+'</p></div>';
+}
 function vgHome(){
   var nx=vgNext(), done=vgDone(), h='';
   h+='<div class="panel"><h2>🧭 '+gx(['Guided verb path','Ruta guiada de verbos'])+'</h2><p class="sub">'+gx(['Start with the verbs Germans use most and their basic forms, then move step by step to the past tenses and less common verbs. Pass a stage (8 of 10) to open the next one.','Empieza por los verbos que más usan los alemanes y sus formas básicas, y avanza paso a paso hacia los tiempos del pasado y los verbos menos comunes. Aprueba una etapa (8 de 10) para abrir la siguiente.'])+'</p>'+
@@ -2823,9 +2832,19 @@ function vgIntro(k){
   var st=VGP[k], vs=st.vs(), nmc=st.mc==null?4:st.mc, h='';
   h+='<div class="vgback"><button class="link" data-a="vghome">← '+gx(['Guided verb path','Ruta guiada de verbos'])+'</button></div>';
   h+='<div class="panel"><p class="qn">'+st.lv+' · '+gx(['Stage','Etapa'])+' '+(k+1)+' / '+VGP.length+(vgPassed(k)?' · ✓ '+gx(['passed','aprobada']):'')+'</p><h2>'+esc(gx(st.title))+'</h2><p>'+gx(st.why)+'</p>';
-  h+='<p class="qlabel" style="margin-top:12px">'+gx(['Verbs in this stage, most used first','Verbos de esta etapa, del más usado al menos usado'])+'</p><div class="chips vgvs">'+vs.map(function(v){return '<button class="chip" data-a="vsay" data-t="'+esc(v.inf)+'"><b>'+esc(v.inf)+'</b> · '+esc(v.en)+'</button>'}).join('')+'</div>';
-  h+='<p class="qlabel" style="margin-top:12px">'+gx(['Example','Ejemplo'])+': '+esc(vs[0].inf)+'</p>'+vgTable(vs[0],st.t);
-  var e=VEX[vs[0].inf]; if(e) h+='<div class="exrow"><p class="ex">'+esc(e[0])+'</p><button class="icon" data-a="vsay" data-t="'+esc(e[0])+'" aria-label="'+esc(e[0])+'">'+ICON+'</button></div><p class="exen">'+esc(e[1])+'</p>';
+  // Few verbs: one table with all of them side by side. More verbs: tap a chip to see that verb's forms.
+  var all=vs.length<=3&&st.t!=='mix', sel=all?0:Math.min(ui.vgex||0,vs.length-1);
+  h+='<p class="qlabel" style="margin-top:12px">'+gx(['Verbs in this stage, most used first','Verbos de esta etapa, del más usado al menos usado'])+'</p>';
+  if(!all) h+='<p class="sub vghint">👆 '+gx(['Tap a verb to see its forms.','Toca un verbo para ver sus formas.'])+'</p>';
+  h+='<div class="chips vgvs" role="group">'+vs.map(function(v,i){return all?'<span class="chip"><b>'+esc(v.inf)+'</b> · '+esc(v.en)+'</span>':'<button class="chip" data-a="vgex" data-v="'+i+'" aria-pressed="'+(i===sel)+'"><b>'+esc(v.inf)+'</b> · '+esc(v.en)+'</button>'}).join('')+'</div>';
+  if(all){
+    h+='<p class="qlabel" style="margin-top:12px">'+gx(['The forms','Las formas'])+'</p>'+vgMulti(vs,st.t);
+    vs.forEach(function(v){var e=VEX[v.inf];if(e)h+='<div class="exrow"><p class="ex">'+esc(e[0])+'</p><button class="icon" data-a="vsay" data-t="'+esc(e[0])+'" aria-label="'+esc(e[0])+'">'+ICON+'</button></div><p class="exen">'+esc(e[1])+'</p>'});
+  } else {
+    var sv=vs[sel];
+    h+='<p class="qlabel" style="margin-top:12px">'+gx(['Forms of ','Formas de '])+'<b>'+esc(sv.inf)+'</b></p>'+vgTable(sv,st.t);
+    var e=VEX[sv.inf]; if(e) h+='<div class="exrow"><p class="ex">'+esc(e[0])+'</p><button class="icon" data-a="vsay" data-t="'+esc(e[0])+'" aria-label="'+esc(e[0])+'">'+ICON+'</button></div><p class="exen">'+esc(e[1])+'</p>';
+  }
   h+='<p class="sub vginfo">'+(nmc?gx(['10 questions: the first ','10 preguntas: las primeras '])+nmc+gx([' are multiple choice, then you type the form.',' son de elegir y después escribes la forma.']):gx(['10 questions, all typed.','10 preguntas, todas para escribir.']))+' '+gx(['You need ','Necesitas '])+passN(VGN)+gx([' of 10 to pass.',' de 10 para aprobar.'])+'</p>';
   if(!vgOpen(k)) h+='<p class="note">🔒 '+gx(['Recommended: pass “','Recomendado: aprueba primero «'])+esc(gx(VGP[k-1].title))+gx(['” first. If you already know this, you can take the stage anyway.','». Si ya lo sabes, puedes hacer la etapa igual.'])+'</p>';
   return h+'<button class="btn wide" data-a="vgstart" data-v="'+k+'">'+gx(['Start 10 questions','Empezar 10 preguntas'])+'</button></div>';
@@ -4238,7 +4257,8 @@ var A={
   },
   vmode:function(d){ui.vmode=d.v;ui.vgs=null;render()},
   vghome:function(){ui.vq=null;ui.vgs=null;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
-  vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
+  vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vgex=0;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
+  vgex:function(d){ui.vgex=+d.v;render()},
   vgstart:function(d){var k=+d.v;ui.vgs=k;ui.vmode='guide';ui.vq={qs:vgQs(k),i:0,score:0,res:null,gp:k};render();document.getElementById('main').scrollTop=0},
   vgpick:function(d){var q=ui.vq;if(!q||q.res)return;var c=q.qs[q.i],ok=vnorm(d.v)===vnorm(vForm(c.v,c.t,c.p));q.res={ok:ok,given:d.v};if(ok)q.score++;mist('verb:'+c.v.inf+'|'+c.t+'|'+c.p,ok);tick();render()},
   vlesson:function(){if(ui.vlesson&&ui.ruleBack){A.ruleback();return}ui.vlesson=!ui.vlesson;if(!ui.vlesson){ui.vlFocus=null;if(ui.vlBack){ui.tab=ui.vlBack;ui.vlBack=null}}render();document.getElementById('main').scrollTop=0},

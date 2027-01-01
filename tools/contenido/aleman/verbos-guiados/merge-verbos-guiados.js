@@ -41,7 +41,8 @@ rep("  vnext:function(){ui.vq.i++;ui.vq.res=null;","  vnext:function(){ui.vq.i++
 rep("  vmode:function(d){ui.vmode=d.v;render()},",
   "  vmode:function(d){ui.vmode=d.v;ui.vgs=null;render()},\n"+
   "  vghome:function(){ui.vq=null;ui.vgs=null;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},\n"+
-  "  vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},\n"+
+  "  vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vgex=0;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},\n"+
+  "  vgex:function(d){ui.vgex=+d.v;render()},\n"+
   "  vgstart:function(d){var k=+d.v;ui.vgs=k;ui.vmode='guide';ui.vq={qs:vgQs(k),i:0,score:0,res:null,gp:k};render();document.getElementById('main').scrollTop=0},\n"+
   "  vgpick:function(d){var q=ui.vq;if(!q||q.res)return;var c=q.qs[q.i],ok=vnorm(d.v)===vnorm(vForm(c.v,c.t,c.p));q.res={ok:ok,given:d.v};if(ok)q.score++;mist('verb:'+c.v.inf+'|'+c.t+'|'+c.p,ok);tick();render()},");
 // Practice hub card + its route
@@ -53,7 +54,7 @@ rep("/^(qpick|plpick|rdpick|tapick)$/","/^(qpick|plpick|rdpick|tapick|vgpick)$/"
 // styles
 var css='.vglv{margin:18px 0 8px;font-size:1rem}\n.vgl{display:grid;gap:8px}\n.vgs{display:flex;align-items:center;gap:12px}\n.vgs .vgt{flex:1;display:flex;flex-direction:column;gap:2px}\n'+
   '.vgn{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);font-weight:700;font-size:.9rem}\n.vgn.ok{background:var(--ok-bg);border-color:var(--das)}\n'+
-  '.vgcur{border-color:var(--das);box-shadow:inset 0 0 0 2px var(--das)}\n.vgb{flex:none;font-weight:700;font-size:.9rem;opacity:.8}\n.vgvs{flex-wrap:wrap;overflow:visible}\n.vgvs .chip{white-space:nowrap}\n.vgback{margin:2px 0 10px}\n.vginfo{margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}\n</style>';
+  '.vgcur{border-color:var(--das);box-shadow:inset 0 0 0 2px var(--das)}\n.vgb{flex:none;font-weight:700;font-size:.9rem;opacity:.8}\n.vgvs{flex-wrap:wrap;overflow:visible}\n.vgvs .chip{white-space:nowrap}\n.vgback{margin:2px 0 10px}\n.vghint{margin:0 0 6px}\n.vginfo{margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}\n</style>';
 var si=L.findIndex(function(l){return l.indexOf('</style>')>-1}); if(si<0) throw new Error('style');
 L[si]=L[si].replace('</style>',css);
 fs.writeFileSync(process.argv[3],L.join('\n'));
