@@ -1,0 +1,10 @@
+# Very frequent verbs the app did not have yet, added for the guided verb path.
+# lv;g;inf;en;es;pres(6, comma);past;perf;ex;exEn;exEs
+A1;irr;tun;to do;hacer;tue,tust,tut,tun,tut,tun;tat;hat getan;Das tut mir leid.;I am sorry.;Lo siento.
+A2;irr;lassen;to let / to leave;dejar;lasse,lässt,lässt,lassen,lasst,lassen;ließ;hat gelassen;Lass mich bitte in Ruhe.;Please leave me alone.;Déjame en paz, por favor.
+A1;irr;bekommen;to get / to receive;recibir;bekomme,bekommst,bekommt,bekommen,bekommt,bekommen;bekam;hat bekommen;Ich bekomme morgen ein Paket.;I am getting a parcel tomorrow.;Mañana recibo un paquete.
+A2;irr;halten;to hold / to stop;sostener / parar;halte,hältst,hält,halten,haltet,halten;hielt;hat gehalten;Der Bus hält vor dem Bahnhof.;The bus stops in front of the station.;El bus para frente a la estación.
+A1;reg;leben;to live;vivir;lebe,lebst,lebt,leben,lebt,leben;lebte;hat gelebt;Meine Eltern leben in Chile.;My parents live in Chile.;Mis padres viven en Chile.
+A2;reg;meinen;to mean / to think;opinar / querer decir;meine,meinst,meint,meinen,meint,meinen;meinte;hat gemeint;Was meinst du dazu?;What do you think about it?;¿Qué opinas de eso?
+A2;reg;stellen;to put (upright);poner (de pie);stelle,stellst,stellt,stellen,stellt,stellen;stellte;hat gestellt;Stell die Flasche auf den Tisch.;Put the bottle on the table.;Pon la botella sobre la mesa.
+A2;reg;versuchen;to try;intentar;versuche,versuchst,versucht,versuchen,versucht,versuchen;versuchte;hat versucht;Ich versuche es noch einmal.;I will try again.;Lo intento otra vez.
