@@ -1,0 +1,843 @@
+@ Die App stürzt beim Start ab.
+**Literal:** «La app cae al inicio abajo.»
+
+## Palabra por palabra
+- **beim Start** = al iniciar.
+
+## Gramática
+- Separable **stürzt … ab**; **beim** + sustantivo.
+
+## Ojo
+- «Al abrirla» → **beim Start** / **beim Öffnen**.
+
+@ Das Unternehmen hat 500 Mitarbeiter.
+**Literal:** «La empresa tiene 500 colaboradores.»
+
+## Palabra por palabra
+- **das Unternehmen** = la empresa. **der Mitarbeiter** = el empleado.
+
+## Gramática
+- **Unternehmen** neutro (infinitivo sustantivado); plural igual.
+
+## Ojo
+- **Firma** (coloquial) y **Unternehmen** (formal) = empresa.
+
+@ Das Unternehmen wurde 1990 gegründet.
+**Literal:** «La empresa fue 1990 fundada.»
+
+## Palabra por palabra
+- **gründen** = fundar.
+
+## Gramática
+- Pasiva en Präteritum: **wurde** + participio.
+- Año solo, sin preposición (o **im Jahr 1990**).
+
+## Ojo
+- *in 1990* es un anglicismo incorrecto.
+
+@ Jeder Mitarbeiter bekommt einen Laptop.
+**Literal:** «Cada empleado recibe un laptop.»
+
+## Palabra por palabra
+- **der Laptop** = el laptop.
+
+## Gramática
+- **jeder** + singular; acusativo **einen**.
+
+## Ojo
+- **Laptop** masculino (o neutro, menos común).
+
+@ Die Mitarbeiter arbeiten zwei Tage im Homeoffice.
+**Literal:** «Los empleados trabajan dos días en el home office.»
+
+## Palabra por palabra
+- **das Homeoffice** = trabajo desde casa.
+
+## Gramática
+- **im Homeoffice** (dativo).
+
+## Ojo
+- Palabra «pseudo-inglesa» muy usada en Alemania.
+
+@ Die neue Mitarbeiterin beginnt am Montag.
+**Literal:** «La nueva empleada comienza el lunes.»
+
+## Palabra por palabra
+- **beginnt** = empieza.
+
+## Gramática
+- Nominativo femenino **die neue**.
+
+## Ojo
+- Presente con valor futuro.
+
+@ Unsere Mitarbeiterin spricht fließend Spanisch.
+**Literal:** «Nuestra empleada habla fluidamente español.»
+
+## Palabra por palabra
+- **fließend** = con fluidez.
+
+## Gramática
+- Participio presente como adverbio.
+
+## Ojo
+- En CV: **Spanisch (Muttersprache), Deutsch (B1)**.
+
+@ Ich arbeite in der Marketingabteilung.
+**Literal:** «Yo trabajo en el departamento de marketing.»
+
+## Palabra por palabra
+- **die Abteilung** = el departamento.
+
+## Gramática
+- **in** + dativo femenino.
+
+## Ojo
+- **Abteilung** (departamento de empresa) ≠ **Wohnung** (departamento para vivir).
+
+@ Welche Abteilung ist dafür zuständig?
+**Literal:** «¿Cuál departamento es para eso responsable?»
+
+## Palabra por palabra
+- **dafür** = para eso. **zuständig** = competente, a cargo.
+
+## Gramática
+- **zuständig für** + acusativo; **dafür** reemplaza **für das**.
+
+## Ojo
+- Palabra clave de la burocracia alemana: **Wer ist zuständig?**
+
+@ Die Sitzung wurde verschoben.
+**Literal:** «La sesión fue pospuesta.»
+
+## Palabra por palabra
+- **die Sitzung** = la reunión, sesión.
+
+## Gramática
+- Pasiva Präteritum: **wurde verschoben**.
+
+## Ojo
+- **Sitzung** es más formal que **Besprechung**.
+
+@ Die Sitzung dauert länger als geplant.
+**Literal:** «La sesión dura más largo que planeado.»
+
+## Palabra por palabra
+- **als geplant** = de lo previsto.
+
+## Gramática
+- Comparativo + **als** + participio.
+
+## Ojo
+- «De lo previsto» → **als geplant**, sin «lo».
+
+@ Was steht auf der Tagesordnung?
+**Literal:** «¿Qué está en el orden del día?»
+
+## Palabra por palabra
+- **die Tagesordnung** = el orden del día.
+
+## Gramática
+- **auf** + dativo.
+
+## Ojo
+- **an der Tagesordnung sein** = ser algo habitual.
+
+@ Der erste Punkt auf der Tagesordnung ist das Budget.
+**Literal:** «El primer punto en el orden del día es el presupuesto.»
+
+## Palabra por palabra
+- **der Punkt** = el punto. **das Budget** = el presupuesto.
+
+## Gramática
+- Sujeto largo en posición 1.
+
+## Ojo
+- **Budget** se pronuncia «büdshé».
+
+@ Ich halte morgen eine Präsentation.
+**Literal:** «Yo sostengo mañana una presentación.»
+
+## Palabra por palabra
+- **halten** = dar (presentación, discurso).
+
+## Gramática
+- Colocación: **eine Präsentation/einen Vortrag halten**.
+
+## Ojo
+- No *machen* (aunque se oye); **halten** es lo correcto.
+
+@ Die Präsentation hat zwanzig Folien.
+**Literal:** «La presentación tiene veinte láminas.»
+
+## Palabra por palabra
+- **die Folie** = la diapositiva.
+
+## Gramática
+- Plural **Folien**.
+
+## Ojo
+- **Folie** también = film plástico.
+
+@ Der Bericht ist bis Freitag fertig.
+**Literal:** «El informe está hasta viernes listo.»
+
+## Palabra por palabra
+- **der Bericht** = el informe.
+
+## Gramática
+- Presente con valor futuro + **bis**.
+
+## Ojo
+- «Estará listo» → presente en alemán.
+
+@ Ich schreibe einen Bericht über das Projekt.
+**Literal:** «Yo escribo un informe sobre el proyecto.»
+
+## Palabra por palabra
+- **über** = sobre.
+
+## Gramática
+- **über** + acusativo (tema).
+
+## Ojo
+- **berichten über** = informar sobre.
+
+@ Bitte unterschreiben Sie das Dokument.
+**Literal:** «Por favor firme usted el documento.»
+
+## Palabra por palabra
+- **unterschreiben** = firmar.
+
+## Gramática
+- Imperativo formal.
+
+## Ojo
+- Inseparable.
+
+@ Das Dokument liegt im gemeinsamen Ordner.
+**Literal:** «El documento yace en la común carpeta.»
+
+## Palabra por palabra
+- **gemeinsam** = compartido.
+
+## Gramática
+- Dativo masculino **im gemeinsamen**.
+
+## Ojo
+- También **freigegebener Ordner**.
+
+@ Der Vertrag läuft zwei Jahre.
+**Literal:** «El contrato corre dos años.»
+
+## Palabra por palabra
+- **der Vertrag** = el contrato.
+
+## Gramática
+- **laufen** = tener vigencia; duración en acusativo.
+
+## Ojo
+- **befristet** = a plazo fijo; **unbefristet** = indefinido.
+
+@ Ich habe den Vertrag noch nicht unterschrieben.
+**Literal:** «Yo he el contrato todavía no firmado.»
+
+## Palabra por palabra
+- **noch nicht** = todavía no.
+
+## Gramática
+- Perfekt; participio igual de la forma inseparable.
+
+## Ojo
+- El chileno «todavía no firmo» = Perfekt en alemán.
+
+@ Der Kunde ist sehr zufrieden.
+**Literal:** «El cliente está muy satisfecho.»
+
+## Palabra por palabra
+- **der Kunde** = el cliente.
+
+## Gramática
+- n-Deklination: **den/dem Kunden**.
+
+## Ojo
+- Se pronuncia «kúnde».
+
+@ Der Kunde hat sich beschwert.
+**Literal:** «El cliente se ha quejado.»
+
+## Palabra por palabra
+- **sich beschweren** = quejarse.
+
+## Gramática
+- Reflexivo; Perfekt **beschwert**.
+
+## Ojo
+- **sich beschweren über** + acusativo.
+
+@ Die Kundin ruft später zurück.
+**Literal:** «La clienta llama más tarde de vuelta.»
+
+## Palabra por palabra
+- **zurückrufen** = devolver la llamada.
+
+## Gramática
+- Separable.
+
+## Ojo
+- **Kann ich Sie zurückrufen?**
+
+@ Die Kundin möchte den Chef sprechen.
+**Literal:** «La clienta quisiera al jefe hablar.»
+
+## Palabra por palabra
+- **jemanden sprechen** = hablar con alguien.
+
+## Gramática
+- **sprechen** + acusativo = querer hablar con alguien concreto.
+
+## Ojo
+- También **mit dem Chef sprechen**.
+
+@ Wir schicken Ihnen ein Angebot.
+**Literal:** «Nosotros enviamos le una oferta.»
+
+## Palabra por palabra
+- **das Angebot** = oferta, cotización.
+
+## Gramática
+- Dativo + acusativo.
+
+## Ojo
+- **im Angebot** = en oferta.
+
+@ Das Angebot gilt bis Ende des Monats.
+**Literal:** «La oferta vale hasta fin del mes.»
+
+## Palabra por palabra
+- **gilt** = es válido (de **gelten**).
+
+## Gramática
+- **gelten** e → i.
+- Genitivo **des Monats**.
+
+## Ojo
+- **bis Ende** sin artículo.
+
+@ Die Rechnung ist schon bezahlt.
+**Literal:** «La factura está ya pagada.»
+
+## Palabra por palabra
+- **die Rechnung** = la factura / la cuenta.
+
+## Gramática
+- **sein** + participio = estado.
+
+## Ojo
+- En restaurante también: **Die Rechnung, bitte!**
+
+@ Bitte schicken Sie uns die Rechnung per E-Mail.
+**Literal:** «Por favor envíe usted nos la factura por correo.»
+
+## Palabra por palabra
+- **uns** = nos.
+
+## Gramática
+- Dativo + acusativo.
+
+## Ojo
+- Igual patrón.
+
+@ Der Umsatz ist gestiegen.
+**Literal:** «La facturación es subida.»
+
+## Palabra por palabra
+- **gestiegen** = subido.
+
+## Gramática
+- **steigen** + **sein**.
+
+## Ojo
+- Bajar: **sinken → ist gesunken**.
+
+@ Der Umsatz im Dezember ist am höchsten.
+**Literal:** «La facturación en diciembre es la más alta.»
+
+## Palabra por palabra
+- **am höchsten** = lo más alto.
+
+## Gramática
+- **am** + superlativo tras **sein**.
+
+## Ojo
+- **hoch → höher → am höchsten**.
+
+@ Der Gewinn war dieses Jahr hoch.
+**Literal:** «La ganancia fue este año alta.»
+
+## Palabra por palabra
+- **der Gewinn** = la ganancia.
+
+## Gramática
+- **dieses Jahr** acusativo sin preposición.
+
+## Ojo
+- **Gewinn** también = premio.
+
+@ Die Firma macht keinen Gewinn.
+**Literal:** «La empresa hace ninguna ganancia.»
+
+## Palabra por palabra
+- **Gewinn machen** = tener ganancias.
+
+## Gramática
+- **keinen** acusativo masculino.
+
+## Ojo
+- Pérdida: **Verlust machen**.
+
+@ Wir müssen die Kosten senken.
+**Literal:** «Nosotros debemos los costos bajar.»
+
+## Palabra por palabra
+- **senken** = reducir.
+
+## Gramática
+- **die Kosten** solo plural.
+
+## Ojo
+- **senken** (transitivo) vs. **sinken** (intransitivo).
+
+@ Die Kosten für das Projekt sind zu hoch.
+**Literal:** «Los costos para el proyecto son demasiado altos.»
+
+## Palabra por palabra
+- **Kosten für** = costos de.
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- «Costos de» → **für**.
+
+@ Das Gehalt kommt am Monatsende.
+**Literal:** «El sueldo viene al fin de mes.»
+
+## Palabra por palabra
+- **das Gehalt** = el sueldo.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- **Gehalt** (mensual) vs. **Lohn** (por hora).
+
+@ Wie hoch ist das Gehalt?
+**Literal:** «¿Cuán alto es el sueldo?»
+
+## Palabra por palabra
+- **wie hoch** = cuánto (monto).
+
+## Gramática
+- **wie** + adjetivo.
+
+## Ojo
+- Con montos se pregunta **wie hoch**.
+
+@ Die Frist endet morgen.
+**Literal:** «El plazo termina mañana.»
+
+## Palabra por palabra
+- **die Frist** = el plazo.
+
+## Gramática
+- Femenino.
+
+## Ojo
+- También **läuft ab**.
+
+@ Wir haben die Frist verpasst.
+**Literal:** «Nosotros hemos el plazo perdido.»
+
+## Palabra por palabra
+- **verpassen** = perder, no alcanzar.
+
+## Gramática
+- Perfekt sin ge- (**ver-**).
+
+## Ojo
+- «Se nos pasó» → **verpasst**.
+
+@ Unser Ziel ist klar.
+**Literal:** «Nuestro objetivo es claro.»
+
+## Palabra por palabra
+- **klar** = claro.
+
+## Gramática
+- **unser** nominativo neutro.
+
+## Ojo
+- **Alles klar!** = ¡entendido!
+
+@ Wir haben unser Ziel erreicht.
+**Literal:** «Nosotros hemos nuestro objetivo alcanzado.»
+
+## Palabra por palabra
+- **erreicht** = alcanzado.
+
+## Gramática
+- Perfekt sin ge- (**er-**).
+
+## Ojo
+- Igual patrón.
+
+@ Ich habe heute viele Aufgaben.
+**Literal:** «Yo tengo hoy muchas tareas.»
+
+## Palabra por palabra
+- **die Aufgabe** = la tarea.
+
+## Gramática
+- **viele** + plural.
+
+## Ojo
+- Tarea escolar: **die Hausaufgabe**.
+
+@ Das ist keine leichte Aufgabe.
+**Literal:** «Eso es ninguna fácil tarea.»
+
+## Palabra por palabra
+- **leicht** = fácil.
+
+## Gramática
+- **keine** + adjetivo **-e** (nominativo femenino).
+
+## Ojo
+- **leicht** también = ligero.
+
+@ Ich schicke meine Bewerbung heute ab.
+**Literal:** «Yo envío mi postulación hoy.»
+
+## Palabra por palabra
+- **abschicken** = enviar.
+
+## Gramática
+- Separable.
+
+## Ojo
+- También solo **schicken**.
+
+@ Danke für Ihre Bewerbung.
+**Literal:** «Gracias por su postulación.»
+
+## Palabra por palabra
+- **Ihre** = su (de usted).
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- Frase inicial de muchos correos de rechazo...
+
+@ Das Vorstellungsgespräch war gut.
+**Literal:** «La conversación de presentación fue buena.»
+
+## Palabra por palabra
+- **das Vorstellungsgespräch** = la entrevista de trabajo.
+
+## Gramática
+- Neutro por **Gespräch**.
+
+## Ojo
+- **sich vorstellen** = presentarse.
+
+@ Ich bin nervös vor dem Vorstellungsgespräch.
+**Literal:** «Yo estoy nervioso antes de la entrevista.»
+
+## Palabra por palabra
+- **nervös** = nervioso.
+
+## Gramática
+- **vor** + dativo (tiempo).
+
+## Ojo
+- Igual patrón.
+
+@ Ich aktualisiere meinen Lebenslauf.
+**Literal:** «Yo actualizo mi currículum.»
+
+## Palabra por palabra
+- **der Lebenslauf** = el CV.
+
+## Gramática
+- Acusativo masculino **meinen**.
+
+## Ojo
+- En Alemania el CV suele ser cronológico inverso y a veces con foto.
+
+@ Der Lebenslauf sollte nicht länger als zwei Seiten sein.
+**Literal:** «El currículum debería no más largo que dos páginas ser.»
+
+## Palabra por palabra
+- **sollte** = debería.
+
+## Gramática
+- Konjunktiv II de **sollen**: consejo.
+- Comparativo + **als**.
+
+## Ojo
+- **sollte** es la forma típica de dar consejos.
+
+@ Ich habe fünf Jahre Erfahrung.
+**Literal:** «Yo tengo cinco años experiencia.»
+
+## Palabra por palabra
+- **Erfahrung** = experiencia.
+
+## Gramática
+- Sin «de».
+
+## Ojo
+- **Berufserfahrung** = experiencia laboral.
+
+@ Sie hat viel Erfahrung im Verkauf.
+**Literal:** «Ella tiene mucha experiencia en la venta.»
+
+## Palabra por palabra
+- **der Verkauf** = las ventas.
+
+## Gramática
+- **viel** + singular incontable.
+
+## Ojo
+- **Erfahrung in** + dativo.
+
+@ Schönen Feierabend!
+**Literal:** «¡Lindo fin de jornada!»
+
+## Palabra por palabra
+- **der Feierabend** = el tiempo libre tras el trabajo.
+
+## Gramática
+- Acusativo de deseo (se omite **Ich wünsche dir**).
+
+## Ojo
+- Palabra muy alemana, sin traducción exacta. Despedida típica en el trabajo.
+
+@ Nach Feierabend gehe ich joggen.
+**Literal:** «Después de fin de jornada voy yo a trotar.»
+
+## Palabra por palabra
+- **joggen** = trotar.
+
+## Gramática
+- **nach** sin artículo con **Feierabend**; **gehen** + infinitivo.
+
+## Ojo
+- **Feierabend machen** = terminar la jornada.
+
+@ Bitte hier unterschreiben.
+**Literal:** «Por favor aquí firmar.»
+
+## Palabra por palabra
+- **unterschreiben** = firmar.
+
+## Gramática
+- Infinitivo como orden impersonal (formularios, instrucciones).
+
+## Ojo
+- Muy común en carteles: **Bitte nicht rauchen.**
+
+@ Hast du den Vertrag schon unterschrieben?
+**Literal:** «¿Has tú el contrato ya firmado?»
+
+## Palabra por palabra
+- **schon** = ya.
+
+## Gramática
+- Pregunta en Perfekt.
+
+## Ojo
+- **schon** en preguntas = «¿ya…?».
+
+@ Können wir den Termin verschieben?
+**Literal:** «¿Podemos nosotros la cita mover?»
+
+## Palabra por palabra
+- **verschieben** = posponer.
+
+## Gramática
+- Modal + infinitivo.
+
+## Ojo
+- Cortés: **Könnten wir…?**
+
+@ Die Sitzung wird auf Donnerstag verschoben.
+**Literal:** «La sesión es al jueves movida.»
+
+## Palabra por palabra
+- **auf Donnerstag** = al jueves.
+
+## Gramática
+- Pasiva presente: **wird** + participio.
+- **verschieben auf** + acusativo (nueva fecha).
+
+## Ojo
+- «Se pasa al jueves» → **auf**.
+
+@ Wir vereinbaren einen Termin.
+**Literal:** «Nosotros acordamos una cita.»
+
+## Palabra por palabra
+- **vereinbaren** = acordar.
+
+## Gramática
+- Inseparable.
+
+## Ojo
+- Colocación: **einen Termin vereinbaren**.
+
+@ Wir haben einen Preis vereinbart.
+**Literal:** «Nosotros hemos un precio acordado.»
+
+## Palabra por palabra
+- **vereinbart** = acordado.
+
+## Gramática
+- Perfekt sin ge-.
+
+## Ojo
+- **die Vereinbarung** = el acuerdo.
+
+@ Er hat seinen Job gekündigt.
+**Literal:** «Él ha su trabajo terminado.»
+
+## Palabra por palabra
+- **kündigen** = renunciar.
+
+## Gramática
+- **kündigen** + acusativo (el contrato/trabajo).
+
+## Ojo
+- Despedir a alguien: **jemandem kündigen** (dativo).
+
+@ Ich möchte zum Monatsende kündigen.
+**Literal:** «Yo quisiera al fin de mes renunciar.»
+
+## Palabra por palabra
+- **zum Monatsende** = a fin de mes.
+
+## Gramática
+- **zu** + dativo para fecha límite.
+
+## Ojo
+- También para arriendo, gimnasio, etc.
+
+@ Der Ingenieur prüft die Pläne.
+**Literal:** «El ingeniero revisa los planos.»
+
+## Palabra por palabra
+- **der Plan** → **Pläne** = planos.
+
+## Gramática
+- Plural con umlaut.
+
+## Ojo
+- **Ingenieur** se pronuncia «inshenyör».
+
+@ Mein Vater ist Ingenieur bei Siemens.
+**Literal:** «Mi padre es ingeniero en Siemens.»
+
+## Palabra por palabra
+- **bei Siemens** = en Siemens.
+
+## Gramática
+- Profesión sin artículo; **bei** + empresa.
+
+## Ojo
+- *in Siemens* es incorrecto.
+
+@ Die Ingenieurin leitet das Projekt.
+**Literal:** «La ingeniera dirige el proyecto.»
+
+## Palabra por palabra
+- **leitet** = dirige.
+
+## Gramática
+- Raíz en **-t**: **leitet**.
+
+## Ojo
+- Igual patrón.
+
+@ Die Ingenieurin berechnet die Kosten.
+**Literal:** «La ingeniera calcula los costos.»
+
+## Palabra por palabra
+- **berechnen** = calcular.
+
+## Gramática
+- Raíz en **-n** tras consonante: **berechnet**.
+
+## Ojo
+- **rechnen** = hacer cálculos.
+
+@ Die Maschine läuft rund um die Uhr.
+**Literal:** «La máquina corre alrededor del reloj.»
+
+## Palabra por palabra
+- **rund um die Uhr** = las 24 horas.
+
+## Gramática
+- Expresión fija.
+
+## Ojo
+- Muy útil: **rund um die Uhr geöffnet**.
+
+@ Die Maschine ist zu alt.
+**Literal:** «La máquina es demasiado vieja.»
+
+## Palabra por palabra
+- **alt** = vieja.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- **Maschine** femenino.
+
+@ Gib mir bitte das Werkzeug.
+**Literal:** «Da me por favor la herramienta.»
+
+## Palabra por palabra
+- **das Werkzeug** = la herramienta.
+
+## Gramática
+- Imperativo **Gib!** (e → i).
+
+## Ojo
+- **Werkzeug** neutro y también colectivo (herramientas).
+
+@ Das Werkzeug liegt in der Kiste.
+**Literal:** «La herramienta yace en la caja.»
+
+## Palabra por palabra
+- **die Kiste** = la caja (de madera).
+
+## Gramática
+- **in** + dativo.
+
+## Ojo
+- **Kiste** (cajón) vs. **Karton** (caja de cartón).
+
+@ Die Anlage wird gewartet.
+**Literal:** «La instalación es mantenida.»
+
+## Palabra por palabra
+- **die Anlage** = la planta, instalación. **warten** = dar mantenimiento.
+
+## Gramática
+- Pasiva presente: **wird gewartet**.
+
+## Ojo
+- **warten** = esperar y también = hacer mantenimiento.

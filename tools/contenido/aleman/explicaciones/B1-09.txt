@@ -1,0 +1,1285 @@
+@ Die neue Anlage spart viel Energie.
+**Literal:** «La nueva instalación ahorra mucha energía.»
+
+## Palabra por palabra
+- **die Energie** = la energía.
+
+## Gramática
+- **viel** + singular sin terminación.
+
+## Ojo
+- **Energie** se pronuncia «enerquí».
+
+@ Die Fabrik produziert Autoteile.
+**Literal:** «La fábrica produce partes de auto.»
+
+## Palabra por palabra
+- **die Fabrik** = la fábrica. **das Teil** = la pieza.
+
+## Gramática
+- **-ieren** regular.
+
+## Ojo
+- **das Teil** (pieza) vs. **der Teil** (parte de un todo).
+
+@ In der Fabrik arbeiten 300 Menschen.
+**Literal:** «En la fábrica trabajan 300 personas.»
+
+## Palabra por palabra
+- **Menschen** = personas.
+
+## Gramática
+- Inversión; verbo plural.
+
+## Ojo
+- **Menschen** (personas) vs. **Leute** (gente, coloquial).
+
+@ Die Produktion steht still.
+**Literal:** «La producción está quieta.»
+
+## Palabra por palabra
+- **stillstehen** = estar detenido.
+
+## Gramática
+- Separable: **steht … still**.
+
+## Ojo
+- **der Stillstand** = la paralización.
+
+@ Die Produktion läuft wieder.
+**Literal:** «La producción corre de nuevo.»
+
+## Palabra por palabra
+- **wieder** = de nuevo.
+
+## Gramática
+- **laufen** = funcionar.
+
+## Ojo
+- Igual uso que con programas.
+
+@ Dieses Bauteil ist defekt.
+**Literal:** «Este componente está defectuoso.»
+
+## Palabra por palabra
+- **das Bauteil** = el componente.
+
+## Gramática
+- Neutro → **dieses**.
+
+## Ojo
+- **defekt** = roto (técnico); coloquial **kaputt**.
+
+@ Wir bestellen neue Bauteile.
+**Literal:** «Nosotros pedimos nuevos componentes.»
+
+## Palabra por palabra
+- **bestellen** = pedir.
+
+## Gramática
+- Plural sin artículo → **neue**.
+
+## Ojo
+- Igual patrón.
+
+@ Der Motor ist zu laut.
+**Literal:** «El motor es demasiado ruidoso.»
+
+## Palabra por palabra
+- **der Motor** = el motor.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- Sílaba tónica: «mótor» o «motór».
+
+@ Der Motor startet nicht.
+**Literal:** «El motor arranca no.»
+
+## Palabra por palabra
+- **starten** = arrancar.
+
+## Gramática
+- Raíz en **-t** → **startet**.
+
+## Ojo
+- También **springt nicht an**.
+
+@ Die Leistung ist gestiegen.
+**Literal:** «El rendimiento es subido.»
+
+## Palabra por palabra
+- **die Leistung** = el rendimiento, la potencia.
+
+## Gramática
+- **steigen** con **sein**.
+
+## Ojo
+- **Leistung** también = prestación, logro.
+
+@ Die Maschine bringt volle Leistung.
+**Literal:** «La máquina trae plena potencia.»
+
+## Palabra por palabra
+- **volle Leistung bringen** = rendir al máximo.
+
+## Gramática
+- Acusativo femenino sin artículo: **volle**.
+
+## Ojo
+- También de personas: **Leistung bringen**.
+
+@ Wir wollen Energie sparen.
+**Literal:** «Nosotros queremos energía ahorrar.»
+
+## Palabra por palabra
+- **sparen** = ahorrar.
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- **Energiesparen** sustantivado.
+
+@ Solarenergie wird immer günstiger.
+**Literal:** «Energía solar se vuelve siempre más barata.»
+
+## Palabra por palabra
+- **günstiger** = más barata.
+
+## Gramática
+- **werden** + **immer** + comparativo.
+
+## Ojo
+- **günstig** = económico (positivo); **billig** = barato (a veces negativo).
+
+@ Der Strom ist ausgefallen.
+**Literal:** «La corriente es caída.»
+
+## Palabra por palabra
+- **der Strom** = la electricidad. **ausfallen** = fallar.
+
+## Gramática
+- **ausfallen** con **sein**.
+
+## Ojo
+- «Se cortó la luz» → **Der Strom ist ausgefallen** (no «Licht»).
+
+@ Der Strom kommt aus Windkraft.
+**Literal:** «La electricidad viene de fuerza del viento.»
+
+## Palabra por palabra
+- **die Windkraft** = la energía eólica.
+
+## Gramática
+- **aus** + dativo.
+
+## Ojo
+- **Strom** también = corriente de río.
+
+@ Die Spannung beträgt 230 Volt.
+**Literal:** «La tensión asciende a 230 voltios.»
+
+## Palabra por palabra
+- **die Spannung** = el voltaje, la tensión.
+
+## Gramática
+- **betragen** + cifra.
+
+## Ojo
+- **spannend** = emocionante (mismo origen).
+
+@ Vorsicht, die Leitung steht unter Spannung!
+**Literal:** «¡Cuidado, el cable está bajo tensión!»
+
+## Palabra por palabra
+- **die Leitung** = el cable, la línea. **unter Spannung stehen** = estar energizado.
+
+## Gramática
+- **unter** + dativo.
+
+## Ojo
+- **Vorsicht!** = ¡cuidado!
+
+@ Der Druck im Rohr ist zu hoch.
+**Literal:** «La presión en el tubo es demasiado alta.»
+
+## Palabra por palabra
+- **der Druck** = la presión. **das Rohr** = el tubo.
+
+## Gramática
+- **im** dativo.
+
+## Ojo
+- **Druck** también = impresión.
+
+@ Wir messen den Druck im Reifen.
+**Literal:** «Nosotros medimos la presión en el neumático.»
+
+## Palabra por palabra
+- **der Reifen** = el neumático.
+
+## Gramática
+- Acusativo **den Druck**.
+
+## Ojo
+- Reifendruck = presión de neumáticos.
+
+@ Die Temperatur steigt schnell.
+**Literal:** «La temperatura sube rápido.»
+
+## Palabra por palabra
+- **steigt** = sube.
+
+## Gramática
+- Presente.
+
+## Ojo
+- **steigen** sin objeto.
+
+@ Die Temperatur darf nicht über 80 Grad steigen.
+**Literal:** «La temperatura puede no sobre 80 grados subir.»
+
+## Palabra por palabra
+- **über** = por encima de.
+
+## Gramática
+- **nicht dürfen** = no debe (prohibición).
+- **über** + acusativo (movimiento a más de).
+
+## Ojo
+- **nicht dürfen** ≠ **nicht müssen** (no hace falta).
+
+@ Das Gewicht ist zu groß.
+**Literal:** «El peso es demasiado grande.»
+
+## Palabra por palabra
+- **das Gewicht** = el peso.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- Con peso se dice **groß/hoch** o **zu schwer**.
+
+@ Das Gewicht des Bauteils beträgt zwei Kilo.
+**Literal:** «El peso del componente asciende a dos kilos.»
+
+## Palabra por palabra
+- **des Bauteils** = del componente.
+
+## Gramática
+- Genitivo neutro con **-s**.
+
+## Ojo
+- **Kilo** no cambia en plural.
+
+@ Die Messung war ungenau.
+**Literal:** «La medición fue imprecisa.»
+
+## Palabra por palabra
+- **ungenau** = impreciso.
+
+## Gramática
+- **un-** niega.
+
+## Ojo
+- **messen → Messung**.
+
+@ Wir wiederholen die Messung.
+**Literal:** «Nosotros repetimos la medición.»
+
+## Palabra por palabra
+- **wiederholen** = repetir.
+
+## Gramática
+- Inseparable.
+
+## Ojo
+- Igual patrón.
+
+@ Der Plan muss geändert werden.
+**Literal:** «El plano debe cambiado ser.»
+
+## Palabra por palabra
+- **geändert werden** = ser cambiado.
+
+## Gramática
+- Pasiva con modal: modal + participio + **werden** al final.
+
+## Ojo
+- «Hay que cambiar» → pasiva con **muss**.
+
+@ Wir halten uns an den Plan.
+**Literal:** «Nosotros nos sostenemos al plan.»
+
+## Palabra por palabra
+- **sich halten an** = atenerse a.
+
+## Gramática
+- Reflexivo + **an** + acusativo.
+
+## Ojo
+- **sich an die Regeln halten** = respetar las reglas.
+
+@ Die Zeichnung ist im Maßstab 1:10.
+**Literal:** «El dibujo está en la escala 1:10.»
+
+## Palabra por palabra
+- **die Zeichnung** = el dibujo técnico. **der Maßstab** = la escala.
+
+## Gramática
+- **im** + Maßstab.
+
+## Ojo
+- Se lee «eins zu zehn».
+
+@ Die Zeichnung zeigt alle Maße.
+**Literal:** «El dibujo muestra todas las medidas.»
+
+## Palabra por palabra
+- **das Maß** → **Maße** = medidas.
+
+## Gramática
+- **alle** + plural.
+
+## Ojo
+- **Maß** con ß (vocal larga).
+
+@ Die Wartung findet jeden Monat statt.
+**Literal:** «El mantenimiento tiene lugar cada mes.»
+
+## Palabra por palabra
+- **stattfinden** = tener lugar.
+
+## Gramática
+- Separable: **findet … statt**.
+
+## Ojo
+- **stattfinden** para eventos: **Das Konzert findet morgen statt.**
+
+@ Nach der Wartung läuft die Maschine besser.
+**Literal:** «Después del mantenimiento corre la máquina mejor.»
+
+## Palabra por palabra
+- **besser** = mejor.
+
+## Gramática
+- **nach** + dativo; inversión.
+
+## Ojo
+- Igual patrón.
+
+@ Beachten Sie die Sicherheitsvorschriften.
+**Literal:** «Respete usted las normas de seguridad.»
+
+## Palabra por palabra
+- **beachten** = respetar, tener en cuenta. **die Vorschrift** = la norma.
+
+## Gramática
+- Imperativo formal.
+
+## Ojo
+- Palabra larga: **Sicherheit-s-vorschriften**.
+
+@ Wer die Sicherheitsvorschriften nicht beachtet, riskiert Unfälle.
+**Literal:** «Quien las normas no respeta, arriesga accidentes.»
+
+## Palabra por palabra
+- **riskieren** = arriesgar. **der Unfall** → **Unfälle** = accidentes.
+
+## Gramática
+- **wer**-subordinada: verbo al final (**beachtet**); cuenta como posición 1, luego **riskiert**.
+
+## Ojo
+- Estructura de refrán: **Wer …, (der) …**
+
+@ Die Qualität wird streng kontrolliert.
+**Literal:** «La calidad es estrictamente controlada.»
+
+## Palabra por palabra
+- **streng** = estricto.
+
+## Gramática
+- Pasiva presente.
+
+## Ojo
+- **kontrollieren** = revisar (no solo «controlar»).
+
+@ Die Qualität der Teile ist sehr gut.
+**Literal:** «La calidad de las piezas es muy buena.»
+
+## Palabra por palabra
+- **der Teile** = de las piezas.
+
+## Gramática
+- Genitivo plural.
+
+## Ojo
+- Igual patrón.
+
+@ Das Material ist sehr leicht.
+**Literal:** «El material es muy ligero.»
+
+## Palabra por palabra
+- **leicht** = ligero.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- **leicht** = liviano y fácil.
+
+@ Welches Material nehmen wir für das Gehäuse?
+**Literal:** «¿Cuál material tomamos nosotros para la carcasa?»
+
+## Palabra por palabra
+- **das Gehäuse** = la carcasa.
+
+## Gramática
+- **welches** acusativo neutro.
+
+## Ojo
+- **Gehäuse** de **Haus**.
+
+@ Die Brücke ist aus Stahl.
+**Literal:** «El puente es de acero.»
+
+## Palabra por palabra
+- **der Stahl** = el acero.
+
+## Gramática
+- **aus** + material.
+
+## Ojo
+- Igual patrón.
+
+@ Stahl ist stabil, aber schwer.
+**Literal:** «Acero es estable, pero pesado.»
+
+## Palabra por palabra
+- **stabil** = resistente. **schwer** = pesado.
+
+## Gramática
+- **aber** sin cambio de orden.
+
+## Ojo
+- **schwer** = pesado y difícil.
+
+@ Auf der Baustelle trägt man einen Helm.
+**Literal:** «En la obra lleva uno un casco.»
+
+## Palabra por palabra
+- **die Baustelle** = la obra. **der Helm** = el casco.
+
+## Gramática
+- **auf** + dativo con **Baustelle**.
+
+## Ojo
+- **Baustelle** también = trabajos en la calle.
+
+@ Die Baustelle ist am Wochenende geschlossen.
+**Literal:** «La obra está el fin de semana cerrada.»
+
+## Palabra por palabra
+- **geschlossen** = cerrada.
+
+## Gramática
+- **am Wochenende**.
+
+## Ojo
+- Igual patrón.
+
+@ Wir messen die Temperatur.
+**Literal:** «Nosotros medimos la temperatura.»
+
+## Palabra por palabra
+- **messen** = medir.
+
+## Gramática
+- **wir messen** (regular en plural).
+
+## Ojo
+- Solo **du/er** cambian: **misst**.
+
+@ Wie misst man die Spannung?
+**Literal:** «¿Cómo mide uno el voltaje?»
+
+## Palabra por palabra
+- **misst** = mide.
+
+## Gramática
+- **man** + 3.ª persona: **misst**.
+
+## Ojo
+- «¿Cómo se mide?» → **Wie misst man…?**
+
+@ Kannst du die Maschine reparieren?
+**Literal:** «¿Puedes tú la máquina reparar?»
+
+## Palabra por palabra
+- **reparieren** = reparar.
+
+## Gramática
+- Modal + infinitivo.
+
+## Ojo
+- También **in Ordnung bringen**.
+
+@ Der Techniker repariert die Heizung.
+**Literal:** «El técnico repara la calefacción.»
+
+## Palabra por palabra
+- **der Techniker** = el técnico.
+
+## Gramática
+- Presente.
+
+## Ojo
+- **Heizung** femenino.
+
+@ Wir entwickeln ein neues Produkt.
+**Literal:** «Nosotros desarrollamos un nuevo producto.»
+
+## Palabra por palabra
+- **entwickeln** = desarrollar.
+
+## Gramática
+- Presente = en curso.
+
+## Ojo
+- **die Entwicklung** = desarrollo.
+
+@ Die Firma entwickelt Elektroautos.
+**Literal:** «La empresa desarrolla autos eléctricos.»
+
+## Palabra por palabra
+- **das Elektroauto** = auto eléctrico.
+
+## Gramática
+- Plural **-s**.
+
+## Ojo
+- Coloquial: **E-Auto**.
+
+@ Die Firma baut eine neue Halle.
+**Literal:** «La empresa construye una nueva nave.»
+
+## Palabra por palabra
+- **die Halle** = la nave, el galpón.
+
+## Gramática
+- Acusativo femenino.
+
+## Ojo
+- **Halle** también = ciudad alemana.
+
+@ Hier wird eine neue Schule gebaut.
+**Literal:** «Aquí es una nueva escuela construida.»
+
+## Palabra por palabra
+- **gebaut** = construida.
+
+## Gramática
+- Pasiva presente: **wird gebaut**.
+
+## Ojo
+- «Se está construyendo» → pasiva.
+
+@ Wir prüfen jedes Teil.
+**Literal:** «Nosotros revisamos cada pieza.»
+
+## Palabra por palabra
+- **jedes** = cada (neutro).
+
+## Gramática
+- **das Teil** → **jedes**.
+
+## Ojo
+- Igual patrón.
+
+@ Bitte prüfen Sie die Rechnung.
+**Literal:** «Por favor revise usted la factura.»
+
+## Palabra por palabra
+- **prüfen** = revisar.
+
+## Gramática
+- Imperativo formal.
+
+## Ojo
+- **überprüfen** = verificar.
+
+@ Die Lehrerin ist sehr geduldig.
+**Literal:** «La profesora es muy paciente.»
+
+## Palabra por palabra
+- **geduldig** = paciente.
+
+## Gramática
+- **die Geduld** = la paciencia.
+
+## Ojo
+- «Paciente» (enfermo) = **Patient**.
+
+@ Die Lehrerin lobt die Klasse.
+**Literal:** «La profesora alaba la clase.»
+
+## Palabra por palabra
+- **loben** = elogiar.
+
+## Gramática
+- Acusativo.
+
+## Ojo
+- **das Lob** = el elogio.
+
+@ Der Schüler macht seine Hausaufgaben.
+**Literal:** «El alumno hace sus tareas.»
+
+## Palabra por palabra
+- **der Schüler** = el alumno.
+
+## Gramática
+- **Hausaufgaben** casi siempre plural.
+
+## Ojo
+- **Schüler** (escolar) vs. **Student** (universitario).
+
+@ Der Schüler kommt immer zu spät.
+**Literal:** «El alumno viene siempre demasiado tarde.»
+
+## Palabra por palabra
+- **zu spät** = tarde.
+
+## Gramática
+- **zu spät kommen** = llegar tarde.
+
+## Ojo
+- «Llegar tarde» siempre con **zu**.
+
+@ Die Schülerin hat eine Frage.
+**Literal:** «La alumna tiene una pregunta.»
+
+## Palabra por palabra
+- **die Frage** = la pregunta.
+
+## Gramática
+- Acusativo femenino.
+
+## Ojo
+- **fragen** = preguntar.
+
+@ Die Schülerin liest sehr gut vor.
+**Literal:** «La alumna lee muy bien adelante.»
+
+## Palabra por palabra
+- **vorlesen** = leer en voz alta.
+
+## Gramática
+- Separable; **lesen** e → ie.
+
+## Ojo
+- **vorlesen** también = leer a alguien (cuento).
+
+@ Der Student schreibt seine Masterarbeit.
+**Literal:** «El estudiante escribe su trabajo de máster.»
+
+## Palabra por palabra
+- **die Masterarbeit** = la tesis de magíster.
+
+## Gramática
+- Presente = en curso.
+
+## Ojo
+- **Student** n-Deklination: **den Studenten**.
+
+@ Viele Studenten jobben neben dem Studium.
+**Literal:** «Muchos estudiantes trabajan junto al estudio.»
+
+## Palabra por palabra
+- **jobben** = trabajar ocasionalmente. **neben** = junto a, además de.
+
+## Gramática
+- **neben** + dativo.
+
+## Ojo
+- **jobben** es coloquial (trabajos de estudiante).
+
+@ Die Klasse hat 25 Schüler.
+**Literal:** «La clase tiene 25 alumnos.»
+
+## Palabra por palabra
+- **die Klasse** = el curso.
+
+## Gramática
+- **Schüler** plural igual.
+
+## Ojo
+- **Klasse!** también = ¡genial!
+
+@ Unsere Klasse macht einen Ausflug.
+**Literal:** «Nuestra clase hace una excursión.»
+
+## Palabra por palabra
+- **der Ausflug** = la excursión.
+
+## Gramática
+- Acusativo masculino.
+
+## Ojo
+- **Klassenfahrt** = viaje de curso.
+
+@ Das Klassenzimmer ist hell.
+**Literal:** «La sala de clases es luminosa.»
+
+## Palabra por palabra
+- **das Klassenzimmer** = la sala de clases.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- **hell** = luminoso.
+
+@ Im Klassenzimmer gibt es einen Beamer.
+**Literal:** «En la sala hay un proyector.»
+
+## Palabra por palabra
+- **der Beamer** = el proyector.
+
+## Gramática
+- **es gibt** + acusativo.
+
+## Ojo
+- «Beamer» es pseudo-inglés alemán.
+
+@ Der Unterricht beginnt um acht.
+**Literal:** «La clase comienza a las ocho.»
+
+## Palabra por palabra
+- **der Unterricht** = las clases (enseñanza).
+
+## Gramática
+- Singular colectivo.
+
+## Ojo
+- «Las clases» → **der Unterricht** (singular).
+
+@ Heute fällt der Unterricht aus.
+**Literal:** «Hoy cae la clase fuera.»
+
+## Palabra por palabra
+- **ausfallen** = suspenderse.
+
+## Gramática
+- Separable; inversión.
+
+## Ojo
+- También trenes: **Der Zug fällt aus.**
+
+@ Mathe ist mein Lieblingsfach.
+**Literal:** «Mate es mi asignatura favorita.»
+
+## Palabra por palabra
+- **das Fach** = la asignatura.
+
+## Gramática
+- Neutro → **mein**.
+
+## Ojo
+- **Mathe** corto de **Mathematik**.
+
+@ Welches Fach unterrichten Sie?
+**Literal:** «¿Cuál asignatura enseña usted?»
+
+## Palabra por palabra
+- **unterrichten** = enseñar.
+
+## Gramática
+- Inseparable.
+
+## Ojo
+- **unterrichten** (clases) vs. **lehren** (formal, universidad).
+
+@ Habt ihr die Hausaufgaben gemacht?
+**Literal:** «¿Han ustedes las tareas hecho?»
+
+## Palabra por palabra
+- **habt ihr** = han ustedes.
+
+## Gramática
+- **ihr** = ustedes (informal).
+
+## Ojo
+- **ihr habt**.
+
+@ Die Hausaufgabe ist für Montag.
+**Literal:** «La tarea es para lunes.»
+
+## Palabra por palabra
+- **für Montag** = para el lunes.
+
+## Gramática
+- **für** + día sin artículo.
+
+## Ojo
+- Igual que «bis Montag».
+
+@ Die Prüfung ist nächste Woche.
+**Literal:** «El examen es próxima semana.»
+
+## Palabra por palabra
+- **die Prüfung** = el examen.
+
+## Gramática
+- Tiempo acusativo.
+
+## Ojo
+- **Prüfung** femenino.
+
+@ Ich lerne für die Prüfung.
+**Literal:** «Yo estudio para el examen.»
+
+## Palabra por palabra
+- **lernen für** = estudiar para.
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- «Estudiar para examen» = **lernen**, no *studieren*.
+
+@ Sie hat eine gute Note bekommen.
+**Literal:** «Ella ha una buena nota recibido.»
+
+## Palabra por palabra
+- **die Note** = la nota.
+
+## Gramática
+- Perfekt **bekommen**.
+
+## Ojo
+- «Sacar nota» → **bekommen**.
+
+@ In Deutschland ist die Eins die beste Note.
+**Literal:** «En Alemania es el uno la mejor nota.»
+
+## Palabra por palabra
+- **die Eins** = el uno (nota).
+
+## Gramática
+- Números como sustantivos son femeninos: **die Eins, die Sechs**.
+
+## Ojo
+- Escala 1 (mejor) a 6 (peor): al revés que en Chile.
+
+@ Am Freitag gibt es Zeugnisse.
+**Literal:** «El viernes hay certificados.»
+
+## Palabra por palabra
+- **das Zeugnis** = la libreta de notas / certificado.
+
+## Gramática
+- Plural **-se**.
+
+## Ojo
+- **Arbeitszeugnis** = certificado laboral (muy importante en Alemania).
+
+@ Sie hat ein sehr gutes Zeugnis.
+**Literal:** «Ella tiene un muy buen certificado.»
+
+## Palabra por palabra
+- **gutes** = bueno (neutro).
+
+## Gramática
+- Acusativo neutro **ein gutes**.
+
+## Ojo
+- **sehr** no cambia la terminación.
+
+@ Schreib das bitte an die Tafel.
+**Literal:** «Escribe eso por favor a la pizarra.»
+
+## Palabra por palabra
+- **die Tafel** = la pizarra.
+
+## Gramática
+- **an** + acusativo (movimiento hacia).
+
+## Ojo
+- Estar escrito: **an der Tafel**.
+
+@ Der Lehrer wischt die Tafel ab.
+**Literal:** «El profesor limpia la pizarra.»
+
+## Palabra por palabra
+- **abwischen** = limpiar frotando.
+
+## Gramática
+- Separable.
+
+## Ojo
+- **wischen** = limpiar con paño.
+
+@ Schreibt das in euer Heft.
+**Literal:** «Escriban eso en su cuaderno.»
+
+## Palabra por palabra
+- **das Heft** = el cuaderno. **euer** = su (de ustedes).
+
+## Gramática
+- Imperativo **ihr**: **Schreibt!**
+- **in** + acusativo (dirección).
+
+## Ojo
+- **euer** pierde la e al declinar: **eure**.
+
+@ Ich habe mein Heft zu Hause vergessen.
+**Literal:** «Yo he mi cuaderno en casa olvidado.»
+
+## Palabra por palabra
+- **zu Hause** = en casa.
+
+## Gramática
+- Perfekt.
+
+## Ojo
+- Igual patrón.
+
+@ Hast du einen Stift für mich?
+**Literal:** «¿Tienes tú un lápiz para mí?»
+
+## Palabra por palabra
+- **der Stift** = el lápiz / lápiz pasta.
+
+## Gramática
+- **für mich** acusativo.
+
+## Ojo
+- **Kuli** = lápiz pasta; **Bleistift** = lápiz grafito.
+
+@ Der Stift schreibt nicht mehr.
+**Literal:** «El lápiz escribe no más.»
+
+## Palabra por palabra
+- **nicht mehr** = ya no.
+
+## Gramática
+- **nicht mehr** con verbos.
+
+## Ojo
+- Igual patrón.
+
+@ Macht bitte Übung drei.
+**Literal:** «Hagan por favor ejercicio tres.»
+
+## Palabra por palabra
+- **die Übung** = el ejercicio.
+
+## Gramática
+- Imperativo **ihr**; número tras el sustantivo sin artículo.
+
+## Ojo
+- Igual: **Seite 10**, **Aufgabe 2**.
+
+@ Diese Übung ist zu leicht.
+**Literal:** «Este ejercicio es demasiado fácil.»
+
+## Palabra por palabra
+- **diese** = este.
+
+## Gramática
+- **Übung** femenino.
+
+## Ojo
+- Español masculino, alemán femenino.
+
+@ In der Pause essen wir.
+**Literal:** «En la pausa comemos nosotros.»
+
+## Palabra por palabra
+- **die Pause** = el recreo.
+
+## Gramática
+- Inversión.
+
+## Ojo
+- Igual patrón.
+
+@ Wir machen eine kurze Pause.
+**Literal:** «Nosotros hacemos una corta pausa.»
+
+## Palabra por palabra
+- **Pause machen** = hacer una pausa.
+
+## Gramática
+- Acusativo femenino.
+
+## Ojo
+- Colocación fija.
+
+@ Der Stundenplan hängt an der Wand.
+**Literal:** «El horario cuelga en la pared.»
+
+## Palabra por palabra
+- **der Stundenplan** = el horario.
+
+## Gramática
+- **an** + dativo.
+
+## Ojo
+- **hängen** estado.
+
+@ Am Dienstag habe ich laut Stundenplan Sport.
+**Literal:** «El martes tengo yo según horario deporte.»
+
+## Palabra por palabra
+- **laut** = según.
+
+## Gramática
+- Inversión; **laut** sin artículo.
+
+## Ojo
+- Asignatura deporte = **Sport**.
+
+@ Das Semester beginnt im Oktober.
+**Literal:** «El semestre comienza en octubre.»
+
+## Palabra por palabra
+- **das Semester** = el semestre.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- Semestre de invierno (Oct–Mar) y verano (Abr–Sep).
+
+@ Im nächsten Semester mache ich ein Praktikum.
+**Literal:** «En el próximo semestre hago yo una práctica.»
+
+## Palabra por palabra
+- **im nächsten** = en el próximo.
+
+## Gramática
+- Dativo neutro **im nächsten**.
+
+## Ojo
+- Igual patrón.
+
+@ Die Vorlesung ist sehr voll.
+**Literal:** «La cátedra está muy llena.»
+
+## Palabra por palabra
+- **die Vorlesung** = la clase universitaria.
+
+## Gramática
+- **-ung** femenino.
+
+## Ojo
+- **Vorlesung** (clase magistral) vs. **Seminar** (clase participativa).
+
+@ Die Vorlesung fängt um zehn an.
+**Literal:** «La clase empieza a las diez.»
+
+## Palabra por palabra
+- **anfangen** = empezar.
+
+## Gramática
+- Separable; **fangen** a → ä.
+
+## Ojo
+- **anfangen** = **beginnen**.
+
+@ Benutzt ein Wörterbuch.
+**Literal:** «Usen un diccionario.»
+
+## Palabra por palabra
+- **das Wörterbuch** = el diccionario.
+
+## Gramática
+- Imperativo **ihr**.
+
+## Ojo
+- **Wörter** (palabras sueltas) + **Buch**.
+
+@ Schlag das Wort im Wörterbuch nach.
+**Literal:** «Busca la palabra en el diccionario.»
+
+## Palabra por palabra
+- **nachschlagen** = consultar.
+
+## Gramática
+- Separable; imperativo **Schlag … nach!**
+
+## Ojo
+- **schlagen** sin umlaut en imperativo.
+
+@ Die deutsche Grammatik ist schwer.
+**Literal:** «La alemana gramática es difícil.»
+
+## Palabra por palabra
+- **die Grammatik** = la gramática.
+
+## Gramática
+- **die deutsche** (-e).
+
+## Ojo
+- ¡Pero se puede!
+
+@ Wir wiederholen heute die Grammatik.
+**Literal:** «Nosotros repasamos hoy la gramática.»
+
+## Palabra por palabra
+- **wiederholen** = repasar.
+
+## Gramática
+- Tiempo antes del objeto definido.
+
+## Ojo
+- **wiederholen** = repetir y repasar.
+
+@ Sie unterrichtet Deutsch und Englisch.
+**Literal:** «Ella enseña alemán e inglés.»
+
+## Palabra por palabra
+- **unterrichtet** = enseña.
+
+## Gramática
+- Raíz en **-t**.
+
+## Ojo
+- Idiomas con mayúscula.
+
+@ Er unterrichtet an einer Grundschule.
+**Literal:** «Él enseña en una escuela básica.»
+
+## Palabra por palabra
+- **die Grundschule** = la escuela primaria (1.º–4.º).
+
+## Gramática
+- **an** + dativo con escuelas.
+
+## Ojo
+- «En la escuela» (trabajar) = **an**.
+
+@ Kannst du das noch einmal erklären?
+**Literal:** «¿Puedes tú eso otra vez explicar?»
+
+## Palabra por palabra
+- **noch einmal** = otra vez.
+
+## Gramática
+- Modal + infinitivo.
+
+## Ojo
+- Coloquial: **nochmal**.
+
+@ Kannst du mir erklären, wie das funktioniert?
+**Literal:** «¿Puedes me explicar, cómo eso funciona?»
+
+## Palabra por palabra
+- **wie** = cómo.
+
+## Gramática
+- Pregunta indirecta: verbo al final (**funktioniert**).
+
+## Ojo
+- *wie funktioniert das* en pregunta indirecta es error escrito.
+
+@ Wir üben jeden Tag.
+**Literal:** «Nosotros practicamos cada día.»
+
+## Palabra por palabra
+- **üben** = practicar.
+
+## Gramática
+- **jeden Tag** acusativo.
+
+## Ojo
+- **die Übung** = práctica.
+
+@ Übung macht den Meister.
+**Literal:** «Práctica hace al maestro.»
+
+## Palabra por palabra
+- **der Meister** = el maestro.
+
+## Gramática
+- Refrán sin artículo en el sujeto.
+
+## Ojo
+- Igual que en español.
+
+@ Bitte wiederholt die Vokabeln.
+**Literal:** «Por favor repasen el vocabulario.»
+
+## Palabra por palabra
+- **die Vokabeln** = el vocabulario (palabras).
+
+## Gramática
+- Imperativo **ihr**.
+
+## Ojo
+- **Vokabel** femenino; plural **Vokabeln**.
+
+@ Kannst du den Satz wiederholen?
+**Literal:** «¿Puedes tú la frase repetir?»
+
+## Palabra por palabra
+- **der Satz** = la frase.
+
+## Gramática
+- Acusativo masculino.
+
+## Ojo
+- **Satz** masculino.
+
+@ Ich korrigiere die Prüfungen.
+**Literal:** «Yo corrijo los exámenes.»
+
+## Palabra por palabra
+- **korrigieren** = corregir.
+
+## Gramática
+- **-ieren**.
+
+## Ojo
+- Igual patrón.
+
+@ Bitte korrigier meine Fehler.
+**Literal:** «Por favor corrige mis errores.»
+
+## Palabra por palabra
+- **korrigier** = corrige.
+
+## Gramática
+- Imperativo du sin -e.
+
+## Ojo
+- También **Korrigiere!**
+
+@ Er hat die Prüfung bestanden.
+**Literal:** «Él ha el examen aprobado.»
+
+## Palabra por palabra
+- **bestehen** = aprobar.
+
+## Gramática
+- Participio irregular **bestanden**.
+
+## Ojo
+- Reprobar: **durchfallen**.
+
+@ Hast du die Fahrprüfung bestanden?
+**Literal:** «¿Has tú el examen de manejo aprobado?»
+
+## Palabra por palabra
+- **die Fahrprüfung** = examen de manejo.
+
+## Gramática
+- Perfekt en pregunta.
+
+## Ojo
+- Licencia: **der Führerschein**.

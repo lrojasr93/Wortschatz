@@ -1,0 +1,304 @@
+@ Ich heiße Luis und arbeite seit fünf Jahren als Datenwissenschaftler.
+**Literal:** «Yo me llamo Luis y trabajo desde cinco años como científico de datos.»
+
+## Palabra por palabra
+- **seit fünf Jahren** = desde hace cinco años. **als** = como.
+
+## Gramática
+- **und** une dos verbos con el mismo sujeto; no hace falta repetir **ich**.
+- **seit** + dativo plural (**Jahren**, con -n) + presente, porque sigue trabajando.
+- **als** + profesión sin artículo.
+
+## Ojo
+- Error típico de hispanohablantes: *Ich habe fünf Jahre gearbeitet* (eso suena a que ya terminó). Si sigue, presente + **seit**.
+- Mujer: **Datenwissenschaftlerin**.
+
+@ Am liebsten arbeite ich mit Python und SQL.
+**Literal:** «Lo más gustosamente trabajo yo con Python y SQL.»
+
+## Palabra por palabra
+- **am liebsten** = lo que más me gusta.
+
+## Gramática
+- **gern → lieber → am liebsten**.
+- **am liebsten** en posición 1 → inversión **arbeite ich**.
+
+## Ojo
+- «Sobre todo» también: **vor allem**. **am liebsten** añade que es lo que prefieres.
+
+@ Ich habe ein Modell entwickelt, das die Nachfrage der Kunden vorhersagt.
+**Literal:** «Yo he un modelo desarrollado, que la demanda de los clientes predice.»
+
+## Palabra por palabra
+- **entwickelt** = desarrollado. **das** = que (pronombre relativo). **vorhersagt** = predice.
+
+## Gramática
+- Oración relativa: el pronombre relativo toma el género del sustantivo (**das Modell** → **das**) y el verbo va al final.
+- En subordinada, el separable se une: **vorhersagt** (no *sagt … vorher*).
+- Genitivo plural: **der Kunden**.
+
+## Ojo
+- Pronombres relativos: **der/die/das**, iguales al artículo (salvo dativo plural **denen** y genitivo **dessen/deren**).
+
+@ Ich möchte bei Ihnen arbeiten, weil Ihre Firma mit interessanten Daten arbeitet und ich mehr lernen möchte.
+**Literal:** «Yo quisiera en ustedes trabajar, porque su empresa con interesantes datos trabaja y yo más aprender quisiera.»
+
+## Palabra por palabra
+- **bei Ihnen** = con ustedes, en su empresa. **weil** = porque.
+
+## Gramática
+- **weil** manda el verbo al final en cada parte: **…arbeitet** y **…lernen möchte**.
+- Con modal en subordinada: infinitivo + modal al final (**lernen möchte**).
+- **mit** + dativo plural sin artículo: **interessanten** (-en).
+
+## Ojo
+- **bei Ihnen** es la forma natural de decir «en su empresa» en una entrevista.
+
+@ Ja, genau. Ist die Wohnung noch frei?
+**Literal:** «Sí, exacto. ¿Está el departamento todavía libre?»
+
+## Palabra por palabra
+- **genau** = exacto. **frei** = disponible.
+
+## Gramática
+- Pregunta de sí/no: verbo primero.
+
+## Ojo
+- **Ist die Wohnung noch zu haben?** es otra forma común.
+
+@ Wie hoch ist die Miete mit Nebenkosten?
+**Literal:** «¿Cuán alta es el arriendo con gastos adicionales?»
+
+## Palabra por palabra
+- **die Nebenkosten** = gastos comunes (agua, calefacción, basura).
+
+## Gramática
+- **wie hoch** para montos.
+
+## Ojo
+- **Kaltmiete** = sin gastos; **Warmmiete** = con gastos. Pregunta clave en Alemania.
+
+@ Könnte ich die Wohnung diese Woche besichtigen?
+**Literal:** «¿Podría yo el departamento esta semana visitar?»
+
+## Palabra por palabra
+- **könnte** = podría. **besichtigen** = visitar para ver.
+
+## Gramática
+- Konjunktiv II **könnte**: petición cortés.
+- Tiempo (**diese Woche**) antes del infinitivo.
+
+## Ojo
+- **die Besichtigung** = la visita al departamento.
+
+@ Das passt mir gut. Könnten Sie mir bitte die genaue Adresse schicken?
+**Literal:** «Eso me calza bien. ¿Podría usted me por favor la exacta dirección enviar?»
+
+## Palabra por palabra
+- **passt mir** = me acomoda. **genau** = exacto.
+
+## Gramática
+- **passen** + dativo (**mir**).
+- **Könnten Sie…?** cortés; dativo **mir** + acusativo **die genaue Adresse**.
+
+## Ojo
+- **die Adresse** femenino.
+
+@ Gestern habe ich die Daten bereinigt und einige Fehler behoben.
+**Literal:** «Ayer he yo los datos limpiado y algunos errores corregido.»
+
+## Palabra por palabra
+- **bereinigt** = limpiado. **behoben** = corregido (de **beheben**).
+
+## Gramática
+- Un solo **habe** para dos participios.
+- Inversión tras **gestern**.
+- **beheben** irregular: **behoben**.
+
+## Ojo
+- **einige** = algunos.
+
+@ Heute werde ich das neue Modell trainieren.
+**Literal:** «Hoy voy yo el nuevo modelo a entrenar.»
+
+## Palabra por palabra
+- **werde … trainieren** = voy a entrenar.
+
+## Gramática
+- Futuro I: **werden** + infinitivo final.
+- Con **heute** bastaría el presente; **werden** enfatiza intención.
+
+## Ojo
+- Español «voy a» → alemán presente o **werden**.
+
+@ Ja, ich brauche noch Zugriff auf die Datenbank.
+**Literal:** «Sí, yo necesito todavía acceso a la base de datos.»
+
+## Palabra por palabra
+- **noch** = todavía (me falta).
+
+## Gramática
+- **Zugriff auf** + acusativo.
+
+## Ojo
+- **noch** aquí = «aún me falta».
+
+@ Der Bericht ist wahrscheinlich am Freitag fertig.
+**Literal:** «El informe está probablemente el viernes listo.»
+
+## Palabra por palabra
+- **wahrscheinlich** = probablemente.
+
+## Gramática
+- Presente con sentido futuro.
+- Orden: verbo – adverbio de probabilidad – tiempo – adjetivo.
+
+## Ojo
+- El español usa subjuntivo («esté»); el alemán, indicativo.
+
+@ Ich möchte ein Girokonto eröffnen.
+**Literal:** «Yo quisiera una cuenta corriente abrir.»
+
+## Palabra por palabra
+- **das Girokonto** = la cuenta corriente. **eröffnen** = abrir (cuenta, negocio).
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- Abrir una cuenta = **eröffnen**, no *öffnen* (abrir una puerta).
+
+@ Den Pass habe ich dabei, aber die Meldebescheinigung liegt zu Hause.
+**Literal:** «El pasaporte tengo yo conmigo, pero el certificado de registro yace en casa.»
+
+## Palabra por palabra
+- **dabeihaben** = llevar consigo. **die Meldebescheinigung** = certificado de domicilio.
+
+## Gramática
+- Objeto **den Pass** en posición 1 para contrastar.
+- **aber** no cambia el orden.
+
+## Ojo
+- La **Meldebescheinigung** la dan al hacer la **Anmeldung**.
+
+@ Wie viel kosten das Konto und die Karte pro Monat?
+**Literal:** «¿Cuánto cuestan la cuenta y la tarjeta por mes?»
+
+## Palabra por palabra
+- **pro Monat** = al mes.
+
+## Gramática
+- Dos sujetos → verbo plural **kosten**.
+
+## Ojo
+- También **monatlich**.
+
+@ Dann möchte ich erst mal nur das Konto, ohne Kreditkarte.
+**Literal:** «Entonces quisiera yo primero una vez solo la cuenta, sin tarjeta de crédito.»
+
+## Palabra por palabra
+- **erst mal** = por ahora. **ohne** = sin.
+
+## Gramática
+- **dann** en posición 1 → inversión.
+- **möchte** sin infinitivo (= **haben**).
+
+## Ojo
+- **erst mal** es muy coloquial y frecuente.
+
+@ Ich bin letzte Woche umgezogen und möchte meine Adresse anmelden.
+**Literal:** «Yo soy la semana pasada mudado y quisiera mi dirección registrar.»
+
+## Palabra por palabra
+- **umgezogen** = mudado. **anmelden** = registrar.
+
+## Gramática
+- **umziehen** con **sein**.
+- **und** une Perfekt y modal sin repetir **ich**.
+
+## Ojo
+- Más común: **Ich möchte mich anmelden.**
+
+@ Ja, hier bitte. Und ich habe das Formular auch schon ausgefüllt.
+**Literal:** «Sí, aquí por favor. Y yo he el formulario también ya llenado.»
+
+## Palabra por palabra
+- **hier bitte** = aquí tiene. **ausgefüllt** = llenado.
+
+## Gramática
+- Participio separable: **aus-ge-füllt**.
+
+## Ojo
+- **Hier bitte** al entregar algo.
+
+@ Ich wohne mit einem Mitbewohner, er ist schon gemeldet.
+**Literal:** «Yo vivo con un compañero de piso, él está ya registrado.»
+
+## Palabra por palabra
+- **der Mitbewohner** = el compañero de departamento. **gemeldet** = empadronado.
+
+## Gramática
+- **mit** + dativo masculino **einem**.
+
+## Ojo
+- **die WG** (Wohngemeinschaft) = departamento compartido.
+
+@ Vielen Dank! Muss ich auch das Finanzamt informieren?
+**Literal:** «¡Muchas gracias! ¿Debo yo también la oficina de impuestos informar?»
+
+## Palabra por palabra
+- **das Finanzamt** = el servicio de impuestos.
+
+## Gramática
+- **informieren** + acusativo.
+
+## Ojo
+- El Bürgeramt informa al Finanzamt y te llega la **Steuer-ID** por correo.
+
+@ Hallo, ich bin Ihr Nachbar von unten.
+**Literal:** «Hola, yo soy su vecino de abajo.»
+
+## Palabra por palabra
+- **der Nachbar** = el vecino. **von unten** = de abajo.
+
+## Gramática
+- **Ihr** formal con mayúscula.
+
+## Ojo
+- Vecina: **Nachbarin**. De arriba: **von oben**.
+
+@ Die Musik ist nachts sehr laut und ich kann nicht schlafen.
+**Literal:** «La música está de noche muy fuerte y yo puedo no dormir.»
+
+## Palabra por palabra
+- **nachts** = de noche.
+
+## Gramática
+- **und** + orden normal.
+
+## Ojo
+- En Alemania hay **Nachtruhe** (silencio) normalmente de 22 a 6 h.
+
+@ Könnten Sie die Musik nach zehn Uhr etwas leiser machen?
+**Literal:** «¿Podría usted la música después de diez horas algo más bajo hacer?»
+
+## Palabra por palabra
+- **etwas leiser** = un poco más bajo.
+
+## Gramática
+- **Könnten Sie** cortés; **machen** + objeto + comparativo.
+
+## Ojo
+- **etwas** = un poco (no «algo» en sentido de cosa).
+
+@ Vielen Dank, das ist sehr nett. Schönen Abend noch!
+**Literal:** «Muchas gracias, eso es muy amable. ¡Lindo resto de tarde!»
+
+## Palabra por palabra
+- **nett** = amable. **noch** = lo que queda.
+
+## Gramática
+- **Schönen Abend** acusativo de deseo.
+
+## Ojo
+- **noch** en despedidas = «lo que queda del día».

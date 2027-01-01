@@ -1,0 +1,849 @@
+@ Fehlende Werte ersetzen wir durch den Median.
+**Literal:** «Faltantes valores reemplazamos nosotros por la mediana.»
+
+## Palabra por palabra
+- **fehlend** = faltante (participio presente de **fehlen**). **ersetzen durch** = reemplazar por.
+
+## Gramática
+- El objeto va en posición 1 para destacarlo; el verbo sigue en 2 y el sujeto **wir** pasa a 3.
+- **durch** + acusativo: **den Median**.
+- Participio presente (**-end**) como adjetivo: **fehlende Werte**.
+
+## Ojo
+- «Reemplazar por» = **ersetzen durch**, no *mit*.
+- **der Median** masculino.
+
+@ Der Mittelwert liegt bei zwanzig.
+**Literal:** «El valor medio yace en veinte.»
+
+## Palabra por palabra
+- **der Mittelwert** = la media. **liegt bei** = está en, es de.
+
+## Gramática
+- **liegen bei** + dativo = ubicarse en un valor.
+
+## Ojo
+- Fórmula típica para cifras: **Die Quote liegt bei 5 %.**
+- También **der Durchschnitt** = el promedio.
+
+@ Wir berechnen den Mittelwert pro Gruppe.
+**Literal:** «Nosotros calculamos la media por grupo.»
+
+## Palabra por palabra
+- **berechnen** = calcular. **pro** = por.
+
+## Gramática
+- **pro** + sustantivo sin artículo.
+
+## Ojo
+- «Por grupo» = **pro Gruppe** o **je Gruppe**.
+
+@ Der Median ist robuster als der Mittelwert.
+**Literal:** «La mediana es más robusta que la media.»
+
+## Palabra por palabra
+- **robuster** = más robusto. **als** = que.
+
+## Gramática
+- Comparativo + **als**; ambos en nominativo.
+
+## Ojo
+- «Más … que» = **-er als**, no *wie*.
+
+@ Der Median des Einkommens ist gestiegen.
+**Literal:** «La mediana del ingreso es subida.»
+
+## Palabra por palabra
+- **das Einkommen** = el ingreso.
+
+## Gramática
+- Genitivo neutro: **des Einkommens** (con **-s**).
+- **steigen** con **sein**.
+
+## Ojo
+- **Einkommen** neutro (infinitivo sustantivado).
+
+@ Die Standardabweichung ist sehr groß.
+**Literal:** «La desviación estándar es muy grande.»
+
+## Palabra por palabra
+- **die Abweichung** = la desviación.
+
+## Gramática
+- **-ung** femenino.
+
+## Ojo
+- **abweichen** = desviarse.
+
+@ Eine kleine Standardabweichung bedeutet wenig Streuung.
+**Literal:** «Una pequeña desviación estándar significa poca dispersión.»
+
+## Palabra por palabra
+- **bedeutet** = significa. **die Streuung** = la dispersión.
+
+## Gramática
+- **wenig** + incontable, sin terminación.
+
+## Ojo
+- **bedeuten** + acusativo.
+
+@ Die Verteilung ist schief.
+**Literal:** «La distribución es torcida.»
+
+## Palabra por palabra
+- **die Verteilung** = la distribución. **schief** = asimétrico, torcido.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **rechtsschief** = sesgada a la derecha.
+
+@ Die Daten folgen einer Normalverteilung.
+**Literal:** «Los datos siguen a una distribución normal.»
+
+## Palabra por palabra
+- **folgen** = seguir.
+
+## Gramática
+- **folgen** + dativo: **einer Normalverteilung**.
+
+## Ojo
+- Verbos con dativo: **folgen, helfen, danken, gefallen**.
+
+@ Die Wahrscheinlichkeit ist gering.
+**Literal:** «La probabilidad es escasa.»
+
+## Palabra por palabra
+- **die Wahrscheinlichkeit** = la probabilidad. **gering** = bajo, escaso.
+
+## Gramática
+- **-keit** femenino.
+
+## Ojo
+- **wahrscheinlich** = probablemente.
+
+@ Mit welcher Wahrscheinlichkeit kündigt der Kunde?
+**Literal:** «¿Con qué probabilidad cancela el cliente?»
+
+## Palabra por palabra
+- **kündigen** = terminar contrato, darse de baja.
+
+## Gramática
+- **mit** + dativo femenino → **welcher**.
+
+## Ojo
+- «Churn» = **Kündigung** / **Abwanderung**.
+
+@ Die Stichprobe ist zu klein.
+**Literal:** «La muestra es demasiado pequeña.»
+
+## Palabra por palabra
+- **die Stichprobe** = la muestra.
+
+## Gramática
+- Femenino por **Probe**.
+
+## Ojo
+- **Probe** sola = prueba, ensayo.
+
+@ Wir ziehen eine zufällige Stichprobe.
+**Literal:** «Nosotros tiramos una aleatoria muestra.»
+
+## Palabra por palabra
+- **ziehen** = sacar (muestra). **zufällig** = aleatorio.
+
+## Gramática
+- Acusativo femenino **eine zufällige**.
+
+## Ojo
+- Colocación: **eine Stichprobe ziehen**.
+
+@ Statistik ist die Basis meiner Arbeit.
+**Literal:** «Estadística es la base de mi trabajo.»
+
+## Palabra por palabra
+- **die Basis** = la base.
+
+## Gramática
+- Genitivo femenino: **meiner Arbeit**.
+
+## Ojo
+- Materia sin artículo.
+
+@ Laut Statistik regnet es hier oft im April.
+**Literal:** «Según estadística llueve aquí a menudo en abril.»
+
+## Palabra por palabra
+- **laut** = según.
+
+## Gramática
+- **laut** + sustantivo (dativo o genitivo; sin artículo no se nota).
+- Inversión: **regnet es**.
+
+## Ojo
+- **laut** también = fuerte (volumen). Aquí es preposición.
+
+@ Wir testen die Hypothese.
+**Literal:** «Nosotros probamos la hipótesis.»
+
+## Palabra por palabra
+- **testen** = probar.
+
+## Gramática
+- Presente para acción en curso.
+
+## Ojo
+- **Hypothese** femenino.
+
+@ Die Daten bestätigen unsere Hypothese nicht.
+**Literal:** «Los datos confirman nuestra hipótesis no.»
+
+## Palabra por palabra
+- **bestätigen** = confirmar.
+
+## Gramática
+- **nicht** al final niega toda la frase.
+
+## Ojo
+- También: **widerlegen** = refutar.
+
+@ Korrelation ist keine Kausalität.
+**Literal:** «Correlación es ninguna causalidad.»
+
+## Palabra por palabra
+- **die Kausalität** = la causalidad.
+
+## Gramática
+- **kein-** niega sustantivos.
+
+## Ojo
+- Frase clásica de estadística.
+
+@ Zwischen Preis und Nachfrage gibt es eine negative Korrelation.
+**Literal:** «Entre precio y demanda hay una negativa correlación.»
+
+## Palabra por palabra
+- **zwischen** = entre. **die Nachfrage** = la demanda.
+
+## Gramática
+- **zwischen** + dativo (lugar abstracto).
+- Inversión: **gibt es**.
+
+## Ojo
+- Oferta: **das Angebot**.
+
+@ Wir nutzen eine lineare Regression.
+**Literal:** «Nosotros usamos una lineal regresión.»
+
+## Palabra por palabra
+- **nutzen** = usar, aprovechar.
+
+## Gramática
+- Acusativo femenino **eine lineare**.
+
+## Ojo
+- **nutzen** y **benutzen** casi sinónimos.
+
+@ Die Regression erklärt siebzig Prozent der Varianz.
+**Literal:** «La regresión explica setenta por ciento de la varianza.»
+
+## Palabra por palabra
+- **erklärt** = explica.
+
+## Gramática
+- Genitivo: **der Varianz**.
+
+## Ojo
+- **Prozent** no cambia en plural.
+
+@ Das Modell sagt den Umsatz voraus.
+**Literal:** «El modelo dice los ingresos por adelantado.»
+
+## Palabra por palabra
+- **voraussagen** = predecir. **der Umsatz** = las ventas, la facturación.
+
+## Gramática
+- Separable: **sagt … voraus**.
+
+## Ojo
+- También **vorhersagen**. **Umsatz** (ventas) vs. **Gewinn** (ganancia).
+
+@ Wir vergleichen zwei Modelle.
+**Literal:** «Nosotros comparamos dos modelos.»
+
+## Palabra por palabra
+- **vergleichen** = comparar.
+
+## Gramática
+- Perfekt irregular: **verglichen**.
+
+## Ojo
+- **vergleichen mit** = comparar con.
+
+@ Ich arbeite viel mit maschinellem Lernen.
+**Literal:** «Yo trabajo mucho con automático aprendizaje.»
+
+## Palabra por palabra
+- **maschinelles Lernen** = aprendizaje automático.
+
+## Gramática
+- Sin artículo, dativo neutro: **maschinellem** (-em, como **dem**).
+
+## Ojo
+- Adjetivo sin artículo lleva la marca del artículo.
+
+@ Maschinelles Lernen braucht viele Daten.
+**Literal:** «Automático aprendizaje necesita muchos datos.»
+
+## Palabra por palabra
+- **viele Daten** = muchos datos.
+
+## Gramática
+- Nominativo neutro sin artículo: **maschinelles**.
+
+## Ojo
+- También se dice **Machine Learning**.
+
+@ Künstliche Intelligenz verändert viele Branchen.
+**Literal:** «Artificial inteligencia transforma muchas industrias.»
+
+## Palabra por palabra
+- **künstlich** = artificial. **die Branche** = el sector, la industria.
+
+## Gramática
+- Sin artículo: **künstliche** (femenino).
+
+## Ojo
+- Abreviatura: **KI** (no «AI»).
+
+@ Die künstliche Intelligenz schreibt erste Entwürfe.
+**Literal:** «La artificial inteligencia escribe primeros borradores.»
+
+## Palabra por palabra
+- **der Entwurf** → **Entwürfe** = borradores.
+
+## Gramática
+- Plural sin artículo: **erste**.
+
+## Ojo
+- **entwerfen** = diseñar, bosquejar.
+
+@ Der Algorithmus ist sehr schnell.
+**Literal:** «El algoritmo es muy rápido.»
+
+## Palabra por palabra
+- **der Algorithmus** = el algoritmo.
+
+## Gramática
+- Plural: **Algorithmen**.
+
+## Ojo
+- Sílaba tónica: «algorítmus».
+
+@ Wir haben einen besseren Algorithmus gefunden.
+**Literal:** «Nosotros hemos un mejor algoritmo encontrado.»
+
+## Palabra por palabra
+- **besser** = mejor.
+
+## Gramática
+- Acusativo masculino: **einen besseren**.
+
+## Ojo
+- **gut → besser → am besten**.
+
+@ Die Vorhersage war ziemlich genau.
+**Literal:** «La predicción fue bastante exacta.»
+
+## Palabra por palabra
+- **die Vorhersage** = la predicción. **genau** = preciso.
+
+## Gramática
+- Präteritum **war**.
+
+## Ojo
+- **genau** también = ¡exacto! (acuerdo).
+
+@ Die Vorhersage für morgen ist Regen.
+**Literal:** «El pronóstico para mañana es lluvia.»
+
+## Palabra por palabra
+- **der Regen** = la lluvia.
+
+## Gramática
+- Predicado sin artículo.
+
+## Ojo
+- **Wettervorhersage** = pronóstico del tiempo.
+
+@ Die Genauigkeit liegt bei neunzig Prozent.
+**Literal:** «La exactitud yace en noventa por ciento.»
+
+## Palabra por palabra
+- **die Genauigkeit** = la exactitud (accuracy).
+
+## Gramática
+- **liegen bei** + cifra.
+
+## Ojo
+- «Precision» técnica = **Präzision**.
+
+@ Wir müssen die Genauigkeit verbessern.
+**Literal:** «Nosotros debemos la exactitud mejorar.»
+
+## Palabra por palabra
+- **verbessern** = mejorar.
+
+## Gramática
+- Modal + infinitivo.
+
+## Ojo
+- Igual patrón que antes.
+
+@ Der Fehler ist kleiner geworden.
+**Literal:** «El error es más pequeño vuelto.»
+
+## Palabra por palabra
+- **geworden** = vuelto (de **werden**).
+
+## Gramática
+- **werden** → Perfekt con **sein**: **ist geworden**.
+
+## Ojo
+- «Se redujo» → **ist kleiner geworden** (o **ist gesunken**).
+
+@ Ich habe einen Fehler im Code gefunden.
+**Literal:** «Yo he un error en el código encontrado.»
+
+## Palabra por palabra
+- **der Fehler** = el error. **der Code** = el código.
+
+## Gramática
+- Acusativo masculino **einen**.
+
+## Ojo
+- «Bug» también se usa: **einen Bug finden**.
+
+@ Diese Variable ist nicht wichtig.
+**Literal:** «Esta variable es no importante.»
+
+## Palabra por palabra
+- **die Variable** = la variable.
+
+## Gramática
+- **Variable** femenino → **diese**.
+
+## Ojo
+- Se pronuncia «variábel».
+
+@ Die Zielvariable ist der Umsatz.
+**Literal:** «La variable objetivo es las ventas.»
+
+## Palabra por palabra
+- **die Zielvariable** = la variable objetivo.
+
+## Gramática
+- Con **sein** ambos lados en nominativo: **der Umsatz**.
+
+## Ojo
+- **Umsatz** singular (español plural «ventas»).
+
+@ Wir brauchen bessere Merkmale.
+**Literal:** «Nosotros necesitamos mejores características.»
+
+## Palabra por palabra
+- **das Merkmal** = la característica (feature).
+
+## Gramática
+- Plural sin artículo → **bessere**.
+
+## Ojo
+- En equipos alemanes se dice mucho **Features** en inglés.
+
+@ Das Alter ist ein wichtiges Merkmal.
+**Literal:** «La edad es una importante característica.»
+
+## Palabra por palabra
+- **das Alter** = la edad.
+
+## Gramática
+- Nominativo neutro **ein wichtiges**.
+
+## Ojo
+- **Alter** neutro (en español femenino).
+
+@ Die Trainingsdaten sind sauber.
+**Literal:** «Los datos de entrenamiento son limpios.»
+
+## Palabra por palabra
+- **sauber** = limpio.
+
+## Gramática
+- Plural **sind**.
+
+## Ojo
+- Compuesto con **-s-**: **Training-s-daten**.
+
+@ Wir brauchen mehr Trainingsdaten.
+**Literal:** «Nosotros necesitamos más datos de entrenamiento.»
+
+## Palabra por palabra
+- **mehr** = más.
+
+## Gramática
+- **mehr** invariable.
+
+## Ojo
+- Igual patrón.
+
+@ Wir prüfen das Modell mit Testdaten.
+**Literal:** «Nosotros revisamos el modelo con datos de prueba.»
+
+## Palabra por palabra
+- **prüfen** = revisar, evaluar.
+
+## Gramática
+- **mit** + dativo plural sin artículo.
+
+## Ojo
+- **die Prüfung** = el examen.
+
+@ Auf den Testdaten ist das Modell schlechter.
+**Literal:** «Sobre los datos de prueba es el modelo peor.»
+
+## Palabra por palabra
+- **schlechter** = peor.
+
+## Gramática
+- **auf** + dativo plural: **den Testdaten**.
+- Inversión.
+
+## Ojo
+- «Con los datos de prueba» → **auf** en jerga técnica.
+
+@ Das Modell zeigt eine Überanpassung.
+**Literal:** «El modelo muestra un sobreajuste.»
+
+## Palabra por palabra
+- **die Überanpassung** = el sobreajuste.
+
+## Gramática
+- **über-** = excesivo + **Anpassung** (ajuste).
+
+## Ojo
+- En la práctica se dice **Overfitting**.
+
+@ Mehr Daten helfen gegen Überanpassung.
+**Literal:** «Más datos ayudan contra sobreajuste.»
+
+## Palabra por palabra
+- **gegen** = contra.
+
+## Gramática
+- **gegen** + acusativo; **helfen** plural.
+
+## Ojo
+- **helfen gegen** = servir contra (también medicinas).
+
+@ Das Diagramm zeigt den Trend.
+**Literal:** «El diagrama muestra la tendencia.»
+
+## Palabra por palabra
+- **das Diagramm** = el gráfico. **der Trend** = la tendencia.
+
+## Gramática
+- Acusativo masculino **den Trend**.
+
+## Ojo
+- **Trend** masculino.
+
+@ Ich erstelle ein Diagramm für die Präsentation.
+**Literal:** «Yo creo un diagrama para la presentación.»
+
+## Palabra por palabra
+- **erstellen** = crear, elaborar.
+
+## Gramática
+- Acusativo neutro **ein**.
+
+## Ojo
+- **erstellen** es más formal que **machen**.
+
+@ Kannst du die Grafik größer machen?
+**Literal:** «¿Puedes tú la gráfica más grande hacer?»
+
+## Palabra por palabra
+- **die Grafik** = la gráfica.
+
+## Gramática
+- **machen** + objeto + adjetivo (resultado).
+
+## Ojo
+- **vergrößern** = agrandar.
+
+@ Die Grafik ist schwer zu lesen.
+**Literal:** «La gráfica es difícil de leer.»
+
+## Palabra por palabra
+- **schwer** = difícil.
+
+## Gramática
+- **sein** + adjetivo + **zu** + infinitivo.
+
+## Ojo
+- Igual que **schwer zu beschreiben**.
+
+@ Die Auswertung dauert eine Woche.
+**Literal:** «La evaluación dura una semana.»
+
+## Palabra por palabra
+- **die Auswertung** = el análisis, la evaluación.
+
+## Gramática
+- **auswerten** → **Auswertung**.
+
+## Ojo
+- «Tardar» = **dauern**.
+
+@ Die Auswertung der Umfrage ist fertig.
+**Literal:** «La evaluación de la encuesta está lista.»
+
+## Palabra por palabra
+- **die Umfrage** = la encuesta.
+
+## Gramática
+- Genitivo femenino **der Umfrage**.
+
+## Ojo
+- **fertig** = listo.
+
+@ Die Analyse zeigt ein klares Muster.
+**Literal:** «El análisis muestra un claro patrón.»
+
+## Palabra por palabra
+- **die Analyse** = el análisis. **das Muster** = el patrón.
+
+## Gramática
+- Acusativo neutro **ein klares**.
+
+## Ojo
+- **Analyse** femenino (español masculino).
+
+@ Ich schicke dir die Analyse morgen.
+**Literal:** «Yo envío te el análisis mañana.»
+
+## Palabra por palabra
+- **morgen** = mañana.
+
+## Gramática
+- Presente con valor futuro.
+- Orden: dativo pronombre + acusativo + tiempo.
+
+## Ojo
+- El alemán usa presente para futuro con indicación de tiempo.
+
+@ Ich sehe ein Muster in den Daten.
+**Literal:** «Yo veo un patrón en los datos.»
+
+## Palabra por palabra
+- **in den Daten** = en los datos.
+
+## Gramática
+- **in** + dativo plural **den**.
+
+## Ojo
+- **Muster** también = muestra de producto o diseño estampado.
+
+@ Das Muster wiederholt sich jede Woche.
+**Literal:** «El patrón se repite cada semana.»
+
+## Palabra por palabra
+- **sich wiederholen** = repetirse.
+
+## Gramática
+- Inseparable aquí: **wiederholt**.
+
+## Ojo
+- **jede Woche** acusativo de tiempo.
+
+@ Wir entfernen die Ausreißer.
+**Literal:** «Nosotros eliminamos los valores atípicos.»
+
+## Palabra por palabra
+- **entfernen** = quitar. **der Ausreißer** = el valor atípico (literal: el que se escapa).
+
+## Gramática
+- **Ausreißer** plural igual.
+
+## Ojo
+- También **Outlier**.
+
+@ Ein einziger Ausreißer verändert den Mittelwert stark.
+**Literal:** «Un único atípico cambia la media fuertemente.»
+
+## Palabra por palabra
+- **einziger** = único. **stark** = mucho, fuertemente.
+
+## Gramática
+- Nominativo masculino **ein einziger**.
+
+## Ojo
+- **stark** como adverbio = mucho.
+
+@ Die Abfrage ist zu langsam.
+**Literal:** «La consulta es demasiado lenta.»
+
+## Palabra por palabra
+- **die Abfrage** = la consulta (query).
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- **abfragen** = consultar datos.
+
+@ Ich schreibe eine SQL-Abfrage.
+**Literal:** «Yo escribo una consulta SQL.»
+
+## Palabra por palabra
+- **SQL** se lee «es-ku-el».
+
+## Gramática
+- Compuesto con guion.
+
+## Ojo
+- Femenino por **Abfrage**.
+
+@ Ich schreibe den Code in Python.
+**Literal:** «Yo escribo el código en Python.»
+
+## Palabra por palabra
+- **in Python** = en Python.
+
+## Gramática
+- Lenguajes sin artículo.
+
+## Ojo
+- **programmieren** = programar.
+
+@ Der Code ist gut dokumentiert.
+**Literal:** «El código está bien documentado.»
+
+## Palabra por palabra
+- **dokumentiert** = documentado.
+
+## Gramática
+- Participio como adjetivo (**-ieren** sin ge-).
+
+## Ojo
+- **die Dokumentation** = documentación.
+
+@ Welche Kennzahl ist am wichtigsten?
+**Literal:** «¿Qué indicador es lo más importante?»
+
+## Palabra por palabra
+- **die Kennzahl** = el indicador, la métrica (KPI).
+
+## Gramática
+- **am** + superlativo **-sten** tras **sein**.
+
+## Ojo
+- KPI en alemán: **Kennzahl** o **KPI**.
+
+@ Die wichtigste Kennzahl ist die Kundenzufriedenheit.
+**Literal:** «El más importante indicador es la satisfacción del cliente.»
+
+## Palabra por palabra
+- **die Kundenzufriedenheit** = satisfacción del cliente.
+
+## Gramática
+- Superlativo ante sustantivo: **die wichtigste**.
+
+## Ojo
+- **am wichtigsten** (predicado) vs. **die wichtigste** (ante sustantivo).
+
+@ Das Ergebnis ist signifikant.
+**Literal:** «El resultado es significativo.»
+
+## Palabra por palabra
+- **signifikant** = estadísticamente significativo.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- En sentido general se usa **bedeutend**.
+
+@ Die Ergebnisse überraschen uns.
+**Literal:** «Los resultados sorprenden nos.»
+
+## Palabra por palabra
+- **überraschen** = sorprender.
+
+## Gramática
+- Inseparable; **uns** acusativo.
+
+## Ojo
+- **die Überraschung** = la sorpresa.
+
+@ Ich werte die Umfrage aus.
+**Literal:** «Yo evalúo la encuesta.»
+
+## Palabra por palabra
+- **auswerten** = analizar.
+
+## Gramática
+- Separable: **aus** al final.
+
+## Ojo
+- Presente = acción en curso.
+
+@ Wir werten die Daten jede Woche aus.
+**Literal:** «Nosotros evaluamos los datos cada semana.»
+
+## Palabra por palabra
+- **jede Woche** = cada semana.
+
+## Gramática
+- Partícula **aus** al final de todo.
+
+## Ojo
+- *Wir auswerten* es incorrecto.
+
+@ Zuerst bereinigen wir die Daten.
+**Literal:** «Primero limpiamos nosotros los datos.»
+
+## Palabra por palabra
+- **zuerst** = primero. **bereinigen** = limpiar (datos).
+
+## Gramática
+- Inversión tras **zuerst**.
+
+## Ojo
+- **bereinigen** para datos; **putzen** para casa.
+
+@ Das Bereinigen der Daten dauert am längsten.
+**Literal:** «El limpiar de los datos dura lo más largo.»
+
+## Palabra por palabra
+- **am längsten** = lo que más tiempo.
+
+## Gramática
+- Infinitivo sustantivado + genitivo plural **der Daten**.
+- **lang → länger → am längsten**.
+
+## Ojo
+- Verdad universal del trabajo con datos.
+
+@ Wir trainieren das Modell neu.
+**Literal:** «Nosotros entrenamos el modelo de nuevo.»
+
+## Palabra por palabra
+- **neu** = de nuevo.
+
+## Gramática
+- **neu** como adverbio = otra vez desde cero.
+
+## Ojo
+- **neu trainieren** = reentrenar.
