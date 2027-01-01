@@ -1,0 +1,846 @@
+@ Die Gebühren sind gestiegen.
+**Literal:** «Las tarifas son subidas.»
+
+## Palabra por palabra
+- **die Gebühren** = las tarifas. **gestiegen** = subido.
+
+## Gramática
+- **steigen** → Perfekt con **sein** (cambio de estado).
+
+## Ojo
+- Subir algo tú mismo: **erhöhen** (con haben).
+
+@ Am Morgen gibt es viel Verkehr.
+**Literal:** «En la mañana hay mucho tráfico.»
+
+## Palabra por palabra
+- **der Verkehr** = el tráfico.
+
+## Gramática
+- **viel** + incontable sin terminación.
+
+## Ojo
+- Hora punta: **der Berufsverkehr** / **die Rushhour**.
+
+@ Im Verkehr stehe ich jeden Tag eine Stunde.
+**Literal:** «En el tráfico estoy de pie yo cada día una hora.»
+
+## Palabra por palabra
+- **im Verkehr stehen** = estar atascado.
+
+## Gramática
+- Orden del medio: tiempo frecuente (**jeden Tag**) antes de duración (**eine Stunde**), ambos en acusativo.
+
+## Ojo
+- También **im Stau stehen** (**der Stau** = el taco).
+
+@ Der Verkehr in der Innenstadt ist schlimm.
+**Literal:** «El tráfico en el centro es terrible.»
+
+## Palabra por palabra
+- **die Innenstadt** = el centro. **schlimm** = grave, terrible.
+
+## Gramática
+- El sujeto incluye el complemento: **Der Verkehr in der Innenstadt** (1) **ist** (2).
+
+## Ojo
+- **schlimm** (malo en sentido grave) vs. **schlecht** (malo en calidad).
+
+@ Die Umgebung von Berlin ist sehr grün.
+**Literal:** «Los alrededores de Berlín son muy verdes.»
+
+## Palabra por palabra
+- **die Umgebung** = los alrededores.
+
+## Gramática
+- **Umgebung** es singular en alemán → **ist**.
+- **von** + nombre de ciudad en lugar de genitivo.
+
+## Ojo
+- Español plural, alemán singular.
+
+@ In der Umgebung gibt es viele Seen.
+**Literal:** «En los alrededores hay muchos lagos.»
+
+## Palabra por palabra
+- **die Seen** = los lagos.
+
+## Gramática
+- Plural de **der See**: **Seen** (dos e, se pronuncia «séen»).
+
+## Ojo
+- **der See** = lago; **die See** = mar.
+
+@ Kennst du ein gutes Café in der Umgebung?
+**Literal:** «¿Conoces tú un buen café en los alrededores?»
+
+## Palabra por palabra
+- **kennen** = conocer.
+
+## Gramática
+- Acusativo neutro **ein gutes**.
+
+## Ojo
+- **kennen** (conocer) vs. **wissen** (saber un dato).
+
+@ Wir müssen die Umwelt schützen.
+**Literal:** «Nosotros debemos el medio ambiente proteger.»
+
+## Palabra por palabra
+- **die Umwelt** = el medio ambiente. **schützen** = proteger.
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- **Umwelt** (medio ambiente) vs. **Umgebung** (alrededores).
+
+@ Fahrradfahren ist gut für die Umwelt.
+**Literal:** «Andar en bicicleta es bueno para el medio ambiente.»
+
+## Palabra por palabra
+- **das Fahrradfahren** = andar en bicicleta.
+
+## Gramática
+- Infinitivo sustantivado como sujeto (mayúscula, neutro).
+
+## Ojo
+- Se escribe junto como sustantivo; como verbo, separado: **Fahrrad fahren**.
+
+@ Plastik schadet der Umwelt.
+**Literal:** «Plástico daña al medio ambiente.»
+
+## Palabra por palabra
+- **schaden** = dañar.
+
+## Gramática
+- **schaden** + dativo: **der Umwelt**.
+
+## Ojo
+- *schadet die Umwelt* es error: es dativo.
+
+@ Das Klima wird wärmer.
+**Literal:** «El clima se vuelve más cálido.»
+
+## Palabra por palabra
+- **das Klima** = el clima.
+
+## Gramática
+- **werden** + comparativo = proceso en curso.
+
+## Ojo
+- **Klima** (clima a largo plazo) vs. **Wetter** (tiempo de hoy).
+
+@ Das Klima in Chile ist sehr unterschiedlich.
+**Literal:** «El clima en Chile es muy diferente.»
+
+## Palabra por palabra
+- **unterschiedlich** = variado, distinto.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **unterschiedlich** = variado entre sí; **anders** = distinto a otro.
+
+@ Ich mag das Klima hier.
+**Literal:** «Yo gusto el clima aquí.»
+
+## Palabra por palabra
+- **mag** = me gusta.
+
+## Gramática
+- **mögen** + acusativo; **das** no cambia.
+
+## Ojo
+- **hier** tras el sustantivo = «de aquí».
+
+@ Die Landschaft in Bayern ist wunderschön.
+**Literal:** «El paisaje en Baviera es precioso.»
+
+## Palabra por palabra
+- **die Landschaft** = el paisaje.
+
+## Gramática
+- **-schaft** siempre femenino.
+
+## Ojo
+- **Landschaft** femenino (en español masculino).
+
+@ Vom Zug aus sieht man eine schöne Landschaft.
+**Literal:** «Desde el tren afuera ve uno un lindo paisaje.»
+
+## Palabra por palabra
+- **von … aus** = desde.
+
+## Gramática
+- **von** + dativo (**vom Zug**) + **aus** al final = punto de vista.
+- Inversión; **man sieht**.
+
+## Ojo
+- **vom Fenster aus** = desde la ventana.
+
+@ Die Landschaft ist flach und grün.
+**Literal:** «El paisaje es plano y verde.»
+
+## Palabra por palabra
+- **flach** = plano.
+
+## Gramática
+- Dos adjetivos sin terminación.
+
+## Ojo
+- El norte de Alemania es **flach**; el sur, montañoso.
+
+@ Die Pflanze braucht mehr Licht.
+**Literal:** «La planta necesita más luz.»
+
+## Palabra por palabra
+- **die Pflanze** = la planta. **das Licht** = la luz.
+
+## Gramática
+- **mehr** no se declina.
+
+## Ojo
+- **pf** se pronuncia junto.
+
+@ Ich gieße die Pflanzen jeden Tag.
+**Literal:** «Yo riego las plantas cada día.»
+
+## Palabra por palabra
+- **gießen** = regar.
+
+## Gramática
+- Irregular: **goss, gegossen**.
+
+## Ojo
+- **gießen** también = verter; **Es gießt** = llueve a cántaros.
+
+@ Diese Pflanze wächst sehr schnell.
+**Literal:** «Esta planta crece muy rápido.»
+
+## Palabra por palabra
+- **wächst** = crece (de **wachsen**).
+
+## Gramática
+- **wachsen** a → ä: **wächst**.
+
+## Ojo
+- Perfekt con **sein**: **ist gewachsen**.
+
+@ Heute Nacht kommt ein Gewitter.
+**Literal:** «Hoy noche viene una tormenta.»
+
+## Palabra por palabra
+- **heute Nacht** = esta noche. **das Gewitter** = la tormenta eléctrica.
+
+## Gramática
+- Inversión; sujeto **ein Gewitter**.
+
+## Ojo
+- **heute Nacht** puede ser esta noche o anoche, según el tiempo verbal.
+- **Gewitter** neutro.
+
+@ Bei Gewitter bleiben wir drinnen.
+**Literal:** «Con tormenta quedamos nosotros adentro.»
+
+## Palabra por palabra
+- **bei** = en caso de. **drinnen** = adentro.
+
+## Gramática
+- **bei** + dativo sin artículo = condición: **bei Regen, bei Gewitter**.
+
+## Ojo
+- **drinnen** (estar adentro) vs. **rein** (ir hacia adentro).
+
+@ Das Gewitter war sehr laut.
+**Literal:** «La tormenta fue muy fuerte (ruidosa).»
+
+## Palabra por palabra
+- **laut** = ruidoso.
+
+## Gramática
+- Präteritum **war**.
+
+## Ojo
+- **der Donner** = trueno; **der Blitz** = rayo.
+
+@ Die Gesundheit ist das Wichtigste.
+**Literal:** «La salud es lo más importante.»
+
+## Palabra por palabra
+- **das Wichtigste** = lo más importante.
+
+## Gramática
+- Superlativo sustantivado: **das** + **-ste** con mayúscula.
+
+## Ojo
+- «Lo más…» = **das** + superlativo con mayúscula: **das Beste**.
+
+@ Rauchen schadet der Gesundheit.
+**Literal:** «Fumar daña a la salud.»
+
+## Palabra por palabra
+- **Rauchen** = fumar.
+
+## Gramática
+- **schaden** + dativo.
+
+## Ojo
+- Aviso en cajetillas alemanas.
+
+@ Auf deine Gesundheit!
+**Literal:** «¡Por tu salud!»
+
+## Palabra por palabra
+- **auf** = por (en brindis).
+
+## Gramática
+- **auf** + acusativo en brindis.
+
+## Ojo
+- Brindis más común: **Prost!** Al estornudar: **Gesundheit!**
+
+@ Eine gesunde Ernährung ist wichtig.
+**Literal:** «Una sana alimentación es importante.»
+
+## Palabra por palabra
+- **gesund** = sano. **die Ernährung** = la alimentación.
+
+## Gramática
+- Nominativo femenino **eine gesunde**.
+
+## Ojo
+- **sich ernähren** = alimentarse.
+
+@ Er achtet sehr auf seine Ernährung.
+**Literal:** «Él presta atención mucho a su alimentación.»
+
+## Palabra por palabra
+- **achten auf** = cuidar, fijarse en.
+
+## Gramática
+- **achten auf** + acusativo.
+
+## Ojo
+- «Cuidar» algo propio = **achten auf**.
+
+@ Die Ernährung von Kindern ist wichtig.
+**Literal:** «La alimentación de niños es importante.»
+
+## Palabra por palabra
+- **von Kindern** = de los niños.
+
+## Gramática
+- Sin artículo se usa **von** + dativo plural en lugar del genitivo.
+
+## Ojo
+- Alternativa: **die Ernährung der Kinder**.
+
+@ Nach dem Training tut jeder Muskel weh.
+**Literal:** «Después del entrenamiento hace cada músculo dolor.»
+
+## Palabra por palabra
+- **der Muskel** = el músculo.
+
+## Gramática
+- **jeder** nominativo masculino; **wehtun** separable.
+
+## Ojo
+- Dolor muscular: **der Muskelkater** (literal «gato muscular»).
+
+@ Sport stärkt die Muskeln.
+**Literal:** «Deporte fortalece los músculos.»
+
+## Palabra por palabra
+- **stärken** = fortalecer.
+
+## Gramática
+- Plural **Muskeln**.
+
+## Ojo
+- **stark** = fuerte → **stärken**.
+
+@ Ich habe mir einen Muskel gezerrt.
+**Literal:** «Yo me he un músculo desgarrado.»
+
+## Palabra por palabra
+- **zerren** = distender.
+
+## Gramática
+- **mir** dativo reflexivo + acusativo **einen Muskel** (parte del cuerpo propia).
+
+## Ojo
+- **sich etwas zerren/brechen/verletzen** siguen este patrón.
+
+@ Im Winter ist meine Haut sehr trocken.
+**Literal:** «En el invierno es mi piel muy seca.»
+
+## Palabra por palabra
+- **die Haut** = la piel. **trocken** = seco.
+
+## Gramática
+- Inversión con **im Winter**.
+
+## Ojo
+- «Tengo la piel seca» → el alemán usa posesivo con **sein**.
+
+@ Die Sonne ist schlecht für die Haut.
+**Literal:** «El sol es malo para la piel.»
+
+## Palabra por palabra
+- **die Sonne** = el sol.
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- **Sonne** femenino.
+
+@ Sie hat sehr helle Haut.
+**Literal:** «Ella tiene muy clara piel.»
+
+## Palabra por palabra
+- **hell** = claro.
+
+## Gramática
+- Sin artículo, acusativo femenino → **helle**.
+
+## Ojo
+- Sin artículo, a diferencia del español.
+
+@ Die Buchung war ganz einfach.
+**Literal:** «La reserva fue muy sencilla.»
+
+## Palabra por palabra
+- **die Buchung** = la reserva. **ganz** = muy, totalmente.
+
+## Gramática
+- **buchen** = reservar → **Buchung**.
+
+## Ojo
+- **ganz einfach** = súper fácil.
+
+@ Ich habe die Buchung storniert.
+**Literal:** «Yo he la reserva cancelado.»
+
+## Palabra por palabra
+- **stornieren** = cancelar.
+
+## Gramática
+- **-ieren** sin **ge-**: **storniert**.
+
+## Ojo
+- También **absagen** (citas, eventos).
+
+@ Hier ist meine Buchungsnummer.
+**Literal:** «Aquí está mi número de reserva.»
+
+## Palabra por palabra
+- **die Buchungsnummer** = el número de reserva.
+
+## Gramática
+- Compuesto con **-s-**; femenino por **Nummer**.
+
+## Ojo
+- Frase útil en hoteles y aeropuertos.
+
+@ Bitte schicken Sie mir eine Bestätigung.
+**Literal:** «Por favor envíe usted me una confirmación.»
+
+## Palabra por palabra
+- **die Bestätigung** = la confirmación.
+
+## Gramática
+- Imperativo formal; dativo **mir** + acusativo.
+
+## Ojo
+- **bestätigen** = confirmar.
+
+@ Ich habe noch keine Bestätigung bekommen.
+**Literal:** «Yo he todavía ninguna confirmación recibido.»
+
+## Palabra por palabra
+- **noch keine** = todavía no (ninguna).
+
+## Gramática
+- **noch kein-** con sustantivos; **noch nicht** con verbos.
+
+## Ojo
+- Español usa presente; alemán, Perfekt.
+
+@ Die Bestätigung kommt per E-Mail.
+**Literal:** «La confirmación viene por correo.»
+
+## Palabra por palabra
+- **per** = por (medio).
+
+## Gramática
+- **per** + sustantivo sin artículo.
+
+## Ojo
+- **E-Mail** es femenino: **die E-Mail**.
+
+@ Wie lange dauert Ihr Aufenthalt?
+**Literal:** «¿Cuánto tiempo dura su estadía?»
+
+## Palabra por palabra
+- **der Aufenthalt** = la estadía.
+
+## Gramática
+- **Ihr** (de usted) con mayúscula.
+
+## Ojo
+- **die Aufenthaltserlaubnis** = permiso de residencia.
+
+@ Wir wünschen Ihnen einen schönen Aufenthalt.
+**Literal:** «Nosotros le deseamos un lindo estadía.»
+
+## Palabra por palabra
+- **wünschen** = desear.
+
+## Gramática
+- **wünschen** + dativo (**Ihnen**) + acusativo (**einen schönen Aufenthalt**).
+
+## Ojo
+- Fórmula de hotel.
+
+@ Während meines Aufenthalts in Wien habe ich viel gelernt.
+**Literal:** «Durante mi estadía en Viena he yo mucho aprendido.»
+
+## Palabra por palabra
+- **während** = durante. **Wien** = Viena.
+
+## Gramática
+- **während** + genitivo: **meines Aufenthalts** (masculino con **-s**).
+- Inversión tras la frase de tiempo.
+
+## Ojo
+- Hablado a veces con dativo, pero el genitivo es lo correcto.
+
+@ Die Rückfahrt dauert drei Stunden.
+**Literal:** «El viaje de vuelta dura tres horas.»
+
+## Palabra por palabra
+- **die Rückfahrt** = el regreso.
+
+## Gramática
+- **Rück-** = de vuelta; femenino por **Fahrt**.
+
+## Ojo
+- Ida: **die Hinfahrt**.
+
+@ Auf der Rückfahrt habe ich geschlafen.
+**Literal:** «En el viaje de vuelta he yo dormido.»
+
+## Palabra por palabra
+- **geschlafen** = dormido.
+
+## Gramática
+- **auf der Fahrt** = durante el viaje.
+
+## Ojo
+- Con viajes se dice **auf**: **auf der Reise**.
+
+@ Die Rückfahrt ist am Sonntag.
+**Literal:** «El regreso es el domingo.»
+
+## Palabra por palabra
+- **am Sonntag** = el domingo.
+
+## Gramática
+- **am** + día.
+
+## Ojo
+- Igual patrón.
+
+@ In der Zukunft möchte ich in Deutschland leben.
+**Literal:** «En el futuro quisiera yo en Alemania vivir.»
+
+## Palabra por palabra
+- **die Zukunft** = el futuro.
+
+## Gramática
+- **in der Zukunft**; inversión; modal.
+
+## Ojo
+- **Zukunft** femenino. Más natural aún: **In Zukunft…** (sin artículo = de ahora en adelante).
+
+@ Niemand kennt die Zukunft.
+**Literal:** «Nadie conoce el futuro.»
+
+## Palabra por palabra
+- **niemand** = nadie.
+
+## Gramática
+- **niemand** + 3.ª persona singular.
+
+## Ojo
+- Doble negación no existe: *Niemand kennt nicht*.
+
+@ Was planst du für die Zukunft?
+**Literal:** «¿Qué planeas tú para el futuro?»
+
+## Palabra por palabra
+- **planen** = planear.
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- Raíz en **-n**: du **planst**.
+
+@ Das gehört zur Vergangenheit.
+**Literal:** «Eso pertenece al pasado.»
+
+## Palabra por palabra
+- **gehören zu** = ser parte de. **die Vergangenheit** = el pasado.
+
+## Gramática
+- **zu** + dativo: **zur** = zu der.
+
+## Ojo
+- **gehören** + dativo = pertenecer a alguien: **Das gehört mir.**
+
+@ In der Vergangenheit war alles anders.
+**Literal:** «En el pasado era todo distinto.»
+
+## Palabra por palabra
+- **anders** = distinto.
+
+## Gramática
+- Inversión: **war alles**.
+
+## Ojo
+- **anders** no se declina así.
+
+@ Wir lernen aus der Vergangenheit.
+**Literal:** «Nosotros aprendemos de el pasado.»
+
+## Palabra por palabra
+- **aus** = de.
+
+## Gramática
+- **lernen aus** + dativo = aprender de una experiencia.
+
+## Ojo
+- De una persona: **von jemandem lernen**.
+
+@ In diesem Zeitraum ist das Büro geschlossen.
+**Literal:** «En este período está la oficina cerrada.»
+
+## Palabra por palabra
+- **der Zeitraum** = el período.
+
+## Gramática
+- **in** + dativo masculino **diesem**.
+
+## Ojo
+- «Ese período» = **dieser** (el alemán usa «este» también para «ese»).
+
+@ Der Zeitraum ist zu kurz für das Projekt.
+**Literal:** «El período es demasiado corto para el proyecto.»
+
+## Palabra por palabra
+- **kurz** = corto.
+
+## Gramática
+- **für** + acusativo.
+
+## Ojo
+- **das Projekt** neutro.
+
+@ In welchem Zeitraum sind Sie im Urlaub?
+**Literal:** «¿En cuál período está usted en vacaciones?»
+
+## Palabra por palabra
+- **im Urlaub sein** = estar de vacaciones.
+
+## Gramática
+- **welch-** declinado como **dem** → **welchem**.
+
+## Ojo
+- Más simple: **Wann sind Sie im Urlaub?**
+
+@ Mir fehlt noch eine Zutat für den Kuchen.
+**Literal:** «A mí falta todavía un ingrediente para el pastel.»
+
+## Palabra por palabra
+- **fehlen** = faltar. **die Zutat** = el ingrediente.
+
+## Gramática
+- **fehlen** + dativo: la persona en dativo (**mir**), lo que falta es el sujeto.
+
+## Ojo
+- **Du fehlst mir** = te echo de menos.
+
+@ Alle Zutaten sind frisch.
+**Literal:** «Todos los ingredientes son frescos.»
+
+## Palabra por palabra
+- **alle** = todos.
+
+## Gramática
+- **alle** + plural sin artículo.
+
+## Ojo
+- **Zutat** femenino.
+
+@ Welche Zutaten brauchen wir für die Suppe?
+**Literal:** «¿Cuáles ingredientes necesitamos nosotros para la sopa?»
+
+## Palabra por palabra
+- **welche** = qué.
+
+## Gramática
+- **welche** plural acusativo.
+
+## Ojo
+- Para recetas: **das Rezept**.
+
+@ Das Gericht ist typisch für Bayern.
+**Literal:** «El plato es típico para Baviera.»
+
+## Palabra por palabra
+- **das Gericht** = el plato (comida).
+
+## Gramática
+- **typisch für** + acusativo.
+
+## Ojo
+- **Gericht** también = tribunal. **der Teller** = el plato físico.
+
+@ Mein Lieblingsgericht ist Lasagne.
+**Literal:** «Mi plato favorito es lasaña.»
+
+## Palabra por palabra
+- **das Lieblingsgericht** = plato favorito.
+
+## Gramática
+- Neutro → **mein**.
+- Predicado sin artículo.
+
+## Ojo
+- Sin artículo ante la comida.
+
+@ Das Restaurant hat viele vegetarische Gerichte.
+**Literal:** «El restaurante tiene muchos vegetarianos platos.»
+
+## Palabra por palabra
+- **vegetarisch** = vegetariano.
+
+## Gramática
+- **viele** + adjetivo **-e** + plural.
+
+## Ojo
+- Vegano: **vegan**.
+
+@ Der Stoff ist sehr weich.
+**Literal:** «La tela es muy suave.»
+
+## Palabra por palabra
+- **der Stoff** = la tela. **weich** = suave, blando.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **Stoff** también = materia, sustancia.
+
+@ Der Stoff ist aus Baumwolle.
+**Literal:** «La tela es de algodón.»
+
+## Palabra por palabra
+- **die Baumwolle** = el algodón (literal: «lana de árbol»).
+
+## Gramática
+- **aus** + material.
+
+## Ojo
+- Palabra compuesta fácil de recordar.
+
+@ Für das Kleid brauche ich zwei Meter Stoff.
+**Literal:** «Para el vestido necesito yo dos metros tela.»
+
+## Palabra por palabra
+- **das Kleid** = el vestido.
+
+## Gramática
+- Medida + sustantivo sin «de»: **zwei Meter Stoff**.
+- **Meter** no cambia en plural.
+
+## Ojo
+- Inversión tras **Für das Kleid**.
+
+@ Sie interessiert sich sehr für Mode.
+**Literal:** «Ella se interesa mucho por moda.»
+
+## Palabra por palabra
+- **sich interessieren für** = interesarse por.
+
+## Gramática
+- Reflexivo + **für** + acusativo.
+
+## Ojo
+- «Me interesa X» → **Ich interessiere mich für X**; *Mir interessiert* es error.
+
+@ Die Mode ändert sich jedes Jahr.
+**Literal:** «La moda se cambia cada año.»
+
+## Palabra por palabra
+- **sich ändern** = cambiar.
+
+## Gramática
+- Reflexivo cuando el sujeto cambia solo.
+
+## Ojo
+- **ändern** (modificar) vs. **verändern** (transformar); aquí ambos sirven.
+
+@ Lange Mäntel sind wieder in Mode.
+**Literal:** «Largos abrigos son de nuevo en moda.»
+
+## Palabra por palabra
+- **der Mantel** → **die Mäntel** = los abrigos. **wieder** = de nuevo.
+
+## Gramática
+- Plural sin artículo → **lange**.
+
+## Ojo
+- **in Mode sein** = estar de moda.
+
+@ Du musst jetzt entscheiden.
+**Literal:** «Tú debes ahora decidir.»
+
+## Palabra por palabra
+- **entscheiden** = decidir.
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- Sin reflexivo = decidir algo; con **sich** = decidirse.
+
+@ Ich kann mich nicht entscheiden.
+**Literal:** «Yo puedo me no decidir.»
+
+## Palabra por palabra
+- **sich entscheiden** = decidirse.
+
+## Gramática
+- **mich** va tras el modal; **nicht** antes del infinitivo.
+
+## Ojo
+- Frase muy útil en tiendas y restaurantes.
+
+@ Wir haben uns für die kleinere Wohnung entschieden.
+**Literal:** «Nosotros nos hemos por el más pequeño departamento decidido.»
+
+## Palabra por palabra
+- **sich entscheiden für** = decidirse por. **kleiner** = más pequeño.
+
+## Gramática
+- Perfekt irregular: **entschieden**.
+- **für** + acusativo femenino **die kleinere** (comparativo + -e).
+
+## Ojo
+- Lo contrario: **sich gegen etwas entscheiden**.

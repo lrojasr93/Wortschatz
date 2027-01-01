@@ -1,0 +1,872 @@
+@ Ich schneide eine Zwiebel.
+**Literal:** «Yo corto una cebolla.»
+
+## Palabra por palabra
+- **schneide** = corto (de **schneiden**). **die Zwiebel** = la cebolla.
+
+## Gramática
+- Acusativo femenino: **eine** no cambia.
+- **schneiden** es irregular en pasado: **schnitt**, **geschnitten**.
+
+## Ojo
+- **Zwiebel** femenino; plural **Zwiebeln**.
+
+@ Die Zwiebel macht mich zum Weinen.
+**Literal:** «La cebolla me hace al llorar.»
+
+## Palabra por palabra
+- **zum Weinen** = para llorar, hasta llorar. **weinen** = llorar.
+
+## Gramática
+- **jemanden zum + infinitivo sustantivado bringen/machen** = hacer que alguien haga algo: **zum Lachen, zum Weinen**.
+- **mich** acusativo; **Weinen** con mayúscula por ser sustantivo.
+
+## Ojo
+- Más común: **Die Zwiebel bringt mich zum Weinen.** Ambas se entienden.
+- *Die Zwiebel macht mich weinen* no es alemán natural.
+
+@ Ohne Zwiebeln, bitte.
+**Literal:** «Sin cebollas, por favor.»
+
+## Palabra por palabra
+- **ohne** = sin.
+
+## Gramática
+- **ohne** + acusativo; aquí plural sin artículo.
+
+## Ojo
+- El alemán usa plural (**Zwiebeln**) donde el español dice «sin cebolla».
+
+@ An der Wand hängt ein Bild.
+**Literal:** «En la pared cuelga un cuadro.»
+
+## Palabra por palabra
+- **die Wand** = la pared. **hängt** = cuelga. **das Bild** = el cuadro, la imagen.
+
+## Gramática
+- **an** + dativo (lugar): **an der Wand**.
+- Inversión: lugar en 1, verbo en 2, sujeto **ein Bild** en 3.
+- **hängen** (estado, irregular: hing/gehangen) vs. **hängen** (acción, regular: hängte/gehängt).
+
+## Ojo
+- El alemán dice dónde y cómo está algo: cosas colgadas **hängen**, de pie **stehen**, tendidas **liegen**.
+- Para colgar algo: **Ich hänge das Bild an die Wand** (acusativo).
+
+@ Die Wände sind weiß.
+**Literal:** «Las paredes son blancas.»
+
+## Palabra por palabra
+- **die Wände** = las paredes.
+
+## Gramática
+- Plural con umlaut: **Wand → Wände**.
+
+## Ojo
+- Pared interior = **Wand**; muro exterior = **die Mauer**.
+
+@ Das Sofa steht an der Wand.
+**Literal:** «El sofá está de pie en la pared.»
+
+## Palabra por palabra
+- **steht** = está (de pie).
+
+## Gramática
+- Muebles con patas **stehen**.
+- **an** + dativo = junto a.
+
+## Ojo
+- «Junto a la pared» = **an der Wand** (en contacto con ella).
+
+@ Der Spiegel hängt im Bad.
+**Literal:** «El espejo cuelga en el baño.»
+
+## Palabra por palabra
+- **der Spiegel** = el espejo. **das Bad** = el baño.
+
+## Gramática
+- **im** = in dem (dativo).
+
+## Ojo
+- **Der Spiegel** también es una revista alemana conocida.
+
+@ Sie schaut in den Spiegel.
+**Literal:** «Ella mira en el espejo.»
+
+## Palabra por palabra
+- **schaut** = mira.
+
+## Gramática
+- **in** + acusativo: mirar hacia dentro del espejo (dirección de la mirada).
+
+## Ojo
+- «Mirarse al espejo» no lleva reflexivo: **in den Spiegel schauen**.
+
+@ Der Spiegel ist zu klein.
+**Literal:** «El espejo es demasiado pequeño.»
+
+## Palabra por palabra
+- **zu klein** = demasiado pequeño.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- **zu** = demasiado (no «muy», que es **sehr**).
+
+@ Wir gehen über die Brücke.
+**Literal:** «Nosotros vamos sobre el puente.»
+
+## Palabra por palabra
+- **über** = sobre, por encima de. **die Brücke** = el puente.
+
+## Gramática
+- **über** + acusativo = movimiento de un lado a otro (cruzar).
+
+## Ojo
+- «Cruzar el puente» → **über die Brücke gehen**.
+- **Brücke** es femenino (en español masculino).
+
+@ Die Brücke ist sehr alt.
+**Literal:** «El puente es muy antiguo.»
+
+## Palabra por palabra
+- **alt** = antiguo.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- Plural: **die Brücken**.
+
+@ Unter der Brücke fließt ein Fluss.
+**Literal:** «Bajo el puente fluye un río.»
+
+## Palabra por palabra
+- **unter** = bajo. **fließt** = fluye. **der Fluss** = el río.
+
+## Gramática
+- **unter** + dativo (lugar): **unter der Brücke**.
+- Inversión con el sujeto **ein Fluss** al final.
+
+## Ojo
+- **fließen** y **Fluss** comparten raíz.
+
+@ Wir sind an der Grenze.
+**Literal:** «Nosotros estamos en la frontera.»
+
+## Palabra por palabra
+- **die Grenze** = la frontera, el límite.
+
+## Gramática
+- **an** + dativo: junto a una línea.
+
+## Ojo
+- **Grenze** también = límite: **Alles hat Grenzen.**
+
+@ An der Grenze zeigen wir unsere Pässe.
+**Literal:** «En la frontera mostramos nosotros nuestros pasaportes.»
+
+## Palabra por palabra
+- **zeigen** = mostrar. **der Pass** → **die Pässe** = los pasaportes.
+
+## Gramática
+- Inversión; acusativo plural **unsere**.
+
+## Ojo
+- El español dice «los pasaportes»; el alemán prefiere el posesivo **unsere**.
+
+@ Die Stadt liegt nah an der Grenze.
+**Literal:** «La ciudad yace cerca en la frontera.»
+
+## Palabra por palabra
+- **nah an** = cerca de.
+
+## Gramática
+- **nah an** + dativo, o **nahe der Grenze** (genitivo, formal).
+
+## Ojo
+- También: **in der Nähe der Grenze**.
+
+@ Sein Herz schlägt schnell.
+**Literal:** «Su corazón golpea rápido.»
+
+## Palabra por palabra
+- **das Herz** = el corazón. **schlägt** = late (de **schlagen**, golpear).
+
+## Gramática
+- **schlagen** a → ä: **er schlägt**.
+- **Herz** es irregular: **das Herz, des Herzens, dem Herzen**.
+
+## Ojo
+- **sein** = su (de él).
+
+@ Sie hat ein gutes Herz.
+**Literal:** «Ella tiene un buen corazón.»
+
+## Palabra por palabra
+- **ein gutes Herz** = buen corazón.
+
+## Gramática
+- Acusativo neutro: **ein** + adjetivo **-es**.
+
+## Ojo
+- Igual que en español, sentido figurado.
+
+@ Mein Herz klopft vor Angst.
+**Literal:** «Mi corazón golpea de miedo.»
+
+## Palabra por palabra
+- **klopft** = golpea, late fuerte. **vor Angst** = de miedo.
+
+## Gramática
+- **vor** + dativo, sin artículo, para causas emocionales: **vor Angst, vor Freude, vor Kälte**.
+
+## Ojo
+- «De miedo» = **vor Angst**, no *von Angst*.
+- **klopfen** también = golpear la puerta.
+
+@ Ich habe mich am Finger geschnitten.
+**Literal:** «Yo me he en el dedo cortado.»
+
+## Palabra por palabra
+- **sich schneiden** = cortarse. **am Finger** = en el dedo.
+
+## Gramática
+- Perfekt con **haben**; reflexivo **mich** (acusativo) + lugar **am Finger**.
+- Alternativa: **Ich habe mir in den Finger geschnitten** (dativo + acusativo).
+
+## Ojo
+- Participio irregular: **geschnitten**.
+
+@ Ein Ring an jedem Finger!
+**Literal:** «¡Un anillo en cada dedo!»
+
+## Palabra por palabra
+- **der Ring** = el anillo. **jedem** = cada.
+
+## Gramática
+- **jed-** se declina como **der**: **an** + dativo masculino → **jedem**.
+
+## Ojo
+- **jeder** siempre en singular.
+
+@ Die Hand hat fünf Finger.
+**Literal:** «La mano tiene cinco dedos.»
+
+## Palabra por palabra
+- **Finger** = dedos (plural igual).
+
+## Gramática
+- **Finger** no cambia en plural (palabras en **-er** masculinas).
+
+## Ojo
+- Dedos del pie: **die Zehen**.
+
+@ Wo ist meine andere Socke?
+**Literal:** «¿Dónde está mi otro calcetín?»
+
+## Palabra por palabra
+- **andere** = otro. **die Socke** = el calcetín.
+
+## Gramática
+- **Socke** femenino → **meine andere** (adjetivo -e tras posesivo femenino).
+
+## Ojo
+- **Socke** es femenino en alemán, así que «otro» → **andere**.
+
+@ Ich kaufe neue Socken.
+**Literal:** «Yo compro nuevos calcetines.»
+
+## Palabra por palabra
+- **neue Socken** = calcetines nuevos.
+
+## Gramática
+- Plural sin artículo → adjetivo **-e**.
+
+## Ojo
+- Adjetivo antes del sustantivo.
+
+@ Die Socken liegen in der Schublade.
+**Literal:** «Los calcetines yacen en el cajón.»
+
+## Palabra por palabra
+- **die Schublade** = el cajón.
+
+## Gramática
+- Cosas dentro de un cajón **liegen**.
+- **in** + dativo.
+
+## Ojo
+- **Schublade** femenino (de **schieben**, empujar).
+
+@ Der Hut steht dir gut.
+**Literal:** «El sombrero te está de pie bien.»
+
+## Palabra por palabra
+- **der Hut** = el sombrero. **steht dir gut** = te queda bien.
+
+## Gramática
+- **jemandem stehen** + dativo = quedar bien (estético).
+
+## Ojo
+- **stehen** (se ve bien) vs. **passen** (talla correcta).
+
+@ Mein Opa trägt immer einen Hut.
+**Literal:** «Mi abuelo lleva siempre un sombrero.»
+
+## Palabra por palabra
+- **der Opa** = el abuelo (coloquial).
+
+## Gramática
+- **tragen** a → ä; acusativo **einen**.
+
+## Ojo
+- Formal: **der Großvater**.
+
+@ Nimm einen Hut gegen die Sonne mit.
+**Literal:** «Toma un sombrero contra el sol contigo.»
+
+## Palabra por palabra
+- **gegen** = contra.
+
+## Gramática
+- **gegen** + acusativo.
+- **mitnehmen** separable, imperativo **Nimm … mit**.
+
+## Ojo
+- «Para el sol» = **gegen die Sonne** (protección contra algo).
+
+@ Es ist kalt, zieh eine Mütze an.
+**Literal:** «Es frío, pon un gorro.»
+
+## Palabra por palabra
+- **anziehen** = ponerse (ropa). **die Mütze** = el gorro.
+
+## Gramática
+- Imperativo de separable: **Zieh … an!**
+- **es ist kalt** = hace frío.
+
+## Ojo
+- Sombrero de ala = **Hut**; gorro de lana = **Mütze**.
+- Quitarse: **ausziehen**; **sich anziehen** = vestirse.
+
+@ Die Mütze ist aus Wolle.
+**Literal:** «El gorro es de lana.»
+
+## Palabra por palabra
+- **die Wolle** = la lana.
+
+## Gramática
+- **aus** + material.
+
+## Ojo
+- **Mütze** es femenino.
+
+@ Ich habe meine Mütze im Bus vergessen.
+**Literal:** «Yo he mi gorro en el bus olvidado.»
+
+## Palabra por palabra
+- **vergessen** = olvidado.
+
+## Gramática
+- Perfekt: participio **vergessen** (igual que infinitivo, sin **ge-** por el prefijo **ver-**).
+
+## Ojo
+- Objetos perdidos: **das Fundbüro**.
+
+@ Der Himmel ist blau.
+**Literal:** «El cielo es azul.»
+
+## Palabra por palabra
+- **der Himmel** = el cielo.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **Himmel** = cielo físico y religioso.
+
+@ Am Himmel sind keine Wolken.
+**Literal:** «En el cielo son ningunas nubes.»
+
+## Palabra por palabra
+- **keine Wolken** = ninguna nube.
+
+## Gramática
+- **am** + Himmel (posición).
+- **kein** plural → **keine**.
+
+## Ojo
+- También: **Es gibt keine Wolken am Himmel.**
+
+@ Nachts sieht man die Sterne am Himmel.
+**Literal:** «De noche ve uno las estrellas en el cielo.»
+
+## Palabra por palabra
+- **der Stern** → **die Sterne** = las estrellas.
+
+## Gramática
+- **man** + 3.ª persona: **sieht** (e → ie).
+- Inversión con **nachts**.
+
+## Ojo
+- «Se ven» → **man sieht**.
+
+@ Der Fluss ist lang.
+**Literal:** «El río es largo.»
+
+## Palabra por palabra
+- **lang** = largo.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **lang** (largo) ≠ **langsam** (lento).
+
+@ Der Rhein ist ein großer Fluss.
+**Literal:** «El Rin es un gran río.»
+
+## Palabra por palabra
+- **der Rhein** = el Rin.
+
+## Gramática
+- Nominativo masculino tras **ein**: **großer**.
+- Los ríos llevan artículo: **der Rhein**, **die Donau**, **die Elbe**.
+
+## Ojo
+- La mayoría de ríos alemanes son femeninos; el Rin es masculino.
+
+@ Die Stadt liegt an einem Fluss.
+**Literal:** «La ciudad yace en un río.»
+
+## Palabra por palabra
+- **an einem Fluss** = a orillas de un río.
+
+## Gramática
+- **an** + dativo masculino → **einem**.
+
+## Ojo
+- «A orillas de» = **an**: **Köln liegt am Rhein.**
+
+@ Der Vogel singt.
+**Literal:** «El pájaro canta.»
+
+## Palabra por palabra
+- **der Vogel** = el pájaro.
+
+## Gramática
+- Sujeto + verbo.
+
+## Ojo
+- **V** suena «f»: «fóguel».
+
+@ Der Vogel sitzt auf dem Dach.
+**Literal:** «El pájaro está sentado sobre el techo.»
+
+## Palabra por palabra
+- **sitzt** = está posado.
+
+## Gramática
+- **auf** + dativo.
+
+## Ojo
+- Animales posados también **sitzen**.
+
+@ Am Morgen höre ich die Vögel.
+**Literal:** «En la mañana escucho yo los pájaros.»
+
+## Palabra por palabra
+- **die Vögel** = los pájaros.
+
+## Gramática
+- Plural con umlaut.
+- Inversión con **am Morgen**.
+
+## Ojo
+- **hören** = oír/escuchar.
+
+@ Das Pferd ist schnell.
+**Literal:** «El caballo es rápido.»
+
+## Palabra por palabra
+- **das Pferd** = el caballo.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- Pronunciación **pf**: ambos sonidos juntos.
+
+@ Sie reitet jeden Samstag ein Pferd.
+**Literal:** «Ella cabalga cada sábado un caballo.»
+
+## Palabra por palabra
+- **reitet** = monta, cabalga (de **reiten**).
+
+## Gramática
+- Raíz en **-t** → **reitet** (con -e-).
+- Frecuencia en acusativo: **jeden Samstag**.
+
+## Ojo
+- También sin objeto: **Sie reitet gern.**
+
+@ Das Pferd frisst Gras.
+**Literal:** «El caballo come pasto.»
+
+## Palabra por palabra
+- **frisst** = come (animales). **das Gras** = el pasto.
+
+## Gramática
+- **fressen** e → i: **frisst**.
+
+## Ojo
+- Animales **fressen**, personas **essen**. Decir que una persona «frisst» es grosero.
+
+@ Die Besprechung beginnt um zehn.
+**Literal:** «La reunión comienza a las diez.»
+
+## Palabra por palabra
+- **die Besprechung** = la reunión (de trabajo).
+
+## Gramática
+- **-ung** femenino.
+
+## Ojo
+- **Besprechung** = reunión de trabajo; **das Meeting** también se usa en oficinas.
+
+@ Die Besprechung dauert eine Stunde.
+**Literal:** «La reunión dura una hora.»
+
+## Palabra por palabra
+- **dauert** = dura.
+
+## Gramática
+- Duración en acusativo.
+
+## Ojo
+- **eine Stunde** (hora de duración) vs. **Uhr** (hora del reloj).
+
+@ Ich bin gerade in einer Besprechung.
+**Literal:** «Yo estoy justo ahora en una reunión.»
+
+## Palabra por palabra
+- **gerade** = justo ahora.
+
+## Gramática
+- **gerade** marca acción en curso (el alemán no tiene «estoy -ando»).
+- **in** + dativo femenino **einer**.
+
+## Ojo
+- Frase útil en el trabajo: **Ich bin gerade im Meeting, ich rufe zurück.**
+
+@ Warum bist du traurig?
+**Literal:** «¿Por qué estás tú triste?»
+
+## Palabra por palabra
+- **warum** = por qué. **traurig** = triste.
+
+## Gramática
+- W-pregunta, verbo en 2.
+
+## Ojo
+- Respuesta con **weil** (verbo al final): **Weil ich müde bin.**
+
+@ Der Film ist sehr traurig.
+**Literal:** «La película es muy triste.»
+
+## Palabra por palabra
+- **der Film** = la película.
+
+## Gramática
+- **Film** masculino (en español femenino).
+
+## Ojo
+- **traurig** sirve para personas y cosas.
+
+@ Sei nicht traurig!
+**Literal:** «¡No seas triste!»
+
+## Palabra por palabra
+- **sei** = sé (imperativo de **sein**).
+
+## Gramática
+- Imperativo irregular + **nicht**.
+
+## Ojo
+- Consuelo típico; también **Kopf hoch!** (¡ánimo!).
+
+@ Meine Schuhe sind schmutzig.
+**Literal:** «Mis zapatos están sucios.»
+
+## Palabra por palabra
+- **schmutzig** = sucio.
+
+## Gramática
+- Plural **meine** + **sind**.
+
+## Ojo
+- **der Schmutz** = la suciedad. Lo contrario: **sauber**.
+
+@ Das Geschirr ist noch schmutzig.
+**Literal:** «La vajilla está todavía sucia.»
+
+## Palabra por palabra
+- **das Geschirr** = la vajilla, los platos.
+
+## Gramática
+- **Geschirr** es singular colectivo → **ist**.
+
+## Ojo
+- «Lavar los platos» = **Geschirr spülen** / **abwaschen**.
+
+@ Mein Auto ist sehr schmutzig.
+**Literal:** «Mi auto está muy sucio.»
+
+## Palabra por palabra
+- **das Auto** = el auto.
+
+## Gramática
+- Neutro → **mein**.
+
+## Ojo
+- Lavado de autos: **die Autowäsche**.
+
+@ Es regnet, trotzdem gehen wir spazieren.
+**Literal:** «Llueve, a pesar de eso vamos nosotros a pasear.»
+
+## Palabra por palabra
+- **trotzdem** = igual, a pesar de eso.
+
+## Gramática
+- **trotzdem** es un adverbio y ocupa la posición 1: el verbo va justo después (**gehen**) y luego el sujeto (**wir**).
+- Compara con **obwohl**, que manda el verbo al final.
+
+## Ojo
+- Error típico: *trotzdem wir gehen*. Siempre **trotzdem + verbo + sujeto**.
+
+@ Ich bin müde, trotzdem lerne ich noch.
+**Literal:** «Yo estoy cansado, a pesar de eso estudio yo todavía.»
+
+## Palabra por palabra
+- **noch** = todavía, aún (sigo).
+
+## Gramática
+- **trotzdem** (1) **lerne** (2) **ich** (3).
+
+## Ojo
+- Se puede decir lo mismo con **obwohl**: **Obwohl ich müde bin, lerne ich noch.**
+
+@ Das Essen war teuer, aber trotzdem gut.
+**Literal:** «La comida fue cara, pero a pesar de eso buena.»
+
+## Palabra por palabra
+- **aber trotzdem** = pero igual.
+
+## Gramática
+- Segunda parte elíptica: se omite **es war**.
+- **aber** no cuenta como posición; **trotzdem** aquí modifica al adjetivo.
+
+## Ojo
+- **aber trotzdem** es muy frecuente en el habla.
+
+@ Ich bin krank, deshalb bleibe ich zu Hause.
+**Literal:** «Yo estoy enfermo, por eso quedo yo en casa.»
+
+## Palabra por palabra
+- **deshalb** = por eso. **zu Hause** = en casa.
+
+## Gramática
+- **deshalb** en posición 1 → verbo (**bleibe**) + sujeto (**ich**).
+- Con **weil** cambia: **Ich bleibe zu Hause, weil ich krank bin** (verbo al final).
+
+## Ojo
+- **zu Hause** (estar en casa) vs. **nach Hause** (ir a casa).
+- Sinónimos: **deswegen, darum, daher**.
+
+@ Es regnet, deshalb nehmen wir den Bus.
+**Literal:** «Llueve, por eso tomamos nosotros el bus.»
+
+## Palabra por palabra
+- **nehmen den Bus** = tomamos el bus.
+
+## Gramática
+- **deshalb** + verbo + sujeto.
+- Acusativo masculino **den Bus**.
+
+## Ojo
+- *deshalb wir nehmen* es el error clásico.
+
+@ Ich will in Berlin arbeiten, deshalb lerne ich Deutsch.
+**Literal:** «Yo quiero en Berlín trabajar, por eso aprendo yo alemán.»
+
+## Palabra por palabra
+- **will** = quiero (de **wollen**).
+
+## Gramática
+- 1.ª parte: modal + infinitivo final.
+- 2.ª parte: **deshalb** + verbo + sujeto.
+
+## Ojo
+- **will** = quiero, no «voluntad futura» como el inglés «will».
+
+@ Obwohl es kalt ist, trägt er keine Jacke.
+**Literal:** «Aunque es frío, lleva él ninguna chaqueta.»
+
+## Palabra por palabra
+- **obwohl** = aunque. **keine Jacke** = ninguna chaqueta.
+
+## Gramática
+- **obwohl** es conjunción subordinante: verbo al final (**ist**).
+- Si la subordinada va primero, cuenta como posición 1: luego verbo (**trägt**) + sujeto (**er**). Por eso aparece «…ist, trägt…», verbo-coma-verbo.
+
+## Ojo
+- «No lleva chaqueta» → **keine Jacke**, no *nicht eine Jacke*.
+
+@ Obwohl ich müde bin, gehe ich zum Sport.
+**Literal:** «Aunque yo cansado estoy, voy yo al deporte.»
+
+## Palabra por palabra
+- **zum Sport gehen** = ir a hacer deporte.
+
+## Gramática
+- Subordinada (verbo al final) + principal invertida: **bin, gehe ich**.
+
+## Ojo
+- **zum Sport** = zu dem Sport (al gimnasio, entrenamiento).
+
+@ Er kommt, obwohl er keine Zeit hat.
+**Literal:** «Él viene, aunque él ninguna tiempo tiene.»
+
+## Palabra por palabra
+- **keine Zeit** = nada de tiempo.
+
+## Gramática
+- Principal normal + subordinada con verbo final (**hat**).
+
+## Ojo
+- Coma obligatoria antes de **obwohl**.
+
+@ Die Wohnung ist hell, außerdem ist sie günstig.
+**Literal:** «El departamento es luminoso, además es él barato.»
+
+## Palabra por palabra
+- **hell** = luminoso. **außerdem** = además. **günstig** = económico.
+
+## Gramática
+- **außerdem** en posición 1 → verbo + sujeto (**ist sie**).
+- **sie** retoma **die Wohnung** (femenino).
+
+## Ojo
+- El pronombre sigue el género alemán: departamento → **sie**.
+
+@ Das Hotel ist zentral, außerdem gibt es Frühstück.
+**Literal:** «El hotel es céntrico, además hay desayuno.»
+
+## Palabra por palabra
+- **zentral** = céntrico. **gibt es** = hay.
+
+## Gramática
+- **außerdem** + **gibt** + **es**.
+
+## Ojo
+- «Con desayuno incluido» = **mit Frühstück**.
+
+@ Ich habe keine Zeit, außerdem bin ich krank.
+**Literal:** «Yo tengo ninguna tiempo, además estoy yo enfermo.»
+
+## Palabra por palabra
+- **außerdem** = además.
+
+## Gramática
+- Inversión tras **außerdem**.
+
+## Ojo
+- *außerdem ich bin* es incorrecto.
+
+@ Der Film war ziemlich langweilig.
+**Literal:** «La película fue bastante aburrida.»
+
+## Palabra por palabra
+- **ziemlich** = bastante. **langweilig** = aburrido.
+
+## Gramática
+- **ziemlich** + adjetivo.
+
+## Ojo
+- «Estoy aburrido» = **Mir ist langweilig**, no *Ich bin langweilig* (= soy aburrido).
+
+@ Es ist ziemlich kalt heute.
+**Literal:** «Es bastante frío hoy.»
+
+## Palabra por palabra
+- **heute** = hoy.
+
+## Gramática
+- **heute** al final es posible y suena hablado; más neutro: **Heute ist es ziemlich kalt.**
+
+## Ojo
+- **ziemlich** suaviza o intensifica según el tono.
+
+@ Sie spricht ziemlich gut Deutsch.
+**Literal:** «Ella habla bastante bien alemán.»
+
+## Palabra por palabra
+- **spricht** = habla.
+
+## Gramática
+- **sprechen** e → i: **sie spricht**.
+- Idioma sin artículo; también **Sie spricht Deutsch ziemlich gut.**
+
+## Ojo
+- Idiomas con mayúscula: **Deutsch, Spanisch**.
+
+@ Eigentlich wollte ich heute arbeiten.
+**Literal:** «En realidad quería yo hoy trabajar.»
+
+## Palabra por palabra
+- **eigentlich** = en realidad. **wollte** = quería.
+
+## Gramática
+- Präteritum de **wollen**: **wollte** (sin umlaut).
+- Inversión; infinitivo al final.
+
+## Ojo
+- **eigentlich** aquí implica «pero no lo hice». Palabra muy frecuente.
+
+@ Was willst du eigentlich?
+**Literal:** «¿Qué quieres tú en realidad?»
+
+## Palabra por palabra
+- **willst** = quieres.
+
+## Gramática
+- **wollen**: du **willst**.
+- **eigentlich** en preguntas = «a fin de cuentas», puede sonar impaciente.
+
+## Ojo
+- Tono: según la entonación puede sonar molesto.
+
+@ Eigentlich mag ich keinen Fisch.
+**Literal:** «En realidad gusta yo ningún pescado.»
+
+## Palabra por palabra
+- **mag** = me gusta. **keinen Fisch** = nada de pescado.
+
+## Gramática
+- **mögen** + acusativo masculino **keinen**.
+
+## Ojo
+- Este **eigentlich** anuncia una excepción: «en general no, pero…».
+
+@ Ich gehe sowieso in die Stadt.
+**Literal:** «Yo voy de todas formas a la ciudad.»
+
+## Palabra por palabra
+- **sowieso** = de todas formas. **in die Stadt** = al centro.
+
+## Gramática
+- **in** + acusativo (dirección).
+
+## Ojo
+- **in die Stadt gehen** = ir al centro. Típico para ofrecer un favor: **Ich gehe sowieso in die Stadt, soll ich dir etwas mitbringen?**
