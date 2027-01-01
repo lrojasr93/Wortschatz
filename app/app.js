@@ -89,7 +89,7 @@ function plText(w){
 function plHtml(w,cls){var t=plText(w);return t?'<p class="'+(cls||'pl')+'">'+esc(t)+'</p>':''}
 // CEFR level of each built-in word and verb. Job packs count as B1, idioms as B2; your own words have no level.
 var WLV={"b0":"A1","b1":"A1","b2":"A1","b3":"A1","b4":"A1","b5":"A1","b6":"A1","b7":"A1","b8":"A1","b9":"A1","b10":"A1","b11":"A1","b12":"A1","b13":"A1","b14":"A1","b15":"A1","b16":"A2","b17":"A1","b18":"A1","b19":"A1","b20":"A1","b21":"A2","b22":"A2","b23":"A1","b24":"A2","b25":"A2","b26":"A1","b27":"A1","b28":"A1","b29":"A1","b30":"A2","b31":"A2","b32":"A1","b33":"A1","b34":"A1","b35":"A1","b36":"A1","b37":"A1","b38":"A1","b39":"A2","b40":"A1","b41":"A1","b42":"A2","b43":"A1","b44":"A1","b45":"A1","b46":"A1","b47":"A1","b48":"A1","b49":"A1","b50":"A1","b51":"A1","b52":"A1","b53":"A1","b54":"A1","b55":"A1","b56":"A1","b57":"A1","b58":"A1","b59":"A1","b60":"A1","b61":"A1","b62":"A1","b63":"A1","b64":"A1","b65":"A1","b66":"A1","b67":"A1","b68":"A1","b69":"A1","b70":"A1","b71":"A1","b72":"A2","b73":"A2","b74":"A2","b75":"A2","b76":"A1","b77":"A1","b78":"A1","b79":"A1","b80":"A1","b81":"A1","b82":"A1","b83":"A1","b84":"A1","b85":"A1","b86":"A2","b87":"A2","b88":"A2","b89":"A1","b90":"A1","b91":"A1","b92":"A1","b93":"A1","b94":"A1","b95":"A1","b96":"A1","b97":"A1","b98":"A1","b99":"A1","b100":"A1","b101":"A1","b102":"A1","b103":"A2","b104":"A2","b105":"B1","b106":"A1","b107":"A2","b108":"A1","b109":"A2","b110":"A2","b111":"A2","b112":"A1","b113":"A1","b114":"A1","b115":"A2","b116":"A1","b117":"A2","b118":"A2","b119":"A1","b120":"A1","b121":"A2","b122":"A2","b123":"A1","b124":"A2","b125":"A1","b126":"A2","b127":"A2","b128":"A2","b129":"B1","b130":"A2","b131":"A1","b132":"B1","b133":"A1","b134":"A2","b135":"A2","b136":"A2","b137":"A2","b138":"A2","b139":"A1","b140":"A2","b141":"A1","b142":"A1","b143":"A1","b144":"A1","b145":"A1","b146":"A1","b147":"A1","b148":"A1","b149":"A1","b150":"A1","b151":"A1","b152":"A2","b153":"A2","b154":"B1","b155":"A1","b156":"A1","b157":"B1","b158":"A1","b159":"A1","b160":"A1","b161":"A1","b162":"A1","b163":"A1","b164":"A1","b165":"A1","b166":"A2","b167":"A2","b168":"A1","b169":"A1","b170":"A1","b171":"A1","b172":"A1","b173":"A1","b174":"A1","b175":"A1","b176":"A1","b177":"A2","b178":"A1","b179":"A1","b180":"A2","b181":"A2","b182":"A2","b183":"A2","b184":"A2","b185":"A2","b186":"A2","b187":"A2","b188":"A2","b189":"A2","b190":"A2","b191":"A2","b192":"A2","b193":"B1","b194":"B1","b195":"A1","b196":"A2","b197":"A2","b198":"A2","b199":"A2","b200":"A2","b201":"A2","b202":"A2","b203":"A2","b204":"A2","b205":"B1","b206":"B1","b207":"B1","b208":"A2","b209":"A2","b210":"A2","b211":"A1","b212":"A1","b213":"A1","b214":"A1","b215":"A1","b216":"A1","b217":"A1","b218":"A1","b219":"A1","b220":"A1","b221":"A1","b222":"A1","b223":"A1","b224":"A1","b225":"A1","b226":"A1","b227":"A1","b228":"A1","b229":"A1","b230":"A1","b231":"A1","b232":"A1","b233":"A2","b234":"A1","b235":"A1","b236":"A1","b237":"A1","b238":"A1","b239":"A2","b240":"A1","b241":"A2","b242":"A2","b243":"B1","b244":"A2","b245":"A2","b246":"A2","b247":"A1","b248":"A2","b249":"B1","b250":"A2","b251":"A2","b252":"A2","b253":"B1","b254":"B1","b255":"A1","b256":"A1","b257":"A1","b258":"A1","b259":"A1","b260":"A1","b261":"A1","b262":"A1","b263":"A1","b264":"A1","b265":"A1","b266":"B1","b267":"A1","b268":"A1","b269":"A1","b270":"A1","b271":"A1","b272":"A1","b273":"A1","b274":"A2","b275":"A1","b276":"A1","b277":"A1","b278":"A2","b279":"A1","b280":"A1","b281":"A1","b282":"A1","b283":"A1","b284":"A2","b285":"A1","b286":"A1","b287":"A1","b288":"A1","b289":"A1","b290":"A1","b291":"A1","b292":"A1","b293":"A1","b294":"A1","b295":"A1","b296":"A1","b297":"A2","b298":"A1","b299":"A1","b300":"A1","b301":"A1","b302":"A1","b303":"A2","b304":"A2","b305":"A1","b306":"A1","b307":"A1","b308":"A1","b309":"A2","b310":"A1","b311":"A1","b312":"A1","b313":"A1","b314":"A2","b315":"A2","b316":"A2","b317":"A1","b318":"A1","b319":"A1","b320":"A1","b321":"A1","b322":"A2","b323":"A1","b324":"A2","b325":"A1","b326":"A1","b327":"A1","b328":"A2","b329":"A2","b330":"A1","b331":"A1","b332":"A1","b333":"A1","b334":"A1","b335":"A1","b336":"A1","b337":"A1","b338":"A1","b339":"A1","b340":"A1","b341":"A2","b342":"B1","b343":"A1","b344":"A1","b345":"A2","b346":"A2","b347":"A2","b348":"A2","b349":"A2","b350":"A2","b351":"B1","b352":"A2","b353":"A2","b354":"A1","b355":"A1","b356":"A1","b357":"A1","b358":"A1","b359":"A1","b360":"A1","b361":"A1","b362":"A1","b363":"A2","b364":"A2","b365":"A2","b366":"A2","b367":"A2","b368":"A2","b369":"A2","b370":"A2","b371":"A2","b372":"A2","b373":"A2","b374":"A2","b375":"A2","b376":"A2","b377":"A2","b378":"A2","b379":"A2","b380":"A2","b381":"A2","b382":"A2","b383":"A2","b384":"A2","b385":"A2","b386":"A2","b387":"A2","b388":"A2","b389":"A2","b390":"A2","b391":"A2","b392":"A2","b393":"A2","b394":"A2","b395":"A2","b396":"A2","b397":"A2","b398":"A2","b399":"A2","b400":"A2","b401":"A2","b402":"A2","b403":"A2","b404":"A2","b405":"A2","b406":"A2","b407":"A2","b408":"B1","b409":"B1","b410":"B1","b411":"B1","b412":"B1","b413":"B1","b414":"B1","b415":"B1","b416":"B1","b417":"B1","b418":"B1","b419":"B1","b420":"B1","b421":"B1","b422":"B1","b423":"B1","b424":"B1","b425":"B1","b426":"B1","b427":"B1","b428":"B1","b429":"B1","b430":"B1","b431":"B1","b432":"B1","b433":"B1","b434":"B1","b435":"B1","b436":"B1","b437":"B1","b438":"B1","b439":"B1","b440":"B1","b441":"B1","b442":"B1","b443":"B1","b444":"B1","b445":"B1","b446":"B1","b447":"B1","b448":"B1","b449":"B1","b450":"B1","b451":"B1","b452":"B1","b453":"B1","b454":"B1","b455":"B1","b456":"B1","b457":"B1","b458":"B1","b459":"B1","b460":"B1","b461":"B1","b462":"B1","b463":"B1","b464":"B1","b465":"B1","b466":"B1","b467":"B1","b468":"B1","b469":"B1","b470":"B1","b471":"B1","b472":"B1","b473":"B1","b474":"B1","b475":"B1","b476":"B1","b477":"B1","b478":"B2","b479":"B2","b480":"B2","b481":"B2","b482":"B2","b483":"B2","b484":"B2","b485":"B2","b486":"B2","b487":"B2","b488":"B2","b489":"B2","b490":"B2","b491":"B2","b492":"B2","b493":"B2","b494":"B2","b495":"B2","b496":"B2","b497":"B2","b498":"B2","b499":"B2","b500":"B2","b501":"B2","b502":"B2","b503":"B2","b504":"B2","b505":"B2","b506":"B2","b507":"B2","b508":"B2","b509":"B2","b510":"B2","b511":"B2","b512":"B2","b513":"B2","b514":"B2","b515":"B2","b516":"B2","b517":"B2","b518":"B2","b519":"B2","b520":"B2","b521":"B2","b522":"B2","b523":"B2","b524":"B2","b525":"B2","b526":"B2","b527":"B2","b528":"B2","b529":"B2","b530":"B2","b531":"B2","b532":"B2","b533":"B2","b534":"B2","b535":"B2","b536":"B2","b537":"B2","b538":"B2","b539":"B2","b540":"B2","b541":"B2","b542":"B2","b543":"B2","b544":"B2","b545":"B2","b546":"B2","b547":"B2","b548":"B2","b549":"B2"};
-var VLV={"sein":"A1","haben":"A1","werden":"A2","gehen":"A1","kommen":"A1","fahren":"A1","essen":"A1","trinken":"A1","sprechen":"A1","sehen":"A1","lesen":"A1","geben":"A1","nehmen":"A1","helfen":"A1","schlafen":"A1","laufen":"A1","finden":"A1","schreiben":"A1","bleiben":"A1","wissen":"A1","kennen":"A1","denken":"A2","bringen":"A2","fliegen":"A1","beginnen":"A2","vergessen":"A2","verstehen":"A1","stehen":"A2","sitzen":"A2","liegen":"A2","heißen":"A1","tragen":"A2","waschen":"A2","treffen":"A2","schließen":"A2","gewinnen":"B1","machen":"A1","lernen":"A1","arbeiten":"A1","wohnen":"A1","kaufen":"A1","spielen":"A1","brauchen":"A1","fragen":"A1","sagen":"A1","hören":"A1","kochen":"A1","suchen":"A1","warten":"A1","reisen":"A1","lieben":"A1","zeigen":"A2","öffnen":"A2","antworten":"A1","besuchen":"A1","bezahlen":"A1","studieren":"A1","glauben":"A2","erklären":"A2","benutzen":"A2","aufstehen":"A1","anrufen":"A1","einkaufen":"A1","anfangen":"A1","mitkommen":"A1","fernsehen":"A1","aufmachen":"A2","zumachen":"A2","ankommen":"A1","abfahren":"A1","einladen":"A1","vorbereiten":"B1","können":"A1","müssen":"A1","wollen":"A1","dürfen":"A2","sollen":"A2","mögen":"A1","analysieren":"B2","berechnen":"B2","programmieren":"B2","speichern":"B1","testen":"B1","entwickeln":"B1","präsentieren":"B1","vergleichen":"B1","messen":"B1","schätzen":"B1","vorhersagen":"B2","herunterladen":"A2","teilnehmen":"A2","verschieben":"B1","bieten":"B1","ziehen":"B1","steigen":"B1","fallen":"B1","wachsen":"B1","sterben":"B1","werfen":"B1","leiden":"B1","streiten":"B1","empfehlen":"B1","entscheiden":"B1","beschreiben":"B1","verdienen":"B1","erreichen":"B1","vermissen":"B1","sparen":"B1","verbessern":"B1","mieten":"B1","ausgeben":"B1","umziehen":"B1","vorschlagen":"B1","zurückkommen":"B1","aussehen":"B1","einschlafen":"B1","verbieten":"B2","vermeiden":"B2","beweisen":"B2","betreffen":"B2","unterscheiden":"B2","widersprechen":"B2","verschwinden":"B2","überweisen":"B2","zwingen":"B2","schweigen":"B2","behaupten":"B2","berücksichtigen":"B2","verhindern":"B2","überzeugen":"B2","beeinflussen":"B2","fördern":"B2","ermöglichen":"B2","verwirklichen":"B2","bewältigen":"B2","kritisieren":"B2","diskutieren":"B2","ablehnen":"B2","zunehmen":"B2","abhängen":"B2","durchführen":"B2","nachdenken":"B2","zustimmen":"B2"};
+var VLV={"sein":"A1","haben":"A1","werden":"A2","gehen":"A1","kommen":"A1","fahren":"A1","essen":"A1","trinken":"A1","sprechen":"A1","sehen":"A1","lesen":"A1","geben":"A1","nehmen":"A1","helfen":"A1","schlafen":"A1","laufen":"A1","finden":"A1","schreiben":"A1","bleiben":"A1","wissen":"A1","kennen":"A1","denken":"A2","bringen":"A2","fliegen":"A1","beginnen":"A2","vergessen":"A2","verstehen":"A1","stehen":"A2","sitzen":"A2","liegen":"A2","heißen":"A1","tragen":"A2","waschen":"A2","treffen":"A2","schließen":"A2","gewinnen":"B1","machen":"A1","lernen":"A1","arbeiten":"A1","wohnen":"A1","kaufen":"A1","spielen":"A1","brauchen":"A1","fragen":"A1","sagen":"A1","hören":"A1","kochen":"A1","suchen":"A1","warten":"A1","reisen":"A1","lieben":"A1","zeigen":"A2","öffnen":"A2","antworten":"A1","besuchen":"A1","bezahlen":"A1","studieren":"A1","glauben":"A2","erklären":"A2","benutzen":"A2","aufstehen":"A1","anrufen":"A1","einkaufen":"A1","anfangen":"A1","mitkommen":"A1","fernsehen":"A1","aufmachen":"A2","zumachen":"A2","ankommen":"A1","abfahren":"A1","einladen":"A1","vorbereiten":"B1","können":"A1","müssen":"A1","wollen":"A1","dürfen":"A2","sollen":"A2","mögen":"A1","analysieren":"B2","berechnen":"B2","programmieren":"B2","speichern":"B1","testen":"B1","entwickeln":"B1","präsentieren":"B1","vergleichen":"B1","messen":"B1","schätzen":"B1","vorhersagen":"B2","herunterladen":"A2","teilnehmen":"A2","verschieben":"B1","bieten":"B1","ziehen":"B1","steigen":"B1","fallen":"B1","wachsen":"B1","sterben":"B1","werfen":"B1","leiden":"B1","streiten":"B1","empfehlen":"B1","entscheiden":"B1","beschreiben":"B1","verdienen":"B1","erreichen":"B1","vermissen":"B1","sparen":"B1","verbessern":"B1","mieten":"B1","ausgeben":"B1","umziehen":"B1","vorschlagen":"B1","zurückkommen":"B1","aussehen":"B1","einschlafen":"B1","verbieten":"B2","vermeiden":"B2","beweisen":"B2","betreffen":"B2","unterscheiden":"B2","widersprechen":"B2","verschwinden":"B2","überweisen":"B2","zwingen":"B2","schweigen":"B2","behaupten":"B2","berücksichtigen":"B2","verhindern":"B2","überzeugen":"B2","beeinflussen":"B2","fördern":"B2","ermöglichen":"B2","verwirklichen":"B2","bewältigen":"B2","kritisieren":"B2","diskutieren":"B2","ablehnen":"B2","zunehmen":"B2","abhängen":"B2","durchführen":"B2","nachdenken":"B2","zustimmen":"B2","tun":"A1","lassen":"A2","bekommen":"A1","halten":"A2","leben":"A1","meinen":"A2","stellen":"A2","versuchen":"A2"};
 function wLevel(w){var c=String(w.id).charAt(0);return c==='b'?(WLV[w.id]||'B1'):c==='j'?'B1':c==='u'?'B2':null}
 function vLevel(v){return VLV[v.inf]||'B1'}
 function allWordsRaw(){return BASE.concat([].concat.apply([],JOBS.map(function(j){return JOB_WORDS[j.key]||[]})),IDIOMS)}
@@ -1097,7 +1097,9 @@ function vVerbs(){
   if(ui.vlesson) return vLesson();
   if(!q){
     if(ui.vl) return vStudy();
-    h+=subnav('vmode',ui.vmode,[['learn',tl('Learn')],['drill',tl('Practice')]]);
+    if(ui.vmode==='guide'&&ui.vgs!=null) return vgIntro(ui.vgs);
+    h+=subnav('vmode',ui.vmode,[['guide',gx(['Guided','Guiada'])],['learn',tl('Learn')],['drill',tl('Practice')]]);
+    if(ui.vmode==='guide') return h+vgHome();
     h+=lvfBar();
     if(ui.vmode==='learn') return h+vLearnHome();
     var p=vPool(), m=p.filter(function(v){return vbox(v)>=3}).length;
@@ -1110,6 +1112,7 @@ function vVerbs(){
     return h;
   }
   if(q.i>=q.qs.length){
+    if(q.gp!=null) return vgDoneHtml(q);
     if(q.ch) return chDone(q);
     if(q.review) return doneReview(q.score,q.qs.length);
     if(q.learn&&q.score<passN(q.qs.length)) return '<div class="done"><h2>'+tl('Not learned yet')+'</h2><div class="score">'+q.score+'/'+q.qs.length+'</div><p class="sub">'+esc(needTxt('You need {n} of {m} to learn them. Study the 5 verbs again and retry.',q.qs.length))+'</p><button class="btn wide" data-a="vlstudy">'+tl('Study these 5 again')+'</button><button class="btn ghost wide" data-a="vexit">'+tl('Back to verbs')+'</button></div>';
@@ -1122,7 +1125,8 @@ function vVerbs(){
   h+=tl('<p class="qn">Question ')+(q.i+1)+tl(' of ')+q.qs.length+' · '+TNAME[c.t]+'</p>';
   h+='<div class="vhead"><div class="qprompt"><span class="vp">'+PERS[c.p]+'</span> '+esc(v.inf)+'</div><button class="icon" data-a="vsay" data-t="'+esc(v.inf)+tl('" aria-label="Pronounce ')+esc(v.inf)+'">'+ICON+'</button></div>';
   h+='<p class="ghint">'+esc(v.en)+' · '+PERS_EN[c.p]+'</p>';
-  if(!r){
+  if(!r&&c.mc) h+=vgOpts(c);
+  else if(!r){
     h+='<div class="bar"><input id="verb-in" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="'+PERS[c.p].split('/')[0]+tl(' …" aria-label="Verb form"><button class="btn small" data-a="vcheck">Check</button></div>');
     h+=tl('<button class="link" data-a="vskip">I don’t know</button>');
   } else {
@@ -1132,6 +1136,171 @@ function vVerbs(){
     h+='<button class="btn wide" data-a="vnext">'+(q.i+1>=q.qs.length?tl('See score'):tl('Next question'))+'</button>';
   }
   return h;
+}
+// ---- Guided verb path (Practice → Guided verb path) ----
+// 20 stages in a fixed order: the most used verbs and the basic forms first (present, A1),
+// then the Perfekt (A2), the Präteritum and mixed reviews (B1), and the rest of the verbs (B1/B2).
+// Each stage: short explanation + example table, then 10 questions (the first ones are multiple choice,
+// the rest are typed). Passing = passN(10) = 8; that unlocks the next stage. Best score in S.vgp[id].
+// VFREQ: the verbs of this app ordered from most to least used in German (approximate rank, after the
+// usual frequency dictionaries such as Jones & Tschirner, "A Frequency Dictionary of German").
+var VFREQ=['sein','haben','werden','können','müssen','sagen','machen','geben','kommen','sollen','wollen','gehen','wissen','sehen','lassen','stehen','finden','bleiben','liegen','heißen','denken','nehmen','tun','dürfen','glauben','halten','mögen','zeigen','sprechen','bringen','leben','fahren','meinen','fragen','kennen','stellen','spielen','arbeiten','brauchen','lernen','verstehen','bekommen','beginnen','schreiben','laufen','versuchen','erklären','sitzen','ziehen','fallen','treffen','suchen','erreichen','tragen','lesen','aussehen','anfangen','entwickeln','wohnen','betreffen','warten','helfen','gewinnen','schließen','bieten','studieren','vergleichen','hören','kaufen','entscheiden','beschreiben','steigen','verdienen','wachsen','sterben','öffnen','besuchen','essen','trinken','antworten','bezahlen','lieben','reisen','fliegen','vergessen','schlafen','kochen','benutzen','ankommen','einladen','vorschlagen','anrufen','zunehmen','abhängen','nachdenken','diskutieren','vorbereiten','zurückkommen','mitkommen','aufstehen','einkaufen','fernsehen','aufmachen','zumachen','abfahren','ausgeben','umziehen','einschlafen','waschen','werfen','empfehlen','leiden','streiten','vermissen','sparen','verbessern','mieten','präsentieren','teilnehmen','herunterladen','verschieben','testen','speichern','messen','schätzen','berechnen','analysieren','programmieren','vorhersagen','behaupten','berücksichtigen','verhindern','überzeugen','beeinflussen','fördern','ermöglichen','verwirklichen','bewältigen','kritisieren','ablehnen','durchführen','zustimmen','verbieten','vermeiden','beweisen','unterscheiden','widersprechen','verschwinden','überweisen','zwingen','schweigen'];
+function vRank(v){var i=VFREQ.indexOf(v.inf);return i<0?900+VERBS.indexOf(v):i}
+function vByFreq(list){return list.slice().sort(function(a,b){return vRank(a)-vRank(b)})}
+function gx(a){return LANG==='es'?a[1]:a[0]}
+function vgV(infs){return infs.map(function(i){for(var k=0;k<VERBS.length;k++)if(VERBS[k].inf===i)return VERBS[k]}).filter(Boolean)}
+function vgTop(n,f){return vByFreq(VERBS.filter(f||function(){return true})).slice(0,n)}
+var VGLV={A1:['The basics: the present','Lo básico: el presente'],A2:['Talking about the past: Perfekt','Hablar del pasado: el Perfekt'],B1:['Präteritum and everything mixed','Präteritum y todo mezclado'],B2:['Beyond the basics','Más allá de lo básico']};
+var VGP=[
+ {id:'sein',lv:'A1',t:'pres',title:['sein (to be)','sein (ser / estar)'],
+  why:['The most used verb in German, and fully irregular: learn its six forms by heart. <b>ich bin, du bist, er ist, wir sind, ihr seid, sie sind</b>.','El verbo más usado del alemán, y totalmente irregular: hay que aprender sus seis formas de memoria. <b>ich bin, du bist, er ist, wir sind, ihr seid, sie sind</b>.'],
+  vs:function(){return vgV(['sein'])}},
+ {id:'haben',lv:'A1',t:'pres',title:['haben (to have)','haben (tener)'],
+  why:['The second most used verb. Only du and er change: <b>du hast, er hat</b> (no b). You will also need it for the past (Perfekt).','El segundo verbo más usado. Solo cambian du y er: <b>du hast, er hat</b> (sin b). También lo necesitarás para el pasado (Perfekt).'],
+  vs:function(){return vgV(['haben'])}},
+ {id:'regpres',lv:'A1',t:'pres',title:['Regular verbs in the present','Verbos regulares en presente'],
+  why:['Most verbs follow one pattern: stem + <b>-e, -st, -t, -en, -t, -en</b> (mach-e, mach-st, mach-t…). If the stem ends in -t or -d, add an e: <b>du arbeitest, er arbeitet</b>. If it ends in -s, -ß or -z, du only adds -t: <b>du heißt</b>.','La mayoría de los verbos siguen un solo patrón: raíz + <b>-e, -st, -t, -en, -t, -en</b> (mach-e, mach-st, mach-t…). Si la raíz termina en -t o -d, se agrega una e: <b>du arbeitest, er arbeitet</b>. Si termina en -s, -ß o -z, du solo agrega -t: <b>du heißt</b>.'],
+  vs:function(){return vgV(['sagen','machen','kommen','gehen','stehen','finden','bleiben','liegen','heißen','glauben','spielen','arbeiten'])}},
+ {id:'wwt',lv:'A1',t:'pres',title:['werden, wissen, tun','werden, wissen, tun'],
+  why:['Three very common verbs with their own forms. <b>werden</b>: du wirst, er wird. <b>wissen</b> is like a modal: ich weiß, du weißt, er weiß (no ending for ich and er). <b>tun</b>: ich tue, wir tun.','Tres verbos muy usados con formas propias. <b>werden</b>: du wirst, er wird. <b>wissen</b> funciona como un modal: ich weiß, du weißt, er weiß (sin terminación en ich y er). <b>tun</b>: ich tue, wir tun.'],
+  vs:function(){return vgV(['werden','wissen','tun'])}},
+ {id:'eie',lv:'A1',t:'pres',title:['Vowel change e → i / ie','Cambio de vocal e → i / ie'],
+  why:['Many frequent irregular verbs change their vowel, but <b>only with du and er/sie/es</b>: geben → du gibst, er gibt; sehen → du siehst, er sieht; nehmen → du nimmst, er nimmt. ich, wir, ihr and sie stay regular.','Muchos irregulares frecuentes cambian la vocal, pero <b>solo con du y er/sie/es</b>: geben → du gibst, er gibt; sehen → du siehst, er sieht; nehmen → du nimmst, er nimmt. ich, wir, ihr y sie quedan regulares.'],
+  vs:function(){return vgV(['geben','sehen','nehmen','sprechen','lesen','helfen','essen','treffen'])}},
+ {id:'aae',lv:'A1',t:'pres',title:['Vowel change a → ä, au → äu','Cambio de vocal a → ä, au → äu'],
+  why:['Same idea with a: <b>du fährst, er fährt</b>; <b>du lässt, er lässt</b>; <b>du hältst, er hält</b>; and laufen → <b>du läufst, er läuft</b>. Again only du and er/sie/es change.','La misma idea con la a: <b>du fährst, er fährt</b>; <b>du lässt, er lässt</b>; <b>du hältst, er hält</b>; y laufen → <b>du läufst, er läuft</b>. De nuevo solo cambian du y er/sie/es.'],
+  vs:function(){return vgV(['lassen','halten','fahren','laufen','tragen','fallen','schlafen','waschen'])}},
+ {id:'modal',lv:'A1',t:'pres',title:['Modal verbs','Verbos modales'],
+  why:['können, müssen, wollen, sollen, dürfen, mögen. ich and er have the same form and <b>no ending</b>: ich kann, er kann; ich muss, er muss. Most change the vowel in the singular (ich will, wir wollen). The second verb goes to the end: <b>Ich kann heute nicht kommen.</b>','können, müssen, wollen, sollen, dürfen, mögen. ich y er tienen la misma forma y <b>sin terminación</b>: ich kann, er kann; ich muss, er muss. Casi todos cambian la vocal en singular (ich will, wir wollen). El segundo verbo va al final: <b>Ich kann heute nicht kommen.</b>'],
+  vs:function(){return vgV(['können','müssen','sollen','wollen','dürfen','mögen'])}},
+ {id:'sep',lv:'A1',t:'pres',title:['Separable verbs','Verbos separables'],
+  why:['anfangen, aufstehen, anrufen… The prefix goes to the <b>end of the sentence</b>: <b>Ich stehe um 7 Uhr auf.</b> The verb part is conjugated as usual, vowel change included: du fängst an. Type both parts, for example “stehe auf”.','anfangen, aufstehen, anrufen… El prefijo se va al <b>final de la frase</b>: <b>Ich stehe um 7 Uhr auf.</b> La parte del verbo se conjuga como siempre, con cambio de vocal incluido: du fängst an. Escribe las dos partes, por ejemplo “stehe auf”.'],
+  vs:function(){return vgV(['aussehen','anfangen','ankommen','einladen','anrufen','aufstehen','einkaufen','mitkommen','fernsehen'])}},
+ {id:'rev1',lv:'A1',t:'pres',mc:0,title:['Review: the 20 most used verbs','Repaso: los 20 verbos más usados'],
+  why:['Everything from this level mixed, only with the 20 verbs you will hear most. All answers are typed.','Todo lo de este nivel mezclado, solo con los 20 verbos que más vas a escuchar. Todas las respuestas se escriben.'],
+  vs:function(){return vgTop(20)}},
+ {id:'phreg',lv:'A2',t:'perf',title:['Perfekt: haben + ge…t','Perfekt: haben + ge…t'],
+  why:['Spoken German talks about the past with the Perfekt: <b>haben/sein in the present + participle at the end</b>. Regular verbs make the participle with <b>ge- + stem + -t</b>: machen → <b>hat gemacht</b>, sagen → <b>hat gesagt</b>. Type both words, for example “hat gemacht”.','En el alemán hablado el pasado se cuenta con el Perfekt: <b>haben/sein en presente + participio al final</b>. Los regulares forman el participio con <b>ge- + raíz + -t</b>: machen → <b>hat gemacht</b>, sagen → <b>hat gesagt</b>. Escribe las dos palabras, por ejemplo “hat gemacht”.'],
+  vs:function(){return vgV(['haben']).concat(vgTop(9,function(v){return pType(v)==='hreg'&&v.g!=='mod'&&!vIrr(v).past}))}},
+ {id:'phirr',lv:'A2',t:'perf',title:['Perfekt: haben + ge…en and mixed verbs','Perfekt: haben + ge…en y verbos mixtos'],
+  why:['Irregular verbs end in <b>-en</b> and often change the vowel: sehen → hat gesehen, nehmen → hat <b>genommen</b>, finden → hat <b>gefunden</b>, schreiben → hat <b>geschrieben</b>. Mixed verbs take -t but change the stem: denken → hat <b>gedacht</b>, bringen → hat <b>gebracht</b>, wissen → hat <b>gewusst</b>. These participles are learned one by one, starting with the most used.','Los irregulares terminan en <b>-en</b> y muchas veces cambian la vocal: sehen → hat gesehen, nehmen → hat <b>genommen</b>, finden → hat <b>gefunden</b>, schreiben → hat <b>geschrieben</b>. Los verbos mixtos llevan -t pero cambian la raíz: denken → hat <b>gedacht</b>, bringen → hat <b>gebracht</b>, wissen → hat <b>gewusst</b>. Estos participios se aprenden uno por uno, empezando por los más usados.'],
+  vs:function(){return vgTop(12,function(v){return pType(v)==='hirr'||(pType(v)==='hreg'&&vIrr(v).past&&v.g!=='mod'&&v.inf!=='haben')})}},
+ {id:'psein',lv:'A2',t:'perf',title:['Perfekt with sein','Perfekt con sein'],
+  why:['Verbs of <b>movement from A to B</b> or <b>change of state</b> use sein, plus sein and bleiben themselves: <b>ist gegangen, ist gekommen, ist gefahren, ist geworden, ist gewesen, ist geblieben</b>. ich bin gegangen, du bist gegangen…','Los verbos de <b>movimiento de A a B</b> o de <b>cambio de estado</b> usan sein, además de sein y bleiben: <b>ist gegangen, ist gekommen, ist gefahren, ist geworden, ist gewesen, ist geblieben</b>. ich bin gegangen, du bist gegangen…'],
+  vs:function(){return vgTop(10,function(v){return pType(v)==='sein'})}},
+ {id:'pnoge',lv:'A2',t:'perf',title:['Perfekt: no ge- and separable','Perfekt: sin ge- y separables'],
+  why:['Two special cases. Verbs with an unstressed prefix (be-, ver-, er-…) or ending in -ieren have <b>no ge-</b>: hat verstanden, hat bekommen, hat studiert. In separable verbs <b>ge- goes in the middle</b>: hat angefangen, hat eingekauft, ist aufgestanden.','Dos casos especiales. Los verbos con prefijo átono (be-, ver-, er-…) o terminados en -ieren van <b>sin ge-</b>: hat verstanden, hat bekommen, hat studiert. En los separables <b>ge- va en medio</b>: hat angefangen, hat eingekauft, ist aufgestanden.'],
+  vs:function(){return vByFreq(vgTop(6,function(v){return pType(v)==='noge'}).concat(vgTop(5,function(v){return !!vSplit(v).pre})))}},
+ {id:'rev2',lv:'A2',t:'perf',mc:0,title:['Review: Perfekt of the most used verbs','Repaso: Perfekt de los verbos más usados'],
+  why:['The Perfekt of the 25 most used verbs, all types mixed. Think first: haben or sein? ge-…-t or ge-…-en?','El Perfekt de los 25 verbos más usados, todos los tipos mezclados. Piensa primero: ¿haben o sein? ¿ge-…-t o ge-…-en?'],
+  vs:function(){return vgTop(25)}},
+ {id:'prkey',lv:'B1',t:'past',title:['Präteritum: sein, haben, werden, modals','Präteritum: sein, haben, werden y modales'],
+  why:['In speech the Präteritum is used mostly with these verbs: <b>war, hatte, wurde, konnte, musste, wollte, sollte, durfte</b>. ich and er have the same form (ich war, er war); the rest adds endings: du warst, wir waren, ihr wart.','Al hablar, el Präteritum se usa sobre todo con estos verbos: <b>war, hatte, wurde, konnte, musste, wollte, sollte, durfte</b>. ich y er tienen la misma forma (ich war, er war); los demás agregan terminación: du warst, wir waren, ihr wart.'],
+  vs:function(){return vgV(['sein','haben','werden','können','müssen','sollen','wollen','dürfen'])}},
+ {id:'prreg',lv:'B1',t:'past',title:['Präteritum of regular verbs','Präteritum de los verbos regulares'],
+  why:['Stem + <b>-te</b> + ending: ich machte, du machtest, er machte, wir machten, ihr machtet, sie machten. After -t or -d add an e: <b>arbeitete</b>. It is typical of written German: news, stories, reports.','Raíz + <b>-te</b> + terminación: ich machte, du machtest, er machte, wir machten, ihr machtet, sie machten. Después de -t o -d se agrega una e: <b>arbeitete</b>. Es típico del alemán escrito: noticias, cuentos, informes.'],
+  vs:function(){return vgTop(10,function(v){return !vIrr(v).past&&v.g!=='mod'})}},
+ {id:'prirr',lv:'B1',t:'past',title:['Präteritum of irregular verbs','Präteritum de los verbos irregulares'],
+  why:['Irregular verbs change the vowel and take <b>no -te</b>: gehen → <b>ging</b>, kommen → <b>kam</b>, geben → <b>gab</b>, sehen → <b>sah</b>, finden → <b>fand</b>. ich and er have no ending (ich ging, er ging); du gingst, wir gingen. Mixed verbs do both: denken → <b>dachte</b>, wissen → <b>wusste</b>.','Los irregulares cambian la vocal y <b>no llevan -te</b>: gehen → <b>ging</b>, kommen → <b>kam</b>, geben → <b>gab</b>, sehen → <b>sah</b>, finden → <b>fand</b>. ich y er van sin terminación (ich ging, er ging); du gingst, wir gingen. Los mixtos hacen las dos cosas: denken → <b>dachte</b>, wissen → <b>wusste</b>.'],
+  vs:function(){return vgTop(12,function(v){return vIrr(v).past&&v.g!=='mod'&&['sein','haben','werden'].indexOf(v.inf)<0})}},
+ {id:'rev3',lv:'B1',t:'mix',mc:0,title:['The 30 most used verbs in three tenses','Los 30 verbos más usados en tres tiempos'],
+  why:['Present, Perfekt and Präteritum mixed, with the 30 verbs that make up most of what you will read and hear. If you pass this, you know the core of German verbs.','Presente, Perfekt y Präteritum mezclados, con los 30 verbos que forman la mayor parte de lo que vas a leer y escuchar. Si apruebas esta etapa, dominas el núcleo de los verbos alemanes.'],
+  vs:function(){return vgTop(30)}},
+ {id:'lvB1',lv:'B2',t:'mix',mc:3,title:['B1 verbs','Verbos de nivel B1'],
+  why:['Verbs for work, money, opinions and everyday problems (bieten, entscheiden, verdienen, umziehen…), from most to least used, in the three tenses.','Verbos para el trabajo, el dinero, las opiniones y los problemas del día a día (bieten, entscheiden, verdienen, umziehen…), de los más a los menos usados, en los tres tiempos.'],
+  vs:function(){return vByFreq(VERBS.filter(function(v){return vLevel(v)==='B1'}))}},
+ {id:'lvB2',lv:'B2',t:'mix',mc:3,title:['B2 verbs','Verbos de nivel B2'],
+  why:['Verbs to argue and discuss (behaupten, überzeugen, vermeiden, zustimmen…), in the three tenses. Many have no ge- (be-, ver-, über-) or are separable.','Verbos para argumentar y discutir (behaupten, überzeugen, vermeiden, zustimmen…), en los tres tiempos. Muchos van sin ge- (be-, ver-, über-) o son separables.'],
+  vs:function(){return vByFreq(VERBS.filter(function(v){return vLevel(v)==='B2'}))}}
+];
+var VGN=10;
+function vgPassed(k){return ((S.vgp||{})[VGP[k].id]||0)>=passN(VGN)}
+function vgOpen(k){return k===0||vgPassed(k-1)}
+function vgNext(){for(var k=0;k<VGP.length;k++)if(!vgPassed(k))return k;return -1}
+function vgDone(){var n=0;for(var k=0;k<VGP.length;k++)if(vgPassed(k))n++;return n}
+// Wrong but plausible answers: the regular form, the other auxiliary, other persons of the same tense
+function vgChoices(v,t,p){
+  var ans=vForm(v,t,p), out=[], seen={}; seen[vnorm(ans)]=1;
+  function add(x){var k=vnorm(x);if(x&&!seen[k]){seen[k]=1;out.push(x)}}
+  var trap=[];
+  if(t==='pres'){var rg=vRegular(v);if(vSplit(v).pre)rg=rg.map(function(f){return f+' '+vSplit(v).pre});trap.push(rg[p])}
+  if(t==='perf'){var sp=perfForms(v)[p].split(' '),o=v.perf.split(' ')[0]==='ist'?AUX.hat:AUX.ist;trap.push(o[p]+' '+sp.slice(1).join(' '))}
+  if(t==='past'){var st=vStem(vSplit(v).base),pf=pastForms(v)[p];if(vIrr(v).past&&!/te( |$)/.test(pf.split(' ')[0]))trap.push(st+'te'+(vSplit(v).pre?' '+vSplit(v).pre:''));trap.push(v.pres[p])}
+  trap.forEach(add);
+  shuffle([0,1,2,3,4,5].filter(function(k){return k!==p})).forEach(function(k){add(vForm(v,t,k))});
+  ['pres','past','perf'].forEach(function(tt){if(tt!==t)add(vForm(v,tt,p))});
+  return shuffle(out.slice(0,3).concat([ans]));
+}
+function vgQs(k){
+  var st=VGP[k], vs=st.vs(), qs=[], seen={}, nmc=st.mc==null?4:st.mc;
+  var pool=vs.length>VGN?shuffle(vs).slice(0,VGN):vs;
+  // few verbs (sein, haben): each person can come twice, once to choose and once to type
+  var pers=[], tries=0, rep=Math.ceil(VGN/(pool.length*(st.t==='mix'?18:6)));
+  while(qs.length<VGN&&tries<500){
+    tries++;
+    if(!pers.length) pers=shuffle([0,1,2,3,4,5]);
+    var v=pool[qs.length%pool.length], t=st.t==='mix'?['pres','perf','past'][Math.floor(Math.random()*3)]:st.t, p=pers.pop();
+    var key=v.inf+t+p; if((seen[key]||0)>=rep) continue; seen[key]=(seen[key]||0)+1;
+    qs.push({v:v,t:t,p:p});
+  }
+  qs=shuffle(qs);
+  // keep the same question from coming twice in a row
+  for(var i=1;i<qs.length;i++){var a=qs[i-1],b=qs[i];if(a.v===b.v&&a.t===b.t&&a.p===b.p){for(var j=i+1;j<qs.length;j++){var c=qs[j];if(!(c.v===a.v&&c.t===a.t&&c.p===a.p)){qs[i]=c;qs[j]=b;break}}}}
+  qs.forEach(function(c,i){if(i<nmc){c.mc=1;c.opts=vgChoices(c.v,c.t,c.p)}});
+  return qs;
+}
+function vgOpts(c){
+  return '<p class="qlabel">'+gx(['Choose the right form','Elige la forma correcta'])+'</p><div class="opts">'+c.opts.map(function(o){return '<button class="opt" data-a="vgpick" data-v="'+esc(o)+'">'+esc(PERS[c.p].split('/')[0])+' <b>'+esc(o)+'</b></button>'}).join('')+'</div>';
+}
+function vgTable(v,t){
+  if(t==='mix') return learnTable(v);
+  var x=vIrr(v), F=t==='pres'?v.pres:t==='past'?pastForms(v):perfForms(v);
+  var h='<div class="vtw"><table class="vt"><thead><tr><th></th><th class="on">'+esc(TNAME[t])+'</th></tr></thead><tbody>';
+  ['ich','du','er/sie/es','wir','ihr','sie/Sie'].forEach(function(pp,k){
+    var irr=t==='pres'?x.pres[k]:t==='past'?x.past:x.strong;
+    h+='<tr><th>'+pp+'</th><td class="'+(irr?'vi':'')+'"><button class="vcell" data-a="vsay" data-t="'+esc(pp.split('/')[0]+' '+F[k])+'" aria-label="'+esc(pp.split('/')[0]+' '+F[k])+'">'+esc(F[k])+'</button></td></tr>';
+  });
+  return h+'</tbody></table><p class="vcap">'+gx(['Tap a form to hear it. <span class="vi">Marked</span> forms are irregular.','Toca una forma para escucharla. Las formas <span class="vi">marcadas</span> son irregulares.'])+'</p></div>';
+}
+function vgHome(){
+  var nx=vgNext(), done=vgDone(), h='';
+  h+='<div class="panel"><h2>🧭 '+gx(['Guided verb path','Ruta guiada de verbos'])+'</h2><p class="sub">'+gx(['Start with the verbs Germans use most and their basic forms, then move step by step to the past tenses and less common verbs. Pass a stage (8 of 10) to open the next one.','Empieza por los verbos que más usan los alemanes y sus formas básicas, y avanza paso a paso hacia los tiempos del pasado y los verbos menos comunes. Aprueba una etapa (8 de 10) para abrir la siguiente.'])+'</p>'+
+    '<div class="prog" aria-hidden="true"><i style="width:'+Math.round(done/VGP.length*100)+'%"></i></div><p class="sub">'+done+' / '+VGP.length+' '+gx(['stages passed','etapas aprobadas'])+'</p>'+
+    (nx>=0?'<button class="btn wide" data-a="vgopen" data-v="'+nx+'">'+(done?gx(['Continue: ','Continuar: ']):gx(['Start: ','Empezar: ']))+esc(gx(VGP[nx].title))+'</button>':'<p class="note">'+gx(['You finished the whole path. Repeat any stage to keep the forms fresh.','Terminaste toda la ruta. Repite cualquier etapa para mantener las formas frescas.'])+'</p>')+'</div>';
+  var lv='';
+  VGP.forEach(function(st,k){
+    if(st.lv!==lv){if(lv)h+='</div>';lv=st.lv;h+='<h3 class="vglv">'+lv+' · '+esc(gx(VGLV[lv]))+'</h3><div class="vgl">'}
+    var ok=vgPassed(k), open=vgOpen(k), best=(S.vgp||{})[st.id];
+    var vs=st.vs().slice(0,4).map(function(v){return v.inf}).join(', ');
+    h+='<button class="opt vgs'+(k===nx?' vgcur':'')+'" data-a="vgopen" data-v="'+k+'"><span class="vgn'+(ok?' ok':'')+'" aria-hidden="true">'+(ok?'✓':open?k+1:'🔒')+'</span><span class="vgt"><b>'+esc(gx(st.title))+'</b><span class="exen">'+esc(TNAME[st.t]||gx(['Three tenses','Tres tiempos']))+' · '+esc(vs)+(st.vs().length>4?'…':'')+'</span></span>'+(best!=null?'<span class="vgb">'+best+'/'+VGN+'</span>':'')+'</button>';
+  });
+  return h+'</div>';
+}
+function vgIntro(k){
+  var st=VGP[k], vs=st.vs(), nmc=st.mc==null?4:st.mc, h='';
+  h+='<div class="vgback"><button class="link" data-a="vghome">← '+gx(['Guided verb path','Ruta guiada de verbos'])+'</button></div>';
+  h+='<div class="panel"><p class="qn">'+st.lv+' · '+gx(['Stage','Etapa'])+' '+(k+1)+' / '+VGP.length+(vgPassed(k)?' · ✓ '+gx(['passed','aprobada']):'')+'</p><h2>'+esc(gx(st.title))+'</h2><p>'+gx(st.why)+'</p>';
+  h+='<p class="qlabel" style="margin-top:12px">'+gx(['Verbs in this stage, most used first','Verbos de esta etapa, del más usado al menos usado'])+'</p><div class="chips vgvs">'+vs.map(function(v){return '<button class="chip" data-a="vsay" data-t="'+esc(v.inf)+'"><b>'+esc(v.inf)+'</b> · '+esc(v.en)+'</button>'}).join('')+'</div>';
+  h+='<p class="qlabel" style="margin-top:12px">'+gx(['Example','Ejemplo'])+': '+esc(vs[0].inf)+'</p>'+vgTable(vs[0],st.t);
+  var e=VEX[vs[0].inf]; if(e) h+='<div class="exrow"><p class="ex">'+esc(e[0])+'</p><button class="icon" data-a="vsay" data-t="'+esc(e[0])+'" aria-label="'+esc(e[0])+'">'+ICON+'</button></div><p class="exen">'+esc(e[1])+'</p>';
+  h+='<p class="sub">'+(nmc?gx(['10 questions: the first ','10 preguntas: las primeras '])+nmc+gx([' are multiple choice, then you type the form.',' son de elegir y después escribes la forma.']):gx(['10 questions, all typed.','10 preguntas, todas para escribir.']))+' '+gx(['You need ','Necesitas '])+passN(VGN)+gx([' of 10 to pass.',' de 10 para aprobar.'])+'</p>';
+  if(!vgOpen(k)) h+='<p class="note">🔒 '+gx(['Recommended: pass “','Recomendado: aprueba primero «'])+esc(gx(VGP[k-1].title))+gx(['” first. If you already know this, you can take the stage anyway.','». Si ya lo sabes, puedes hacer la etapa igual.'])+'</p>';
+  return h+'<button class="btn wide" data-a="vgstart" data-v="'+k+'">'+gx(['Start 10 questions','Empezar 10 preguntas'])+'</button></div>';
+}
+function vgDoneHtml(q){
+  var k=q.gp, ok=q.score>=passN(q.qs.length), nx=k+1<VGP.length?k+1:-1, h='<div class="done">';
+  if(ok){
+    h+='<h2>'+gx(['Stage passed','Etapa aprobada'])+'</h2><div class="score">'+q.score+'/'+q.qs.length+'</div><p class="sub">'+esc(gx(VGP[k].title))+(nx>=0?' · '+gx(['Next: ','Siguiente: '])+esc(gx(VGP[nx].title)):'')+'</p>';
+    h+=(nx>=0?'<button class="btn wide" data-a="vgopen" data-v="'+nx+'">'+gx(['Next stage','Siguiente etapa'])+'</button>':'<p class="sub">'+gx(['You finished the whole path!','¡Terminaste toda la ruta!'])+'</p>')+'<button class="btn ghost wide" data-a="vgstart" data-v="'+k+'">'+gx(['Repeat this stage','Repetir esta etapa'])+'</button>';
+  } else {
+    h+='<h2>'+gx(['Not passed yet','Aún no aprobada'])+'</h2><div class="score">'+q.score+'/'+q.qs.length+'</div><p class="sub">'+esc(gx(['You need ','Necesitas '])+passN(q.qs.length)+gx([' of ',' de '])+q.qs.length+'. '+gx(['Read the explanation and the table again, then retry.','Vuelve a leer la explicación y la tabla, y reinténtalo.']))+'</p>';
+    h+='<button class="btn wide" data-a="vgstart" data-v="'+k+'">'+gx(['Try again','Intentar de nuevo'])+'</button><button class="btn ghost wide" data-a="vgopen" data-v="'+k+'">'+gx(['See the explanation','Ver la explicación'])+'</button>';
+  }
+  return h+'<button class="btn ghost wide" data-a="vghome">'+gx(['Back to the path','Volver a la ruta'])+'</button></div>';
+}
+function vgSave(q){
+  if(!q||q.gp==null||q.saved||q.i<q.qs.length) return;
+  q.saved=1; S.vgp=S.vgp||{}; var id=VGP[q.gp].id; S.vgp[id]=Math.max(S.vgp[id]||0,q.score); save();
 }
 function doneReview(sc,n){
   var left=mistKeys().length;
@@ -2014,6 +2183,7 @@ function vPractice(){
     ['write','✍️',tl('Write the word'),tl('Type the German word. This is how words become mastered.')],
     ['sent','🗣️',tl('Sentences and speaking'),tl('Write, build or say whole sentences.')],
     ['conv','💬',tl('Conversation'),tl('Reply in short role-play chats.')],
+    ['vguide','🧭',gx(['Guided verb path','Ruta guiada de verbos']),gx(['The most used verbs first, from basic forms to harder ones, step by step.','Los verbos más usados primero, de las formas básicas a las más difíciles, paso a paso.'])],
     ['verbs','🔁',tl('Verb forms'),tl('Conjugate in the present, past and perfect.')],
     ['ta','⏱️',tl('Time attack'),tl('60 seconds: as many meanings as you can.')],
     ['mist','🎯',tl('My opportunities'),op?op+' '+PL(op,'mistake to recover','mistakes to recover','error por recuperar','errores por recuperar'):tl('Your wrong answers, ready to recover.')]];
@@ -2152,6 +2322,7 @@ var A={
     else if(v==='sent'){ui.tab='translate';ui.tr=null}
     else if(v==='conv'){ui.tab='conv';ui.cv=null}
     else if(v==='verbs'){ui.tab='verbs';ui.vmode='drill';ui.vq=null;ui.vl=null;ui.vlesson=false}
+    else if(v==='vguide'){ui.tab='verbs';ui.vmode='guide';ui.vq=null;ui.vl=null;ui.vlesson=false;ui.vgs=null}
     else if(v==='ta'){ui.tab=ui.hub='chal';taStart()}
     else if(v==='mist'){A.mopen();return}
     render();document.getElementById('main').scrollTop=0;
@@ -2465,7 +2636,11 @@ var A={
     var q=ui.vq; if(!q||q.res) return; var c=q.qs[q.i];
     q.res={ok:false,given:''}; S.verbs=S.verbs||{}; if(vCounts(c.t)) S.verbs[c.v.inf]=0; mist('verb:'+c.v.inf+'|'+c.t+'|'+c.p,false); render();
   },
-  vmode:function(d){ui.vmode=d.v;render()},
+  vmode:function(d){ui.vmode=d.v;ui.vgs=null;render()},
+  vghome:function(){ui.vq=null;ui.vgs=null;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
+  vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
+  vgstart:function(d){var k=+d.v;ui.vgs=k;ui.vmode='guide';ui.vq={qs:vgQs(k),i:0,score:0,res:null,gp:k};render();document.getElementById('main').scrollTop=0},
+  vgpick:function(d){var q=ui.vq;if(!q||q.res)return;var c=q.qs[q.i],ok=vnorm(d.v)===vnorm(vForm(c.v,c.t,c.p));q.res={ok:ok,given:d.v};if(ok)q.score++;mist('verb:'+c.v.inf+'|'+c.t+'|'+c.p,ok);tick();render()},
   vlesson:function(){if(ui.vlesson&&ui.ruleBack){A.ruleback();return}ui.vlesson=!ui.vlesson;if(!ui.vlesson){ui.vlFocus=null;if(ui.vlBack){ui.tab=ui.vlBack;ui.vlBack=null}}render();document.getElementById('main').scrollTop=0},
   vlstart:function(d){var vs=d.r?shuffle(vPool()).slice(0,5):vlPool().slice(0,5);if(!vs.length)return;ui.vq=null;ui.vl={vs:vs,i:0};render();document.getElementById('main').scrollTop=0},
   vlstudy:function(){var vs=ui.vq&&ui.vq.learn;if(!vs)return;ui.vq=null;ui.vl={vs:vs,i:0};render();document.getElementById('main').scrollTop=0},
@@ -2473,7 +2648,7 @@ var A={
   vlprev:function(){ui.vl.i--;render();document.getElementById('main').scrollTop=0},
   vlexit:function(){ui.vl=null;render();document.getElementById('main').scrollTop=0},
   vlprac:function(){var vs=ui.vl.vs;ui.vl=null;startVlPractice(vs);render();document.getElementById('main').scrollTop=0},
-  vnext:function(){ui.vq.i++;ui.vq.res=null;if(ui.vq.learn&&ui.vq.i>=ui.vq.qs.length&&ui.vq.score>=passN(ui.vq.qs.length)){S.vlearn=S.vlearn||{};ui.vq.learn.forEach(function(v){S.vlearn[v.inf]=1});save()}render();document.getElementById('main').scrollTop=0},
+  vnext:function(){ui.vq.i++;ui.vq.res=null;vgSave(ui.vq);if(ui.vq.learn&&ui.vq.i>=ui.vq.qs.length&&ui.vq.score>=passN(ui.vq.qs.length)){S.vlearn=S.vlearn||{};ui.vq.learn.forEach(function(v){S.vlearn[v.inf]=1});save()}render();document.getElementById('main').scrollTop=0},
   qnext:function(){ui.quiz.i++;ui.quiz.picked=null;render()},
   qreset:function(){ui.quiz=null;render()},
   qart:function(){ui.tab='quiz';ui.mode='article';ui.quiz=null;ui.msg='';render();document.getElementById('main').scrollTop=0},
@@ -2534,7 +2709,7 @@ function keyNav(e){
     if(m.querySelector('[data-a=good]')){click(n===0?'[data-a=again]':'[data-a=good]');return}
     var groups=m.querySelectorAll('.opts');
     for(var i=0;i<groups.length;i++){
-      var bs=[].filter.call(groups[i].querySelectorAll('button[data-a]'),function(b){return /^(qpick|plpick|rdpick|tapick)$/.test(b.dataset.a)});
+      var bs=[].filter.call(groups[i].querySelectorAll('button[data-a]'),function(b){return /^(qpick|plpick|rdpick|tapick|vgpick)$/.test(b.dataset.a)});
       if(bs.length&&!bs[0].disabled){if(bs[n]){e.preventDefault();bs[n].click()}return}
     }
     return;
