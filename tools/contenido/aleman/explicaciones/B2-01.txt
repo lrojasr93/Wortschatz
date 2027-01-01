@@ -1,0 +1,967 @@
+@ Das Hotel war schön, allerdings sehr teuer.
+**Literal:** «El hotel era bonito, sin embargo muy caro.»
+
+## Palabra por palabra
+- **allerdings** = eso sí, aunque, sin embargo (matiza).
+
+## Gramática
+- Segunda parte elíptica: se omite **es war**.
+- **allerdings** es adverbio: si abre una frase completa, va seguido del verbo: **Allerdings war es sehr teuer.**
+
+## Ojo
+- **allerdings** suaviza; **aber** contrasta más fuerte.
+- En respuestas, **Allerdings!** = ¡ya lo creo!
+
+@ Ich komme mit, allerdings nur kurz.
+**Literal:** «Yo vengo con, sin embargo solo corto.»
+
+## Palabra por palabra
+- **kurz** = un rato.
+
+## Gramática
+- Separable **komme … mit**; segunda parte sin verbo.
+
+## Ojo
+- **nur kurz** = solo un momento.
+
+@ Die Wohnung ist schön, allerdings etwas laut.
+**Literal:** «El departamento es bonito, sin embargo algo ruidoso.»
+
+## Palabra por palabra
+- **etwas** = un poco.
+
+## Gramática
+- Elipsis igual.
+
+## Ojo
+- Estructura típica de reseñas: positivo + **allerdings** + negativo.
+
+@ Die Aufgabe war schwer, dennoch hat er sie gelöst.
+**Literal:** «La tarea fue difícil, no obstante ha él la resuelto.»
+
+## Palabra por palabra
+- **dennoch** = no obstante. **gelöst** = resuelto (de **lösen**).
+
+## Gramática
+- **dennoch** en posición 1 → verbo + sujeto (**hat er**).
+- **sie** retoma **die Aufgabe**.
+
+## Ojo
+- **dennoch** = **trotzdem** pero más formal/escrito.
+
+@ Er war krank, dennoch kam er zur Arbeit.
+**Literal:** «Él estaba enfermo, no obstante vino él al trabajo.»
+
+## Palabra por palabra
+- **kam** = vino (Präteritum de **kommen**).
+
+## Gramática
+- Präteritum en narración escrita.
+- Inversión tras **dennoch**.
+
+## Ojo
+- **zur Arbeit kommen/gehen** = ir a trabajar.
+
+@ Es ist spät, dennoch bin ich nicht müde.
+**Literal:** «Es tarde, no obstante estoy yo no cansado.»
+
+## Palabra por palabra
+- **spät** = tarde.
+
+## Gramática
+- **dennoch** + verbo + sujeto.
+
+## Ojo
+- *dennoch ich bin* es error.
+
+@ Die Nachfrage sinkt, folglich sinken die Preise.
+**Literal:** «La demanda baja, por consiguiente bajan los precios.»
+
+## Palabra por palabra
+- **sinken** = bajar. **folglich** = por consiguiente.
+
+## Gramática
+- **folglich** en posición 1 → inversión.
+
+## Ojo
+- **folglich** es formal; hablado: **deshalb, also**.
+
+@ Er hat nicht gelernt, folglich hat er die Prüfung nicht bestanden.
+**Literal:** «Él ha no estudiado, por consiguiente ha él el examen no aprobado.»
+
+## Palabra por palabra
+- **bestanden** = aprobado.
+
+## Gramática
+- Dos Perfekt; inversión tras **folglich**.
+
+## Ojo
+- «Reprobó» → **nicht bestanden** o **ist durchgefallen**.
+
+@ Es regnete stark, folglich fiel das Konzert aus.
+**Literal:** «Llovía fuerte, por consiguiente cayó el concierto fuera.»
+
+## Palabra por palabra
+- **regnete** = llovía. **fiel … aus** = se canceló.
+
+## Gramática
+- Präteritum: **regnen → regnete**, **ausfallen → fiel aus**.
+- Separable en Präteritum también se separa.
+
+## Ojo
+- **stark regnen** = llover fuerte.
+
+@ Er liebt die Stadt, sie hingegen lebt lieber auf dem Land.
+**Literal:** «Él ama la ciudad, ella en cambio vive más gustosamente en el campo.»
+
+## Palabra por palabra
+- **hingegen** = en cambio. **auf dem Land** = en el campo.
+
+## Gramática
+- **hingegen** suele ir tras el sujeto que se contrasta: **sie hingegen**, sin inversión.
+- **lieber** = preferir.
+
+## Ojo
+- «Campo» (rural) = **auf dem Land**; ir: **aufs Land**.
+
+@ Ich trinke Kaffee, mein Mann hingegen nur Tee.
+**Literal:** «Yo bebo café, mi marido en cambio solo té.»
+
+## Palabra por palabra
+- **mein Mann** = mi marido.
+
+## Gramática
+- Elipsis: se omite **trinkt**.
+
+## Ojo
+- **Mann** = hombre y marido.
+
+@ Der Norden ist flach, der Süden hingegen bergig.
+**Literal:** «El norte es plano, el sur en cambio montañoso.»
+
+## Palabra por palabra
+- **bergig** = montañoso.
+
+## Gramática
+- Elipsis de **ist**.
+
+## Ojo
+- **der Berg** = la montaña → **bergig**.
+
+@ Inzwischen spreche ich fließend Deutsch.
+**Literal:** «Mientras tanto hablo yo fluidamente alemán.»
+
+## Palabra por palabra
+- **inzwischen** = a estas alturas, ya (ahora sí).
+
+## Gramática
+- Inversión.
+
+## Ojo
+- **inzwischen** = ahora (tras un cambio) o = mientras tanto.
+
+@ Inzwischen ist es dunkel geworden.
+**Literal:** «Mientras tanto es oscuro vuelto.»
+
+## Palabra por palabra
+- **dunkel** = oscuro.
+
+## Gramática
+- **werden** Perfekt con **sein**.
+
+## Ojo
+- «Se hizo de noche» → **es ist dunkel geworden**.
+
+@ Er wohnt inzwischen in München.
+**Literal:** «Él vive ya en Múnich.»
+
+## Palabra por palabra
+- **München** = Múnich.
+
+## Gramática
+- **inzwischen** tras el verbo.
+
+## Ojo
+- Implica que antes vivía en otro lugar.
+
+@ Das ist keineswegs selbstverständlich.
+**Literal:** «Eso es de ninguna manera evidente.»
+
+## Palabra por palabra
+- **keineswegs** = de ninguna manera. **selbstverständlich** = obvio, por supuesto.
+
+## Gramática
+- **keineswegs** niega con fuerza.
+
+## Ojo
+- **Selbstverständlich!** = ¡por supuesto!
+
+@ Ich bin keineswegs müde.
+**Literal:** «Yo estoy de ninguna manera cansado.»
+
+## Palabra por palabra
+- **keineswegs** = en absoluto.
+
+## Gramática
+- Sustituye a **nicht**.
+
+## Ojo
+- No combines con **nicht**.
+
+@ Das Problem ist keineswegs gelöst.
+**Literal:** «El problema está de ninguna manera resuelto.»
+
+## Palabra por palabra
+- **gelöst** = resuelto.
+
+## Gramática
+- Zustandspassiv: **sein** + participio.
+
+## Ojo
+- Sinónimo: **überhaupt nicht**.
+
+@ Die Regierung plant neue Gesetze.
+**Literal:** «El gobierno planea nuevas leyes.»
+
+## Palabra por palabra
+- **die Regierung** = el gobierno. **das Gesetz** = la ley.
+
+## Gramática
+- Plural sin artículo → **neue**.
+
+## Ojo
+- **Regierung** femenino.
+
+@ Die Regierung hat die Steuern erhöht.
+**Literal:** «El gobierno ha los impuestos subido.»
+
+## Palabra por palabra
+- **die Steuer** → **Steuern** = impuestos. **erhöhen** = subir.
+
+## Gramática
+- Perfekt sin ge- (**er-**).
+
+## Ojo
+- **das Steuer** = el volante (¡otro género!).
+
+@ Die neue Regierung ist seit Mai im Amt.
+**Literal:** «El nuevo gobierno está desde mayo en el cargo.»
+
+## Palabra por palabra
+- **im Amt sein** = estar en funciones.
+
+## Gramática
+- **seit** + mes sin artículo.
+
+## Ojo
+- **Amt** = cargo o oficina pública.
+
+@ Das Gesetz tritt im Januar in Kraft.
+**Literal:** «La ley pisa en enero en fuerza.»
+
+## Palabra por palabra
+- **in Kraft treten** = entrar en vigor.
+
+## Gramática
+- **treten** e → i: **tritt**. **in Kraft** al final.
+
+## Ojo
+- Expresión fija jurídica.
+
+@ Das ist gegen das Gesetz.
+**Literal:** «Eso es contra la ley.»
+
+## Palabra por palabra
+- **gegen** = contra.
+
+## Gramática
+- **gegen** + acusativo.
+
+## Ojo
+- También **illegal** / **verboten**.
+
+@ Das Parlament hat ein neues Gesetz beschlossen.
+**Literal:** «El parlamento ha una nueva ley decidido.»
+
+## Palabra por palabra
+- **beschließen** = aprobar, decidir (oficialmente).
+
+## Gramática
+- Participio irregular **beschlossen**.
+
+## Ojo
+- El parlamento alemán: **der Bundestag**.
+
+@ Die Wahl findet im Herbst statt.
+**Literal:** «La elección tiene lugar en otoño.»
+
+## Palabra por palabra
+- **die Wahl** = la elección.
+
+## Gramática
+- **stattfinden** separable.
+
+## Ojo
+- **wählen** = votar / elegir.
+
+@ Ich habe keine andere Wahl.
+**Literal:** «Yo tengo ninguna otra elección.»
+
+## Palabra por palabra
+- **die Wahl** = la opción.
+
+## Gramática
+- **keine andere** acusativo femenino.
+
+## Ojo
+- **Wahl** = elección y opción.
+
+@ Gehst du zur Wahl?
+**Literal:** «¿Vas tú a la elección?»
+
+## Palabra por palabra
+- **zur Wahl gehen** = ir a votar.
+
+## Gramática
+- **zu** + dativo.
+
+## Ojo
+- También **wählen gehen**.
+
+@ Meiner Meinung nach hast du recht.
+**Literal:** «Según mi opinión tienes tú razón.»
+
+## Palabra por palabra
+- **meiner Meinung nach** = en mi opinión. **recht haben** = tener razón.
+
+## Gramática
+- **nach** va detrás del sustantivo aquí (posposición); **meiner** dativo femenino.
+- Todo el grupo cuenta como posición 1 → **hast du**.
+
+## Ojo
+- *In meiner Meinung* es un calco del español/inglés: incorrecto.
+
+@ Was ist deine Meinung?
+**Literal:** «¿Qué es tu opinión?»
+
+## Palabra por palabra
+- **die Meinung** = la opinión.
+
+## Gramática
+- **was** (no **welche**) en esta pregunta fija.
+
+## Ojo
+- También: **Was meinst du?**
+
+@ Ich habe meine Meinung geändert.
+**Literal:** «Yo he mi opinión cambiado.»
+
+## Palabra por palabra
+- **geändert** = cambiado.
+
+## Gramática
+- Perfekt regular.
+
+## Ojo
+- «Cambié de opinión» → posesivo, no «de».
+
+@ Gleichberechtigung ist ein wichtiges Thema.
+**Literal:** «Igualdad de derechos es un importante tema.»
+
+## Palabra por palabra
+- **die Gleichberechtigung** = igualdad de derechos. **das Thema** = el tema.
+
+## Gramática
+- Nominativo neutro **ein wichtiges**.
+
+## Ojo
+- **gleich** (igual) + **berechtigt** (con derecho).
+
+@ Die Firma setzt sich für Gleichberechtigung ein.
+**Literal:** «La empresa se pone por igualdad.»
+
+## Palabra por palabra
+- **sich einsetzen für** = comprometerse con, promover.
+
+## Gramática
+- Reflexivo + separable: **setzt sich … ein**.
+
+## Ojo
+- Muy usado: **Ich setze mich für … ein.**
+
+@ Gleichberechtigung steht im Grundgesetz.
+**Literal:** «Igualdad está en la Ley Fundamental.»
+
+## Palabra por palabra
+- **das Grundgesetz** = la Constitución alemana.
+
+## Gramática
+- **stehen** para textos.
+
+## Ojo
+- Artículo 3 del Grundgesetz.
+
+@ Die Bevölkerung der Stadt wächst.
+**Literal:** «La población de la ciudad crece.»
+
+## Palabra por palabra
+- **die Bevölkerung** = la población.
+
+## Gramática
+- Genitivo **der Stadt**; **wachsen** → **wächst**.
+
+## Ojo
+- **das Volk** = el pueblo.
+
+@ Ein Viertel der Bevölkerung ist über 60.
+**Literal:** «Un cuarto de la población es sobre 60.»
+
+## Palabra por palabra
+- **das Viertel** = el cuarto. **über** = más de.
+
+## Gramática
+- **ein Viertel** singular → **ist**.
+
+## Ojo
+- **Viertel** también = barrio.
+
+@ Die Bevölkerung wurde nicht gefragt.
+**Literal:** «La población fue no preguntada.»
+
+## Palabra por palabra
+- **gefragt** = preguntada.
+
+## Gramática
+- Pasiva Präteritum: **wurde** + participio.
+
+## Ojo
+- **gefragt sein** también = tener demanda.
+
+@ Mein Urgroßvater kam als Einwanderer nach Chile.
+**Literal:** «Mi bisabuelo vino como inmigrante a Chile.»
+
+## Palabra por palabra
+- **der Urgroßvater** = el bisabuelo. **der Einwanderer** = el inmigrante.
+
+## Gramática
+- **als** + rol sin artículo; **kam** Präteritum.
+
+## Ojo
+- Muchos alemanes llegaron al sur de Chile en el siglo XIX.
+
+@ Viele Einwanderer lernen Deutsch an der Volkshochschule.
+**Literal:** «Muchos inmigrantes aprenden alemán en la escuela popular.»
+
+## Palabra por palabra
+- **die Volkshochschule** (VHS) = centro de educación para adultos.
+
+## Gramática
+- **an** + dativo con escuelas.
+
+## Ojo
+- La VHS ofrece cursos de integración baratos.
+
+@ Die Stadt wurde von Einwanderern geprägt.
+**Literal:** «La ciudad fue por inmigrantes marcada.»
+
+## Palabra por palabra
+- **prägen** = marcar, moldear.
+
+## Gramática
+- Pasiva con agente: **von** + dativo (**Einwanderern**, -n plural).
+
+## Ojo
+- **prägen** es muy usado en textos B2.
+
+@ Seine Herkunft spielt keine Rolle.
+**Literal:** «Su origen juega ningún papel.»
+
+## Palabra por palabra
+- **die Herkunft** = el origen. **eine Rolle spielen** = importar.
+
+## Gramática
+- **keine Rolle** acusativo.
+
+## Ojo
+- **Das spielt keine Rolle** = no importa.
+
+@ Die Herkunft der Produkte steht auf dem Etikett.
+**Literal:** «El origen de los productos está sobre la etiqueta.»
+
+## Palabra por palabra
+- **das Etikett** = la etiqueta.
+
+## Gramática
+- Genitivo plural; **auf** + dativo.
+
+## Ojo
+- **Etikett** neutro.
+
+@ Sie spricht offen über ihre Herkunft.
+**Literal:** «Ella habla abiertamente sobre su origen.»
+
+## Palabra por palabra
+- **offen** = abiertamente.
+
+## Gramática
+- **sprechen über** + acusativo.
+
+## Ojo
+- Igual patrón.
+
+@ Wir sollten jedes Vorurteil hinterfragen.
+**Literal:** «Nosotros deberíamos cada prejuicio cuestionar.»
+
+## Palabra por palabra
+- **das Vorurteil** = el prejuicio. **hinterfragen** = cuestionar.
+
+## Gramática
+- **sollten** = deberíamos; **hinterfragen** inseparable.
+
+## Ojo
+- **Vor-urteil** = «pre-juicio», igual que en español.
+
+@ Vorurteile entstehen oft aus Unwissen.
+**Literal:** «Prejuicios nacen a menudo de ignorancia.»
+
+## Palabra por palabra
+- **entstehen** = surgir. **das Unwissen** = la ignorancia.
+
+## Gramática
+- **aus** + dativo (origen).
+
+## Ojo
+- **entstehen** Perfekt con **sein**.
+
+@ Er hat keine Vorurteile gegen Ausländer.
+**Literal:** «Él tiene ningunos prejuicios contra extranjeros.»
+
+## Palabra por palabra
+- **der Ausländer** = el extranjero.
+
+## Gramática
+- **gegen** + acusativo.
+
+## Ojo
+- **Vorurteil gegen** (contra).
+
+@ Die Wirtschaft wächst langsam.
+**Literal:** «La economía crece lentamente.»
+
+## Palabra por palabra
+- **die Wirtschaft** = la economía.
+
+## Gramática
+- **wächst** (a → ä).
+
+## Ojo
+- **Wirtschaft** también = bar/taberna (coloquial).
+
+@ Die Wirtschaft braucht mehr Fachkräfte.
+**Literal:** «La economía necesita más trabajadores calificados.»
+
+## Palabra por palabra
+- **die Fachkraft** → **Fachkräfte**.
+
+## Gramática
+- Plural con umlaut.
+
+## Ojo
+- **Fachkräftemangel** = escasez de profesionales.
+
+@ Sie studiert Wirtschaft in Köln.
+**Literal:** «Ella estudia economía en Colonia.»
+
+## Palabra por palabra
+- **studieren** = estudiar (universidad).
+
+## Gramática
+- Carrera sin artículo.
+
+## Ojo
+- Carrera: **Wirtschaftswissenschaften** o **BWL**.
+
+@ Der Wettbewerb auf dem Markt ist hart.
+**Literal:** «La competencia en el mercado es dura.»
+
+## Palabra por palabra
+- **der Wettbewerb** = la competencia. **hart** = duro.
+
+## Gramática
+- **auf dem Markt**.
+
+## Ojo
+- Español femenino, alemán masculino.
+
+@ Sie hat den Wettbewerb gewonnen.
+**Literal:** «Ella ha el concurso ganado.»
+
+## Palabra por palabra
+- **gewinnen** = ganar.
+
+## Gramática
+- Participio **gewonnen**.
+
+## Ojo
+- **Wettbewerb** = competencia y concurso.
+
+@ Der Wettbewerb senkt die Preise.
+**Literal:** «La competencia baja los precios.»
+
+## Palabra por palabra
+- **senken** = bajar.
+
+## Gramática
+- Transitivo.
+
+## Ojo
+- Igual patrón.
+
+@ Die Nachfrage nach Fachkräften ist hoch.
+**Literal:** «La demanda por profesionales es alta.»
+
+## Palabra por palabra
+- **nach** = de, por.
+
+## Gramática
+- **Nachfrage nach** + dativo (**Fachkräften**).
+
+## Ojo
+- «Demanda de» = **nach**.
+
+@ Die Nachfrage nach Wohnungen ist riesig.
+**Literal:** «La demanda por departamentos es enorme.»
+
+## Palabra por palabra
+- **riesig** = enorme.
+
+## Gramática
+- Dativo plural **Wohnungen**.
+
+## Ojo
+- **der Riese** = el gigante.
+
+@ Angebot und Nachfrage bestimmen den Preis.
+**Literal:** «Oferta y demanda determinan el precio.»
+
+## Palabra por palabra
+- **bestimmen** = determinar.
+
+## Gramática
+- Sin artículos (par fijo); verbo plural.
+
+## Ojo
+- Par fijo en economía.
+
+@ Wir suchen eine Fachkraft für Logistik.
+**Literal:** «Nosotros buscamos una profesional para logística.»
+
+## Palabra por palabra
+- **die Logistik** = la logística.
+
+## Gramática
+- **Fachkraft** siempre femenino, aunque sea hombre.
+
+## Ojo
+- Género gramatical ≠ sexo.
+
+@ Deutschland sucht Fachkräfte aus dem Ausland.
+**Literal:** «Alemania busca profesionales del extranjero.»
+
+## Palabra por palabra
+- **das Ausland** = el extranjero.
+
+## Gramática
+- **aus** + dativo.
+
+## Ojo
+- **im Ausland** = en el extranjero.
+
+@ Als Fachkraft bekommt man schneller ein Visum.
+**Literal:** «Como profesional recibe uno más rápido una visa.»
+
+## Palabra por palabra
+- **schneller** = más rápido.
+
+## Gramática
+- **als** + rol; inversión.
+
+## Ojo
+- Ley: **Fachkräfteeinwanderungsgesetz**.
+
+@ Der neue Job ist eine große Herausforderung.
+**Literal:** «El nuevo trabajo es un gran desafío.»
+
+## Palabra por palabra
+- **die Herausforderung** = el desafío.
+
+## Gramática
+- Nominativo femenino **eine große**.
+
+## Ojo
+- **herausfordern** = desafiar.
+
+@ Deutsch zu lernen ist eine Herausforderung.
+**Literal:** «Alemán aprender es un desafío.»
+
+## Palabra por palabra
+- **zu lernen** = aprender.
+
+## Gramática
+- Infinitivo con **zu** como sujeto.
+
+## Ojo
+- También **Deutsch lernen ist…** sin **zu**.
+
+@ Ich mag neue Herausforderungen.
+**Literal:** «Yo gusto nuevos desafíos.»
+
+## Palabra por palabra
+- **mag** = me gustan.
+
+## Gramática
+- Plural sin artículo.
+
+## Ojo
+- Frase típica de entrevista.
+
+@ Gutes Deutsch ist eine Voraussetzung für die Stelle.
+**Literal:** «Buen alemán es un requisito para el puesto.»
+
+## Palabra por palabra
+- **die Voraussetzung** = el requisito.
+
+## Gramática
+- **gutes** sin artículo, neutro.
+
+## Ojo
+- **voraussetzen** = presuponer.
+
+@ Welche Voraussetzungen brauche ich für das Studium?
+**Literal:** «¿Cuáles requisitos necesito yo para el estudio?»
+
+## Palabra por palabra
+- **das Studium** = los estudios universitarios.
+
+## Gramática
+- **welche** plural.
+
+## Ojo
+- **Studium** neutro.
+
+@ Ein B1-Zertifikat ist eine Voraussetzung.
+**Literal:** «Un certificado B1 es un requisito.»
+
+## Palabra por palabra
+- **das Zertifikat** = el certificado.
+
+## Gramática
+- Compuesto con guion.
+
+## Ojo
+- Igual patrón.
+
+@ Die Verhandlung dauerte den ganzen Tag.
+**Literal:** «La negociación duraba el entero día.»
+
+## Palabra por palabra
+- **die Verhandlung** = la negociación.
+
+## Gramática
+- Präteritum **dauerte**; **den ganzen Tag** acusativo.
+
+## Ojo
+- También = juicio (tribunal).
+
+@ Die Verhandlungen waren schwierig.
+**Literal:** «Las negociaciones fueron difíciles.»
+
+## Palabra por palabra
+- **schwierig** = difícil.
+
+## Gramática
+- Plural **waren**.
+
+## Ojo
+- **schwierig** (complicado) ≈ **schwer**.
+
+@ Nach langer Verhandlung haben wir uns geeinigt.
+**Literal:** «Tras larga negociación hemos nosotros nos acordado.»
+
+## Palabra por palabra
+- **sich einigen** = ponerse de acuerdo.
+
+## Gramática
+- **nach** + dativo sin artículo: **langer** (-er femenino dativo).
+- Perfekt reflexivo.
+
+## Ojo
+- **sich einigen auf** + acusativo = acordar algo.
+
+@ Ich sehe keinen Zusammenhang zwischen den Zahlen.
+**Literal:** «Yo veo ninguna relación entre las cifras.»
+
+## Palabra por palabra
+- **der Zusammenhang** = la relación, el contexto.
+
+## Gramática
+- **zwischen** + dativo plural **den Zahlen**.
+
+## Ojo
+- **Zusammenhang** masculino.
+
+@ In diesem Zusammenhang ist das wichtig.
+**Literal:** «En este contexto es eso importante.»
+
+## Palabra por palabra
+- **in diesem Zusammenhang** = en este contexto.
+
+## Gramática
+- Inversión.
+
+## Ojo
+- Conector útil en textos.
+
+@ Gibt es einen Zusammenhang zwischen Schlaf und Stress?
+**Literal:** «¿Hay una relación entre sueño y estrés?»
+
+## Palabra por palabra
+- **der Schlaf** = el sueño.
+
+## Gramática
+- **es gibt** + acusativo.
+
+## Ojo
+- **Schlaf** (dormir) vs. **Traum** (soñar).
+
+@ Die Entwicklung der Software dauert ein Jahr.
+**Literal:** «El desarrollo del software dura un año.»
+
+## Palabra por palabra
+- **die Entwicklung** = el desarrollo.
+
+## Gramática
+- Genitivo femenino **der Software**.
+
+## Ojo
+- Igual patrón.
+
+@ Die Entwicklung der Stadt war sehr schnell.
+**Literal:** «El desarrollo de la ciudad fue muy rápido.»
+
+## Palabra por palabra
+- **schnell** = rápido.
+
+## Gramática
+- Präteritum **war**.
+
+## Ojo
+- Igual.
+
+@ Ich arbeite in der Entwicklung.
+**Literal:** «Yo trabajo en el desarrollo.»
+
+## Palabra por palabra
+- **die Entwicklung** = área de desarrollo.
+
+## Gramática
+- **in** + dativo.
+
+## Ojo
+- **F&E** = I+D.
+
+@ Jeder kleine Fortschritt zählt.
+**Literal:** «Cada pequeño avance cuenta.»
+
+## Palabra por palabra
+- **der Fortschritt** = el avance.
+
+## Gramática
+- **jeder** + adjetivo **-e** (como tras **der**).
+
+## Ojo
+- Tras **jeder** el adjetivo es débil: **kleine**.
+
+@ Du machst große Fortschritte im Deutschen.
+**Literal:** «Tú haces grandes avances en el alemán.»
+
+## Palabra por palabra
+- **Fortschritte machen** = avanzar.
+
+## Gramática
+- **im Deutschen** = idioma sustantivado con declinación.
+
+## Ojo
+- **im Deutschen** (en alemán) es forma sustantivada de adjetivo.
+
+@ Der technische Fortschritt ist enorm.
+**Literal:** «El técnico progreso es enorme.»
+
+## Palabra por palabra
+- **technisch** = tecnológico.
+
+## Gramática
+- Nominativo masculino **der technische**.
+
+## Ojo
+- **enorm** igual que en español.
+
+@ Die Ursache des Problems ist noch unklar.
+**Literal:** «La causa del problema es todavía poco clara.»
+
+## Palabra por palabra
+- **die Ursache** = la causa.
+
+## Gramática
+- Genitivo neutro **des Problems**.
+
+## Ojo
+- **Ur-** = origen.
+
+@ Was ist die Ursache für den Unfall?
+**Literal:** «¿Qué es la causa para el accidente?»
+
+## Palabra por palabra
+- **der Unfall** = el accidente.
+
+## Gramática
+- **Ursache für** + acusativo.
+
+## Ojo
+- También **Ursache des Unfalls**.
+
+@ Keine Ursache!
+**Literal:** «¡Ninguna causa!»
+
+## Palabra por palabra
+- **keine Ursache** = de nada.
+
+## Gramática
+- Expresión fija.
+
+## Ojo
+- Respuesta a **Danke**; igual que **Bitte** o **Gern geschehen**.
+
+@ Jede Entscheidung hat eine Folge.
+**Literal:** «Cada decisión tiene una consecuencia.»
+
+## Palabra por palabra
+- **die Folge** = la consecuencia.
+
+## Gramática
+- **jede** femenino.
+
+## Ojo
+- **Folge** también = episodio de serie.
+
+@ Die Folgen des Klimawandels sind sichtbar.
+**Literal:** «Las consecuencias del cambio climático son visibles.»
+
+## Palabra por palabra
+- **der Klimawandel** = el cambio climático. **sichtbar** = visible.
+
+## Gramática
+- Genitivo masculino **des Klimawandels**.
+
+## Ojo
+- **-bar** = que se puede (ver).

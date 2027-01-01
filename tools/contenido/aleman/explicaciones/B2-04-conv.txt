@@ -1,0 +1,553 @@
+@ Das wichtigste Ergebnis ist, dass der Umsatz um zwölf Prozent gestiegen ist, vor allem wegen der neuen Kampagne.
+**Literal:** «El más importante resultado es, que las ventas en doce por ciento subidas son, sobre todo por la nueva campaña.»
+
+## Palabra por palabra
+- **um zwölf Prozent** = en un 12 %. **vor allem** = sobre todo. **die Kampagne** = la campaña.
+
+## Gramática
+- **dass** manda el verbo conjugado al final: **gestiegen ist**.
+- **um** + cifra indica la diferencia (subir **um** 12 %); **auf** indica el valor final (subir **auf** 1 millón).
+- **wegen** + genitivo femenino: **der neuen Kampagne**.
+
+## Ojo
+- *gestiegen hat* es error: **steigen** va con **sein**.
+- «Gracias a» también: **dank der neuen Kampagne**.
+
+@ Das Ergebnis ist statistisch signifikant, allerdings ist die Stichprobe relativ klein.
+**Literal:** «El resultado es estadísticamente significativo, sin embargo es la muestra relativamente pequeña.»
+
+## Palabra por palabra
+- **allerdings** = aunque, eso sí.
+
+## Gramática
+- **allerdings** abre la segunda frase → inversión **ist die Stichprobe**.
+
+## Ojo
+- Estructura perfecta para matizar resultados en una presentación.
+
+@ Das ist möglich. Korrelation bedeutet nicht Kausalität, deshalb würde ich einen A/B-Test empfehlen.
+**Literal:** «Eso es posible. Correlación significa no causalidad, por eso yo recomendaría un test A/B.»
+
+## Palabra por palabra
+- **würde … empfehlen** = recomendaría.
+
+## Gramática
+- Konjunktiv II con **würde** + infinitivo al final = cortesía / sugerencia.
+- **deshalb** → inversión **würde ich**.
+
+## Ojo
+- **würde** suaviza mucho: suena profesional, no impositivo.
+
+@ Ich schlage vor, drei Monate lang mehr Daten zu sammeln und die Ergebnisse dann erneut auszuwerten.
+**Literal:** «Yo propongo, tres meses largo más datos recopilar y los resultados entonces de nuevo evaluar.»
+
+## Palabra por palabra
+- **vorschlagen** = proponer. **drei Monate lang** = durante tres meses. **erneut** = de nuevo.
+
+## Gramática
+- **vorschlagen** + **zu**-infinitivo.
+- Con separables, el **zu** va en medio: **auszuwerten**.
+- **… lang** tras la cantidad = durante.
+
+## Ojo
+- *zu auswerten* es el error típico; siempre **auszuwerten**.
+
+@ Ich habe letzte Woche bei Ihnen einen Laptop gekauft, und er lässt sich nicht mehr einschalten.
+**Literal:** «Yo he la semana pasada en ustedes un laptop comprado, y él se deja no más encender.»
+
+## Palabra por palabra
+- **bei Ihnen** = en su tienda. **sich einschalten lassen** = poder encenderse.
+
+## Gramática
+- **sich lassen** + infinitivo = se puede (pasiva de posibilidad).
+- **er** retoma **der Laptop**.
+
+## Ojo
+- «Ya no prende» → **lässt sich nicht mehr einschalten** o **geht nicht mehr an**.
+
+@ Ja, ich habe es mehrmals versucht, aber es ist nichts passiert.
+**Literal:** «Sí, yo lo he varias veces intentado, pero ha nada pasado.»
+
+## Palabra por palabra
+- **mehrmals** = varias veces. **passieren** = pasar.
+
+## Gramática
+- **passieren** → Perfekt con **sein**.
+- **-ieren** sin ge-: **passiert**.
+
+## Ojo
+- *es hat nichts passiert* es error.
+
+@ Das ist mir leider zu lange. Ich hätte lieber ein Ersatzgerät oder einen Umtausch.
+**Literal:** «Eso es a mí lamentablemente demasiado largo. Yo tendría preferentemente un aparato de reemplazo o un cambio.»
+
+## Palabra por palabra
+- **das Ersatzgerät** = equipo de reemplazo. **der Umtausch** = el cambio (de producto).
+
+## Gramática
+- **zu lange sein** + dativo (**mir**).
+- **hätte lieber** = preferiría tener.
+
+## Ojo
+- **Ich hätte lieber…** es una manera cortés y firme de pedir.
+
+@ Vielen Dank. Was muss ich in den Laden mitbringen, den Kassenbon?
+**Literal:** «Muchas gracias. ¿Qué debo yo a la tienda traer, la boleta?»
+
+## Palabra por palabra
+- **der Laden** = la tienda. **der Kassenbon** = la boleta.
+
+## Gramática
+- **in** + acusativo (dirección).
+- **den Kassenbon** en acusativo, igual que **was**.
+
+## Ojo
+- Guarda siempre el **Kassenbon** para garantías.
+
+@ Meiner Meinung nach werden einige Aufgaben automatisiert, aber gleichzeitig entstehen neue Berufe.
+**Literal:** «Según mi opinión son algunas tareas automatizadas, pero al mismo tiempo nacen nuevas profesiones.»
+
+## Palabra por palabra
+- **automatisiert werden** = ser automatizadas. **gleichzeitig** = al mismo tiempo. **entstehen** = surgir.
+
+## Gramática
+- Pasiva presente: **werden … automatisiert**.
+- **gleichzeitig** en posición 1 tras **aber** → inversión **entstehen neue Berufe**.
+
+## Ojo
+- **der Beruf** = la profesión.
+
+@ In meinem Bereich hilft mir KI, schneller zu arbeiten, trotzdem müssen Menschen die Ergebnisse interpretieren.
+**Literal:** «En mi área ayuda me IA, más rápido trabajar, a pesar de eso deben personas los resultados interpretar.»
+
+## Palabra por palabra
+- **der Bereich** = el área. **KI** = IA.
+
+## Gramática
+- **helfen** + dativo + **zu**-infinitivo.
+- **trotzdem** → inversión **müssen Menschen**.
+
+## Ojo
+- **KI** se lee «ka-í».
+
+@ Ja, ein bisschen. Die Unternehmen sollten transparenter erklären, wie sie Daten nutzen.
+**Literal:** «Sí, un poco. Las empresas deberían más transparentemente explicar, cómo ellas datos usan.»
+
+## Palabra por palabra
+- **sollten** = deberían. **transparenter** = de forma más transparente.
+
+## Gramática
+- Pregunta indirecta con **wie**: verbo al final.
+
+## Ojo
+- **sollten** = consejo/crítica suave.
+
+@ Ich würde ihnen raten, die Grundlagen der Statistik zu lernen und immer weiter zu lernen.
+**Literal:** «Yo les aconsejaría, las bases de la estadística aprender y siempre más allá aprender.»
+
+## Palabra por palabra
+- **raten** = aconsejar. **die Grundlagen** = las bases.
+
+## Gramática
+- **raten** + dativo (**ihnen**) + **zu**-infinitivo.
+- **immer weiter** = seguir siempre.
+
+## Ojo
+- **raten** también = adivinar.
+
+@ Die Struktur war sehr klar und die Grafiken waren überzeugend.
+**Literal:** «La estructura era muy clara y los gráficos eran convincentes.»
+
+## Palabra por palabra
+- **überzeugend** = convincente.
+
+## Gramática
+- Participio presente como adjetivo.
+
+## Ojo
+- Feedback positivo típico.
+
+@ Vielleicht könntest du etwas langsamer sprechen und ein paar Details weglassen.
+**Literal:** «Quizás podrías tú algo más lento hablar y un par detalles dejar fuera.»
+
+## Palabra por palabra
+- **weglassen** = omitir. **ein paar** = algunos.
+
+## Gramática
+- **könntest** (Konjunktiv II) suaviza la crítica.
+
+## Ojo
+- **ein paar** (algunos) vs. **ein Paar** (un par, pareja).
+
+@ Ja, Führungskräfte wollen vor allem die Kernaussage und eine klare Empfehlung.
+**Literal:** «Sí, ejecutivos quieren sobre todo el mensaje central y una clara recomendación.»
+
+## Palabra por palabra
+- **die Führungskraft** = el ejecutivo. **die Kernaussage** = mensaje central.
+
+## Gramática
+- **wollen** sin infinitivo = querer algo.
+
+## Ojo
+- **Führungskraft** siempre femenino gramatical.
+
+@ Das klingt gut. Ich schaue mir die nächste Version gern vorher an.
+**Literal:** «Eso suena bien. Yo me miro la próxima versión con gusto antes.»
+
+## Palabra por palabra
+- **sich etwas anschauen** = revisar algo. **vorher** = antes.
+
+## Gramática
+- **mir** dativo reflexivo; separable **an** al final.
+
+## Ojo
+- **sich etwas anschauen** = mirar con atención.
+
+@ Das ist sehr knapp, weil die Daten erst gestern angekommen sind.
+**Literal:** «Eso es muy justo, porque los datos recién ayer llegados son.»
+
+## Palabra por palabra
+- **knapp** = justo. **erst gestern** = recién ayer.
+
+## Gramática
+- **weil** → **angekommen sind** al final; **ankommen** con **sein**.
+
+## Ojo
+- **erst** = recién (no «primero»).
+
+@ Wir könnten Ihnen bis Freitag eine kurze Zusammenfassung der wichtigsten Ergebnisse schicken.
+**Literal:** «Nosotros podríamos le hasta viernes un corto resumen de los más importantes resultados enviar.»
+
+## Palabra por palabra
+- **die Zusammenfassung** = el resumen.
+
+## Gramática
+- **könnten** = oferta cortés.
+- Genitivo plural: **der wichtigsten Ergebnisse**.
+
+## Ojo
+- Forma profesional de proponer.
+
+@ Der vollständige Bericht würde dann wie geplant eine Woche später folgen.
+**Literal:** «El completo informe seguiría entonces como planeado una semana después.»
+
+## Palabra por palabra
+- **vollständig** = completo. **folgen** = seguir, llegar después.
+
+## Gramática
+- **würde** + infinitivo al final.
+- **wie geplant** = como estaba planeado.
+
+## Ojo
+- Igual.
+
+@ Gut, dann bestätige ich das gleich noch per E-Mail.
+**Literal:** «Bien, entonces confirmo yo eso enseguida aún por correo.»
+
+## Palabra por palabra
+- **gleich** = enseguida. **noch** = además.
+
+## Gramática
+- **dann** → inversión.
+
+## Ojo
+- **gleich noch** = «ahora mismo lo hago».
+
+@ Ich schlafe seit Wochen schlecht und fühle mich total erschöpft.
+**Literal:** «Yo duermo desde semanas mal y siento me totalmente agotado.»
+
+## Palabra por palabra
+- **erschöpft** = agotado. **sich fühlen** = sentirse.
+
+## Gramática
+- **seit Wochen** + presente.
+
+## Ojo
+- **total** coloquial = muy.
+
+@ Ja, ich habe gerade ein großes Projekt und arbeite oft bis spät abends.
+**Literal:** «Sí, yo tengo justo un gran proyecto y trabajo a menudo hasta tarde en la noche.»
+
+## Palabra por palabra
+- **gerade** = ahora. **bis spät abends** = hasta tarde.
+
+## Gramática
+- Acusativo neutro **ein großes**.
+
+## Ojo
+- Igual.
+
+@ Ehrlich gesagt mache ich kaum Pausen und habe lange keinen Sport mehr gemacht.
+**Literal:** «Sinceramente dicho hago yo apenas pausas y he largo ningún deporte más hecho.»
+
+## Palabra por palabra
+- **kaum** = casi no.
+
+## Gramática
+- **Ehrlich gesagt** aquí cuenta como posición 1 → **mache ich**.
+- **kein … mehr** = ya no.
+
+## Ojo
+- **kaum** = apenas.
+
+@ Danke. Ich versuche, in Zukunft klarere Grenzen zu setzen.
+**Literal:** «Gracias. Yo intento, en futuro más claros límites poner.»
+
+## Palabra por palabra
+- **Grenzen setzen** = poner límites. **in Zukunft** = de ahora en adelante.
+
+## Gramática
+- **versuchen** + **zu**-infinitivo; comparativo **klarere**.
+
+## Ojo
+- **in Zukunft** sin artículo = de aquí en adelante.
+
+@ Wir möchten vorhersagen, welche Kunden voraussichtlich kündigen werden.
+**Literal:** «Nosotros quisiéramos predecir, cuáles clientes previsiblemente cancelar van.»
+
+## Palabra por palabra
+- **voraussichtlich** = previsiblemente.
+
+## Gramática
+- Pregunta indirecta con **welche**: verbo al final (**kündigen werden**).
+
+## Ojo
+- **voraussichtlich** es formal y muy usado en negocios.
+
+@ Das Team könnte diese Kunden frühzeitig ansprechen und die Kündigungen um etwa zehn Prozent senken.
+**Literal:** «El equipo podría estos clientes tempranamente contactar y las bajas en aprox. diez por ciento bajar.»
+
+## Palabra por palabra
+- **ansprechen** = contactar, dirigirse a. **frühzeitig** = a tiempo.
+
+## Gramática
+- **könnte** + dos infinitivos al final de cada parte.
+- **um** + cifra = diferencia.
+
+## Ojo
+- **etwa** = aproximadamente.
+
+@ Wir bräuchten zwei Personen für drei Monate; die Kosten würden sich innerhalb eines Jahres amortisieren.
+**Literal:** «Nosotros necesitaríamos dos personas por tres meses; los costos se amortizarían dentro de un año.»
+
+## Palabra por palabra
+- **bräuchten** = necesitaríamos. **innerhalb** = dentro de.
+
+## Gramática
+- **bräuchten** = Konjunktiv II de **brauchen**.
+- **innerhalb** + genitivo: **eines Jahres**.
+
+## Ojo
+- **bräuchte** es coloquial pero aceptado; formal: **würden brauchen**.
+
+@ Deshalb würden wir mit einem Pilotprojekt beginnen und die Ergebnisse mit einer Kontrollgruppe vergleichen.
+**Literal:** «Por eso nosotros comenzaríamos con un proyecto piloto y los resultados con un grupo de control compararíamos.»
+
+## Palabra por palabra
+- **das Pilotprojekt** = proyecto piloto.
+
+## Gramática
+- **deshalb** → **würden wir**; **beginnen mit** + dativo.
+
+## Ojo
+- **vergleichen mit** + dativo.
+
+@ Ich verstehe, dass dich das frustriert. Kannst du ein konkretes Beispiel nennen?
+**Literal:** «Yo entiendo, que te eso frustra. ¿Puedes tú un concreto ejemplo nombrar?»
+
+## Palabra por palabra
+- **frustrieren** = frustrar. **nennen** = nombrar, dar.
+
+## Gramática
+- En **dass**-oración el pronombre **dich** va antes del sujeto **das**.
+
+## Ojo
+- Pronombres suelen ir pronto en la frase.
+
+@ Das Kundenprojekt hatte Priorität, weil die Frist feststand, aber dein Dashboard ist uns trotzdem wichtig.
+**Literal:** «El proyecto del cliente tenía prioridad, porque el plazo fijo estaba, pero tu dashboard es a nosotros igual importante.»
+
+## Palabra por palabra
+- **feststehen** = estar fijado.
+
+## Gramática
+- **weil** + separable unido al final: **feststand**.
+- **wichtig sein** + dativo **uns**.
+
+## Ojo
+- Forma diplomática de explicar prioridades.
+
+@ Ich schlage vor, dass wir jeden Montag gemeinsam die Prioritäten festlegen.
+**Literal:** «Yo propongo, que nosotros cada lunes juntos las prioridades fijemos.»
+
+## Palabra por palabra
+- **festlegen** = fijar.
+
+## Gramática
+- **dass** + separable unido al final.
+
+## Ojo
+- Alternativa con **zu**: **…, jeden Montag … festzulegen.**
+
+@ Einverstanden. Ich halte das nach dem Meeting schriftlich fest.
+**Literal:** «De acuerdo. Yo sostengo eso después de la reunión por escrito fijo.»
+
+## Palabra por palabra
+- **einverstanden** = de acuerdo. **festhalten** = dejar constancia.
+
+## Gramática
+- Separable: **halte … fest**.
+
+## Ojo
+- **schriftlich** = por escrito.
+
+@ Die Daten aus mehreren Städten sind überwiegend positiv, allerdings hängt viel vom Nahverkehr ab.
+**Literal:** «Los datos de varias ciudades son mayormente positivos, sin embargo depende mucho del transporte público.»
+
+## Palabra por palabra
+- **mehrere** = varios. **überwiegend** = mayormente.
+
+## Gramática
+- **aus** + dativo plural **mehreren Städten**.
+- **allerdings** → inversión **hängt viel**.
+
+## Ojo
+- Igual.
+
+@ Studien zeigen jedoch, dass die Umsätze langfristig eher steigen, weil mehr Fußgänger kommen.
+**Literal:** «Estudios muestran sin embargo, que las ventas a largo plazo más bien suben, porque más peatones vienen.»
+
+## Palabra por palabra
+- **jedoch** = sin embargo. **langfristig** = a largo plazo. **eher** = más bien.
+
+## Gramática
+- **jedoch** puede ir tras el verbo sin inversión.
+- Dos subordinadas encadenadas con verbo final.
+
+## Ojo
+- **jedoch** es formal.
+
+@ Ich würde empfehlen, mit einem zeitlich begrenzten Versuch zu starten und die Anwohner früh einzubeziehen.
+**Literal:** «Yo recomendaría, con un temporalmente limitado ensayo empezar y a los vecinos temprano involucrar.»
+
+## Palabra por palabra
+- **zeitlich begrenzt** = temporal. **die Anwohner** = los vecinos. **einbeziehen** = involucrar.
+
+## Gramática
+- **empfehlen** + **zu**-infinitivo; separable **einzubeziehen**.
+- **einem … begrenzten** dativo.
+
+## Ojo
+- Igual que **auszuwerten**.
+
+@ Man sollte die Luftqualität, die Umsatzzahlen und die Zufriedenheit der Anwohner messen.
+**Literal:** «Uno debería la calidad del aire, las cifras de venta y la satisfacción de los vecinos medir.»
+
+## Palabra por palabra
+- **die Luftqualität** = calidad del aire.
+
+## Gramática
+- **man sollte** = se debería.
+- Genitivo plural **der Anwohner**.
+
+## Ojo
+- Igual.
+
+@ Vielen Dank für das Angebot. Angesichts meiner Erfahrung hatte ich allerdings mit 75.000 Euro gerechnet.
+**Literal:** «Muchas gracias por la oferta. En vista de mi experiencia había yo sin embargo con 75.000 euros contado.»
+
+## Palabra por palabra
+- **angesichts** = en vista de. **rechnen mit** = contar con.
+
+## Gramática
+- **angesichts** + genitivo (**meiner Erfahrung**).
+- Pluscuamperfecto: **hatte … gerechnet**.
+
+## Ojo
+- El Plusquamperfekt suaviza: «yo había esperado».
+- 75.000 con punto de miles.
+
+@ Das verstehe ich. Wäre es denn möglich, stattdessen einen Bonus oder zusätzliche Urlaubstage zu vereinbaren?
+**Literal:** «Eso entiendo yo. ¿Sería pues posible, en lugar de eso un bono o adicionales días de vacaciones acordar?»
+
+## Palabra por palabra
+- **stattdessen** = en cambio. **zusätzlich** = adicional.
+
+## Gramática
+- **wäre** = Konjunktiv II de **sein**; **es** anticipa el **zu**-infinitivo.
+- **denn** en preguntas suaviza.
+
+## Ojo
+- Negociación cortés típica.
+
+@ Könnten Sie mir erklären, wie genau die Leistung gemessen würde?
+**Literal:** «¿Podría usted me explicar, cómo exactamente el desempeño medido sería?»
+
+## Palabra por palabra
+- **gemessen** = medido.
+
+## Gramática
+- Pasiva en Konjunktiv II: **gemessen würde**.
+
+## Ojo
+- Frase útil en negociación.
+
+@ Ja, damit bin ich einverstanden, vorausgesetzt, dass wir das Gehalt nach einem Jahr überprüfen.
+**Literal:** «Sí, con eso estoy yo de acuerdo, supuesto, que nosotros el sueldo tras un año revisemos.»
+
+## Palabra por palabra
+- **vorausgesetzt, dass** = siempre que.
+
+## Gramática
+- **einverstanden mit** → **damit**; **dass**-oración al final.
+
+## Ojo
+- Condicional formal.
+
+@ Da muss ich widersprechen. Studien zeigen eher das Gegenteil, zumindest bei konzentrierter Arbeit.
+**Literal:** «Ahí debo yo contradecir. Estudios muestran más bien lo contrario, al menos en concentrado trabajo.»
+
+## Palabra por palabra
+- **widersprechen** = contradecir. **das Gegenteil** = lo contrario. **zumindest** = al menos.
+
+## Gramática
+- **bei** + dativo sin artículo: **konzentrierter** (-er femenino).
+
+## Ojo
+- **widersprechen** + dativo.
+
+@ Zugegeben, das ist ein Risiko, aber regelmäßige Treffen im Büro können das ausgleichen.
+**Literal:** «Admitido, eso es un riesgo, pero regulares reuniones en la oficina pueden eso compensar.»
+
+## Palabra por palabra
+- **zugegeben** = hay que admitir. **ausgleichen** = compensar.
+
+## Gramática
+- **zugegeben** con coma no cuenta como posición.
+
+## Ojo
+- Concesión argumentativa elegante.
+
+@ Das ist ein berechtigter Einwand. Gerade für sie ist ein gutes Mentoring besonders wichtig.
+**Literal:** «Eso es una justificada objeción. Justamente para ellos es un buen mentoring especialmente importante.»
+
+## Palabra por palabra
+- **der Einwand** = la objeción. **berechtigt** = justificado. **gerade** = justamente.
+
+## Gramática
+- **für** + acusativo **sie**.
+
+## Ojo
+- **gerade** = justamente (aquí), no «ahora».
+
+@ Mein Fazit wäre, dass ein hybrides Modell die Vorteile von beiden vereint.
+**Literal:** «Mi conclusión sería, que un híbrido modelo las ventajas de ambos une.»
+
+## Palabra por palabra
+- **das Fazit** = la conclusión. **vereinen** = unir.
+
+## Gramática
+- **wäre** suaviza; **dass**-oración verbo final.
+
+## Ojo
+- **Fazit** muy usado para cerrar.

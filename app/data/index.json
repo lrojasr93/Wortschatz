@@ -1,5 +1,5 @@
 {
- "version": "3ae0170636",
+ "version": "50a7b9a233",
  "files": {
   "stories": "stories.json",
   "placement": "placement.json",
@@ -7,6 +7,7 @@
   "wotd": "wotd.json",
   "conversations": "conversations.json",
   "idioms": "idioms.json",
+  "expl": "expl.json",
   "words": "words.json",
   "es": "es.json",
   "jobs": [

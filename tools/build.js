@@ -47,6 +47,7 @@ const blocks = [
   ['var VEX=', 'WD.verbs.examples', 'verbs.examples'],
   ['var PLACE=', 'WD.placement', 'placement'],
   ['var STORIES=', 'WD.stories', 'stories'],
+  ['var EXPL=', 'WD.expl', 'expl'],
 ];
 const data = {};
 const found = blocks.map(([m, expr, key]) => Object.assign(literalAt(js, m), { expr, key }));
