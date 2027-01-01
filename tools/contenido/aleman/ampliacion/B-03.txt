@@ -1,0 +1,699 @@
++ Sie programmiert Apps für Banken.
+G: **programmieren** es regular en **-ieren**: el Perfekt no lleva **ge-**: **hat programmiert**.
+O: **die Bank** (banco de dinero) tiene plural **Banken**; **die Bank** (banca para sentarse) tiene plural **Bänke**.
+
++ Der Computer ist abgestürzt.
+G: **abstürzen** forma el Perfekt con **sein** porque es un cambio de estado: **ist abgestürzt**.
+O: **Der Rechner hängt.** = el computador está pegado (no responde).
+
++ Die App stürzt beim Start ab.
+G: **beim** + infinitivo o sustantivo = al momento de: **beim Start, beim Essen**.
+O: **Die App lässt sich nicht öffnen.** = la app no abre.
+
++ Das Unternehmen wurde 1990 gegründet.
+G: Pasiva en Präteritum: **wurde** + participio. Los años van sin preposición: *im 1990* es un error; se dice **1990** o **im Jahr 1990**.
+O: **die Gründung** = la fundación; **der Gründer** = el fundador.
+
++ Jeder Mitarbeiter bekommt einen Laptop.
+G: **jeder** + singular → verbo singular; **einen Laptop** acusativo masculino.
+O: **der Dienstlaptop** = el notebook de la empresa.
+
++ Die Mitarbeiter arbeiten zwei Tage im Homeoffice.
+G: **im Homeoffice** (dativo) = en modalidad remota; **ins Homeoffice gehen** = pasar a remoto.
+O: **Homeoffice** es un falso anglicismo: en inglés se dice *working from home*.
+
++ Die neue Mitarbeiterin beginnt am Montag.
+G: **Die neue** nominativo femenino con artículo definido.
+O: **anfangen** es sinónimo más coloquial: **Sie fängt am Montag an.**
+
++ Unsere Mitarbeiterin spricht fließend Spanisch.
+G: **fließend** es un participio presente de **fließen** (fluir) usado como adverbio.
+O: En el CV: **Spanisch (Muttersprache), Deutsch (B2), Englisch (fließend)**.
+
++ Ich arbeite in der Marketingabteilung.
+G: El compuesto toma el género de la última palabra: **die Abteilung** → **die Marketingabteilung**.
+O: Otras: **Personalabteilung** (RR. HH.), **Buchhaltung** (contabilidad), **Vertrieb** (ventas).
+
++ Die Sitzung wurde verschoben.
+G: Pasiva Präteritum: **wurde verschoben**; en Perfekt: **ist verschoben worden**.
+O: **auf** + acusativo = a qué fecha: **auf nächste Woche verschoben**.
+
++ Die Sitzung dauert länger als geplant.
+G: Comparativo + **als**: **länger als geplant**; **geplant** es un participio sin verbo auxiliar.
+O: **wie geplant** = como estaba previsto.
+
++ Was steht auf der Tagesordnung?
+G: **auf der** dativo femenino; **stehen** = figurar en un texto.
+O: **die Agenda** también se usa en oficinas.
+
++ Der erste Punkt auf der Tagesordnung ist das Budget.
+G: Los ordinales se declinan como adjetivos: **der erste Punkt, beim ersten Punkt**.
+O: **Tagesordnungspunkt** se abrevia **TOP**.
+
++ Ich halte morgen eine Präsentation.
+G: **halten** irregular: du **hältst**, er **hält**; Perfekt **gehalten**.
+O: Se dice **eine Präsentation halten**, no *machen*; igual **einen Vortrag halten**.
+
++ Die Präsentation hat zwanzig Folien.
+G: **die Folie**, plural **Folien**.
+O: **die Folie** también = el film plástico de cocina.
+
++ Der Bericht ist bis Freitag fertig.
+G: **bis** + día sin artículo = para (como plazo).
+O: **der Bericht** = el informe; **berichten** = informar o contar.
+
++ Ich schreibe einen Bericht über das Projekt.
+G: **über** + acusativo = sobre (tema).
+O: **Zwischenbericht** = informe de avance; **Abschlussbericht** = informe final.
+
++ Bitte unterschreiben Sie das Dokument.
+G: **unterschreiben** es inseparable: **Ich habe unterschrieben** (sin **ge-**).
+O: **die Unterschrift** = la firma.
+
++ Das Dokument liegt im gemeinsamen Ordner.
+G: **im gemeinsamen** dativo masculino: la terminación **-en**.
+O: **gemeinsam** = compartido o en conjunto.
+
++ Der Vertrag läuft zwei Jahre.
+G: **laufen** = estar vigente; la duración va en acusativo.
+O: **befristet / unbefristet** = a plazo fijo o indefinido.
+
++ Ich habe den Vertrag noch nicht unterschrieben.
+G: **noch nicht** = todavía no; va antes del participio.
+O: Antes de firmar: **Ich möchte den Vertrag erst in Ruhe lesen.**
+
++ Der Kunde ist sehr zufrieden.
+G: **der Kunde** es débil: **den, dem, des Kunden**.
+O: **die Kundenzufriedenheit** = la satisfacción del cliente.
+
++ Der Kunde hat sich beschwert.
+G: **sich beschweren über** + acusativo; Perfekt con **haben**.
+O: **die Beschwerde** = el reclamo.
+
++ Die Kundin ruft später zurück.
+G: **zurückrufen** separable: **Sie hat zurückgerufen.**
+O: **Kann ich Sie zurückrufen?** = ¿lo puedo llamar de vuelta?
+
++ Die Kundin möchte den Chef sprechen.
+G: **jemanden sprechen** (acusativo) = hablar con alguien en persona.
+O: También: **mit dem Chef sprechen**.
+
++ Wir schicken Ihnen ein Angebot.
+G: Dativo **Ihnen** antes del acusativo **ein Angebot**.
+O: **das Angebot** = la cotización y también la oferta de una tienda.
+
++ Das Angebot gilt bis Ende des Monats.
+G: **gelten**: es **gilt**, Perfekt **gegolten**. **des Monats** es genitivo masculino con **-s**.
+O: **gültig bis** = válido hasta.
+
++ Die Rechnung ist schon bezahlt.
+G: **bezahlt** como adjetivo tras **sein** = estado de resultado.
+O: En el restaurante: **Die Rechnung, bitte!** o **Zahlen, bitte!**
+
++ Bitte schicken Sie uns die Rechnung per E-Mail.
+G: **per** + medio, sin artículo: **per Post, per E-Mail**.
+O: **die Rechnungsnummer** = el número de factura.
+
++ Der Umsatz ist gestiegen.
+G: **steigen** forma el Perfekt con **sein**.
+O: **Umsatz** = ventas o facturación; **Gewinn** = ganancia.
+
++ Der Umsatz im Dezember ist am höchsten.
+G: **am höchsten** es el superlativo de **hoch**.
+O: Por Navidad: **das Weihnachtsgeschäft**.
+
++ Der Gewinn war dieses Jahr hoch.
+G: **dieses Jahr** acusativo de tiempo, sin preposición.
+O: **der Gewinn** también = premio de lotería.
+
++ Die Firma macht keinen Gewinn.
+G: **keinen** acusativo masculino.
+O: **Verlust machen** = tener pérdidas.
+
++ Wir müssen die Kosten senken.
+G: **senken** (bajar algo, con objeto) vs. **sinken** (bajar solo).
+O: **die Kosten** solo existe en plural.
+
++ Die Kosten für das Projekt sind zu hoch.
+G: **sind** porque **Kosten** es plural.
+O: **kostspielig** = costoso.
+
++ Das Gehalt kommt am Monatsende.
+G: **das Gehalt** es neutro; plural **Gehälter**.
+O: **Gehalt** (sueldo fijo) vs. **Lohn** (por horas).
+
++ Wie hoch ist das Gehalt?
+G: **Wie hoch** para cantidades de dinero: no se usa *wie viel ist das Gehalt*.
+O: **brutto / netto** = bruto / líquido.
+
++ Die Frist endet morgen.
+G: **enden** = terminar (intransitivo); **beenden** = terminar algo.
+O: **die Abgabefrist** = la fecha límite de entrega.
+
++ Wir haben die Frist verpasst.
+G: **verpassen** inseparable: **verpasst**.
+O: **den Zug verpassen** = perder el tren.
+
++ Unser Ziel ist klar.
+G: **unser** (neutro nominativo, sin terminación).
+O: **das Ziel** = meta y también destino de viaje.
+
++ Wir haben unser Ziel erreicht.
+G: **erreichen** inseparable; el Perfekt no lleva **ge-**.
+O: **Ziele setzen** = ponerse metas.
+
++ Ich habe heute viele Aufgaben.
+G: **viele** + plural; **viel** + singular (**viel Arbeit**).
+O: **die Aufgabe** también = el ejercicio de un libro.
+
++ Das ist keine leichte Aufgabe.
+G: **keine leichte** nominativo femenino tras **kein**.
+O: **leicht** = fácil y liviano.
+
++ Ich schicke meine Bewerbung heute ab.
+G: **abschicken** separable; **ab** al final.
+O: **die Bewerbungsunterlagen** = los documentos de postulación.
+
++ Danke für Ihre Bewerbung.
+G: **danke für** + acusativo.
+O: Frase típica de respuesta automática a una postulación.
+
++ Das Vorstellungsgespräch war gut.
+G: **sich vorstellen** (presentarse) + **Gespräch** → **Vorstellungsgespräch**.
+O: Pregunta típica: **Erzählen Sie etwas über sich.**
+
++ Ich bin nervös vor dem Vorstellungsgespräch.
+G: **vor** + dativo = antes de.
+O: **aufgeregt** es sinónimo, más positivo.
+
++ Ich aktualisiere meinen Lebenslauf.
+G: **meinen** acusativo masculino.
+O: En Alemania el **Lebenslauf** a menudo lleva foto y firma.
+
++ Der Lebenslauf sollte nicht länger als zwei Seiten sein.
+G: **sollte** = Konjunktiv II de **sollen** (debería), para dar consejos.
+O: **tabellarischer Lebenslauf** = CV en formato de tabla.
+
++ Ich habe fünf Jahre Erfahrung.
+G: **Erfahrung** en singular y sin artículo después de la duración.
+O: **Berufserfahrung** = experiencia laboral.
+
++ Sie hat viel Erfahrung im Verkauf.
+G: **viel** + singular sin declinar.
+O: **der Verkauf** = ventas; **der Vertrieb** = área comercial.
+
++ Schönen Feierabend!
+G: Es un acusativo de deseo, con **Ich wünsche dir** implícito.
+O: No tiene traducción exacta; se dice al salir del trabajo.
+
++ Nach Feierabend gehe ich joggen.
+G: **gehen** + infinitivo sin **zu**: **joggen gehen, schwimmen gehen**.
+O: **Feierabend machen** = terminar la jornada.
+
++ Bitte hier unterschreiben.
+G: El infinitivo se usa como orden impersonal (instrucciones, carteles).
+O: Igual: **Bitte nicht rauchen.**
+
++ Hast du den Vertrag schon unterschrieben?
+G: **schon** en la pregunta = ya.
+O: Respuesta negativa: **Nein, noch nicht.**
+
++ Können wir den Termin verschieben?
+G: **verschieben** irregular: **verschob, verschoben**.
+O: **Passt Ihnen Donnerstag?** = ¿le acomoda el jueves?
+
++ Die Sitzung wird auf Donnerstag verschoben.
+G: Pasiva en presente: **wird** + participio.
+O: **auf** + día = al nuevo día.
+
++ Wir vereinbaren einen Termin.
+G: **vereinbaren** inseparable: **vereinbart**.
+O: **einen Termin ausmachen** es más coloquial.
+
++ Wir haben einen Preis vereinbart.
+G: **einen Preis** acusativo masculino.
+O: **Wie vereinbart …** = como quedamos…
+
++ Er hat seinen Job gekündigt.
+G: **kündigen** + acusativo de la cosa = renunciar a ella.
+O: **Er wurde gekündigt** (pasiva) = lo despidieron.
+
++ Ich möchte zum Monatsende kündigen.
+G: **zum** + fecha = para ese momento.
+O: La renuncia debe ser **schriftlich** (por escrito y firmada).
+
++ Der Ingenieur prüft die Pläne.
+G: **der Plan**, plural **die Pläne** con umlaut.
+O: **Ingenieur** se pronuncia a la francesa: «in-she-NIÖR».
+
++ Mein Vater ist Ingenieur bei Siemens.
+G: Profesión sin artículo; **bei** + empresa.
+O: **Diplom-Ingenieur (Dipl.-Ing.)** es un título clásico.
+
++ Die Ingenieurin leitet das Projekt.
+G: **leiten** = dirigir; **der Leiter** = jefe.
+O: **die Projektleiterin** = la jefa de proyecto.
+
++ Die Ingenieurin berechnet die Kosten.
+G: **berechnen** inseparable; **rechnen** = calcular en general.
+O: **berechnen** también = cobrar: **Das berechnen wir nicht.**
+
++ Die Maschine läuft rund um die Uhr.
+G: **rund um** + acusativo: **rund um die Uhr** = las 24 horas.
+O: **laufen** para máquinas = funcionar.
+
++ Die Maschine ist zu alt.
+G: **zu alt** = demasiado vieja.
+O: **veraltet** = obsoleta (tecnología).
+
++ Gib mir bitte das Werkzeug.
+G: Imperativo de **geben**: **gib** (e→i); **mir** dativo.
+O: **der Werkzeugkasten** = la caja de herramientas.
+
++ Das Werkzeug liegt in der Kiste.
+G: **liegen** + **in der** (dativo, lugar).
+O: **die Kiste** = el cajón (de madera o plástico).
+
++ Die Anlage wird gewartet.
+G: **warten** = esperar y también hacer mantención; aquí es pasiva.
+O: **die Wartung** = la mantención.
+
++ Die neue Anlage spart viel Energie.
+G: **sparen** + acusativo.
+O: **die Anlage** = instalación o planta (y también anexo de un correo).
+
++ Die Fabrik produziert Autoteile.
+G: **Autoteile** = **Auto** + **Teile** (plural).
+O: **das Werk** también = fábrica: **das VW-Werk**.
+
++ In der Fabrik arbeiten 300 Menschen.
+G: El sujeto plural va tras el verbo: **arbeiten 300 Menschen**.
+O: **die Belegschaft** = el personal.
+
++ Die Produktion steht still.
+G: **stillstehen** separable.
+O: **der Stillstand** = la detención.
+
++ Die Produktion läuft wieder.
+G: **wieder** = de nuevo.
+O: **wieder anlaufen** = volver a arrancar.
+
++ Dieses Bauteil ist defekt.
+G: **das Teil** (pieza) neutro; **der Teil** (parte de algo) masculino.
+O: **kaputt** es más coloquial.
+
++ Wir bestellen neue Bauteile.
+G: **neue** acusativo plural sin artículo.
+O: **die Bestellung** = el pedido.
+
++ Der Motor ist zu laut.
+G: **der Motor**, plural **Motoren** (acento cambia: «mo-TÓ-ren»).
+O: **leise** = silencioso.
+
++ Der Motor startet nicht.
+G: **starten** regular.
+O: **Das Auto springt nicht an.** = el auto no parte.
+
++ Die Leistung ist gestiegen.
+G: Perfekt con **sein**.
+O: **die Leistung** = rendimiento, potencia y también prestación.
+
++ Die Maschine bringt volle Leistung.
+G: **volle** acusativo femenino sin artículo.
+O: **Leistung bringen** = rendir.
+
++ Wir wollen Energie sparen.
+G: **wollen** + infinitivo al final.
+O: **Energiesparlampe** = ampolleta de ahorro.
+
++ Solarenergie wird immer günstiger.
+G: **immer** + comparativo = cada vez más.
+O: **günstig** = barato o conveniente; **billig** suena a baja calidad.
+
++ Der Strom ist ausgefallen.
+G: **ausfallen** con **sein**: **ist ausgefallen**.
+O: **der Stromausfall** = el corte de luz.
+
++ Der Strom kommt aus Windkraft.
+G: **aus** + origen.
+O: **erneuerbare Energien** = energías renovables.
+
++ Die Spannung beträgt 230 Volt.
+G: **betragen** = ascender a (cifras).
+O: **die Spannung** también = la tensión o el suspenso de una película.
+
++ Vorsicht, die Leitung steht unter Spannung!
+G: **unter Spannung stehen** es una expresión fija.
+O: **die Leitung** = el cable, la tubería o la dirección (jefatura).
+
++ Der Druck im Rohr ist zu hoch.
+G: **im** = in dem; **das Rohr** neutro.
+O: **unter Druck stehen** = estar presionado.
+
++ Wir messen den Druck im Reifen.
+G: **messen**: wir **messen**.
+O: **der Reifendruck** = presión de neumáticos.
+
++ Die Temperatur steigt schnell.
+G: **steigen** sin objeto.
+O: **Die Temperatur liegt bei 30 Grad.**
+
++ Das Gewicht ist zu groß.
+G: Con peso se dice **groß** o **hoch**, no *schwer*.
+O: **Übergewicht** = sobrepeso.
+
++ Das Gewicht des Bauteils beträgt zwei Kilo.
+G: **des Bauteils** genitivo neutro con **-s**.
+O: **das Kilo** sin plural tras número: **zwei Kilo**.
+
++ Die Messung war ungenau.
+G: **un-** + **genau**.
+O: **der Messfehler** = el error de medición.
+
++ Wir wiederholen die Messung.
+G: **wiederholen** inseparable (acento en **-ho-**).
+O: **noch einmal messen** = medir de nuevo.
+
++ Der Plan muss geändert werden.
+G: Pasiva con modal: **muss** + participio + **werden**.
+O: **Planänderung** = cambio de plan.
+
++ Wir halten uns an den Plan.
+G: **sich halten an** + acusativo.
+O: **sich an die Regeln halten** = respetar las reglas.
+
++ Die Zeichnung ist im Maßstab 1:10.
+G: **im Maßstab** (dativo).
+O: Se lee «eins zu zehn».
+
++ Die Zeichnung zeigt alle Maße.
+G: **das Maß**, plural **Maße**.
+O: **die Maß** (femenino) en Baviera = un litro de cerveza.
+
++ Die Wartung findet jeden Monat statt.
+G: **stattfinden** separable.
+O: **monatlich** = cada mes.
+
++ Nach der Wartung läuft die Maschine besser.
+G: **nach der** dativo; inversión **läuft die Maschine**.
+O: **besser** comparativo de **gut**.
+
++ Beachten Sie die Sicherheitsvorschriften.
+G: **beachten** inseparable.
+O: **die Vorschrift** = la norma; **vorschreiben** = prescribir.
+
++ Die Qualität wird streng kontrolliert.
+G: Pasiva presente: **wird kontrolliert**.
+O: **die Qualitätskontrolle** = el control de calidad.
+
++ Die Qualität der Teile ist sehr gut.
+G: **der Teile** genitivo plural.
+O: **hochwertig** = de alta calidad.
+
++ Das Material ist sehr leicht.
+G: **leicht** = liviano (y fácil).
+O: **Aluminium** es el ejemplo típico.
+
++ Welches Material nehmen wir für das Gehäuse?
+G: **welches** acusativo neutro.
+O: **das Gehäuse** = la carcasa.
+
++ Die Brücke ist aus Stahl.
+G: **aus** + material.
+O: **der Stahl** (acero) / **das Eisen** (hierro).
+
++ Stahl ist stabil, aber schwer.
+G: **aber** no cambia el orden de palabras.
+O: **stabil** = resistente.
+
++ Auf der Baustelle trägt man einen Helm.
+G: **tragen** = llevar puesto; er **trägt**.
+O: **Betreten der Baustelle verboten** = prohibido entrar a la obra.
+
++ Die Baustelle ist am Wochenende geschlossen.
+G: **am Wochenende** = el fin de semana.
+O: **die Baustelle** también = trabajos en la calle.
+
++ Wir messen die Temperatur.
+G: **die Temperatur** acusativo femenino.
+O: **Fieber messen** = tomar la temperatura (persona).
+
++ Wie misst man die Spannung?
+G: **man misst** (3.ª persona, e→i).
+O: **das Messgerät** = el instrumento de medición.
+
++ Kannst du die Maschine reparieren?
+G: **reparieren** sin **ge-** en Perfekt: **repariert**.
+O: **reparieren lassen** = mandar a reparar.
+
++ Der Techniker repariert die Heizung.
+G: **die Heizung** acusativo femenino.
+O: **Die Heizung ist kaputt.** = la calefacción no funciona.
+
++ Wir entwickeln ein neues Produkt.
+G: **ein neues** acusativo neutro.
+O: **die Produktentwicklung**.
+
++ Die Firma entwickelt Elektroautos.
+G: **Elektroautos** plural con **-s**.
+O: Coloquial: **E-Autos**.
+
++ Die Firma baut eine neue Halle.
+G: **eine neue** acusativo femenino.
+O: **die Halle** = galpón o gimnasio (**Turnhalle**).
+
++ Hier wird eine neue Schule gebaut.
+G: Pasiva presente sin agente.
+O: **die Grundschule** = básica (1.º a 4.º).
+
++ Wir prüfen jedes Teil.
+G: **jedes** acusativo neutro.
+O: **prüfen** = revisar, verificar; **die Prüfung** = examen.
+
++ Bitte prüfen Sie die Rechnung.
+G: Imperativo formal.
+O: **überprüfen** = revisar a fondo.
+
++ Die Lehrerin ist sehr geduldig.
+G: **geduldig** = **die Geduld** + **-ig**.
+O: **ungeduldig** = impaciente.
+
++ Die Lehrerin lobt die Klasse.
+G: **loben** regular.
+O: **das Lob** = el elogio.
+
++ Der Schüler macht seine Hausaufgaben.
+G: **seine** acusativo plural.
+O: **Schüler** (colegio) vs. **Student** (universidad).
+
++ Der Schüler kommt immer zu spät.
+G: **zu spät** = tarde (demasiado tarde).
+O: **die Verspätung** = el atraso.
+
++ Die Schülerin hat eine Frage.
+G: **eine Frage haben** / **eine Frage stellen** (hacer una pregunta).
+O: En clase: **Ich habe eine Frage.**
+
++ Die Schülerin liest sehr gut vor.
+G: **vorlesen** separable = leer en voz alta.
+O: **lesen** solo = leer para uno mismo.
+
++ Der Student schreibt seine Masterarbeit.
+G: **der Student** es débil: **den Studenten**.
+O: **die Bachelorarbeit** = tesis de licenciatura.
+
++ Viele Studenten jobben neben dem Studium.
+G: **neben** + dativo = además de.
+O: **jobben** = tener un trabajo de estudiante (coloquial).
+
++ Die Klasse hat 25 Schüler.
+G: **Schüler** igual en singular y plural.
+O: **die Klasse** = el curso (grupo) y el nivel.
+
++ Unsere Klasse macht einen Ausflug.
+G: **einen Ausflug machen** = hacer un paseo.
+O: **die Klassenfahrt** = viaje de curso.
+
++ Das Klassenzimmer ist hell.
+G: **hell** (claro) / **dunkel** (oscuro).
+O: **der Raum** = sala.
+
++ Im Klassenzimmer gibt es einen Beamer.
+G: **es gibt** + acusativo **einen Beamer**.
+O: **Beamer** = proyector (falso anglicismo).
+
++ Der Unterricht beginnt um acht.
+G: **der Unterricht** sin plural normal.
+O: **die Unterrichtsstunde** = la hora de clase.
+
++ Heute fällt der Unterricht aus.
+G: **ausfallen** separable.
+O: **Stunde fällt aus** = no hay clase.
+
++ Mathe ist mein Lieblingsfach.
+G: **Mathe** (coloquial) = **Mathematik**, femenino.
+O: **Lieblings-** + sustantivo = favorito.
+
++ Welches Fach unterrichten Sie?
+G: **welches** acusativo neutro.
+O: **das Fach** también = casillero o compartimento.
+
++ Habt ihr die Hausaufgaben gemacht?
+G: **ihr habt** = ustedes (informal) tienen.
+O: **Hausaufgaben machen**, no *tun*.
+
++ Die Hausaufgabe ist für Montag.
+G: **für** + día = para.
+O: Coloquial: **die Hausi** (en algunas regiones).
+
++ Die Prüfung ist nächste Woche.
+G: **nächste Woche** acusativo.
+O: **die Klausur** = examen escrito en la universidad.
+
++ Ich lerne für die Prüfung.
+G: **für die** acusativo femenino.
+O: **pauken** = estudiar intensamente (coloquial).
+
++ Sie hat eine gute Note bekommen.
+G: **eine gute** acusativo femenino.
+O: **die Note** = nota (y nota musical).
+
++ In Deutschland ist die Eins die beste Note.
+G: Los números como sustantivo son femeninos: **die Eins, die Sechs**.
+O: Escala de 1 (muy bueno) a 6 (insuficiente), al revés de Chile.
+
++ Am Freitag gibt es Zeugnisse.
+G: **das Zeugnis**, plural **Zeugnisse**.
+O: **das Arbeitszeugnis** = certificado laboral (muy importante en Alemania).
+
++ Sie hat ein sehr gutes Zeugnis.
+G: **ein sehr gutes** acusativo neutro.
+O: Los **Arbeitszeugnisse** usan un código: «stets zu unserer vollsten Zufriedenheit» = excelente.
+
++ Schreib das bitte an die Tafel.
+G: **an die** acusativo (dirección); **an der Tafel** = en la pizarra.
+O: **die Tafel** también = tableta de chocolate.
+
++ Der Lehrer wischt die Tafel ab.
+G: **abwischen** separable.
+O: **der Schwamm** = la esponja.
+
++ Schreibt das in euer Heft.
+G: **euer** = su (de ustedes, informal); acusativo neutro sin terminación.
+O: **das Heft** = el cuaderno.
+
++ Ich habe mein Heft zu Hause vergessen.
+G: **zu Hause** = en casa (lugar).
+O: **vergessen** Perfekt igual al infinitivo.
+
++ Hast du einen Stift für mich?
+G: **für** + acusativo **mich**.
+O: **der Kuli** (lápiz pasta), **der Bleistift** (lápiz grafito).
+
++ Der Stift schreibt nicht mehr.
+G: **nicht mehr** = ya no.
+O: Se dice **schreibt** igual que en español.
+
++ Macht bitte Übung drei.
+G: Imperativo de **ihr**: **Macht!**
+O: Número después del sustantivo: **Übung drei, Seite zehn**.
+
++ Diese Übung ist zu leicht.
+G: **diese** nominativo femenino.
+O: **zu schwer** = demasiado difícil.
+
++ In der Pause essen wir.
+G: **In der Pause** en posición 1 → **essen wir**.
+O: **die Mittagspause** = la hora de almuerzo.
+
++ Wir machen eine kurze Pause.
+G: **eine Pause machen**.
+O: **Kaffeepause**.
+
++ Der Stundenplan hängt an der Wand.
+G: **hängen** (estado) + **an der** (dativo).
+O: **der Stundenplan** = horario de clases.
+
++ Am Dienstag habe ich laut Stundenplan Sport.
+G: **laut** + dativo o genitivo = según.
+O: **laut** también = fuerte (volumen).
+
++ Das Semester beginnt im Oktober.
+G: **das Semester** neutro.
+O: **Wintersemester** (oct.–mar.), **Sommersemester** (abr.–sept.).
+
++ Im nächsten Semester mache ich ein Praktikum.
+G: **im nächsten** dativo neutro.
+O: **das Urlaubssemester** = semestre de pausa.
+
++ Die Vorlesung ist sehr voll.
+G: **die Vorlesung** = clase magistral universitaria.
+O: **das Seminar** = clase más pequeña y participativa.
+
++ Die Vorlesung fängt um zehn an.
+G: **anfangen** separable: **fängt … an**.
+O: **c.t.** (cum tempore) = empieza 15 minutos después.
+
++ Benutzt ein Wörterbuch.
+G: Imperativo de **ihr**.
+O: **das Wörterbuch**, plural **Wörterbücher**.
+
++ Schlag das Wort im Wörterbuch nach.
+G: **nachschlagen** separable; imperativo **Schlag … nach**.
+O: **googeln** es la opción moderna.
+
++ Die deutsche Grammatik ist schwer.
+G: **Die deutsche** nominativo femenino.
+O: Chiste alemán: **Deutsche Sprache, schwere Sprache.**
+
++ Wir wiederholen heute die Grammatik.
+G: **heute** antes del objeto.
+O: **die Wiederholung** = el repaso.
+
++ Sie unterrichtet Deutsch und Englisch.
+G: Idiomas como materia: sin artículo.
+O: **DaF** = Deutsch als Fremdsprache.
+
++ Er unterrichtet an einer Grundschule.
+G: **an** + colegio (no *in*).
+O: **an der Uni** = en la universidad.
+
++ Kannst du das noch einmal erklären?
+G: **noch einmal** = otra vez.
+O: Coloquial: **nochmal**.
+
++ Kannst du mir erklären, wie das funktioniert?
+G: Pregunta indirecta: verbo al final (**funktioniert**).
+O: **Wie funktioniert das?** (directa) → **wie das funktioniert** (indirecta).
+
++ Wir üben jeden Tag.
+G: **üben** regular.
+O: **die Übung** = ejercicio o práctica.
+
++ Übung macht den Meister.
+G: **den Meister** acusativo masculino.
+O: Equivale a «la práctica hace al maestro».
+
++ Bitte wiederholt die Vokabeln.
+G: Imperativo de **ihr**: **wiederholt**.
+O: **die Vokabel**, plural **Vokabeln**.
+
++ Kannst du den Satz wiederholen?
+G: **den Satz** acusativo masculino.
+O: **Wie bitte?** = ¿cómo? (pedir que repitan).
+
++ Ich korrigiere die Prüfungen.
+G: **korrigieren** sin **ge-** en Perfekt.
+O: **die Korrektur**.
+
++ Bitte korrigier meine Fehler.
+G: Imperativo **korrigier(e)**.
+O: **Verbessere mich bitte, wenn ich Fehler mache.**
+
++ Er hat die Prüfung bestanden.
+G: **bestehen** irregular: **bestand, bestanden**.
+O: **durchfallen** = reprobar: **Er ist durchgefallen.**
+
++ Hast du die Fahrprüfung bestanden?
+G: **die Fahrprüfung** = **fahren** + **Prüfung**.
+O: **der Führerschein** = la licencia de conducir.

@@ -2,26 +2,30 @@
 **Literal:** «Tú puedes venir con, yo viajo de todas formas hacia allá.»
 
 ## Palabra por palabra
-- **mitkommen** = venir con alguien. **dorthin** = hacia allá.
+- **mitkommen** = venir con alguien. **sowieso** = de todas formas. **dorthin** = hacia allá.
 
 ## Gramática
-- Modal + separable en infinitivo al final: **mitkommen**.
-- **dorthin** indica dirección (**hin** = alejándose del hablante). Estar allá = **dort**.
+- Modal + separable en infinitivo al final: **kannst … mitkommen**.
+- **dorthin** indica dirección (**hin** = alejándose del hablante). Estar allá = **dort**; venir acá = **hierher**.
+- Dos oraciones principales unidas por coma, cada una con el verbo en posición 2.
 
 ## Ojo
 - *ich fahre sowieso dort* es incorrecto: con movimiento se usa **dorthin**.
+- **fahren** = ir en vehículo; a pie sería **gehen**.
 
 @ Das ist sowieso zu spät.
 **Literal:** «Eso es de todas formas demasiado tarde.»
 
 ## Palabra por palabra
-- **zu spät** = demasiado tarde.
+- **sowieso** = de todas formas. **zu spät** = demasiado tarde.
 
 ## Gramática
-- **sowieso** en el medio de la frase, tras el verbo.
+- **sowieso** va tras el verbo, en el centro de la frase.
+- **zu** + adjetivo = demasiado.
 
 ## Ojo
 - **sowieso** quita importancia: «da igual, ya no sirve».
+- Coloquial: **eh** (**Das ist eh zu spät**), muy usado en el sur.
 
 @ Sie haben eine gute Beziehung.
 **Literal:** «Ellos tienen una buena relación.»
@@ -30,23 +34,27 @@
 - **die Beziehung** = la relación.
 
 ## Gramática
-- Acusativo femenino: **eine gute**.
+- Acusativo femenino tras **eine**: adjetivo en **-e** (**gute**).
+- **sie haben** = ellos tienen; **Sie haben** con mayúscula sería «usted tiene».
 
 ## Ojo
-- **Beziehung** sirve para pareja, familia y relaciones laborales.
+- **Beziehung** sirve para pareja, familia y trabajo. **in einer Beziehung sein** = estar en pareja.
+- **die Verbindung** = conexión (técnica).
 
 @ Die Beziehung zu meinen Eltern ist eng.
 **Literal:** «La relación a mis padres es estrecha.»
 
 ## Palabra por palabra
-- **zu** = con (en relaciones). **eng** = estrecho, cercano.
+- **zu** = con (en relaciones). **die Eltern** = los padres. **eng** = estrecho, cercano.
 
 ## Gramática
-- **Beziehung zu** + dativo: **zu meinen Eltern** (dativo plural -en).
+- **Beziehung zu** + dativo: **zu meinen Eltern** (dativo plural, posesivo con **-en** y sustantivo con **-n**).
+- El sujeto es largo: **Die Beziehung zu meinen Eltern** (1) **ist** (2).
 
 ## Ojo
 - «Relación con» = **Beziehung zu**, no *mit*.
-- **eng** también = apretado (ropa).
+- **Eltern** solo existe en plural.
+- **eng** también = apretado (ropa, calle).
 
 @ Sie sind seit drei Jahren in einer Beziehung.
 **Literal:** «Ellos están desde tres años en una relación.»
@@ -55,10 +63,12 @@
 - **seit drei Jahren** = desde hace tres años.
 
 ## Gramática
-- **seit** + dativo plural (**Jahren**) + presente.
+- **seit** + dativo plural (**Jahren**, con -n) + presente porque la relación sigue.
+- **in** + dativo femenino **einer**.
 
 ## Ojo
-- «Llevan tres años» → **seit drei Jahren** + presente.
+- «Llevan tres años juntos» → **seit drei Jahren** + presente. *Sie waren drei Jahre…* sonaría a que ya terminó.
+- También: **Sie sind seit drei Jahren zusammen.**
 
 @ Die Gesellschaft verändert sich schnell.
 **Literal:** «La sociedad se cambia rápido.»
@@ -67,24 +77,27 @@
 - **die Gesellschaft** = la sociedad. **sich verändern** = cambiar.
 
 ## Gramática
-- **sich verändern** es reflexivo cuando algo cambia por sí mismo.
-- **verändern** sin **sich** = cambiar algo.
+- **sich verändern** reflexivo cuando algo cambia por sí mismo.
+- **verändern** sin **sich** = cambiar algo: **Das Internet hat die Gesellschaft verändert.**
+- **-schaft** siempre es femenino.
 
 ## Ojo
-- **Gesellschaft** también = empresa (GmbH = Gesellschaft mit beschränkter Haftung).
+- **Gesellschaft** también = empresa (**GmbH** = Gesellschaft mit beschränkter Haftung) y compañía (**in guter Gesellschaft**).
 
 @ Die Gesellschaft wird immer älter.
 **Literal:** «La sociedad se vuelve siempre más vieja.»
 
 ## Palabra por palabra
-- **immer älter** = cada vez más vieja.
+- **wird** = se vuelve. **immer älter** = cada vez más vieja.
 
 ## Gramática
-- **immer** + comparativo = cada vez más.
-- **werden** + adjetivo = cambio.
+- **immer** + comparativo = cada vez más: **immer teurer, immer besser**.
+- **werden** + adjetivo = cambio de estado.
+- **alt → älter** con umlaut.
 
 ## Ojo
-- **alt → älter** con umlaut.
+- «Envejecida» no se traduce con un participio; el alemán dice «se vuelve más vieja».
+- **die Überalterung** = envejecimiento de la población.
 
 @ Wir leben in einer offenen Gesellschaft.
 **Literal:** «Nosotros vivimos en una abierta sociedad.»
@@ -94,21 +107,24 @@
 
 ## Gramática
 - **in** + dativo femenino: **einer** + adjetivo **-en**.
+- Regla útil: en dativo, tras cualquier artículo, el adjetivo termina siempre en **-en**.
 
 ## Ojo
-- En dativo el adjetivo siempre termina en **-en** tras artículo.
+- **leben** (vivir, existir) vs. **wohnen** (residir en un lugar).
 
 @ Die Erziehung der Kinder ist nicht einfach.
 **Literal:** «La crianza de los niños es no fácil.»
 
 ## Palabra por palabra
-- **die Erziehung** = la crianza, educación en casa.
+- **die Erziehung** = la crianza. **einfach** = fácil.
 
 ## Gramática
 - Genitivo plural: **der Kinder** (de los niños).
+- **nicht** antes del adjetivo.
 
 ## Ojo
-- **Erziehung** (valores, crianza) vs. **Bildung** (formación, conocimientos).
+- **Erziehung** (valores, crianza, modales) vs. **Bildung** (formación, conocimientos). «Educación» en español cubre ambos.
+- **erziehen** = criar, educar.
 
 @ Die Großeltern helfen bei der Erziehung.
 **Literal:** «Los abuelos ayudan en la crianza.»
@@ -117,22 +133,25 @@
 - **die Großeltern** = los abuelos.
 
 ## Gramática
-- **helfen bei** + dativo = ayudar con algo.
+- **helfen bei** + dativo = ayudar con una tarea.
+- **helfen** + dativo para la persona: **Sie helfen uns.**
+- **bei der** + sustantivo en **-ung**: la preposición **bei** siempre rige dativo.
 
 ## Ojo
 - «Ayudar con» = **helfen bei**, no *mit*.
+- Abuelo/abuela coloquial: **Opa / Oma**.
 
 @ Gute Erziehung beginnt zu Hause.
 **Literal:** «Buena crianza comienza en casa.»
 
 ## Palabra por palabra
-- **beginnt** = empieza.
+- **beginnt** = empieza. **zu Hause** = en casa.
 
 ## Gramática
-- Sin artículo (idea general) → adjetivo **gute** (femenino).
+- Sin artículo (idea general) → adjetivo lleva la terminación del artículo: **gute** (femenino nominativo).
 
 ## Ojo
-- Refrán de uso frecuente.
+- Aquí «educación» = modales: **Erziehung**. Sin educación = **unerzogen**.
 
 @ Nach dem Streit haben sie lange nicht gesprochen.
 **Literal:** «Después de la pelea han ellos largo no hablado.»
@@ -142,24 +161,26 @@
 
 ## Gramática
 - **nach** + dativo: **dem Streit**.
-- Perfekt de **sprechen**: **gesprochen**.
+- Perfekt irregular: **sprechen → gesprochen**.
 - **nicht** antes del participio.
 
 ## Ojo
-- «Por mucho tiempo» = **lange** (no *lang*).
+- «Por mucho tiempo» = **lange** (no *lang*, que es longitud).
+- Verbo: **sich streiten** = pelearse.
 
 @ Sie hatten einen Streit über Geld.
 **Literal:** «Ellos tenían una pelea sobre dinero.»
 
 ## Palabra por palabra
-- **hatten** = tuvieron. **über** = sobre.
+- **hatten** = tuvieron. **über** = sobre, por.
 
 ## Gramática
-- Präteritum de **haben**: **hatten**.
-- **Streit über** + acusativo.
+- Präteritum de **haben**: **hatten** (muy usado, más que el Perfekt).
+- **Streit über** + acusativo (tema).
 
 ## Ojo
 - También: **Sie haben sich über Geld gestritten.**
+- «Por dinero» → **über Geld** o **wegen Geld**.
 
 @ Ich will keinen Streit mit dir.
 **Literal:** «Yo quiero ninguna pelea contigo.»
@@ -168,10 +189,11 @@
 - **keinen Streit** = ninguna pelea.
 
 ## Gramática
-- Acusativo masculino **keinen**; **mit** + dativo **dir**.
+- **wollen** + acusativo (sin infinitivo): **keinen** (masculino).
+- **mit** + dativo **dir**.
 
 ## Ojo
-- Frase útil para calmar: **Ich will keinen Streit.**
+- El español usa verbo («pelear»); el alemán, sustantivo con **kein**.
 
 @ Vertrauen ist sehr wichtig.
 **Literal:** «Confianza es muy importante.»
@@ -180,23 +202,29 @@
 - **das Vertrauen** = la confianza.
 
 ## Gramática
-- Sin artículo (concepto general).
+- Sin artículo para conceptos generales.
+- **Vertrauen** es infinitivo sustantivado (neutro, mayúscula).
+- Tras **sein**, el adjetivo no se declina: **wichtig**. Ante sustantivo: **ein wichtiges Thema**.
 
 ## Ojo
-- **Vertrauen** es un infinitivo sustantivado (neutro).
+- **vertrauen** (verbo) = confiar.
+- **vertrauenswürdig** = digno de confianza.
 
 @ Ich habe Vertrauen zu dir.
 **Literal:** «Yo tengo confianza a ti.»
 
 ## Palabra por palabra
 - **Vertrauen zu** = confianza en.
+- **zu dir** = en ti (dativo de **du**).
 
 ## Gramática
 - **Vertrauen zu** + dativo.
-- Con verbo: **Ich vertraue dir** (dativo).
+- Con verbo: **Ich vertraue dir** (**vertrauen** + dativo).
+- También **Vertrauen in** + acusativo: **Vertrauen in die Politik**, para instituciones.
 
 ## Ojo
-- «Confiar en» = **vertrauen** + dativo, no *in*.
+- «Confío en ti» → **Ich vertraue dir**; *Ich vertraue in dich* no se usa.
+- **Ich vertraue dir** es más natural en conversación.
 
 @ Vertrauen braucht Zeit.
 **Literal:** «Confianza necesita tiempo.»
@@ -205,10 +233,12 @@
 - **braucht** = necesita.
 
 ## Gramática
-- **brauchen** + acusativo.
+- **brauchen** + acusativo, sin artículos (frase general).
+- **brauchen** + acusativo; con infinitivo lleva **zu**: **Du brauchst nicht zu warten.**
 
 ## Ojo
-- Sin artículos, frase general.
+- Frase tipo refrán; igual: **Gute Dinge brauchen Zeit.**
+- Dicho: **Vertrauen ist gut, Kontrolle ist besser.**
 
 @ Ich habe deine Nachricht gelesen.
 **Literal:** «Yo he tu mensaje leído.»
@@ -218,10 +248,11 @@
 
 ## Gramática
 - Perfekt de **lesen**: **gelesen**.
-- **deine** acusativo femenino.
+- **deine** = acusativo femenino.
 
 ## Ojo
-- **Nachricht** femenino (en español masculino).
+- **Nachricht** es femenino (en español «mensaje» es masculino).
+- En el celular también: **die SMS**, **die WhatsApp**.
 
 @ Hast du die Nachrichten gehört?
 **Literal:** «¿Has tú las noticias oído?»
@@ -230,10 +261,10 @@
 - **die Nachrichten** = las noticias.
 
 ## Gramática
-- Perfekt de **hören**: **gehört**.
+- Pregunta en Perfekt: **Hast** (1) … **gehört** (al final).
 
 ## Ojo
-- Plural **Nachrichten** = noticias (TV, radio); singular = mensaje.
+- Plural **Nachrichten** = noticias de radio o TV; singular = mensaje. Noticiero alemán clásico: **die Tagesschau**.
 
 @ Schick mir eine Nachricht, wenn du ankommst.
 **Literal:** «Envía me un mensaje, cuando tú llegas.»
@@ -243,10 +274,11 @@
 
 ## Gramática
 - **wenn** manda el verbo al final; el separable se une: **ankommst**.
-- **schicken** + dativo (**mir**) + acusativo.
+- **schicken** + dativo (**mir**) + acusativo (**eine Nachricht**).
 
 ## Ojo
-- «Cuando llegues» = **wenn du ankommst** (el alemán usa presente, no subjuntivo).
+- «Cuando llegues» = **wenn du ankommst**: el alemán usa presente, no subjuntivo.
+- **wenn** (cuando, futuro/repetido) vs. **als** (cuando, una vez en el pasado).
 
 @ Er spielt Fußball in einem Verein.
 **Literal:** «Él juega fútbol en un club.»
@@ -255,24 +287,28 @@
 - **der Verein** = el club, la asociación.
 
 ## Gramática
-- Deportes sin artículo.
+- Deportes sin artículo: **Fußball spielen**.
 - **in** + dativo masculino **einem**.
+- Orden: objeto (**Fußball**) antes del complemento de lugar (**in einem Verein**).
 
 ## Ojo
-- «Jugar fútbol» = **Fußball spielen**.
+- **Fußball** se escribe con **ß**.
+- **der Fußballverein** = club de fútbol; el más famoso: **FC Bayern München**.
 
 @ Ich bin Mitglied in einem Sportverein.
 **Literal:** «Yo soy miembro en un club deportivo.»
 
 ## Palabra por palabra
-- **das Mitglied** = el miembro, socio.
+- **das Mitglied** = el socio, miembro.
 
 ## Gramática
-- Con profesiones/roles tras **sein**, sin artículo.
-- **Mitglied in** + dativo.
+- Rol tras **sein** sin artículo: **Ich bin Mitglied**.
+- **Mitglied in** + dativo (o **bei**).
+- **Mitglied** es neutro (**das Mitglied**) aunque sea una persona.
 
 ## Ojo
-- «Socio» = **Mitglied**; cuota: **der Mitgliedsbeitrag**.
+- Cuota: **der Mitgliedsbeitrag**.
+- **Mitglied werden** = hacerse socio.
 
 @ In Deutschland gibt es für alles einen Verein.
 **Literal:** «En Alemania hay para todo un club.»
@@ -281,35 +317,39 @@
 - **für alles** = para todo.
 
 ## Gramática
-- **es gibt** + acusativo; inversión.
+- **es gibt** + acusativo: **einen Verein**.
+- Inversión: **In Deutschland** (1) **gibt** (2) **es** (3).
 
 ## Ojo
-- Dicho típico: la vida social alemana gira mucho en torno a **Vereine**.
+- Dicho típico: la vida social alemana gira en torno a **Vereine** (hay más de 600.000).
 
 @ Ich habe eine neue Stelle gefunden.
 **Literal:** «Yo he un nuevo puesto encontrado.»
 
 ## Palabra por palabra
-- **die Stelle** = el puesto de trabajo. **gefunden** = encontrado.
+- **die Stelle** = el puesto. **gefunden** = encontrado.
 
 ## Gramática
-- Perfekt de **finden**: **gefunden**.
+- Perfekt irregular: **finden → gefunden**.
 - Acusativo femenino **eine neue**.
 
 ## Ojo
-- **Stelle** = puesto; **die Arbeit** = trabajo en general; **der Job** coloquial.
+- **die Stelle** (puesto), **die Arbeit** (trabajo general), **der Job** (coloquial).
+- **Stelle** también = lugar: **an deiner Stelle** = en tu lugar.
 
 @ Die Stelle ist noch frei.
 **Literal:** «El puesto está todavía libre.»
 
 ## Palabra por palabra
-- **frei** = libre, vacante.
+- **frei** = vacante.
 
 ## Gramática
-- Sin terminación.
+- Adjetivo tras **sein**.
+- **noch** = todavía; **nicht mehr** = ya no: **Die Stelle ist nicht mehr frei.**
 
 ## Ojo
-- Aviso: **Stellenangebot** = oferta de empleo.
+- **offene Stelle** = vacante; **Stellenangebot** = oferta de empleo.
+- **Ist hier noch frei?** = ¿está libre este asiento?
 
 @ Ich bewerbe mich auf eine Stelle in Berlin.
 **Literal:** «Yo me postulo a un puesto en Berlín.»
@@ -318,11 +358,11 @@
 - **sich bewerben** = postular.
 
 ## Gramática
-- **sich bewerben auf/um** + acusativo.
-- **bewerben** e → i: **du bewirbst**; Perfekt **beworben**.
+- Reflexivo + **auf** + acusativo (también **um**).
+- Irregular: **du bewirbst, er bewirbt**; Perfekt **hat sich beworben**.
 
 ## Ojo
-- **die Bewerbung** = la postulación; **der Lebenslauf** = el CV.
+- **die Bewerbung** = la postulación; **das Anschreiben** = carta de presentación; **der Lebenslauf** = CV.
 
 @ Mein Arbeitgeber bezahlt das Ticket.
 **Literal:** «Mi empleador paga el boleto.»
@@ -335,6 +375,7 @@
 
 ## Ojo
 - **Arbeitnehmer** = empleado (quien «toma» trabajo). Fácil de confundir.
+- Muchas empresas pagan el **Deutschlandticket** como beneficio.
 
 @ Der Arbeitgeber zahlt die Hälfte der Versicherung.
 **Literal:** «El empleador paga la mitad del seguro.»
@@ -343,7 +384,8 @@
 - **die Hälfte** = la mitad. **die Versicherung** = el seguro.
 
 ## Gramática
-- Genitivo femenino: **der Versicherung** (del seguro).
+- Genitivo femenino: **der Versicherung**.
+- **zahlen** ≈ **bezahlen**.
 
 ## Ojo
 - En Alemania el seguro de salud se paga mitad y mitad entre empleador y empleado.
@@ -355,10 +397,12 @@
 - **flexibel** = flexible.
 
 ## Gramática
-- Sin terminación.
+- Declinado pierde la e: **ein flexibler Arbeitgeber**.
+- Comparativo **flexibler** (sin la e de -el).
 
 ## Ojo
-- Declinado pierde la e: **ein flexibler Arbeitgeber**.
+- **flexible Arbeitszeiten / Gleitzeit** = horario flexible.
+- **die Flexibilität** = la flexibilidad.
 
 @ Sie trägt die Verantwortung für das Team.
 **Literal:** «Ella carga la responsabilidad para el equipo.»
@@ -367,10 +411,12 @@
 - **die Verantwortung** = la responsabilidad.
 
 ## Gramática
-- **Verantwortung tragen** (colocación fija) + **für** + acusativo.
+- Colocación fija: **Verantwortung tragen** + **für** + acusativo.
+- **tragen** a → ä.
 
 ## Ojo
 - «Tener la responsabilidad» → **die Verantwortung tragen** suena más natural que *haben*.
+- **verantwortlich für** = responsable de.
 
 @ Eltern haben eine große Verantwortung.
 **Literal:** «Padres tienen una gran responsabilidad.»
@@ -379,10 +425,13 @@
 - **groß** = grande.
 
 ## Gramática
-- Sin artículo en el sujeto (general).
+- Sujeto sin artículo = idea general.
+- Acusativo femenino **eine große**.
+- **groß** declinado tras **eine** en acusativo femenino → **große**.
 
 ## Ojo
-- Aquí **haben** sí se usa bien.
+- Aquí **haben** sí se usa bien con **Verantwortung**.
+- **verantwortungsvoll** = responsable (persona).
 
 @ Ich übernehme die Verantwortung für den Fehler.
 **Literal:** «Yo asumo la responsabilidad para el error.»
@@ -391,10 +440,11 @@
 - **übernehmen** = asumir, hacerse cargo. **der Fehler** = el error.
 
 ## Gramática
-- **übernehmen** es inseparable aquí: **ich übernehme**, Perfekt **übernommen**.
+- **übernehmen** es inseparable: **ich übernehme**, Perfekt **habe übernommen**.
+- **für** + acusativo masculino **den Fehler**.
 
 ## Ojo
-- Frase profesional importante.
+- Frase profesional importante. **übernehmen** también = tomar el control (**eine Firma übernehmen**).
 
 @ Für jede Überstunde bekommst du mehr Geld.
 **Literal:** «Por cada hora extra recibes tú más dinero.»
@@ -403,7 +453,7 @@
 - **die Überstunde** = la hora extra. **bekommst** = recibes.
 
 ## Gramática
-- **für** + acusativo femenino **jede**.
+- **für** + acusativo femenino **jede**; inversión **bekommst du**.
 
 ## Ojo
 - **bekommen** = recibir (no «convertirse» como el inglés «become»).
@@ -415,31 +465,34 @@
 - **Überstunden machen** = hacer horas extra.
 
 ## Gramática
-- Tiempo en acusativo **diese Woche**; inversión; Perfekt.
+- Tiempo en acusativo sin preposición: **diese Woche**.
+- Inversión y Perfekt.
 
 ## Ojo
-- Colocación: **Überstunden machen**.
+- Colocación fija: **Überstunden machen**, no *arbeiten*.
 
 @ Überstunden werden bei uns nicht bezahlt.
 **Literal:** «Horas extra son en nosotros no pagadas.»
 
 ## Palabra por palabra
-- **werden … bezahlt** = se pagan. **bei uns** = aquí, en nuestra empresa.
+- **werden … bezahlt** = se pagan. **bei uns** = en nuestra empresa.
 
 ## Gramática
 - Voz pasiva: **werden** + participio (**bezahlt**) al final.
+- **nicht** antes del participio.
 
 ## Ojo
-- **bei uns** = en nuestra casa/empresa/país.
+- **bei uns** = en nuestra casa / empresa / país, según contexto.
+- La pasiva alemana traduce el «se» impersonal español.
 
 @ Die Gewerkschaft fordert höhere Löhne.
 **Literal:** «El sindicato exige más altos sueldos.»
 
 ## Palabra por palabra
-- **die Gewerkschaft** = el sindicato. **fordert** = exige.
+- **die Gewerkschaft** = el sindicato. **fordern** = exigir.
 
 ## Gramática
-- Comparativo **höher** (de **hoch**, pierde la c) + **-e** plural.
+- Comparativo **höher** (de **hoch**, pierde la c) + **-e** en plural sin artículo.
 
 ## Ojo
 - **Lohn** (sueldo por horas, obreros) vs. **Gehalt** (sueldo mensual de oficina).
@@ -452,9 +505,11 @@
 
 ## Gramática
 - **in** + dativo femenino.
+- Pregunta sí/no: el verbo va primero y no se necesita palabra interrogativa.
 
 ## Ojo
-- **Gewerkschaft** femenino (en español masculino).
+- **Gewerkschaft** es femenino (español masculino). La más grande: **ver.di**, **IG Metall**.
+- **Gewerkschaftsmitglied** = miembro del sindicato.
 
 @ Die Gewerkschaft ruft zum Streik auf.
 **Literal:** «El sindicato llama a la huelga.»
@@ -467,7 +522,7 @@
 - **zu** + dativo: **zum Streik**.
 
 ## Ojo
-- **streiken** = hacer huelga (muy frecuente con trenes en Alemania).
+- **streiken** = hacer huelga (muy frecuente en trenes: **Die Bahn streikt**).
 
 @ Der Lohn ist in diesem Jahr gestiegen.
 **Literal:** «El sueldo es en este año subido.»
@@ -476,11 +531,11 @@
 - **gestiegen** = subido (de **steigen**).
 
 ## Gramática
-- **steigen** → Perfekt con **sein**: **ist gestiegen**.
-- **in** + dativo neutro **diesem**.
+- **steigen** → Perfekt con **sein**.
+- **in** + dativo neutro **diesem**; o sin preposición: **dieses Jahr**.
 
 ## Ojo
-- También: **dieses Jahr** (acusativo, sin preposición).
+- Subir algo tú: **erhöhen** (con haben).
 
 @ Der Lohn kommt am Monatsende.
 **Literal:** «El sueldo viene al fin de mes.»
@@ -491,9 +546,11 @@
 ## Gramática
 - **am** + momento.
 - Compuesto con **-s-** de unión: **Monat-s-ende**.
+- **kommen** para el sueldo = llegar, ser pagado.
 
 ## Ojo
 - También: **Ende des Monats**.
+- El sueldo suele llegar a fines de mes en Alemania; **die Lohnabrechnung** = la liquidación.
 
 @ Sie verhandelt über einen höheren Lohn.
 **Literal:** «Ella negocia sobre un más alto sueldo.»
@@ -503,35 +560,40 @@
 
 ## Gramática
 - **verhandeln über** + acusativo.
-- **einen höheren** (acusativo masculino, adjetivo comparativo + -en).
+- **einen höheren**: acusativo masculino + comparativo + **-en**.
+- **verhandeln** es regular: **verhandelte, hat verhandelt**.
 
 ## Ojo
-- Pedir aumento: **eine Gehaltserhöhung**.
+- Pedir aumento: **um eine Gehaltserhöhung bitten**.
+- **verhandlungssicher** en un CV = dominio de negociación (p. ej., **Englisch verhandlungssicher**).
 
 @ Er hat gestern die Kündigung bekommen.
 **Literal:** «Él ha ayer el despido recibido.»
 
 ## Palabra por palabra
-- **die Kündigung** = el despido / la renuncia (aviso de término de contrato).
+- **die Kündigung** = el aviso de término de contrato.
 
 ## Gramática
 - Perfekt **bekommen** (sin ge-, por el prefijo **be-**).
+- Tiempo (**gestern**) antes del objeto.
 
 ## Ojo
-- **Kündigung** sirve para ambos lados: **kündigen** = renunciar o despedir, y también terminar un contrato de arriendo o de teléfono.
+- **Kündigung** sirve para ambos lados: la empresa despide o el empleado renuncia. También para arriendo o teléfono.
 
 @ Die Kündigungsfrist beträgt drei Monate.
 **Literal:** «El plazo de aviso asciende a tres meses.»
 
 ## Palabra por palabra
-- **die Frist** = el plazo. **beträgt** = asciende a, es de.
+- **die Frist** = el plazo. **beträgt** = asciende a.
 
 ## Gramática
 - **betragen** + acusativo: cifras formales.
-- **betragen** a → ä.
+- **betragen** a → ä: **beträgt**.
+- **Monate** en acusativo plural tras **betragen**.
 
 ## Ojo
 - **beträgt** es formal; hablado: **ist**.
+- La **Kündigungsfrist** legal básica en Alemania es de 4 semanas; el contrato puede fijar más.
 
 @ Sie hat ihre Kündigung geschrieben.
 **Literal:** «Ella ha su renuncia escrito.»
@@ -541,9 +603,11 @@
 
 ## Gramática
 - Perfekt irregular de **schreiben**.
+- **ihre** = su (de ella); de él sería **seine**.
 
 ## Ojo
-- En Alemania la renuncia debe ser por escrito y firmada (no sirve un correo).
+- En Alemania la renuncia debe ir por escrito y firmada (un correo no basta).
+- **kündigen** + dativo = despedir a alguien: **Der Chef hat ihr gekündigt.**
 
 @ Im Sommer mache ich ein Praktikum.
 **Literal:** «En el verano hago yo una práctica.»
@@ -553,9 +617,12 @@
 
 ## Gramática
 - **ein Praktikum machen** (fijo); neutro.
+- Inversión tras **im Sommer**.
+- **im** + estación: **im Sommer, im Winter**.
 
 ## Ojo
 - **der Praktikant / die Praktikantin** = el/la practicante.
+- Muchas empresas alemanas piden **Pflichtpraktikum** (práctica obligatoria de la carrera).
 
 @ Das Praktikum dauert sechs Monate.
 **Literal:** «La práctica dura seis meses.»
@@ -565,21 +632,25 @@
 
 ## Gramática
 - Duración en acusativo.
+- Con **dauern** la duración va en acusativo; también **ein halbes Jahr**.
 
 ## Ojo
 - Plural de **Praktikum**: **Praktika**.
+- **ein halbes Jahr** = medio año, muy usado.
 
 @ Ich suche ein Praktikum in einer Bank.
 **Literal:** «Yo busco una práctica en un banco.»
 
 ## Palabra por palabra
-- **die Bank** = el banco (dinero).
+- **die Bank** = el banco.
 
 ## Gramática
-- **in** + dativo femenino **einer**.
+- **in** + dativo femenino **einer**; también **bei einer Bank**.
+- **suchen** + acusativo, sin preposición: *suche nach* solo para buscar algo perdido.
 
 ## Ojo
 - **Bank** (dinero) plural **Banken**; **Bank** (asiento) plural **Bänke**.
+- **Bank** también = banca (el sector): **Ich arbeite bei einer Bank.**
 
 @ Der Vermieter will die Miete erhöhen.
 **Literal:** «El arrendador quiere el arriendo aumentar.»
@@ -589,9 +660,11 @@
 
 ## Gramática
 - Modal + infinitivo final.
+- **erhöhen** (subir algo, con objeto) vs. **steigen** (subir solo).
 
 ## Ojo
 - **Mieter** = arrendatario; **Vermieter** = arrendador (el prefijo **ver-** cambia el rol).
+- La subida de arriendo está regulada: **Mietpreisbremse**.
 
 @ Der Vermieter wohnt im selben Haus.
 **Literal:** «El arrendador vive en la misma casa.»
@@ -600,10 +673,13 @@
 - **im selben** = en el mismo.
 
 ## Gramática
-- **selb-** va unido al artículo contraído: **im selben, am selben Tag**.
+- **selb-** va unido al artículo contraído: **im selben Haus, am selben Tag**.
+- Se declina como adjetivo débil.
+- **derselbe/dieselbe/dasselbe** = el mismo; se escribe junto con el artículo.
 
 ## Ojo
 - **Haus** = edificio o casa.
+- **das gleiche** (uno igual) vs. **dasselbe** (exactamente el mismo).
 
 @ Ich rufe den Vermieter wegen der Heizung an.
 **Literal:** «Yo llamo al arrendador por la calefacción.»
@@ -622,13 +698,15 @@
 **Literal:** «La garantía asciende a dos arriendos mensuales.»
 
 ## Palabra por palabra
-- **die Kaution** = la garantía, depósito.
+- **die Kaution** = la garantía.
 
 ## Gramática
 - **betragen** + acusativo plural.
+- **Monatsmiete** compuesto con **-s-**; plural **-n**.
 
 ## Ojo
 - Legalmente, como máximo tres arriendos netos en Alemania.
+- **Kaltmiete** (sin gastos) es la base de la Kaution.
 
 @ Ich bekomme die Kaution zurück.
 **Literal:** «Yo recibo la garantía de vuelta.»
@@ -638,31 +716,35 @@
 
 ## Gramática
 - Separable: **zurück** al final.
+- **bekommen** lleva el prefijo **be-** (no se separa); **zurück** sí se separa.
 
 ## Ojo
 - «Me devuelven» → **Ich bekomme … zurück** (sin pasiva).
+- El arrendador puede retenerla hasta 6 meses para revisar gastos.
 
 @ Die Kaution zahlt man vor dem Einzug.
-**Literal:** «La garantía paga uno antes de la mudanza (entrada).»
+**Literal:** «La garantía paga uno antes de la entrada.»
 
 ## Palabra por palabra
-- **der Einzug** = la entrada al nuevo hogar.
+- **der Einzug** = la llegada al nuevo hogar.
 
 ## Gramática
-- Objeto en posición 1 para destacarlo; **man** tras el verbo.
+- Objeto en posición 1; **man** tras el verbo.
 - **vor** + dativo (tiempo).
+- **vor** + dativo para tiempo: **vor dem Einzug, vor der Arbeit**.
 
 ## Ojo
 - **Einzug** (entrar), **Auszug** (salir), **Umzug** (mudanza).
+- **einziehen** = mudarse a un lugar (entrar).
 
 @ Wir teilen uns die Arbeit im Haushalt.
 **Literal:** «Nosotros nos dividimos el trabajo en el hogar.»
 
 ## Palabra por palabra
-- **sich teilen** = repartirse. **der Haushalt** = las tareas de la casa.
+- **sich teilen** = repartirse. **der Haushalt** = tareas de la casa.
 
 ## Gramática
-- **uns** es dativo reflexivo (para nosotros), **die Arbeit** acusativo.
+- **uns** es dativo reflexivo (entre nosotros); **die Arbeit** acusativo.
 
 ## Ojo
 - **im Haushalt helfen** = ayudar en casa.
@@ -674,10 +756,12 @@
 - **hilft** = ayuda.
 
 ## Gramática
-- **helfen** e → i.
+- **helfen** e → i: **du hilfst, er hilft**.
+- **viel** como adverbio = mucho; no se declina.
 
 ## Ojo
 - **helfen** siempre con dativo: **Er hilft mir.**
+- **Hausarbeit** = quehaceres de la casa.
 
 @ In unserem Haushalt leben vier Personen.
 **Literal:** «En nuestro hogar viven cuatro personas.»
@@ -687,22 +771,26 @@
 
 ## Gramática
 - **in** + dativo masculino **unserem**.
-- Inversión con el sujeto plural después.
+- Inversión con sujeto plural después.
+- **Personen** plural de **die Person** (femenino aunque sea hombre).
 
 ## Ojo
 - **Haushalt** también = presupuesto estatal.
+- **Single-Haushalt** = hogar unipersonal (muy común en Alemania).
 
 @ Wo ist hier eine Steckdose?
 **Literal:** «¿Dónde es aquí un enchufe?»
 
 ## Palabra por palabra
-- **die Steckdose** = el enchufe (en la pared).
+- **die Steckdose** = el enchufe de pared.
 
 ## Gramática
 - **eine** nominativo femenino.
+- **hier** da naturalidad: «¿dónde hay uno por aquí?».
 
 ## Ojo
-- El enchufe del aparato = **der Stecker**. Alemania usa tipo F (como Chile en parte).
+- El enchufe del aparato = **der Stecker**. Alemania usa tipo F (Schuko).
+- Alemania usa 230 V, igual que Chile, pero el enchufe tipo F es redondo con dos patas.
 
 @ Mein Handy hängt an der Steckdose.
 **Literal:** «Mi celular cuelga en el enchufe.»
@@ -712,9 +800,11 @@
 
 ## Gramática
 - **an** + dativo; **hängen** para algo conectado.
+- **hängen an** + dativo = estar conectado.
 
 ## Ojo
 - **Handy** es «alemán inventado»: no se usa en inglés.
+- «Cargar el celular» = **das Handy aufladen**.
 
 @ Im Zimmer gibt es nur eine Steckdose.
 **Literal:** «En la habitación hay solo un enchufe.»
@@ -724,9 +814,11 @@
 
 ## Gramática
 - **es gibt** + acusativo femenino **eine**.
+- **nur** va antes de lo que limita: **nur eine**.
 
 ## Ojo
-- Alargador: **das Verlängerungskabel**.
+- Alargador: **das Verlängerungskabel** o **die Mehrfachsteckdose**.
+- **die Mehrfachsteckdose** = zapatilla (alargador múltiple).
 
 @ Ich muss morgen zum Amt.
 **Literal:** «Yo debo mañana a la oficina pública.»
@@ -736,21 +828,25 @@
 
 ## Gramática
 - Con modales se puede omitir el verbo de movimiento: **Ich muss zum Amt** (= gehen).
+- **zum** = zu dem; **zu** + dativo para ir a un lugar o institución.
 
 ## Ojo
-- Muy coloquial y natural: **Ich muss nach Hause.**
+- Igual de natural: **Ich muss nach Hause.**
+- Oficinas comunes: **Ausländerbehörde, Finanzamt, Bürgeramt**.
 
 @ Das Amt ist nur vormittags geöffnet.
 **Literal:** «La oficina es solo en las mañanas abierta.»
 
 ## Palabra por palabra
-- **vormittags** = en la mañana (hasta mediodía). **geöffnet** = abierto.
+- **vormittags** = en la mañana. **geöffnet** = abierto.
 
 ## Gramática
-- **-s** para hábito: **vormittags, nachmittags**.
+- Sufijo **-s** para hábito: **vormittags, nachmittags**.
+- **geöffnet** = participio de **öffnen** como adjetivo; coloquial **offen** o **auf**.
 
 ## Ojo
 - Horarios de oficinas alemanas son cortos: pide cita (**Termin**).
+- **Öffnungszeiten** = horario de atención.
 
 @ Auf dem Amt muss man oft lange warten.
 **Literal:** «En la oficina debe uno a menudo largo esperar.»
@@ -759,10 +855,12 @@
 - **auf dem Amt** = en la oficina pública.
 
 ## Gramática
-- Con **Amt** se usa **auf** (estar) / **aufs/zum** (ir).
+- Con **Amt** se usa **auf** (estar) / **aufs** o **zum** (ir).
+- **man** + modal **muss**; infinitivo **warten** al final.
 
 ## Ojo
 - **auf dem Amt** es la preposición idiomática.
+- **die Wartenummer** = el número de espera.
 
 @ Für die Anmeldung brauchst du deinen Pass.
 **Literal:** «Para el registro necesitas tú tu pasaporte.»
@@ -787,7 +885,7 @@
 - **Pflicht** sin artículo = obligatorio.
 
 ## Ojo
-- **bei** + institución: **beim Arzt, beim Bürgeramt**.
+- Hay que hacerlo dentro de 14 días tras mudarte.
 
 @ Die Anmeldung für den Kurs ist online.
 **Literal:** «La inscripción para el curso es en línea.»
@@ -797,21 +895,25 @@
 
 ## Gramática
 - **für** + acusativo masculino **den Kurs**.
+- **online** no se declina.
 
 ## Ojo
 - **Anmeldung** tiene dos usos: registro de domicilio e inscripción.
+- **sich für einen Kurs anmelden** = inscribirse en un curso.
 
 @ Bitte füllen Sie das Formular aus.
 **Literal:** «Por favor llene usted el formulario completamente.»
 
 ## Palabra por palabra
-- **ausfüllen** = llenar (formulario).
+- **ausfüllen** = llenar un formulario.
 
 ## Gramática
-- Imperativo formal: verbo + **Sie**; separable **aus** al final.
+- Imperativo formal: verbo + **Sie**; **aus** al final.
+- Perfekt separable: **Ich habe das Formular ausgefüllt.**
 
 ## Ojo
 - «Llenar un formulario» = **ausfüllen**, no solo *füllen* (eso es llenar un vaso).
+- **in Druckbuchstaben** = con letra imprenta (pedido típico en formularios).
 
 @ Ich verstehe dieses Formular nicht.
 **Literal:** «Yo entiendo este formulario no.»
@@ -821,10 +923,12 @@
 
 ## Gramática
 - **das Formular** → acusativo **dieses**.
-- **nicht** al final.
+- **nicht** al final niega toda la oración.
+- **verstehen** es inseparable: **verstanden** en Perfekt.
 
 ## Ojo
-- Útil: **Können Sie mir helfen?**
+- Pide ayuda: **Können Sie mir bitte helfen?**
+- El lenguaje de formularios se llama **Amtsdeutsch**, difícil incluso para alemanes.
 
 @ Unterschreiben Sie das Formular hier unten.
 **Literal:** «Firme usted el formulario aquí abajo.»
@@ -833,10 +937,12 @@
 - **unterschreiben** = firmar. **unten** = abajo.
 
 ## Gramática
-- **unterschreiben** es inseparable: **Sie unterschreiben**, Perfekt **unterschrieben**.
+- **unterschreiben** es inseparable: Perfekt **unterschrieben**.
+- **hier unten** = aquí abajo; **dort oben** = allá arriba.
 
 ## Ojo
 - **die Unterschrift** = la firma.
+- **Datum und Unterschrift** = fecha y firma.
 
 @ Die Gebühr beträgt zwanzig Euro.
 **Literal:** «La tasa asciende a veinte euros.»
@@ -846,9 +952,11 @@
 
 ## Gramática
 - **betragen** + cantidad.
+- **Gebühr** plural **Gebühren**; femenino.
 
 ## Ojo
-- **Euro** no suele cambiar tras un número: **zwanzig Euro**.
+- **Euro** no cambia tras un número: **zwanzig Euro**.
+- **die Rundfunkgebühr** = cuota obligatoria de radio/TV que pagan todos los hogares.
 
 @ Für die Karte zahlt man keine Gebühr.
 **Literal:** «Por la tarjeta paga uno ninguna comisión.»
@@ -858,6 +966,8 @@
 
 ## Gramática
 - **für** + acusativo; **man zahlt**; inversión.
+- **kein** femenino acusativo → **keine**.
 
 ## Ojo
 - **gebührenfrei** = sin costo.
+- **kostenlos** = gratis (para cualquier cosa); **gebührenfrei** = sin comisión.

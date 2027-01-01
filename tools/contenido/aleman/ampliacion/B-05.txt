@@ -1,0 +1,464 @@
++ Die Bürger wählen einen neuen Bürgermeister.
+G: **einen neuen** acusativo masculino: el artículo y el adjetivo terminan en **-en**.
+P: **der Bürgermeister** = el alcalde (**Bürger** + **Meister**).
+O: En las grandes ciudades se dice **Oberbürgermeister** (OB).
+
++ Das Bürgeramt hilft den Bürgern.
+G: **helfen** rige dativo: **den Bürgern** (dativo plural con **-n** extra).
+O: En el **Bürgeramt** se hace la **Anmeldung** del domicilio, obligatoria dentro de 14 días.
+
++ Lies den Mietvertrag genau durch.
+G: **durchlesen** separable; imperativo de **lesen**: **lies** (e→ie).
+O: Revisa sobre todo **Kündigungsfrist, Nebenkosten** y **Schönheitsreparaturen** (pintura al salir).
+
++ Der Mietvertrag ist unbefristet.
+G: **un-** + **befristet** (con plazo).
+O: Lo normal en Alemania es el contrato sin plazo; el **befristeter Mietvertrag** es la excepción.
+
++ Ich habe den Mietvertrag unterschrieben.
+G: **unterschreiben** inseparable: sin **ge-** en el participio.
+O: Tras firmar viene la **Wohnungsübergabe** con el **Übergabeprotokoll** (acta de entrega).
+
++ Die Renovierung dauert länger als geplant.
+G: **länger als** = más tiempo que; **geplant** es un participio elíptico (**als es geplant war**).
+O: **renovieren** en Alemania suele significar pintar y arreglar, no una obra grande.
+
++ Wegen der Renovierung ist das Hotel geschlossen.
+G: **wegen** + genitivo femenino **der**; inversión **ist das Hotel**.
+O: Cartel típico: **Wegen Renovierung geschlossen**.
+
++ Die Renovierung der Küche war teuer.
+G: Genitivo **der Küche** (femenino).
+O: Las cocinas a menudo no vienen incluidas: **Einbauküche** es un plus en el aviso.
+
++ Das ist kein guter Zeitpunkt für ein Gespräch.
+G: **kein guter** nominativo masculino (tras **kein** el adjetivo toma **-er**).
+O: Alternativa: **Passt es dir gerade?** = ¿te viene bien ahora?
+
++ Zu diesem Zeitpunkt war ich noch in Chile.
+G: **zu** + dativo (**diesem**); en posición 1 invierte: **war ich**.
+O: **damals** = en ese entonces (más coloquial).
+
++ Der Zeitpunkt ist perfekt.
+G: **der Zeitpunkt** (momento preciso) vs. **der Zeitraum** (período).
+O: **Du kommst genau richtig!** = llegas en el momento justo.
+
++ Im letzten Jahrzehnt hat sich viel verändert.
+G: **sich verändern** reflexivo; **im letzten** dativo neutro.
+O: **das Jahrzehnt** = década; **die Zwanzigerjahre** = los años veinte.
+
++ Er lebt seit einem Jahrzehnt in Deutschland.
+G: **seit** + dativo (**einem**) + presente.
+O: Coloquial: **seit zehn Jahren**.
+
++ Das war das wärmste Jahrzehnt seit langem.
+G: Superlativo con umlaut: **warm → wärmste**.
+O: **seit langem** (o **seit Langem**) = desde hace mucho.
+
++ Die Kirche stammt aus dem 12. Jahrhundert.
+G: El ordinal se lee declinado: **aus dem zwölften Jahrhundert**.
+O: **stammen aus** = provenir de (época, lugar).
+
++ Wir leben im 21. Jahrhundert.
+G: Se lee **im einundzwanzigsten Jahrhundert**.
+O: Frase hecha para criticar ideas anticuadas.
+
++ Das Haus ist über ein Jahrhundert alt.
+G: **über** + acusativo = más de (con cantidades).
+O: **der Altbau** = edificio antiguo (techos altos, muy buscado).
+
++ Im Winter habe ich Sehnsucht nach dem Meer.
+G: **Sehnsucht nach** + dativo.
+O: **sich sehnen nach** = anhelar.
+
++ Er hat Sehnsucht nach seiner Heimat.
+G: **seiner** dativo femenino.
+O: **das Heimweh** = la nostalgia de la tierra propia (más concreto).
+
++ Die Sehnsucht nach dem Sommer ist groß.
+G: **groß** predicativo sin terminación.
+O: **Sehnsucht** es una palabra que los alemanes sienten difícil de traducir.
+
++ Die Auswanderung war eine schwere Entscheidung.
+G: **eine schwere** nominativo femenino.
+O: **auswandern** (salir del país) vs. **einwandern** (llegar al país).
+
++ Die Auswanderung nach Deutschland braucht Planung.
+G: **nach** + país sin artículo.
+O: **der Auswanderer** = el emigrante.
+
++ Nach der Auswanderung hat sie eine neue Sprache gelernt.
+G: **Nach der …** en posición 1 → **hat sie**.
+O: **die Fremdsprache** = lengua extranjera.
+
++ Dieses Lebensmittel enthält viel Zucker.
+G: **enthalten**: es **enthält**; Perfekt **enthalten**.
+O: **die Zutatenliste** = lista de ingredientes.
+
++ Lebensmittel sind teurer geworden.
+G: **teuer** → comparativo **teurer** (pierde la **e**).
+O: **die Inflation** / **die Preissteigerung**.
+
++ Wir kaufen Lebensmittel für die ganze Woche.
+G: **die ganze** acusativo femenino.
+O: **der Wocheneinkauf** = la compra semanal.
+
++ Der Geschmack ist ungewöhnlich, aber gut.
+G: **un-** + **gewöhnlich** (habitual).
+O: **Das schmeckt komisch.** = tiene un sabor raro.
+
++ Über Geschmack kann man nicht streiten.
+G: **streiten über** + acusativo.
+O: Equivale a «sobre gustos no hay nada escrito».
+
++ Die Suppe hat keinen Geschmack.
+G: **keinen** acusativo masculino.
+O: **fad** = desabrido.
+
++ Du kannst nicht einfach behaupten, dass das stimmt.
+G: **dass** manda el verbo al final: **dass das stimmt**.
+O: **einfach** aquí = así nomás.
+
++ Er behauptet, er war zu Hause.
+G: En el habla la subordinada puede ir sin **dass** con orden principal.
+O: Lo formal sería con Konjunktiv: **er sei zu Hause gewesen**.
+
++ Die Firma behauptet, das Produkt sei sicher.
+G: **sei** = Konjunktiv I de **sein**, se usa para distanciarse de lo que otro afirma.
+O: Muy común en las noticias.
+
++ Wir müssen auch die Kosten berücksichtigen.
+G: **berücksichtigen** inseparable: **berücksichtigt**.
+O: **in Betracht ziehen** es sinónimo formal.
+
++ Bitte berücksichtigen Sie meine Wünsche.
+G: **meine** acusativo plural.
+O: **der Wunsch**, plural **Wünsche**.
+
++ Das Wetter haben wir nicht berücksichtigt.
+G: Objeto en posición 1 por énfasis: **Das Wetter haben wir …**
+O: **Daran haben wir nicht gedacht.** = no lo pensamos.
+
++ Wie können wir das Problem verhindern?
+G: **verhindern** inseparable.
+O: **vorbeugen** + dativo = prevenir.
+
++ Der Helm kann schwere Verletzungen verhindern.
+G: **schwere** acusativo plural.
+O: En bicicleta el casco no es obligatorio en Alemania.
+
++ Wir konnten den Fehler nicht verhindern.
+G: **konnten** Präteritum de **können**.
+O: **unvermeidlich** = inevitable.
+
++ Du musst den Chef überzeugen.
+G: **überzeugen** inseparable (acento en **-zeu-**).
+O: **die Überzeugung** = la convicción.
+
++ Das Argument hat mich überzeugt.
+G: **überzeugt** participio sin **ge-**.
+O: **überzeugend** = convincente.
+
++ Sie hat im Vorstellungsgespräch überzeugt.
+G: **überzeugen** sin objeto = causar buena impresión.
+O: Frase que usan reclutadores.
+
++ Das Wetter kann unsere Laune beeinflussen.
+G: **unsere** acusativo femenino.
+O: **gute / schlechte Laune haben** = estar de buen / mal humor.
+
++ Die Medien beeinflussen unsere Meinung.
+G: **die Medien** plural.
+O: **der Einfluss** = la influencia.
+
++ Lass dich nicht von anderen beeinflussen.
+G: **sich lassen** + infinitivo = dejarse.
+O: **Lass dich nicht unterkriegen!** = ¡no te dejes vencer!
+
++ Ich versuche, Zucker zu vermeiden.
+G: **versuchen** + **zu** + infinitivo.
+O: **zuckerfrei** = sin azúcar.
+
++ Ich vermeide Stress am Wochenende.
+G: **vermeiden** irregular: **vermied, vermieden**.
+O: **stressig** = estresante.
+
++ Diesen Fehler kann man leicht vermeiden.
+G: **diesen** acusativo masculino en posición 1.
+O: **leicht** = fácilmente.
+
++ Die Stadt will den Radverkehr fördern.
+G: **fördern** = fomentar.
+O: **der Radweg** = la ciclovía.
+
++ Die Firma fördert junge Talente.
+G: **junge** acusativo plural.
+O: **die Förderung** = el apoyo o la beca.
+
++ Lesen fördert die Fantasie.
+G: Infinitivo sustantivado como sujeto.
+O: **die Fantasie** (o **Phantasie**).
+
++ Ich muss das Angebot leider ablehnen.
+G: **ablehnen** separable; con modal va unido al final.
+O: **leider** suaviza el rechazo.
+
++ Mein Antrag wurde abgelehnt.
+G: Pasiva Präteritum.
+O: **der Widerspruch** = apelación formal contra una decisión.
+
++ Sie hat die Einladung höflich abgelehnt.
+G: **höflich** adverbio.
+O: **Danke, aber ich kann leider nicht.**
+
++ Die Zahl der Kunden wird weiter zunehmen.
+G: Futuro con **werden** + infinitivo.
+O: **weiter** = seguir (haciendo).
+
++ Im Winter nehme ich immer zu.
+G: **zunehmen** separable.
+O: **zunehmen** = subir de peso; **abnehmen** = bajar de peso.
+
++ Der Verkehr nimmt jedes Jahr zu.
+G: **nimmt … zu** (e→i en 3.ª persona).
+O: **der Stau** = el taco.
+
++ Das wird vom Wetter abhängen.
+G: **abhängen von** + dativo; futuro con **werden**.
+O: **Das kommt aufs Wetter an.** = depende del clima.
+
++ Es hängt davon ab, wie viel es kostet.
+G: **davon** anticipa la subordinada; **wie viel es kostet** con verbo al final.
+O: Respuesta corta: **Kommt drauf an.**
+
++ Viel hängt von dieser Entscheidung ab.
+G: **von dieser** dativo femenino.
+O: **abhängig** = dependiente.
+
++ Das Konzept ist nicht nachhaltig.
+G: **nicht** + adjetivo.
+O: **nachhaltig** también = duradero.
+
++ Wir kaufen nachhaltige Kleidung.
+G: **nachhaltige** acusativo femenino sin artículo.
+O: **Second-Hand** / **gebraucht** = usado.
+
++ Die Firma will nachhaltiger produzieren.
+G: Comparativo como adverbio.
+O: **umweltfreundlich** = amigable con el medio ambiente.
+
++ Mein Kollege ist sehr zuverlässig.
+G: **der Kollege** es débil: **den Kollegen**.
+O: **Auf ihn ist Verlass.** = se puede confiar en él.
+
++ Der Zug ist nicht sehr zuverlässig.
+G: **nicht sehr** = no muy.
+O: La **Deutsche Bahn** es famosa por sus atrasos.
+
++ Ich brauche einen zuverlässigen Partner.
+G: **einen zuverlässigen** acusativo masculino.
+O: **Partner** sirve para pareja y para socio comercial.
+
++ Das neue Gesetz ist umstritten.
+G: **umstritten** = participio de **umstreiten** (solo se usa así).
+O: **kontrovers** es sinónimo.
+
++ Das Thema ist sehr umstritten.
+G: **sehr** + adjetivo.
+O: **ein heißes Eisen** = un tema delicado.
+
++ Die Entscheidung des Schiedsrichters war umstritten.
+G: **des Schiedsrichters** genitivo masculino.
+O: **der Schiedsrichter** = el árbitro.
+
++ Der Unterschied ist erheblich.
+G: **erheblich** = considerable.
+O: Más coloquial: **deutlich** o **groß**.
+
++ Die Kosten sind erheblich gestiegen.
+G: **erheblich** como adverbio modifica a **gestiegen**.
+O: **Perfekt** con **sein** (**steigen**).
+
++ Es gab erhebliche Probleme mit der Software.
+G: **es gab** = Präteritum de **es gibt**.
+O: **mit** + dativo femenino.
+
++ Sei vorsichtig auf der Straße.
+G: **sei** = imperativo de **sein** (du).
+O: **Pass auf!** = ¡cuidado!
+
++ Vorsichtig, der Boden ist glatt!
+G: Adjetivo solo como advertencia.
+O: **Glatteis** = hielo en la calle.
+
++ Fahr vorsichtig, es schneit.
+G: Imperativo **Fahr!** (sin umlaut).
+O: **Winterreifen** son obligatorios con nieve.
+
++ Ich bin davon überzeugt, dass es klappt.
+G: **davon** anticipa la frase con **dass**.
+O: **klappen** = resultar (coloquial).
+
++ Sie ist von ihrer Idee überzeugt.
+G: **überzeugt sein von** + dativo.
+O: **die Idee**, plural **Ideen**.
+
++ Ich bin nicht ganz überzeugt.
+G: **nicht ganz** = no del todo.
+O: Forma suave de decir que no.
+
++ Trotz des Stresses bleibt sie gelassen.
+G: **trotz** + genitivo: **des Stresses** (con **-es**).
+O: **gelassen** = tranquilo, sereno.
+
++ Er reagiert immer gelassen.
+G: **gelassen** como adverbio.
+O: **die Gelassenheit** = la serenidad.
+
++ Im Urlaub bin ich viel gelassener.
+G: **viel** + comparativo = mucho más.
+O: **entspannt** = relajado.
+
++ Der Kurs ist sehr anspruchsvoll.
+G: **anspruchsvoll** = **Anspruch** (exigencia) + **-voll**.
+O: **anspruchslos** = poco exigente.
+
++ Die Kunden sind sehr anspruchsvoll.
+G: **sind** plural.
+O: En personas = exigentes.
+
++ Das ist eine anspruchsvolle Aufgabe.
+G: **eine anspruchsvolle** nominativo femenino.
+O: Positivo en entrevistas: desafío interesante.
+
++ Das Angebot ist sehr vielfältig.
+G: **vielfältig** = variado.
+O: **die Vielfalt** = la diversidad.
+
++ Die Küche in Berlin ist sehr vielfältig.
+G: **die Küche** = cocina (gastronomía).
+O: Berlín es famosa por su **Döner** y comida internacional.
+
++ Seine Aufgaben sind vielfältig.
+G: **seine** nominativo plural.
+O: Frase típica en avisos de trabajo.
+
++ Das führt zwangsläufig zu Problemen.
+G: **führen zu** + dativo plural (**Problemen**).
+O: **zwangsläufig** = inevitablemente.
+
++ Mehr Autos bedeuten zwangsläufig mehr Verkehr.
+G: **bedeuten** plural.
+O: **Verkehr** = tráfico.
+
++ Wer viel arbeitet, macht zwangsläufig auch Fehler.
+G: **wer …** como sujeto; la principal empieza con el verbo.
+O: Dicho: **Wer arbeitet, macht Fehler.**
+
++ Bei Physik verstehe ich nur Bahnhof.
+G: **Bei Physik** en posición 1 → **verstehe ich**.
+O: **nur Bahnhof verstehen** = no entender nada.
+
++ Er spricht so schnell, ich verstehe nur Bahnhof.
+G: **so** + adjetivo = tan.
+O: Pide: **Sprich bitte langsamer.**
+
++ Wie er das löst, ist nicht mein Bier.
+G: La subordinada **Wie er das löst** es el sujeto.
+O: **nicht mein Bier** = no es asunto mío.
+
++ Das ist nicht mein Bier, frag den Chef.
+G: Imperativo **frag**.
+O: Coloquial; no usar con el jefe.
+
++ Morgen ist dein Interview? Ich drücke dir die Daumen!
+G: **dir** dativo; **die Daumen** plural.
+O: Equivale a «cruzar los dedos»; el gesto alemán es apretar los pulgares dentro del puño.
+
++ Ich drücke dir die Daumen für die Prüfung.
+G: **für** + acusativo.
+O: Variante: **Daumen drücken!**
+
++ Der Zug hatte Verspätung, da hatte ich Schwein.
+G: **da** = entonces; invierte **hatte ich**.
+O: **Schwein haben** = tener suerte.
+
++ Wir haben Schwein gehabt, es hat erst danach geregnet.
+G: **erst danach** = recién después.
+O: **Glück gehabt!** = ¡qué suerte!
+
++ Komm am Samstag mit, da steppt der Bär!
+G: **mitkommen** separable.
+O: **da steppt der Bär** = va a estar buenísimo (fiesta animada).
+
++ Auf der Party gestern hat der Bär gesteppt.
+G: **steppen** regular: **gesteppt**.
+O: **die Party**, plural **Partys**.
+
++ Ich habe die Nase voll vom Regen.
+G: **von** + dativo: **vom Regen**.
+O: **die Nase voll haben** = estar harto.
+
++ Ich habe die Nase voll von dieser Baustelle.
+G: **von dieser** dativo femenino.
+O: **Es reicht!** = ¡basta!
+
++ Der Urlaub ist vorbei. Alles hat ein Ende, nur die Wurst hat zwei.
+G: **vorbei sein** = haber terminado.
+O: El dicho significa que todo termina.
+
++ Alles hat ein Ende, nur die Wurst hat zwei – auch dieser Kurs.
+G: **dieser Kurs** nominativo masculino.
+O: Se dice con humor al cerrar algo.
+
++ Mit dieser Idee bist du auf dem Holzweg.
+G: **auf dem Holzweg sein** = estar equivocado.
+O: **der Holzweg** = camino maderero que no lleva a ninguna parte.
+
++ Wenn du denkst, ich mache das allein, bist du auf dem Holzweg.
+G: Tras **wenn …** la principal empieza con el verbo: **bist du**.
+O: Tono de reproche.
+
++ Der Lärm geht mir auf den Keks.
+G: **auf** + acusativo; **mir** dativo.
+O: **auf den Keks gehen** = cargar, molestar.
+
++ Sein ständiges Jammern geht mir auf den Keks.
+G: **das Jammern** infinitivo sustantivado.
+O: **jammern** = quejarse.
+
++ Du hast alles allein gemacht? Ich glaube, mein Schwein pfeift!
+G: **pfeifen** irregular: **pfiff, gepfiffen**.
+O: Expresa incredulidad total.
+
++ Der Bus kommt pünktlich? Ich glaube, mein Schwein pfeift!
+G: Pregunta sin inversión por entonación (sorpresa).
+O: Con ironía.
+
++ Ohne Probefahrt kaufe ich nicht die Katze im Sack.
+G: **ohne** + acusativo.
+O: **die Katze im Sack kaufen** = comprar algo sin verlo.
+
++ Eine Wohnung ohne Besichtigung? Das ist die Katze im Sack kaufen.
+G: Infinitivo como predicado.
+O: **die Besichtigung** = visita al departamento.
+
++ Red nicht um den heißen Brei, sag es direkt!
+G: Imperativos **red** y **sag**.
+O: **um den heißen Brei reden** = andarse con rodeos.
+
++ Hör auf, um den heißen Brei zu reden.
+G: **aufhören** + **zu** + infinitivo.
+O: **Komm zur Sache!** = ¡ve al grano!
+
++ Pizza oder Pasta? Das ist mir Wurst.
+G: **mir** dativo.
+O: **Das ist mir Wurst.** = me da lo mismo.
+
++ Ob wir heute oder morgen fahren, ist mir Wurst.
+G: **ob** + verbo al final.
+O: También **Das ist mir egal.**
+
++ Ich bin beim Essen ins Fettnäpfchen getreten.
+G: **treten** con **sein**: **bin getreten**.
+O: **ins Fettnäpfchen treten** = meter la pata.

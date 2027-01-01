@@ -1,0 +1,800 @@
++ Die Mütze ist aus Wolle.
+G: **aus** siempre rige dativo, aunque con materiales sin artículo no se nota: **aus reiner Wolle** (dativo femenino **-er**).
+O: Pregunta típica en tiendas: **Woraus ist das?** = ¿de qué material es?
+
++ Der Himmel ist blau.
+G: En el habla se añade a menudo **heute**: **Heute ist der Himmel blau.** El tiempo va en posición 1 y el sujeto pasa detrás del verbo.
+O: **blau sein** coloquial = estar borracho; **blau machen** = hacer la cimarra en el trabajo.
+
++ Der Fluss ist lang.
+G: **der Fluss** con **ss** tras vocal corta; plural **die Flüsse** con umlaut.
+O: El río más largo que pasa por Alemania es el **Donau** (Danubio), pero el más largo dentro del país es el **Rhein**.
+
++ Die Stadt liegt an einem Fluss.
+G: **liegen** (estado, sin objeto) vs. **legen** (acción, con objeto): las ciudades siempre **liegen**.
+O: Con el río nombrado se contrae: **an dem Rhein → am Rhein**.
+
++ Der Vogel singt.
+G: **singen** es irregular: **sang, hat gesungen**.
+O: Plural **die Vögel**; «pajarito» = **das Vögelchen** (el diminutivo **-chen** siempre es neutro).
+
++ Der Vogel sitzt auf dem Dach.
+G: Para el movimiento hacia el techo se usa acusativo y otro verbo: **Der Vogel fliegt aufs Dach** (**aufs** = auf das).
+O: **sitzen** (estar sentado) vs. **sich setzen** (sentarse, acción).
+
++ Das Pferd ist schnell.
+G: Comparativo **schneller**, superlativo **am schnellsten**.
+O: Dicho: **Ich glaub, mich tritt ein Pferd!** = ¡no lo puedo creer!
+
++ Der Film ist sehr traurig.
+G: Si va delante del sustantivo se declina: **ein trauriger Film, der traurige Film**.
+O: «Me da pena» = **Das macht mich traurig**; «qué pena» = **Wie schade!**
+
++ Sei nicht traurig!
+G: **sei** viene del Konjunktiv de **sein**; por eso no se parece a **bist**.
+O: Más cariñoso: **Sei nicht traurig, das wird schon wieder!** = tranquilo, todo se va a arreglar.
+
++ Meine Schuhe sind schmutzig.
+G: **der Schuh** → plural **die Schuhe**; posesivo plural **meine**.
+O: En casas alemanas es común sacarse los zapatos: **Schuhe ausziehen, bitte.**
+
++ Mein Auto ist sehr schmutzig.
+G: Comparativo **schmutziger**; también **dreckig** (coloquial, más fuerte).
+O: «Sucio» en sentido moral también: **ein schmutziger Witz** = un chiste verde.
+
++ Er kommt, obwohl er keine Zeit hat.
+G: Si la subordinada va primero, la principal se invierte: **Obwohl er keine Zeit hat, kommt er.**
+O: **keine Zeit haben** es la forma normal; *nicht Zeit haben* no se usa.
+
++ Ich habe keine Zeit, außerdem bin ich krank.
+G: **außerdem** también puede ir en el medio sin inversión del resto: **Ich bin außerdem krank.**
+O: Es una excusa educada muy común para rechazar algo.
+
++ Es ist ziemlich kalt heute.
+G: El **es** es obligatorio en frases de clima: *Ist ziemlich kalt* solo en el habla muy relajada.
+O: «Tengo frío» = **Mir ist kalt** (dativo), no *Ich bin kalt* (soy frío, como persona).
+
++ Sie spricht ziemlich gut Deutsch.
+G: Adverbios que modifican a otros: **ziemlich** modifica a **gut**, y ambos al verbo.
+O: Elogio típico: **Sie sprechen aber gut Deutsch!** (el **aber** expresa sorpresa).
+
++ Was willst du eigentlich?
+G: Partículas como **eigentlich, denn, doch** van en el centro de la frase, tras el verbo y los pronombres.
+O: Más suave: **Was möchtest du eigentlich?**
+
++ Die Großeltern helfen bei der Erziehung.
+G: **bei der** + sustantivo en **-ung**: la preposición **bei** siempre rige dativo.
+O: Abuelo/abuela coloquial: **Opa / Oma**.
+
++ Vertrauen ist sehr wichtig.
+G: Tras **sein**, el adjetivo no se declina: **wichtig**. Ante sustantivo: **ein wichtiges Thema**.
+O: **vertrauenswürdig** = digno de confianza.
+
++ Ich habe Vertrauen zu dir.
+P: **zu dir** = en ti (dativo de **du**).
+G: También **Vertrauen in** + acusativo: **Vertrauen in die Politik**, para instituciones.
+O: **Ich vertraue dir** es más natural en conversación.
+
++ Vertrauen braucht Zeit.
+G: **brauchen** + acusativo; con infinitivo lleva **zu**: **Du brauchst nicht zu warten.**
+O: Dicho: **Vertrauen ist gut, Kontrolle ist besser.**
+
++ Er spielt Fußball in einem Verein.
+G: Orden: objeto (**Fußball**) antes del complemento de lugar (**in einem Verein**).
+O: **der Fußballverein** = club de fútbol; el más famoso: **FC Bayern München**.
+
++ Ich bin Mitglied in einem Sportverein.
+G: **Mitglied** es neutro (**das Mitglied**) aunque sea una persona.
+O: **Mitglied werden** = hacerse socio.
+
++ Die Stelle ist noch frei.
+G: **noch** = todavía; **nicht mehr** = ya no: **Die Stelle ist nicht mehr frei.**
+O: **Ist hier noch frei?** = ¿está libre este asiento?
+
++ Mein Arbeitgeber ist sehr flexibel.
+G: Comparativo **flexibler** (sin la e de -el).
+O: **die Flexibilität** = la flexibilidad.
+
++ Eltern haben eine große Verantwortung.
+G: **groß** declinado tras **eine** en acusativo femenino → **große**.
+O: **verantwortungsvoll** = responsable (persona).
+
++ Bist du in der Gewerkschaft?
+G: Pregunta sí/no: el verbo va primero y no se necesita palabra interrogativa.
+O: **Gewerkschaftsmitglied** = miembro del sindicato.
+
++ Der Lohn kommt am Monatsende.
+G: **kommen** para el sueldo = llegar, ser pagado.
+O: El sueldo suele llegar a fines de mes en Alemania; **die Lohnabrechnung** = la liquidación.
+
++ Sie verhandelt über einen höheren Lohn.
+G: **verhandeln** es regular: **verhandelte, hat verhandelt**.
+O: **verhandlungssicher** en un CV = dominio de negociación (p. ej., **Englisch verhandlungssicher**).
+
++ Die Kündigungsfrist beträgt drei Monate.
+G: **Monate** en acusativo plural tras **betragen**.
+O: La **Kündigungsfrist** legal básica en Alemania es de 4 semanas; el contrato puede fijar más.
+
++ Sie hat ihre Kündigung geschrieben.
+G: **ihre** = su (de ella); de él sería **seine**.
+O: **kündigen** + dativo = despedir a alguien: **Der Chef hat ihr gekündigt.**
+
++ Im Sommer mache ich ein Praktikum.
+G: **im** + estación: **im Sommer, im Winter**.
+O: Muchas empresas alemanas piden **Pflichtpraktikum** (práctica obligatoria de la carrera).
+
++ Das Praktikum dauert sechs Monate.
+G: Con **dauern** la duración va en acusativo; también **ein halbes Jahr**.
+O: **ein halbes Jahr** = medio año, muy usado.
+
++ Ich suche ein Praktikum in einer Bank.
+G: **suchen** + acusativo, sin preposición: *suche nach* solo para buscar algo perdido.
+O: **Bank** también = banca (el sector): **Ich arbeite bei einer Bank.**
+
++ Der Vermieter will die Miete erhöhen.
+G: **erhöhen** (subir algo, con objeto) vs. **steigen** (subir solo).
+O: La subida de arriendo está regulada: **Mietpreisbremse**.
+
++ Der Vermieter wohnt im selben Haus.
+G: **derselbe/dieselbe/dasselbe** = el mismo; se escribe junto con el artículo.
+O: **das gleiche** (uno igual) vs. **dasselbe** (exactamente el mismo).
+
++ Die Kaution beträgt zwei Monatsmieten.
+G: **Monatsmiete** compuesto con **-s-**; plural **-n**.
+O: **Kaltmiete** (sin gastos) es la base de la Kaution.
+
++ Ich bekomme die Kaution zurück.
+G: **bekommen** lleva el prefijo **be-** (no se separa); **zurück** sí se separa.
+O: El arrendador puede retenerla hasta 6 meses para revisar gastos.
+
++ Die Kaution zahlt man vor dem Einzug.
+G: **vor** + dativo para tiempo: **vor dem Einzug, vor der Arbeit**.
+O: **einziehen** = mudarse a un lugar (entrar).
+
++ Er hilft viel im Haushalt.
+G: **viel** como adverbio = mucho; no se declina.
+O: **Hausarbeit** = quehaceres de la casa.
+
++ In unserem Haushalt leben vier Personen.
+G: **Personen** plural de **die Person** (femenino aunque sea hombre).
+O: **Single-Haushalt** = hogar unipersonal (muy común en Alemania).
+
++ Wo ist hier eine Steckdose?
+G: **hier** da naturalidad: «¿dónde hay uno por aquí?».
+O: Alemania usa 230 V, igual que Chile, pero el enchufe tipo F es redondo con dos patas.
+
++ Mein Handy hängt an der Steckdose.
+G: **hängen an** + dativo = estar conectado.
+O: «Cargar el celular» = **das Handy aufladen**.
+
++ Im Zimmer gibt es nur eine Steckdose.
+G: **nur** va antes de lo que limita: **nur eine**.
+O: **die Mehrfachsteckdose** = zapatilla (alargador múltiple).
+
++ Ich muss morgen zum Amt.
+G: **zum** = zu dem; **zu** + dativo para ir a un lugar o institución.
+O: Oficinas comunes: **Ausländerbehörde, Finanzamt, Bürgeramt**.
+
++ Das Amt ist nur vormittags geöffnet.
+G: **geöffnet** = participio de **öffnen** como adjetivo; coloquial **offen** o **auf**.
+O: **Öffnungszeiten** = horario de atención.
+
++ Auf dem Amt muss man oft lange warten.
+G: **man** + modal **muss**; infinitivo **warten** al final.
+O: **die Wartenummer** = el número de espera.
+
++ Die Anmeldung für den Kurs ist online.
+G: **online** no se declina.
+O: **sich für einen Kurs anmelden** = inscribirse en un curso.
+
++ Bitte füllen Sie das Formular aus.
+G: Perfekt separable: **Ich habe das Formular ausgefüllt.**
+O: **in Druckbuchstaben** = con letra imprenta (pedido típico en formularios).
+
++ Ich verstehe dieses Formular nicht.
+G: **verstehen** es inseparable: **verstanden** en Perfekt.
+O: El lenguaje de formularios se llama **Amtsdeutsch**, difícil incluso para alemanes.
+
++ Unterschreiben Sie das Formular hier unten.
+G: **hier unten** = aquí abajo; **dort oben** = allá arriba.
+O: **Datum und Unterschrift** = fecha y firma.
+
++ Die Gebühr beträgt zwanzig Euro.
+G: **Gebühr** plural **Gebühren**; femenino.
+O: **die Rundfunkgebühr** = cuota obligatoria de radio/TV que pagan todos los hogares.
+
++ Für die Karte zahlt man keine Gebühr.
+G: **kein** femenino acusativo → **keine**.
+O: **kostenlos** = gratis (para cualquier cosa); **gebührenfrei** = sin comisión.
+
++ In der Umgebung gibt es viele Seen.
+G: **in der Umgebung** (dativo femenino).
+O: Famosos: **Wannsee** y **Müggelsee** cerca de Berlín.
+
++ Ich mag das Klima hier.
+G: **mögen**: ich **mag**, du **magst**, er **mag**; **möchte** es su Konjunktiv (quisiera).
+O: Pregunta: **Wie findest du das Klima hier?**
+
++ Die Landschaft in Bayern ist wunderschön.
+G: **Bayern** sin artículo (como la mayoría de regiones); gentilicio: **bayerisch**.
+O: Los **Alpen** están en el sur de Baviera.
+
++ Die Landschaft ist flach und grün.
+G: Ante sustantivo: **eine flache, grüne Landschaft**.
+O: **flach** también = superficial (conversación).
+
++ Die Pflanze braucht mehr Licht.
+G: **brauchen** + acusativo; **mehr** invariable.
+O: **Zimmerpflanze** = planta de interior.
+
++ Ich gieße die Pflanzen jeden Tag.
+G: **jeden Tag** acusativo masculino.
+O: **die Gießkanne** = la regadera.
+
++ Diese Pflanze wächst sehr schnell.
+G: **diese** = esta (femenino).
+O: **Unkraut** = maleza: **Unkraut vergeht nicht** (mala hierba nunca muere).
+
++ Das Gewitter war sehr laut.
+G: Präteritum de **sein** en narración.
+O: **Es donnert** = truena; **es blitzt** = relampaguea.
+
++ Rauchen schadet der Gesundheit.
+G: Dativo femenino **der Gesundheit**: no es genitivo aunque se vea igual.
+O: **Nichtraucher** = no fumador.
+
++ Auf deine Gesundheit!
+G: **deine** acusativo femenino.
+O: Al brindar en Alemania se mira a los ojos: dicen que si no, trae mala suerte.
+
++ Eine gesunde Ernährung ist wichtig.
+G: **gesund** comparativo **gesünder** (con umlaut, opcional).
+O: **ungesund** = poco saludable.
+
++ Die Ernährung von Kindern ist wichtig.
+G: **von Kindern**: **Kinder** en dativo plural ya termina en -n (no cambia).
+O: **Kinderernährung** como compuesto.
+
++ Sport stärkt die Muskeln.
+G: **stärken** regular: **stärkte, hat gestärkt**.
+O: **Muskeln aufbauen** = ganar masa muscular.
+
++ Im Winter ist meine Haut sehr trocken.
+G: **trocken** comparativo **trockener**.
+O: **die Creme** = la crema; **eincremen** = ponerse crema.
+
++ Die Sonne ist schlecht für die Haut.
+G: **schlecht für** + acusativo; **gut für**.
+O: **die Sonnencreme** = bloqueador.
+
++ Sie hat sehr helle Haut.
+G: **helle** acusativo femenino sin artículo.
+O: **dunkle Haut** = piel oscura; **blass** = pálido.
+
++ Ich habe die Buchung storniert.
+G: Perfekt **haben** + participio **storniert**.
+O: **die Stornierung** = la cancelación; **kostenlos stornierbar** = cancelación gratis.
+
++ Hier ist meine Buchungsnummer.
+G: **hier ist** para entregar algo: **Hier ist mein Pass.**
+O: También **Hier, bitte.**
+
++ Bitte schicken Sie mir eine Bestätigung.
+G: Imperativo formal: verbo primero + **Sie**.
+O: Más suave: **Könnten Sie mir bitte eine Bestätigung schicken?**
+
++ Die Bestätigung kommt per E-Mail.
+G: **kommen** = llegar (correo).
+O: **Bestätigungsmail** = correo de confirmación.
+
++ Wie lange dauert Ihr Aufenthalt?
+G: **wie lange** = cuánto tiempo.
+O: En la frontera: **Wie lange bleiben Sie?**
+
++ Wir wünschen Ihnen einen schönen Aufenthalt.
+G: **einen schönen** acusativo masculino (**-en**).
+O: Igual: **Wir wünschen Ihnen eine gute Reise.**
+
++ Die Rückfahrt dauert drei Stunden.
+G: **Stunden** plural **-n**.
+O: **Rückfahrkarte** = pasaje de ida y vuelta.
+
++ Auf der Rückfahrt habe ich geschlafen.
+G: **schlafen** irregular: **schlief, hat geschlafen**.
+O: **verschlafen** = quedarse dormido.
+
++ Die Rückfahrt ist am Sonntag.
+G: **sein** para eventos en el tiempo.
+O: **zurückfahren** = volver (en vehículo).
+
++ In der Zukunft möchte ich in Deutschland leben.
+G: Dos complementos con **in**: tiempo (**in der Zukunft**) y lugar (**in Deutschland**).
+O: **zukünftig** = futuro (adjetivo).
+
++ Niemand kennt die Zukunft.
+G: **niemand** no cambia, aunque en el habla aparece **niemanden** en acusativo.
+O: **niemand** (nadie) vs. **nichts** (nada).
+
++ Was planst du für die Zukunft?
+G: **planen** regular.
+O: **der Plan** / **die Pläne**.
+
++ Das gehört zur Vergangenheit.
+G: **gehören** sin **zu** + dativo = pertenecer a alguien; con **zu** = formar parte.
+O: **vergangen** = pasado (adjetivo): **letzte Woche / vergangene Woche**.
+
++ In der Vergangenheit war alles anders.
+G: **alles** singular neutro → verbo singular.
+O: **früher** = antes, antiguamente: **Früher war alles besser.**
+
++ Wir lernen aus der Vergangenheit.
+G: **aus** + dativo femenino **der**.
+O: **aus Fehlern lernen** = aprender de los errores.
+
++ In diesem Zeitraum ist das Büro geschlossen.
+G: Inversión: **ist das Büro**.
+O: **Betriebsferien** = vacaciones colectivas de la empresa.
+
++ Der Zeitraum ist zu kurz für das Projekt.
+G: Orden: **zu kurz** + **für das Projekt**.
+O: **knapp** = justo (de tiempo).
+
++ In welchem Zeitraum sind Sie im Urlaub?
+G: **im Urlaub** (dativo) = de vacaciones; **in den Urlaub fahren** = irse de vacaciones.
+O: **Urlaub** (vacaciones del trabajo) vs. **Ferien** (vacaciones escolares).
+
++ Alle Zutaten sind frisch.
+G: Con artículo: **alle die Zutaten** no se usa; **alle Zutaten** o **die ganzen Zutaten**.
+O: **frisch** también = recién: **frisch gestrichen** = recién pintado.
+
++ Welche Zutaten brauchen wir für die Suppe?
+G: **welche** plural = cuáles.
+O: **die Einkaufsliste** = lista de compras.
+
++ Das Gericht ist typisch für Bayern.
+G: **typisch** sin terminación tras **sein**.
+O: Plato típico bávaro: **Schweinsbraten mit Knödeln**.
+
++ Mein Lieblingsgericht ist Lasagne.
+G: **Lasagne** femenino (**die Lasagne**).
+O: **Lieblingsessen** también es común.
+
++ Das Restaurant hat viele vegetarische Gerichte.
+G: **vegetarisch** ante sustantivo plural sin artículo → **-e**.
+O: **fleischlos** = sin carne.
+
++ Der Stoff ist sehr weich.
+G: **weich** comparativo **weicher**.
+O: **weich gekocht** = huevo a la copa.
+
++ Der Stoff ist aus Baumwolle.
+G: **aus** + material sin artículo.
+O: **100 % Baumwolle** en etiquetas.
+
++ Für das Kleid brauche ich zwei Meter Stoff.
+G: **Für das Kleid** en posición 1 → **brauche ich**.
+O: **das Kleid** (vestido) vs. **die Kleidung** (ropa) vs. **die Kleider** (ropa, coloquial).
+
++ Sie interessiert sich sehr für Mode.
+G: Perfekt: **Sie hat sich für Mode interessiert.**
+O: **interessant** (que interesa) vs. **interessiert** (que tiene interés).
+
++ Die Mode ändert sich jedes Jahr.
+G: **jedes Jahr** acusativo neutro.
+O: **modisch** = a la moda.
+
++ Lange Mäntel sind wieder in Mode.
+G: **in Mode** sin artículo (expresión fija).
+O: **aus der Mode** = pasado de moda.
+
++ Du musst jetzt entscheiden.
+G: **entscheiden** irregular: **entschied, hat entschieden**.
+O: **die Entscheidung** = la decisión.
+
++ Ich kann mich nicht entscheiden.
+G: Con pronombre reflexivo y modal: modal (2) + reflexivo + **nicht** + infinitivo (final).
+O: «No sé qué elegir» también: **Ich weiß nicht, was ich nehmen soll.**
+
++ Sie verdient gut.
+G: **gut** como adverbio, sin terminación.
+O: **Gutverdiener** = persona de buen sueldo.
+
++ Vermisst du Chile?
+G: Respuesta: **Ja, ich vermisse Chile sehr.**
+O: Lo que se extraña: **das Essen, die Familie, das Meer**.
+
++ Hier ist Rauchen nicht erlaubt.
+G: **hier** en posición 1 → inversión **ist Rauchen**.
+O: **Rauchverbot** = prohibición de fumar.
+
++ Ich möchte mein Deutsch verbessern.
+G: Perfekt: **Ich habe mein Deutsch verbessert.**
+O: **die Verbesserung** = la mejora / corrección.
+
++ Wie kann ich meine Aussprache verbessern?
+G: **meine** acusativo femenino.
+O: Consejo: **laut lesen und nachsprechen** (leer en voz alta y repetir).
+
++ Kannst du den Mann beschreiben?
+G: **Mann** masculino → acusativo **den**.
+O: Para describir: **Er ist groß, hat kurze Haare und trägt eine Brille.**
+
++ Beschreib mir deine Wohnung.
+G: **deine** acusativo femenino.
+O: Respuesta típica: **Sie hat drei Zimmer, eine Küche und ein Bad.**
+
++ Das ist schwer zu beschreiben.
+G: Sin **zu** no funciona: *schwer beschreiben*.
+O: **unbeschreiblich** = indescriptible.
+
++ Ich empfehle dir dieses Buch.
+G: **empfehlen**: ich **empfehle**, du **empfiehlst**.
+O: **empfehlenswert** = recomendable.
+
++ Was empfehlen Sie heute?
+G: **empfehlen** con **Sie** = forma de infinitivo.
+O: **Was können Sie empfehlen?** también.
+
++ Wir müssen mehr Geld sparen.
+G: **mehr Geld** = más dinero; **weniger Geld** = menos.
+O: **sparsam** = ahorrativo.
+
++ Ich spare für ein neues Auto.
+G: **neues** acusativo neutro tras **ein**.
+O: **das Sparkonto** = cuenta de ahorro.
+
++ Mit dem Rad spart man viel Geld.
+G: **man** + 3.ª persona singular.
+O: **mit dem Rad fahren** = andar en bici.
+
++ Wie viel willst du ausgeben?
+G: **wie viel** se escribe separado.
+O: **Ausgaben** = gastos.
+
++ Ich gebe zu viel Geld für Kleidung aus.
+G: **zu viel** + sustantivo singular; **zu viele** + plural.
+O: **Kleidung** es colectivo singular.
+
++ Im Urlaub haben wir viel ausgegeben.
+G: **im Urlaub** en posición 1 → **haben wir**.
+O: Español «gastamos» = Perfekt alemán.
+
++ Der Chef ist mit dem Ergebnis zufrieden.
+G: **das Ergebnis** neutro → dativo **dem**.
+O: **Chef** se pronuncia «shef».
+
++ Ich bin mit meiner Wohnung zufrieden.
+G: El complemento con **mit** suele ir antes del adjetivo.
+O: **die Zufriedenheit** = la satisfacción.
+
++ Sind Sie mit dem Service zufrieden?
+G: **der Service** masculino (también neutro en Austria).
+O: **Kundenservice** = atención al cliente.
+
++ Sei bitte ehrlich zu mir.
+G: **bitte** puede ir en el medio de la frase.
+O: **die Ehrlichkeit** = la honestidad.
+
++ Er ist ein ehrlicher Mensch.
+G: **ehrlich** declinado → **ehrlicher** (nominativo masculino tras **ein**).
+O: **unehrlich** = deshonesto.
+
++ Ich bin neugierig auf das Ergebnis.
+G: **das Ergebnis** acusativo neutro tras **auf**.
+O: **Ich bin gespannt!** = ¡qué ganas de saber! (más común).
+
++ Kinder sind sehr neugierig.
+G: **sehr** + adjetivo.
+O: **die Neugier(de)** = la curiosidad.
+
++ Sei nicht so neugierig!
+G: **so** + adjetivo en reproches: **Sei nicht so laut!**
+O: Tono de reproche suave.
+
++ Sie arbeitet seit zwei Jahren selbstständig.
+G: **selbstständig** aquí es adverbio (modo de trabajar).
+O: **die Selbstständigkeit** = el trabajo independiente.
+
++ Er macht sich bald selbstständig.
+G: **sich … machen** + adjetivo: **sich nützlich machen** (ser útil).
+O: **Gründer** = fundador (de una empresa).
+
++ Die Kinder werden immer selbstständiger.
+G: **werden** conjugado en plural: **werden**.
+O: Palabra larga con **-st-st-**: se pronuncia «sélpst-shtendij».
+
++ Ist das wirklich notwendig?
+G: **wirklich** antes del adjetivo para enfatizar.
+O: Tono: puede sonar a queja si se enfatiza **wirklich**.
+
++ Für das Visum ist ein Pass notwendig.
+G: **ein Pass** nominativo (es el sujeto).
+O: **gültig** = válido: **ein gültiger Pass**.
+
++ Das ist nicht notwendig, danke.
+G: **danke** separado por coma.
+O: Más coloquial: **Nicht nötig, danke!**
+
++ Ist es möglich, den Termin zu verschieben?
+G: **den Termin** acusativo masculino.
+O: Más simple: **Kann ich den Termin verschieben?**
+
++ So schnell wie möglich, bitte.
+G: Frase sin verbo en contexto de petición.
+O: **so bald wie möglich** = lo antes posible.
+
++ Alles ist möglich.
+G: **möglich** sin terminación.
+O: **unmöglich** = imposible.
+
++ Ich bin von dem Film enttäuscht.
+G: **von dem** puede contraerse: **vom Film**.
+O: **die Enttäuschung** = la decepción.
+
++ Die Fans sind enttäuscht vom Ergebnis.
+G: **sind** plural por **Fans**.
+O: **enttäuscht sein über** + acusativo también es posible.
+
++ Meine Eltern sind stolz auf mich.
+G: **stolz** no cambia tras **sein**.
+O: **der Stolz** = el orgullo.
+
++ Ich bin stolz auf dich.
+G: **dich** (acusativo), no *dir*.
+O: Se dice a niños, amigos, pareja.
+
++ Er ist stolz auf seine Arbeit.
+G: **seine** = su (de él).
+O: **stolz wie ein Pfau** = orgulloso como un pavo real.
+
++ Ich arbeite in der Datenwissenschaft.
+G: **in der** + campo de trabajo.
+O: **Datenanalyse** = análisis de datos.
+
++ Datenwissenschaft verbindet Statistik und Programmierung.
+G: **verbinden** irregular: **verband, hat verbunden**.
+O: **die Verbindung** = la conexión.
+
++ Er ist Datenwissenschaftler bei einer Bank.
+G: **bei einer** dativo femenino.
+O: Cargo: **Data Scientist** suele mantenerse en inglés en avisos.
+
++ Sie arbeitet als Datenwissenschaftlerin.
+G: Sustantivo femenino con **-in**.
+O: En plural mixto: **Datenwissenschaftler:innen** (lenguaje inclusivo).
+
++ Die Datenwissenschaftlerin präsentiert ihre Ergebnisse.
+G: **präsentieren** regular en **-ieren**.
+O: **die Präsentation** = la presentación.
+
++ Die Daten sind unvollständig.
+G: **un-** + **vollständig** (completo).
+O: **vollständig** = completo.
+
++ Wir sammeln die Daten jeden Tag.
+G: **sammeln** regular: **sammelte, hat gesammelt**.
+O: **sammeln** también = coleccionar.
+
++ Der Datensatz hat zehntausend Zeilen.
+G: **die Zeile** femenino; plural **Zeilen**.
+O: **die Spalte** = columna.
+
++ Jeder Datensatz hat eine eindeutige ID.
+G: **eine eindeutige** acusativo femenino.
+O: **eindeutig** también = claro, evidente.
+
++ Die Daten liegen in einer Datenbank.
+G: **in einer** dativo femenino.
+O: **speichern** = guardar datos.
+
++ Ich habe keinen Zugriff auf die Datenbank.
+G: **keinen** acusativo masculino.
+O: **Zugriffsrechte** = permisos de acceso.
+
++ Die Tabelle hat zu viele Spalten.
+G: **Spalten** plural.
+O: **die Tabelle** = tabla y planilla.
+
++ Schick mir bitte die Tabelle als CSV.
+G: **als** + formato sin artículo.
+O: También **als PDF, als Excel-Datei**.
+
++ Diese Spalte enthält das Datum.
+G: **diese** femenino.
+O: Plural de **Datum** (fecha): **Daten**.
+
++ Wir fügen eine neue Spalte hinzu.
+G: Perfekt: **hinzugefügt**.
+O: **hinzufügen** (añadir) vs. **einfügen** (insertar / pegar).
+
++ Lösch bitte die leeren Zeilen.
+G: Imperativo **Lösch!** o **Lösche!**
+O: **Entf** = tecla Supr en teclado alemán.
+
++ Die erste Zeile enthält die Überschriften.
+G: **enthält** 3.ª persona con umlaut.
+O: **der Header** también se usa.
+
++ Der Wert fehlt in vielen Zeilen.
+G: **fehlen** sin dativo = faltar en algún lugar.
+O: **NaN** se lee igual.
+
++ Der Median des Einkommens ist gestiegen.
+G: **des** genitivo neutro.
+O: **das Medianeinkommen** = ingreso mediano.
+
++ Die Standardabweichung ist sehr groß.
+G: **sehr groß** predicativo.
+O: **σ** se lee «sigma».
+
++ Die Verteilung ist schief.
+G: **schief** comparativo **schiefer**.
+O: **Der Turm von Pisa ist schief.**
+
++ Die Daten folgen einer Normalverteilung.
+G: **einer** dativo femenino.
+O: **Gaußsche Glockenkurve** = campana de Gauss.
+
++ Die Wahrscheinlichkeit ist gering.
+G: **gering** comparativo **geringer**.
+O: **höchstwahrscheinlich** = muy probablemente.
+
++ Die Stichprobe ist zu klein.
+G: **zu klein** = demasiado pequeña.
+O: **der Stichprobenumfang** = tamaño de muestra.
+
++ Wir ziehen eine zufällige Stichprobe.
+G: **ziehen** irregular: **zog, hat gezogen**.
+O: **zufällig** = aleatorio y casual.
+
++ Statistik ist die Basis meiner Arbeit.
+G: **meiner** genitivo femenino.
+O: **die Grundlage** es sinónimo de **Basis**.
+
++ Wir testen die Hypothese.
+G: **testen** regular.
+O: **Nullhypothese** = hipótesis nula.
+
++ Die Daten bestätigen unsere Hypothese nicht.
+G: **unsere** acusativo femenino.
+O: **bestätigen** inseparable.
+
++ Korrelation ist keine Kausalität.
+G: Sin artículo = conceptos generales.
+O: **korrelieren** = correlacionar.
+
++ Wir nutzen eine lineare Regression.
+G: **linear** declinado → **lineare**.
+O: **logistische Regression** = regresión logística.
+
++ Die Regression erklärt siebzig Prozent der Varianz.
+G: **erklären** + acusativo.
+O: **R²** se lee «R-Quadrat».
+
++ Das Modell sagt den Umsatz voraus.
+G: **den Umsatz** acusativo masculino.
+O: **die Voraussage** = la predicción.
+
++ Wir vergleichen zwei Modelle.
+G: **zwei Modelle** acusativo plural.
+O: **der Vergleich** = la comparación.
+
++ Maschinelles Lernen braucht viele Daten.
+G: **viele** plural.
+O: **Deep Learning** se dice igual.
+
++ Künstliche Intelligenz verändert viele Branchen.
+G: **viele Branchen** acusativo plural.
+O: **Branche** se pronuncia «bránshe».
+
++ Die künstliche Intelligenz schreibt erste Entwürfe.
+G: **Die künstliche** nominativo femenino con artículo.
+O: **der erste Entwurf** = el primer borrador.
+
++ Der Algorithmus ist sehr schnell.
+G: **der** masculino.
+O: **algorithmisch** = algorítmico.
+
++ Wir haben einen besseren Algorithmus gefunden.
+G: **finden** irregular: **fand, gefunden**.
+O: **besser** no se usa con **mehr**.
+
++ Die Vorhersage war ziemlich genau.
+G: **war** Präteritum.
+O: **ungenau** = impreciso.
+
++ Die Vorhersage für morgen ist Regen.
+G: **für morgen** = para mañana.
+O: **Laut Wetterbericht…** = según el pronóstico.
+
++ Die Genauigkeit liegt bei neunzig Prozent.
+G: **bei** + dativo.
+O: **neunzig** sin **c**.
+
++ Wir müssen die Genauigkeit verbessern.
+G: **die** acusativo femenino.
+O: **erhöhen** = aumentar (también sirve).
+
++ Der Fehler ist kleiner geworden.
+G: **kleiner** comparativo.
+O: **geworden** (de werden) vs. **worden** (pasiva).
+
++ Ich habe einen Fehler im Code gefunden.
+G: **im** = in dem.
+O: **Fehlermeldung** = mensaje de error.
+
++ Diese Variable ist nicht wichtig.
+G: **nicht** + adjetivo.
+O: **unwichtig** = irrelevante.
+
++ Die Zielvariable ist der Umsatz.
+G: **das Ziel** + **Variable** → femenino.
+O: **Target** también se usa.
+
++ Wir brauchen bessere Merkmale.
+G: **Merkmal** neutro; plural **-e**.
+O: **merken** = notar → **Merkmal** = rasgo que se nota.
+
++ Das Alter ist ein wichtiges Merkmal.
+G: **ein wichtiges** nominativo neutro.
+O: **das Alter** también = la vejez.
+
++ Die Trainingsdaten sind sauber.
+G: **sauber** sin terminación.
+O: **Datenqualität** = calidad de datos.
+
++ Wir brauchen mehr Trainingsdaten.
+G: **brauchen** + acusativo.
+O: **weniger** = menos.
+
++ Wir prüfen das Modell mit Testdaten.
+G: **prüfen** regular.
+O: **der Testdatensatz** = conjunto de prueba.
+
++ Auf den Testdaten ist das Modell schlechter.
+G: **schlechter** comparativo de **schlecht**.
+O: Señal de overfitting.
+
++ Das Modell zeigt eine Überanpassung.
+G: **zeigen** + acusativo.
+O: **Unteranpassung** = underfitting.
+
++ Mehr Daten helfen gegen Überanpassung.
+G: **helfen** sin dativo aquí.
+O: **Regularisierung** = regularización.
+
++ Das Diagramm zeigt den Trend.
+G: **den** acusativo masculino.
+O: **der Aufwärtstrend** = tendencia al alza.
+
++ Ich erstelle ein Diagramm für die Präsentation.
+G: **erstellen** inseparable (**er-**).
+O: **das Balkendiagramm** = gráfico de barras.
+
++ Kannst du die Grafik größer machen?
+G: **größer** comparativo de **groß**.
+O: **kleiner machen** = achicar.
+
++ Die Grafik ist schwer zu lesen.
+G: **zu lesen** con **zu**.
+O: **übersichtlich** = claro, fácil de leer.
+
++ Die Auswertung dauert eine Woche.
+G: **eine Woche** acusativo.
+O: **auswerten** separable.
+
++ Die Auswertung der Umfrage ist fertig.
+G: **der Umfrage** genitivo femenino.
+O: **die Umfrage** = encuesta.
+
++ Die Analyse zeigt ein klares Muster.
+G: **ein klares** acusativo neutro.
+O: **analysieren** = analizar.
+
++ Ich schicke dir die Analyse morgen.
+G: **dir** dativo.
+O: **morgen früh** = mañana en la mañana.
+
++ Ich sehe ein Muster in den Daten.
+G: **in den** dativo plural.
+O: **erkennen** = reconocer (un patrón).

@@ -5,23 +5,28 @@
 - **das Ziel** = la meta, el objetivo. **erreichen** = alcanzar, lograr.
 
 ## Gramática
-- **das Ziel** neutro → **unser** (acusativo igual).
-- Modal + infinitivo final.
+- **das Ziel** es neutro: en acusativo el posesivo queda igual (**unser**).
+- Modal **wollen** en posición 2 e infinitivo al final.
+- **erreichen** lleva objeto directo (acusativo), sin preposición.
 
 ## Ojo
-- **erreichen** tiene tres usos: lograr una meta, alcanzar un tren, contactar a alguien.
+- **erreichen** tiene tres usos frecuentes: lograr una meta, alcanzar un tren y contactar a alguien.
+- *unser Ziel zu erreichen* solo con otra estructura (**Wir versuchen, unser Ziel zu erreichen**); tras un modal no va **zu**.
 
 @ Ich erreiche dich am besten per Handy.
 **Literal:** «Yo te alcanzo lo mejor por celular.»
 
 ## Palabra por palabra
-- **erreichen** = contactar. **am besten** = mejor.
+- **erreichen** = contactar. **am besten** = de la mejor manera. **per Handy** = por celular.
 
 ## Gramática
-- **erreichen** + acusativo (**dich**).
+- **erreichen** + acusativo: **dich**.
+- **am besten** = superlativo de **gut** como adverbio.
+- **per** + medio sin artículo: **per Handy, per E-Mail, per Post**.
 
 ## Ojo
-- La frase dice «la mejor forma de contactarte»; para «contactarme»: **Du erreichst mich am besten per Handy.**
+- La frase dice «la mejor forma de contactarte a ti». Para «contactarme a mí»: **Du erreichst mich am besten per Handy.**
+- **erreichbar sein** = estar localizable.
 
 @ Wir haben den Zug gerade noch erreicht.
 **Literal:** «Nosotros hemos el tren justo todavía alcanzado.»
@@ -30,22 +35,26 @@
 - **gerade noch** = justo a tiempo, por poco.
 
 ## Gramática
-- Perfekt **erreicht** (sin ge- por **er-**).
+- Perfekt **erreicht** sin **ge-** por el prefijo inseparable **er-**.
+- **gerade noch** va antes del participio.
 
 ## Ojo
-- Perder el tren: **den Zug verpassen**.
+- Lo contrario: **den Zug verpassen** (perder el tren).
+- **gerade** solo = justo ahora; **gerade noch** = por los pelos.
 
 @ Wie viel kann man in dem Job verdienen?
 **Literal:** «¿Cuánto puede uno en el trabajo ganar?»
 
 ## Palabra por palabra
-- **verdienen** = ganar (dinero).
+- **verdienen** = ganar (dinero). **der Job** = el trabajo.
 
 ## Gramática
+- **man** + modal + infinitivo al final.
 - **in dem** sin contraer (**im**) para señalar «ese» trabajo concreto.
 
 ## Ojo
 - Ganar dinero = **verdienen**; ganar un juego = **gewinnen**.
+- Preguntar el sueldo directamente puede sonar indiscreto en Alemania.
 
 @ Sie verdient gut.
 **Literal:** «Ella gana bien.»
@@ -54,22 +63,25 @@
 - **gut** = bien.
 
 ## Gramática
-- Sin objeto: **gut verdienen**.
+- **verdienen** sin objeto: **gut/schlecht verdienen**.
+- **gut** como adverbio, sin terminación.
 
 ## Ojo
-- **verdienen** también = merecer: **Das hast du verdient!**
+- **verdienen** también = merecer: **Das hast du verdient!** (¡te lo mereces!).
+- **Gutverdiener** = persona de buen sueldo.
 
 @ Er verdient sein Geld als Taxifahrer.
 **Literal:** «Él gana su dinero como taxista.»
 
 ## Palabra por palabra
-- **als** = como (rol).
+- **als** = como (rol). **der Taxifahrer** = el taxista.
 
 ## Gramática
 - **als** + profesión sin artículo.
+- **sein Geld** acusativo neutro.
 
 ## Ojo
-- «Ganarse la vida» = **sein Geld verdienen**.
+- «Ganarse la vida» = **sein Geld verdienen** o **seinen Lebensunterhalt verdienen**.
 
 @ Ich werde dich vermissen.
 **Literal:** «Yo voy a te extrañar.»
@@ -78,11 +90,11 @@
 - **werde** = voy a (futuro). **vermissen** = extrañar.
 
 ## Gramática
-- Futuro I: **werden** + infinitivo final.
-- **vermissen** + acusativo: la persona extrañada es objeto directo.
+- Futuro I: **werden** conjugado + infinitivo al final.
+- **vermissen** + acusativo: la persona extrañada es objeto directo (**dich**).
 
 ## Ojo
-- Alternativa: **Du wirst mir fehlen** (dativo con **fehlen**).
+- Alternativa muy común: **Du wirst mir fehlen** (con **fehlen**, la persona extrañada es sujeto y yo voy en dativo).
 
 @ Ich vermisse meine Familie.
 **Literal:** «Yo extraño mi familia.»
@@ -91,10 +103,12 @@
 - **meine Familie** = mi familia.
 
 ## Gramática
-- Sin «a» personal: el alemán no la tiene.
+- Acusativo femenino **meine** (igual al nominativo).
+- El alemán no tiene «a» personal: nada de preposición.
 
 ## Ojo
 - *Ich vermisse zu meiner Familie* no existe.
+- **das Heimweh** = nostalgia de casa.
 
 @ Vermisst du Chile?
 **Literal:** «¿Extrañas tú Chile?»
@@ -103,10 +117,13 @@
 - **vermisst** = extrañas.
 
 ## Gramática
-- Raíz en **-ss**: du **vermisst**.
+- Raíz en **-ss**: **du vermisst** (solo se añade -t).
+- Pregunta sí/no: verbo primero.
+- Respuesta: **Ja, ich vermisse Chile sehr.**
 
 ## Ojo
-- **Chile** sin artículo (neutro).
+- **Chile** sin artículo; se pronuncia «chíle» con **ch** suave o «tshíle».
+- Lo que se extraña: **das Essen, die Familie, das Meer**.
 
 @ Meine Eltern wollen es nicht erlauben.
 **Literal:** «Mis padres quieren lo no permitir.»
@@ -115,11 +132,11 @@
 - **erlauben** = permitir.
 
 ## Gramática
-- **es** (pronombre) va pronto; **nicht** antes del infinitivo.
-- **erlauben** + dativo persona + acusativo cosa: **Sie erlauben es mir nicht.**
+- El pronombre **es** va justo después del verbo conjugado; **nicht** antes del infinitivo.
+- **erlauben** + dativo (persona) + acusativo (cosa): **Sie erlauben es mir nicht.**
 
 ## Ojo
-- **die Erlaubnis** = el permiso.
+- **die Erlaubnis** = el permiso; **verbieten** = prohibir.
 
 @ Hier ist Rauchen nicht erlaubt.
 **Literal:** «Aquí es fumar no permitido.»
@@ -128,10 +145,13 @@
 - **erlaubt** = permitido.
 
 ## Gramática
-- **sein** + participio = estado (Zustandspassiv).
+- **sein** + participio = estado (pasiva de estado).
+- **Rauchen** sustantivado = sujeto.
+- **hier** en posición 1 → inversión **ist Rauchen**.
 
 ## Ojo
 - Cartel típico: **Rauchen verboten**.
+- **Rauchverbot** = prohibición de fumar.
 
 @ Erlauben Sie, dass ich mich setze?
 **Literal:** «¿Permite usted, que yo me siento?»
@@ -140,10 +160,11 @@
 - **sich setzen** = sentarse.
 
 ## Gramática
-- **dass** manda el verbo al final; reflexivo **mich** tras el sujeto.
+- **dass** manda el verbo al final (**setze**); reflexivo **mich** justo tras el sujeto.
 
 ## Ojo
-- Muy formal; cotidiano: **Darf ich mich setzen?** o **Ist hier noch frei?**
+- Es muy formal. Cotidiano: **Darf ich mich setzen?** o **Ist hier noch frei?**
+- **sich setzen** (acción) vs. **sitzen** (estado).
 
 @ Ich möchte mein Deutsch verbessern.
 **Literal:** «Yo quisiera mi alemán mejorar.»
@@ -153,21 +174,24 @@
 
 ## Gramática
 - **das Deutsch** neutro → **mein**.
+- **besser** → **verbessern** (prefijo **ver-**).
+- Perfekt: **Ich habe mein Deutsch verbessert.**
 
 ## Ojo
-- **besser** → **verbessern**. Reflexivo: **Ich verbessere mich** = mejoro (yo mismo).
+- **verbessern** también = corregir: **Bitte verbessere mich!**
+- **die Verbesserung** = la mejora / corrección.
 
 @ Die Firma will ihre Produkte verbessern.
 **Literal:** «La empresa quiere sus productos mejorar.»
 
 ## Palabra por palabra
-- **die Firma** = la empresa.
+- **die Firma** = la empresa. **das Produkt** → **Produkte**.
 
 ## Gramática
-- **ihre** = sus (de ella, la empresa).
+- **ihre** = sus (de ella, la empresa). El posesivo sigue al poseedor femenino.
 
 ## Ojo
-- El posesivo sigue al poseedor (**die Firma** → **ihre**).
+- *seine Produkte* sería incorrecto: **Firma** es femenino.
 
 @ Wie kann ich meine Aussprache verbessern?
 **Literal:** «¿Cómo puedo yo mi pronunciación mejorar?»
@@ -176,10 +200,12 @@
 - **die Aussprache** = la pronunciación.
 
 ## Gramática
-- W-pregunta + modal.
+- W-pregunta + modal; infinitivo al final.
+- **meine** acusativo femenino.
 
 ## Ojo
-- **aussprechen** = pronunciar.
+- **aussprechen** = pronunciar. **Aussprache** también = conversación sincera para aclarar algo.
+- Consejo: **laut lesen und nachsprechen** (leer en voz alta y repetir).
 
 @ Kannst du den Mann beschreiben?
 **Literal:** «¿Puedes tú al hombre describir?»
@@ -188,22 +214,27 @@
 - **beschreiben** = describir.
 
 ## Gramática
-- Acusativo **den Mann**.
+- Acusativo **den Mann** (sin «a» personal).
+- Inseparable: Perfekt **hat beschrieben**.
+- **Mann** masculino → acusativo **den**.
 
 ## Ojo
-- Inseparable: Perfekt **beschrieben**.
+- **die Beschreibung** = la descripción.
+- Para describir: **Er ist groß, hat kurze Haare und trägt eine Brille.**
 
 @ Beschreib mir deine Wohnung.
 **Literal:** «Describe me tu departamento.»
 
 ## Palabra por palabra
-- **beschreib** = describe.
+- **beschreib** = describe (imperativo).
 
 ## Gramática
-- Imperativo + dativo **mir** + acusativo.
+- Imperativo **du** sin pronombre; dativo **mir** + acusativo **deine Wohnung**.
+- **deine** acusativo femenino.
 
 ## Ojo
-- **Beschreibe** también correcto (más formal).
+- También **Beschreibe…** (más formal, escrito).
+- Respuesta típica: **Sie hat drei Zimmer, eine Küche und ein Bad.**
 
 @ Das ist schwer zu beschreiben.
 **Literal:** «Eso es difícil de describir.»
@@ -212,10 +243,12 @@
 - **schwer** = difícil.
 
 ## Gramática
-- **sein** + adjetivo + **zu** + infinitivo.
+- **sein** + adjetivo + **zu** + infinitivo = «es difícil/fácil de hacer».
+- Sin **zu** no funciona: *schwer beschreiben*.
 
 ## Ojo
-- Igual: **leicht zu verstehen**.
+- Igual: **leicht zu verstehen, schwer zu sagen**.
+- **unbeschreiblich** = indescriptible.
 
 @ Können Sie mir ein Restaurant empfehlen?
 **Literal:** «¿Puede usted me un restaurante recomendar?»
@@ -224,10 +257,11 @@
 - **empfehlen** = recomendar.
 
 ## Gramática
-- **empfehlen** + dativo (**mir**) + acusativo.
+- **empfehlen** + dativo (**mir**) + acusativo (**ein Restaurant**).
+- Irregular: **du empfiehlst**, Perfekt **empfohlen**.
 
 ## Ojo
-- Irregular: **du empfiehlst**, Perfekt **empfohlen**.
+- Más cortés: **Könnten Sie…?**
 
 @ Ich empfehle dir dieses Buch.
 **Literal:** «Yo recomiendo te este libro.»
@@ -236,10 +270,12 @@
 - **dieses Buch** = este libro.
 
 ## Gramática
-- Dativo antes de acusativo sustantivo.
+- Pronombre dativo antes del sustantivo acusativo.
+- **empfehlen**: ich **empfehle**, du **empfiehlst**.
 
 ## Ojo
 - **die Empfehlung** = la recomendación.
+- **empfehlenswert** = recomendable.
 
 @ Was empfehlen Sie heute?
 **Literal:** «¿Qué recomienda usted hoy?»
@@ -248,10 +284,12 @@
 - **heute** = hoy.
 
 ## Gramática
-- Pregunta con **Sie**.
+- W-pregunta con **Sie**.
+- **empfehlen** con **Sie** = forma de infinitivo.
 
 ## Ojo
-- Típico en restaurantes.
+- Típico al mesero. Plato del día: **das Tagesgericht**.
+- **Was können Sie empfehlen?** también.
 
 @ Wir müssen mehr Geld sparen.
 **Literal:** «Nosotros debemos más dinero ahorrar.»
@@ -260,10 +298,12 @@
 - **sparen** = ahorrar.
 
 ## Gramática
-- Modal + infinitivo final.
+- Modal + infinitivo final; **mehr** sin declinar.
+- **mehr Geld** = más dinero; **weniger Geld** = menos.
 
 ## Ojo
-- **die Sparkasse** = caja de ahorros.
+- **die Sparkasse** = caja de ahorros (banco).
+- **sparsam** = ahorrativo.
 
 @ Ich spare für ein neues Auto.
 **Literal:** «Yo ahorro para un nuevo auto.»
@@ -272,10 +312,12 @@
 - **sparen für** = ahorrar para.
 
 ## Gramática
-- **für** + acusativo neutro **ein neues**.
+- **für** + acusativo neutro: **ein neues**.
+- **neues** acusativo neutro tras **ein**.
 
 ## Ojo
-- También **auf etwas sparen**.
+- También **auf etwas sparen**: **Ich spare auf ein Auto.**
+- **das Sparkonto** = cuenta de ahorro.
 
 @ Mit dem Rad spart man viel Geld.
 **Literal:** «Con la bici ahorra uno mucho dinero.»
@@ -285,9 +327,11 @@
 
 ## Gramática
 - Inversión; **man spart**.
+- **man** + 3.ª persona singular.
 
 ## Ojo
 - **Rad** también = rueda.
+- **mit dem Rad fahren** = andar en bici.
 
 @ Wie viel willst du ausgeben?
 **Literal:** «¿Cuánto quieres tú gastar?»
@@ -296,10 +340,13 @@
 - **ausgeben** = gastar.
 
 ## Gramática
-- Separable, al final en infinitivo.
+- Separable, junto al final en infinitivo.
+- **wie viel** se escribe separado.
 
 ## Ojo
-- Gastar dinero = **ausgeben**; gastar algo usado = **verbrauchen**.
+- Gastar dinero = **ausgeben**; gastar energía/agua = **verbrauchen**.
+- **einen ausgeben** = invitar un trago.
+- **Ausgaben** = gastos.
 
 @ Ich gebe zu viel Geld für Kleidung aus.
 **Literal:** «Yo doy demasiado dinero para ropa afuera.»
@@ -310,9 +357,11 @@
 ## Gramática
 - Separable: **gebe … aus**.
 - **ausgeben für** + acusativo = gastar en.
+- **zu viel** + sustantivo singular; **zu viele** + plural.
 
 ## Ojo
 - «Gastar en» = **für**, no *in*.
+- **Kleidung** es colectivo singular.
 
 @ Im Urlaub haben wir viel ausgegeben.
 **Literal:** «En las vacaciones hemos nosotros mucho gastado.»
@@ -322,9 +371,11 @@
 
 ## Gramática
 - Participio separable: **aus-ge-geben**.
+- **im Urlaub** en posición 1 → **haben wir**.
 
 ## Ojo
 - **viel** sin objeto = mucho.
+- Español «gastamos» = Perfekt alemán.
 
 @ Der Chef ist mit dem Ergebnis zufrieden.
 **Literal:** «El jefe está con el resultado satisfecho.»
@@ -334,9 +385,12 @@
 
 ## Gramática
 - **zufrieden mit** + dativo.
+- El adjetivo queda al final tras el complemento.
+- **das Ergebnis** neutro → dativo **dem**.
 
 ## Ojo
 - «Conforme con» = **zufrieden mit**.
+- **Chef** se pronuncia «shef».
 
 @ Ich bin mit meiner Wohnung zufrieden.
 **Literal:** «Yo estoy con mi departamento satisfecho.»
@@ -346,9 +400,11 @@
 
 ## Gramática
 - **mit** + dativo femenino → **meiner**.
+- El complemento con **mit** suele ir antes del adjetivo.
 
 ## Ojo
-- El adjetivo va al final tras el complemento.
+- **unzufrieden** = insatisfecho.
+- **die Zufriedenheit** = la satisfacción.
 
 @ Sind Sie mit dem Service zufrieden?
 **Literal:** «¿Está usted con el servicio satisfecho?»
@@ -357,10 +413,12 @@
 - **der Service** = el servicio.
 
 ## Gramática
-- Pregunta formal.
+- Pregunta formal; **mit dem** dativo.
+- **der Service** masculino (también neutro en Austria).
 
 ## Ojo
 - Encuestas: **Wie zufrieden sind Sie?**
+- **Kundenservice** = atención al cliente.
 
 @ Sei bitte ehrlich zu mir.
 **Literal:** «Sé por favor sincero a mí.»
@@ -370,9 +428,11 @@
 
 ## Gramática
 - **ehrlich zu** + dativo: **zu mir**.
+- **bitte** puede ir en el medio de la frase.
 
 ## Ojo
 - «Sincero conmigo» = **zu mir**, no *mit mir*.
+- **die Ehrlichkeit** = la honestidad.
 
 @ Ehrlich gesagt, ich weiß es nicht.
 **Literal:** «Sinceramente dicho, yo sé lo no.»
@@ -381,11 +441,11 @@
 - **ehrlich gesagt** = sinceramente.
 
 ## Gramática
-- **ehrlich gesagt** con coma no cuenta como posición 1: la frase sigue con orden normal.
-- También posible: **Ehrlich gesagt weiß ich es nicht.**
+- Con coma, **ehrlich gesagt** queda fuera de la oración: orden normal.
+- Sin coma cuenta como posición 1: **Ehrlich gesagt weiß ich es nicht.**
 
 ## Ojo
-- **es** es necesario: *Ich weiß nicht* suena incompleto en escrito.
+- **es** es necesario en escrito: *Ich weiß nicht* suena incompleto.
 
 @ Er ist ein ehrlicher Mensch.
 **Literal:** «Él es un honesto ser humano.»
@@ -395,9 +455,11 @@
 
 ## Gramática
 - Nominativo masculino **ein ehrlicher**.
+- **ehrlich** declinado → **ehrlicher** (nominativo masculino tras **ein**).
 
 ## Ojo
-- **Mensch** es masculino aunque se refiera a mujeres.
+- **Mensch** es masculino aunque se refiera a mujeres. **Mensch!** = ¡hombre!
+- **unehrlich** = deshonesto.
 
 @ Ich bin neugierig auf das Ergebnis.
 **Literal:** «Yo estoy curioso sobre el resultado.»
@@ -407,9 +469,11 @@
 
 ## Gramática
 - **neugierig auf** + acusativo.
+- **das Ergebnis** acusativo neutro tras **auf**.
 
 ## Ojo
 - **neu** (nuevo) + **gierig** (ávido).
+- **Ich bin gespannt!** = ¡qué ganas de saber! (más común).
 
 @ Kinder sind sehr neugierig.
 **Literal:** «Niños son muy curiosos.»
@@ -418,10 +482,13 @@
 - **Kinder** = niños.
 
 ## Gramática
-- Sin artículo (general).
+- Sin artículo = general.
+- **sehr** + adjetivo.
+- **neugierig** = **neu** + **Gier** (ansia) + **-ig**: literalmente «ansioso de lo nuevo».
 
 ## Ojo
-- Adjetivo tras **sein** sin cambio.
+- **die Neugier** = la curiosidad.
+- **die Neugier(de)** = la curiosidad.
 
 @ Sei nicht so neugierig!
 **Literal:** «¡No seas tan curioso!»
@@ -430,10 +497,13 @@
 - **so** = tan.
 
 ## Gramática
-- Imperativo de **sein** + **nicht**.
+- Imperativo **sei** + **nicht**.
+- **so** + adjetivo en reproches: **Sei nicht so laut!**
+- Imperativo con **sein**: **sei** (du), **seid** (ihr), **seien Sie** (usted).
 
 ## Ojo
-- **so** + adjetivo = tan.
+- Tono de reproche.
+- Tono de reproche suave.
 
 @ Sie arbeitet seit zwei Jahren selbstständig.
 **Literal:** «Ella trabaja desde dos años independiente.»
@@ -443,34 +513,39 @@
 
 ## Gramática
 - **seit** + dativo plural + presente.
+- **selbstständig** aquí es adverbio (modo de trabajar).
 
 ## Ojo
-- Se escribe también **selbständig** (ambas correctas).
-- Freelance: **freiberuflich**.
+- También **selbständig**. Freelance: **freiberuflich**.
+- **die Selbstständigkeit** = el trabajo independiente.
 
 @ Er macht sich bald selbstständig.
 **Literal:** «Él se hace pronto independiente.»
 
 ## Palabra por palabra
-- **sich selbstständig machen** = independizarse (abrir negocio propio).
+- **sich selbstständig machen** = abrir negocio propio.
 
 ## Gramática
-- Expresión reflexiva fija.
+- Expresión reflexiva fija con **machen**.
+- **sich … machen** + adjetivo: **sich nützlich machen** (ser útil).
 
 ## Ojo
 - **bald** = pronto.
+- **Gründer** = fundador (de una empresa).
 
 @ Die Kinder werden immer selbstständiger.
 **Literal:** «Los niños se vuelven siempre más independientes.»
 
 ## Palabra por palabra
-- **immer selbstständiger** = cada vez más independientes.
+- **immer selbstständiger** = cada vez más autónomos.
 
 ## Gramática
-- **immer** + comparativo.
+- **immer** + comparativo con **werden**.
+- **werden** conjugado en plural: **werden**.
 
 ## Ojo
-- Aquí significa autónomo (no negocio).
+- Aquí significa autónomo, no negocio.
+- Palabra larga con **-st-st-**: se pronuncia «sélpst-shtendij».
 
 @ Ist das wirklich notwendig?
 **Literal:** «¿Es eso realmente necesario?»
@@ -480,9 +555,11 @@
 
 ## Gramática
 - Pregunta sí/no.
+- **wirklich** antes del adjetivo para enfatizar.
 
 ## Ojo
 - Sinónimo más común: **nötig**.
+- Tono: puede sonar a queja si se enfatiza **wirklich**.
 
 @ Für das Visum ist ein Pass notwendig.
 **Literal:** «Para la visa es un pasaporte necesario.»
@@ -491,10 +568,12 @@
 - **das Visum** = la visa.
 
 ## Gramática
-- Inversión; sujeto **ein Pass**.
+- Inversión; sujeto **ein Pass** tras el verbo.
+- **ein Pass** nominativo (es el sujeto).
 
 ## Ojo
 - **Visum** neutro; plural **Visa**.
+- **gültig** = válido: **ein gültiger Pass**.
 
 @ Das ist nicht notwendig, danke.
 **Literal:** «Eso es no necesario, gracias.»
@@ -504,22 +583,25 @@
 
 ## Gramática
 - **nicht** antes del adjetivo.
+- **danke** separado por coma.
 
 ## Ojo
 - Forma amable de rechazar ayuda.
+- Más coloquial: **Nicht nötig, danke!**
 
 @ Ist es möglich, den Termin zu verschieben?
 **Literal:** «¿Es posible, la cita mover?»
 
 ## Palabra por palabra
-- **verschieben** = posponer, cambiar de fecha.
+- **verschieben** = posponer.
 
 ## Gramática
-- **es** anticipa la frase con **zu** + infinitivo.
-- Coma antes de la frase de infinitivo.
+- **es** anticipa la frase con **zu** + infinitivo; coma antes.
+- **den Termin** acusativo masculino.
 
 ## Ojo
-- **verschieben** (cambiar a otra fecha) vs. **absagen** (cancelar).
+- **verschieben** (otra fecha) vs. **absagen** (cancelar).
+- Más simple: **Kann ich den Termin verschieben?**
 
 @ So schnell wie möglich, bitte.
 **Literal:** «Tan rápido como posible, por favor.»
@@ -529,9 +611,11 @@
 
 ## Gramática
 - Comparación de igualdad: **so** + adjetivo + **wie**.
+- Frase sin verbo en contexto de petición.
 
 ## Ojo
-- Abreviado: **asap** también se usa en oficinas alemanas.
+- También: **möglichst schnell**.
+- **so bald wie möglich** = lo antes posible.
 
 @ Alles ist möglich.
 **Literal:** «Todo es posible.»
@@ -541,9 +625,12 @@
 
 ## Gramática
 - **alles** singular → **ist**.
+- **möglich** sin terminación.
+- **alles** es singular: **Alles ist gut**, nunca *Alles sind*.
 
 ## Ojo
 - **alle** = todos (personas); **alles** = todo (cosas).
+- **unmöglich** = imposible.
 
 @ Ich bin von dem Film enttäuscht.
 **Literal:** «Yo estoy por la película decepcionado.»
@@ -553,9 +640,11 @@
 
 ## Gramática
 - **enttäuscht von** + dativo.
+- **von dem** puede contraerse: **vom Film**.
 
 ## Ojo
 - También: **Der Film hat mich enttäuscht.**
+- **die Enttäuschung** = la decepción.
 
 @ Sie ist enttäuscht, weil er nicht gekommen ist.
 **Literal:** «Ella está decepcionada, porque él no venido es.»
@@ -565,10 +654,10 @@
 
 ## Gramática
 - **weil** → verbo conjugado al final: **gekommen ist**.
-- **kommen** Perfekt con **sein**.
+- **kommen** forma Perfekt con **sein**.
 
 ## Ojo
-- En subordinada, el auxiliar va al final del todo.
+- En subordinada el auxiliar va al final del todo.
 
 @ Die Fans sind enttäuscht vom Ergebnis.
 **Literal:** «Los hinchas están decepcionados del resultado.»
@@ -577,10 +666,12 @@
 - **die Fans** = los hinchas.
 
 ## Gramática
-- **vom** = von dem; el complemento puede ir tras el adjetivo.
+- **vom** = von dem; complemento puede ir tras el adjetivo.
+- **sind** plural por **Fans**.
 
 ## Ojo
 - **Fan** plural **Fans**.
+- **enttäuscht sein über** + acusativo también es posible.
 
 @ Meine Eltern sind stolz auf mich.
 **Literal:** «Mis padres son orgullosos sobre mí.»
@@ -590,9 +681,11 @@
 
 ## Gramática
 - **stolz auf** + acusativo: **mich**.
+- **stolz** no cambia tras **sein**.
 
 ## Ojo
 - «Orgulloso de» = **stolz auf**, no *von*.
+- **der Stolz** = el orgullo.
 
 @ Ich bin stolz auf dich.
 **Literal:** «Yo estoy orgulloso sobre ti.»
@@ -602,9 +695,12 @@
 
 ## Gramática
 - **auf** + acusativo.
+- **dich** (acusativo), no *dir*.
+- **auf** + acusativo para el motivo del orgullo: **stolz auf meinen Sohn**.
 
 ## Ojo
 - Frase clásica de ánimo.
+- Se dice a niños, amigos, pareja.
 
 @ Er ist stolz auf seine Arbeit.
 **Literal:** «Él está orgulloso sobre su trabajo.»
@@ -614,21 +710,25 @@
 
 ## Gramática
 - Acusativo femenino igual.
+- **seine** = su (de él).
 
 ## Ojo
 - **Arbeit** femenino.
+- **stolz wie ein Pfau** = orgulloso como un pavo real.
 
 @ Ich arbeite in der Datenwissenschaft.
 **Literal:** «Yo trabajo en la ciencia de datos.»
 
 ## Palabra por palabra
-- **die Datenwissenschaft** = la ciencia de datos.
+- **die Datenwissenschaft** = ciencia de datos.
 
 ## Gramática
 - Compuesto femenino (**die Wissenschaft**).
+- **in der** + campo de trabajo.
 
 ## Ojo
 - En oficinas se dice mucho **Data Science** en inglés.
+- **Datenanalyse** = análisis de datos.
 
 @ Datenwissenschaft verbindet Statistik und Programmierung.
 **Literal:** «Ciencia de datos une estadística y programación.»
@@ -637,10 +737,12 @@
 - **verbinden** = unir, combinar.
 
 ## Gramática
-- Sustantivos abstractos sin artículo.
+- Disciplinas sin artículo.
+- **verbinden** irregular: **verband, hat verbunden**.
 
 ## Ojo
 - **die Programmierung** femenino (-ung).
+- **die Verbindung** = la conexión.
 
 @ Er ist Datenwissenschaftler bei einer Bank.
 **Literal:** «Él es científico de datos en un banco.»
@@ -650,10 +752,12 @@
 
 ## Gramática
 - Profesión sin artículo tras **sein**.
-- **bei** + empresa: **bei einer Bank, bei Siemens**.
+- **bei** + empresa.
+- **bei einer** dativo femenino.
 
 ## Ojo
 - Trabajar en una empresa = **bei**, no *in*.
+- Cargo: **Data Scientist** suele mantenerse en inglés en avisos.
 
 @ Wir suchen einen Datenwissenschaftler mit Python-Erfahrung.
 **Literal:** «Nosotros buscamos un científico de datos con experiencia Python.»
@@ -662,11 +766,10 @@
 - **die Erfahrung** = la experiencia.
 
 ## Gramática
-- Acusativo masculino **einen**.
-- Compuesto con guion para nombres: **Python-Erfahrung**.
+- Acusativo masculino **einen**; compuesto con guion para nombres.
 
 ## Ojo
-- En avisos se suele poner **(m/w/d)** tras el cargo.
+- Avisos ponen **(m/w/d)** tras el cargo.
 
 @ Sie arbeitet als Datenwissenschaftlerin.
 **Literal:** «Ella trabaja como científica de datos.»
@@ -676,9 +779,11 @@
 
 ## Gramática
 - **als** + profesión sin artículo.
+- Sustantivo femenino con **-in**.
 
 ## Ojo
-- Plural femenino: **Datenwissenschaftlerinnen**.
+- Plural: **Datenwissenschaftlerinnen**.
+- En plural mixto: **Datenwissenschaftler:innen** (lenguaje inclusivo).
 
 @ Die Datenwissenschaftlerin präsentiert ihre Ergebnisse.
 **Literal:** «La científica de datos presenta sus resultados.»
@@ -688,9 +793,11 @@
 
 ## Gramática
 - **ihre** = sus (de ella).
+- **präsentieren** regular en **-ieren**.
 
 ## Ojo
 - Plural **Ergebnisse**.
+- **die Präsentation** = la presentación.
 
 @ Die Daten sind unvollständig.
 **Literal:** «Los datos son incompletos.»
@@ -700,9 +807,11 @@
 
 ## Gramática
 - **Daten** es plural → **sind**.
+- **un-** + **vollständig** (completo).
 
 ## Ojo
 - El singular **das Datum** significa «fecha», no «dato».
+- **vollständig** = completo.
 
 @ Wir sammeln die Daten jeden Tag.
 **Literal:** «Nosotros recopilamos los datos cada día.»
@@ -712,9 +821,11 @@
 
 ## Gramática
 - Tiempo tras el objeto definido.
+- **sammeln** regular: **sammelte, hat gesammelt**.
 
 ## Ojo
 - **die Datenerhebung** = recolección de datos.
+- **sammeln** también = coleccionar.
 
 @ Der Datensatz hat zehntausend Zeilen.
 **Literal:** «El conjunto de datos tiene diez mil filas.»
@@ -724,9 +835,11 @@
 
 ## Gramática
 - Números se escriben juntos: **zehntausend**.
+- **die Zeile** femenino; plural **Zeilen**.
 
 ## Ojo
-- **Datensatz** puede ser todo el dataset o una sola fila (registro), según contexto.
+- **Datensatz** puede ser el dataset o una fila, según contexto.
+- **die Spalte** = columna.
 
 @ Jeder Datensatz hat eine eindeutige ID.
 **Literal:** «Cada registro tiene una única ID.»
@@ -736,9 +849,11 @@
 
 ## Gramática
 - **die ID** femenino.
+- **eine eindeutige** acusativo femenino.
 
 ## Ojo
-- Aquí **Datensatz** = registro (fila).
+- Aquí **Datensatz** = registro.
+- **eindeutig** también = claro, evidente.
 
 @ Die Daten liegen in einer Datenbank.
 **Literal:** «Los datos yacen en una base de datos.»
@@ -748,9 +863,11 @@
 
 ## Gramática
 - **liegen** para datos almacenados.
+- **in einer** dativo femenino.
 
 ## Ojo
-- **Bank** aquí es «banco/depósito».
+- **Bank** aquí = depósito.
+- **speichern** = guardar datos.
 
 @ Ich habe keinen Zugriff auf die Datenbank.
 **Literal:** «Yo tengo ningún acceso a la base de datos.»
@@ -760,9 +877,11 @@
 
 ## Gramática
 - **Zugriff auf** + acusativo.
+- **keinen** acusativo masculino.
 
 ## Ojo
 - «Acceso a» = **auf**, no *zu*.
+- **Zugriffsrechte** = permisos de acceso.
 
 @ Die Tabelle hat zu viele Spalten.
 **Literal:** «La tabla tiene demasiadas columnas.»
@@ -772,9 +891,11 @@
 
 ## Gramática
 - **zu viele** + plural.
+- **Spalten** plural.
 
 ## Ojo
 - **Spalte** (columna de tabla) vs. **Säule** (columna arquitectónica).
+- **die Tabelle** = tabla y planilla.
 
 @ Schick mir bitte die Tabelle als CSV.
 **Literal:** «Envía me por favor la tabla como CSV.»
@@ -784,21 +905,26 @@
 
 ## Gramática
 - Imperativo + dativo + acusativo.
+- **als** + formato sin artículo.
 
 ## Ojo
 - CSV se lee «tse-es-fau».
+- También **als PDF, als Excel-Datei**.
 
 @ Diese Spalte enthält das Datum.
 **Literal:** «Esta columna contiene la fecha.»
 
 ## Palabra por palabra
-- **enthalten** = contener. **das Datum** = la fecha.
+- **enthalten** = contener.
 
 ## Gramática
 - **enthalten** a → ä: **enthält**.
+- **diese** femenino.
+- **enthalten** es inseparable: **Die Spalte hat das Datum enthalten.**
 
 ## Ojo
-- **Datum** = fecha (no «dato»).
+- **Datum** = fecha.
+- Plural de **Datum** (fecha): **Daten**.
 
 @ Wir fügen eine neue Spalte hinzu.
 **Literal:** «Nosotros añadimos una nueva columna.»
@@ -808,9 +934,11 @@
 
 ## Gramática
 - Separable: **fügen … hinzu**.
+- Perfekt: **hinzugefügt**.
 
 ## Ojo
-- En software: **Hinzufügen** = botón «Agregar».
+- Botón en software: **Hinzufügen**.
+- **hinzufügen** (añadir) vs. **einfügen** (insertar / pegar).
 
 @ Lösch bitte die leeren Zeilen.
 **Literal:** «Borra por favor las vacías filas.»
@@ -820,9 +948,11 @@
 
 ## Gramática
 - **die** plural → adjetivo **-en**.
+- Imperativo **Lösch!** o **Lösche!**
 
 ## Ojo
 - **löschen** también = apagar fuego.
+- **Entf** = tecla Supr en teclado alemán.
 
 @ Die erste Zeile enthält die Überschriften.
 **Literal:** «La primera fila contiene los títulos.»
@@ -831,10 +961,12 @@
 - **die Überschrift** = el encabezado.
 
 ## Gramática
-- Ordinal **erste** con **die** → **-e**.
+- Ordinal **erste** tras **die** → **-e**.
+- **enthält** 3.ª persona con umlaut.
 
 ## Ojo
-- Encabezado de columna = **Spaltenüberschrift**.
+- **Spaltenüberschrift** = encabezado de columna.
+- **der Header** también se usa.
 
 @ Der Wert fehlt in vielen Zeilen.
 **Literal:** «El valor falta en muchas filas.»
@@ -843,7 +975,9 @@
 - **der Wert** = el valor.
 
 ## Gramática
-- **in** + dativo plural: **vielen**.
+- **in** + dativo plural **vielen**.
+- **fehlen** sin dativo = faltar en algún lugar.
 
 ## Ojo
 - Valores nulos: **fehlende Werte**.
+- **NaN** se lee igual.

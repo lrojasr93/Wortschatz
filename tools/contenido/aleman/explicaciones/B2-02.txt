@@ -6,9 +6,11 @@
 
 ## Gramática
 - Plural sin artículo → **ernste**.
+- **ernste** acusativo plural.
 
 ## Ojo
 - **Folgen haben** = tener consecuencias.
+- **ernst** = serio; **Ist das dein Ernst?** = ¿hablas en serio?
 
 @ Ein Vorteil der Stelle ist das flexible Arbeiten.
 **Literal:** «Una ventaja del puesto es el flexible trabajar.»
@@ -30,9 +32,11 @@
 
 ## Gramática
 - Nominativo en ambos lados de **sein**.
+- **der gute** nominativo masculino (predicativo con **sein**).
 
 ## Ojo
 - **ÖPNV** = öffentlicher Personennahverkehr.
+- **ÖPNV** = transporte público local.
 
 @ Das hat Vor- und Nachteile.
 **Literal:** «Eso tiene ventajas y desventajas.»
@@ -42,9 +46,11 @@
 
 ## Gramática
 - El guion evita repetir **-teile**.
+- El guion reemplaza la parte repetida: **Vorteile und Nachteile**.
 
 ## Ojo
 - Se usa mucho en textos argumentativos.
+- **Vor- und Nachteile abwägen** = sopesar pros y contras.
 
 @ Der größte Nachteil ist der lange Arbeitsweg.
 **Literal:** «La mayor desventaja es el largo camino al trabajo.»
@@ -54,9 +60,11 @@
 
 ## Gramática
 - Superlativo **der größte**.
+- Superlativo atributivo: **der größte**.
 
 ## Ojo
 - **Pendler** = quien viaja diario al trabajo.
+- **pendeln** = viajar diario al trabajo.
 
 @ Ein Nachteil ist der Preis.
 **Literal:** «Una desventaja es el precio.»
@@ -66,9 +74,11 @@
 
 ## Gramática
 - Nominativo.
+- Los dos sustantivos en nominativo (con **sein**).
 
 ## Ojo
 - **Preis** también = premio.
+- **Der Haken ist der Preis.** = la trampa es el precio.
 
 @ Das Leben auf dem Land hat auch Nachteile.
 **Literal:** «La vida en el campo tiene también desventajas.»
@@ -78,9 +88,11 @@
 
 ## Gramática
 - **Leben** neutro.
+- **das Leben** infinitivo sustantivado (neutro).
 
 ## Ojo
 - **auf dem Land** = en el campo.
+- **aufs Land ziehen** = irse a vivir al campo.
 
 @ Der Klimawandel betrifft uns alle.
 **Literal:** «El cambio climático afecta nos todos.»
@@ -103,9 +115,11 @@
 
 ## Gramática
 - **machen** + objeto + comparativo; **Sommer** plural igual.
+- **machen** + objeto + comparativo.
 
 ## Ojo
 - Igual patrón que **leiser machen**.
+- **die Hitzewelle** = ola de calor.
 
 @ Wir müssen etwas gegen den Klimawandel tun.
 **Literal:** «Nosotros debemos algo contra el cambio climático hacer.»
@@ -115,9 +129,11 @@
 
 ## Gramática
 - **gegen** + acusativo.
+- **etwas tun gegen** + acusativo.
 
 ## Ojo
 - **tun** (hacer acción) vs. **machen**.
+- **Klimaschutz** = protección del clima.
 
 @ Nachhaltigkeit ist der Firma wichtig.
 **Literal:** «Sostenibilidad es a la empresa importante.»
@@ -127,9 +143,11 @@
 
 ## Gramática
 - **wichtig sein** + dativo = ser importante para alguien: **der Firma** (dativo).
+- **wichtig** + dativo (**der Firma**) = importante para alguien.
 
 ## Ojo
 - Aquí **der Firma** es dativo, no genitivo.
+- **Mir ist das wichtig.** sigue el mismo patrón.
 
 @ Beim Einkaufen achte ich auf Nachhaltigkeit.
 **Literal:** «Al comprar presto yo atención a sostenibilidad.»
@@ -139,9 +157,11 @@
 
 ## Gramática
 - **beim** + infinitivo sustantivado; **achten auf** + acusativo.
+- **achten auf** + acusativo.
 
 ## Ojo
 - Inversión.
+- **Bio** = orgánico.
 
 @ Nachhaltigkeit ist ein großes Thema in Deutschland.
 **Literal:** «Sostenibilidad es un gran tema en Alemania.»
@@ -151,9 +171,11 @@
 
 ## Gramática
 - Neutro **das Thema**.
+- **ein großes** nominativo neutro.
 
 ## Ojo
 - Plural **Themen**.
+- **Mülltrennung** (reciclaje en casa) es parte de la vida diaria.
 
 @ Wasser ist eine knappe Ressource.
 **Literal:** «Agua es un escaso recurso.»
@@ -163,9 +185,11 @@
 
 ## Gramática
 - Nominativo femenino.
+- **knapp** = escaso; **eine knappe** nominativo femenino.
 
 ## Ojo
 - **knapp** también = justo (tiempo).
+- **knapp** también = por poco: **knapp gewonnen**.
 
 @ Wir müssen sparsam mit Ressourcen umgehen.
 **Literal:** «Nosotros debemos ahorrativamente con recursos tratar.»
@@ -187,9 +211,11 @@
 
 ## Gramática
 - Dativo **dem Team** en posición 1; sujeto plural → **fehlen**.
+- **fehlen** + dativo: a quién le falta; lo que falta es el sujeto (plural → **fehlen**).
 
 ## Ojo
 - El verbo concuerda con lo que falta.
+- **Mir fehlt die Zeit.** sigue el mismo patrón.
 
 @ Der Verbrauch von Plastik muss sinken.
 **Literal:** «El consumo de plástico debe bajar.»
@@ -199,9 +225,11 @@
 
 ## Gramática
 - **von** + sustantivo sin artículo.
+- **sinken** sin objeto.
 
 ## Ojo
 - **verbrauchen** = consumir.
+- **Plastik** en alemán = **das Plastik** o **der Kunststoff**.
 
 @ Der Verbrauch von Strom ist gestiegen.
 **Literal:** «El consumo de electricidad es subido.»
@@ -211,9 +239,11 @@
 
 ## Gramática
 - **steigen** con **sein**.
+- **von** + dativo en lugar de genitivo, frecuente en el habla.
 
 ## Ojo
 - También **Stromverbrauch**.
+- **der Stromverbrauch**.
 
 @ Das Auto hat einen niedrigen Verbrauch.
 **Literal:** «El auto tiene un bajo consumo.»
@@ -223,9 +253,11 @@
 
 ## Gramática
 - Acusativo masculino.
+- **einen niedrigen** acusativo masculino.
 
 ## Ojo
 - **niedrig** (valor bajo) vs. **klein** (tamaño).
+- **Liter auf 100 Kilometer** = así se mide el consumo.
 
 @ Das Erdbeben hat viele Häuser zerstört.
 **Literal:** «El terremoto ha muchas casas destruido.»
@@ -235,9 +267,11 @@
 
 ## Gramática
 - Perfekt sin ge- (**zer-**).
+- **zerstören** inseparable: **zerstört**.
 
 ## Ojo
 - **Erde** (tierra) + **beben** (temblar).
+- **die Zerstörung** = la destrucción.
 
 @ In Chile gibt es oft Erdbeben.
 **Literal:** «En Chile hay a menudo terremotos.»
@@ -247,9 +281,11 @@
 
 ## Gramática
 - **Erdbeben** plural igual.
+- **Erdbeben** igual en singular y plural.
 
 ## Ojo
 - Temblor suave también es **Erdbeben** (o **leichtes Beben**).
+- **das Beben** = el temblor.
 
 @ Beim Erdbeben hat das Haus gewackelt.
 **Literal:** «En el terremoto ha la casa tambaleado.»
@@ -259,9 +295,11 @@
 
 ## Gramática
 - **beim** + evento.
+- **wackeln** regular.
 
 ## Ojo
 - **wackelig** = inestable.
+- **wackelig** = inestable (una mesa).
 
 @ Die Dürre bedroht die Ernte.
 **Literal:** «La sequía amenaza la cosecha.»
@@ -271,9 +309,11 @@
 
 ## Gramática
 - Acusativo.
+- **bedrohen** inseparable.
 
 ## Ojo
 - **dürr** = seco, flaco.
+- **die Ernte** = la cosecha.
 
 @ Wegen der Dürre gibt es wenig Wasser.
 **Literal:** «A causa de la sequía hay poca agua.»
@@ -283,9 +323,11 @@
 
 ## Gramática
 - **wegen** + genitivo femenino **der Dürre**.
+- **wegen** + genitivo (**der Dürre**).
 
 ## Ojo
 - **wenig** + incontable.
+- **wenig** + singular.
 
 @ Die Dürre dauert schon drei Jahre.
 **Literal:** «La sequía dura ya tres años.»
@@ -295,9 +337,11 @@
 
 ## Gramática
 - Presente + **schon** para algo que sigue.
+- **schon** + presente = lleva … (duración continua).
 
 ## Ojo
 - También **seit drei Jahren**.
+- **seit drei Jahren** también se puede usar.
 
 @ Sport steigert das Wohlbefinden.
 **Literal:** «Deporte aumenta el bienestar.»
@@ -307,9 +351,11 @@
 
 ## Gramática
 - Acusativo neutro.
+- **steigern** = aumentar (con objeto).
 
 ## Ojo
 - **steigern** (transitivo) vs. **steigen** (intransitivo).
+- **sich wohlfühlen** = sentirse bien.
 
 @ Yoga ist gut für das Wohlbefinden.
 **Literal:** «Yoga es bueno para el bienestar.»
@@ -319,9 +365,12 @@
 
 ## Gramática
 - Sin artículo.
+- **gut für** + acusativo.
+- **das Wohlbefinden** es un infinitivo sustantivado (**wohl + befinden**).
 
 ## Ojo
 - **Yoga** neutro o masculino.
+- **das Yoga** es neutro.
 
 @ Das Wohlbefinden der Mitarbeiter ist wichtig.
 **Literal:** «El bienestar de los empleados es importante.»
@@ -331,9 +380,11 @@
 
 ## Gramática
 - Genitivo plural.
+- **der Mitarbeiter** genitivo plural.
 
 ## Ojo
 - Igual patrón.
+- **Work-Life-Balance** se dice igual.
 
 @ Die Belastung im Job ist sehr hoch.
 **Literal:** «La carga en el trabajo es muy alta.»
@@ -343,9 +394,11 @@
 
 ## Gramática
 - **-ung** femenino.
+- **im Job** dativo.
 
 ## Ojo
 - **belastbar** = que aguanta presión (en avisos de empleo).
+- **belastend** = agobiante.
 
 @ Die Pflege ist eine große Belastung für die Familie.
 **Literal:** «El cuidado es una gran carga para la familia.»
@@ -355,9 +408,11 @@
 
 ## Gramática
 - **für** + acusativo.
+- **für** + acusativo femenino.
 
 ## Ojo
 - **Pflegeheim** = hogar de ancianos.
+- **die Pflege** = el cuidado (de enfermos o mayores).
 
 @ Lärm ist eine Belastung für die Gesundheit.
 **Literal:** «Ruido es una carga para la salud.»
@@ -367,9 +422,11 @@
 
 ## Gramática
 - Sin artículo.
+- **Lärm** sin artículo = ruido en general.
 
 ## Ojo
 - **Lärm** (molesto) vs. **Geräusch** (sonido cualquiera).
+- **die Ruhezeit** = horario de silencio (22–6 h).
 
 @ Nach der Operation brauchst du Erholung.
 **Literal:** «Después de la operación necesitas tú recuperación.»
@@ -379,9 +436,11 @@
 
 ## Gramática
 - Sin artículo.
+- **Erholung** sin artículo.
 
 ## Ojo
 - **sich erholen** = recuperarse.
+- **sich erholen** = recuperarse o descansar.
 
 @ Ich brauche dringend Erholung.
 **Literal:** «Yo necesito urgentemente descanso.»
@@ -391,9 +450,11 @@
 
 ## Gramática
 - Adverbio antes del objeto.
+- **dringend** = con urgencia.
 
 ## Ojo
 - **dringend** muy usado.
+- **Ich bin urlaubsreif.** = necesito vacaciones.
 
 @ Gute Erholung!
 **Literal:** «¡Buena recuperación!»
@@ -403,9 +464,11 @@
 
 ## Gramática
 - Deseo en acusativo.
+- Acusativo de deseo: **(Ich wünsche dir) gute Erholung**.
 
 ## Ojo
 - Se dice a quien se va de vacaciones o está enfermo. También **Gute Besserung!** (enfermo).
+- Se dice a alguien que sale de vacaciones o está enfermo.
 
 @ Die Ausstellung im Museum ist beeindruckend.
 **Literal:** «La exposición en el museo es impresionante.»
@@ -415,9 +478,11 @@
 
 ## Gramática
 - Participio presente.
+- **beeindruckend** participio presente como adjetivo.
 
 ## Ojo
 - **beeindrucken** = impresionar.
+- **ausstellen** = exponer.
 
 @ Die Ausstellung ist bis März zu sehen.
 **Literal:** «La exposición es hasta marzo a ver.»
@@ -427,9 +492,11 @@
 
 ## Gramática
 - **sein + zu + infinitivo** = poder/deber hacerse (pasiva modal).
+- **sein + zu** + infinitivo = se puede (pasiva modal).
 
 ## Ojo
 - **Das ist zu machen** = se puede hacer.
+- Típico en carteles de museos.
 
 @ Wir gehen zur Eröffnung der Ausstellung.
 **Literal:** «Nosotros vamos a la inauguración de la exposición.»
@@ -439,9 +506,11 @@
 
 ## Gramática
 - **zur** + genitivo **der Ausstellung**.
+- **zur** = zu der; **der Ausstellung** genitivo.
 
 ## Ojo
 - **eröffnen** = inaugurar.
+- **die Vernissage** = la inauguración de una exposición de arte.
 
 @ Die Veranstaltung beginnt um 19 Uhr.
 **Literal:** «El evento comienza a las 19 horas.»
@@ -451,6 +520,8 @@
 
 ## Gramática
 - Femenino.
+- **um** + hora.
+- **beginnen** irregular: **begann, hat begonnen**.
 
 ## Ojo
 - **der Veranstalter** = el organizador.
@@ -463,9 +534,12 @@
 
 ## Gramática
 - Sin terminación.
+- **kostenlos** predicativo.
+- **veranstalten** (organizar) → **die Veranstaltung**.
 
 ## Ojo
 - También **Eintritt frei**.
+- **Eintritt frei** = entrada liberada.
 
 @ Wegen Regen fällt die Veranstaltung aus.
 **Literal:** «Por lluvia cae el evento fuera.»
@@ -475,6 +549,7 @@
 
 ## Gramática
 - **wegen** sin artículo: el sustantivo no se declina.
+- En el habla **wegen** sin artículo suele ir sin genitivo visible: **wegen Regen**.
 
 ## Ojo
 - **ausfallen** = suspenderse.
@@ -487,9 +562,11 @@
 
 ## Gramática
 - **zu viel** + incontable.
+- **im Fernsehen** = en la televisión.
 
 ## Ojo
 - **der Fernseher** = el aparato.
+- **der Werbespot** = el comercial.
 
 @ Ich klicke nie auf Werbung.
 **Literal:** «Yo hago clic nunca sobre publicidad.»
@@ -499,9 +576,11 @@
 
 ## Gramática
 - **auf** + acusativo.
+- **klicken auf** + acusativo.
 
 ## Ojo
 - **nie** = nunca.
+- **der Werbeblocker** = bloqueador de publicidad.
 
 @ Sie arbeitet in der Werbung.
 **Literal:** «Ella trabaja en la publicidad.»
@@ -511,9 +590,11 @@
 
 ## Gramática
 - Con artículo para el sector.
+- **in der** + rubro.
 
 ## Ojo
 - Igual: **in der Pflege**.
+- **die Werbeagentur** = agencia de publicidad.
 
 @ Jede Woche lese ich eine Zeitschrift über Technik.
 **Literal:** «Cada semana leo yo una revista sobre técnica.»
@@ -523,9 +604,11 @@
 
 ## Gramática
 - Inversión; **über** + acusativo.
+- **Jede Woche** en posición 1 → **lese ich**.
 
 ## Ojo
 - **Zeitung** (diario) vs. **Zeitschrift** (revista).
+- **die Zeitschrift** (revista) vs. **die Zeitung** (diario).
 
 @ Die Zeitschrift erscheint monatlich.
 **Literal:** «La revista aparece mensualmente.»
@@ -535,9 +618,11 @@
 
 ## Gramática
 - Irregular: **erschien, erschienen** (con sein).
+- **erscheinen** = publicarse; Perfekt con **sein**.
 
 ## Ojo
 - **monatlich, wöchentlich, täglich**.
+- **wöchentlich, monatlich, jährlich**.
 
 @ Beim Arzt lese ich alte Zeitschriften.
 **Literal:** «En el médico leo yo viejas revistas.»
@@ -547,9 +632,11 @@
 
 ## Gramática
 - Plural sin artículo → **alte**.
+- **alte** acusativo plural.
 
 ## Ojo
 - Clásico del Wartezimmer.
+- Cliché alemán: las revistas viejas del **Wartezimmer**.
 
 @ Jeder Bürger darf seine Meinung sagen.
 **Literal:** «Cada ciudadano puede su opinión decir.»
@@ -559,21 +646,26 @@
 
 ## Gramática
 - **dürfen** = tener derecho.
+- **dürfen** = tener permiso o derecho.
 
 ## Ojo
 - **Meinungsfreiheit** = libertad de expresión.
+- **die Meinungsfreiheit** = la libertad de expresión.
 
 @ Die Bürger wählen einen neuen Bürgermeister.
 **Literal:** «Los ciudadanos eligen un nuevo alcalde.»
 
 ## Palabra por palabra
 - **der Bürgermeister** = el alcalde.
+- **der Bürgermeister** = el alcalde (**Bürger** + **Meister**).
 
 ## Gramática
 - Acusativo masculino.
+- **einen neuen** acusativo masculino: el artículo y el adjetivo terminan en **-en**.
 
 ## Ojo
 - Alcaldesa: **Bürgermeisterin**.
+- En las grandes ciudades se dice **Oberbürgermeister** (OB).
 
 @ Das Bürgeramt hilft den Bürgern.
 **Literal:** «La oficina ciudadana ayuda a los ciudadanos.»
@@ -583,9 +675,11 @@
 
 ## Gramática
 - **helfen** + dativo plural: **den Bürgern** (-n).
+- **helfen** rige dativo: **den Bürgern** (dativo plural con **-n** extra).
 
 ## Ojo
 - Dativo plural siempre con -n.
+- En el **Bürgeramt** se hace la **Anmeldung** del domicilio, obligatoria dentro de 14 días.
 
 @ Lies den Mietvertrag genau durch.
 **Literal:** «Lee el contrato de arriendo exactamente por completo.»
@@ -595,9 +689,11 @@
 
 ## Gramática
 - Imperativo **Lies!** (e → ie); separable **durch** al final.
+- **durchlesen** separable; imperativo de **lesen**: **lies** (e→ie).
 
 ## Ojo
 - Imperativo irregular: **lesen → lies**.
+- Revisa sobre todo **Kündigungsfrist, Nebenkosten** y **Schönheitsreparaturen** (pintura al salir).
 
 @ Der Mietvertrag ist unbefristet.
 **Literal:** «El contrato de arriendo es sin plazo.»
@@ -607,9 +703,11 @@
 
 ## Gramática
 - **un-** + participio.
+- **un-** + **befristet** (con plazo).
 
 ## Ojo
 - **befristet** = con plazo fijo.
+- Lo normal en Alemania es el contrato sin plazo; el **befristeter Mietvertrag** es la excepción.
 
 @ Ich habe den Mietvertrag unterschrieben.
 **Literal:** «Yo he el contrato firmado.»
@@ -619,9 +717,11 @@
 
 ## Gramática
 - Perfekt inseparable.
+- **unterschreiben** inseparable: sin **ge-** en el participio.
 
 ## Ojo
 - Igual patrón.
+- Tras firmar viene la **Wohnungsübergabe** con el **Übergabeprotokoll** (acta de entrega).
 
 @ Die Renovierung dauert länger als geplant.
 **Literal:** «La renovación dura más largo que planeado.»
@@ -631,9 +731,11 @@
 
 ## Gramática
 - Comparativo + **als geplant**.
+- **länger als** = más tiempo que; **geplant** es un participio elíptico (**als es geplant war**).
 
 ## Ojo
 - Igual patrón.
+- **renovieren** en Alemania suele significar pintar y arreglar, no una obra grande.
 
 @ Wegen der Renovierung ist das Hotel geschlossen.
 **Literal:** «A causa de la renovación está el hotel cerrado.»
@@ -643,9 +745,11 @@
 
 ## Gramática
 - Inversión.
+- **wegen** + genitivo femenino **der**; inversión **ist das Hotel**.
 
 ## Ojo
 - Igual patrón.
+- Cartel típico: **Wegen Renovierung geschlossen**.
 
 @ Die Renovierung der Küche war teuer.
 **Literal:** «La renovación de la cocina fue cara.»
@@ -655,9 +759,11 @@
 
 ## Gramática
 - Genitivo femenino.
+- Genitivo **der Küche** (femenino).
 
 ## Ojo
 - Igual.
+- Las cocinas a menudo no vienen incluidas: **Einbauküche** es un plus en el aviso.
 
 @ Das ist kein guter Zeitpunkt für ein Gespräch.
 **Literal:** «Eso es ningún buen momento para una conversación.»
@@ -667,9 +773,11 @@
 
 ## Gramática
 - **kein guter** nominativo masculino.
+- **kein guter** nominativo masculino (tras **kein** el adjetivo toma **-er**).
 
 ## Ojo
 - **Zeitpunkt** (momento concreto) vs. **Moment** (instante).
+- Alternativa: **Passt es dir gerade?** = ¿te viene bien ahora?
 
 @ Zu diesem Zeitpunkt war ich noch in Chile.
 **Literal:** «A este momento estaba yo todavía en Chile.»
@@ -679,9 +787,11 @@
 
 ## Gramática
 - **zu** + dativo; inversión.
+- **zu** + dativo (**diesem**); en posición 1 invierte: **war ich**.
 
 ## Ojo
 - Preposición fija: **zu**.
+- **damals** = en ese entonces (más coloquial).
 
 @ Der Zeitpunkt ist perfekt.
 **Literal:** «El momento es perfecto.»
@@ -691,9 +801,11 @@
 
 ## Gramática
 - Sin terminación.
+- **der Zeitpunkt** (momento preciso) vs. **der Zeitraum** (período).
 
 ## Ojo
 - Igual.
+- **Du kommst genau richtig!** = llegas en el momento justo.
 
 @ Im letzten Jahrzehnt hat sich viel verändert.
 **Literal:** «En la última década se ha mucho cambiado.»
@@ -703,9 +815,11 @@
 
 ## Gramática
 - Reflexivo en Perfekt: **hat sich … verändert**.
+- **sich verändern** reflexivo; **im letzten** dativo neutro.
 
 ## Ojo
 - **Jahrzehnt** neutro.
+- **das Jahrzehnt** = década; **die Zwanzigerjahre** = los años veinte.
 
 @ Er lebt seit einem Jahrzehnt in Deutschland.
 **Literal:** «Él vive desde una década en Alemania.»
@@ -715,9 +829,11 @@
 
 ## Gramática
 - **seit** + dativo neutro **einem**.
+- **seit** + dativo (**einem**) + presente.
 
 ## Ojo
 - Presente porque sigue.
+- Coloquial: **seit zehn Jahren**.
 
 @ Das war das wärmste Jahrzehnt seit langem.
 **Literal:** «Eso fue la más cálida década desde largo.»
@@ -727,9 +843,11 @@
 
 ## Gramática
 - Superlativo **das wärmste**.
+- Superlativo con umlaut: **warm → wärmste**.
 
 ## Ojo
 - **seit langem** expresión fija.
+- **seit langem** (o **seit Langem**) = desde hace mucho.
 
 @ Die Kirche stammt aus dem 12. Jahrhundert.
 **Literal:** «La iglesia proviene del siglo 12.»
@@ -739,9 +857,11 @@
 
 ## Gramática
 - Se lee **dem zwölften Jahrhundert** (ordinal en dativo).
+- El ordinal se lee declinado: **aus dem zwölften Jahrhundert**.
 
 ## Ojo
 - Números en lugar de romanos.
+- **stammen aus** = provenir de (época, lugar).
 
 @ Wir leben im 21. Jahrhundert.
 **Literal:** «Nosotros vivimos en el 21.º siglo.»
@@ -751,9 +871,11 @@
 
 ## Gramática
 - Ordinal dativo **-en**.
+- Se lee **im einundzwanzigsten Jahrhundert**.
 
 ## Ojo
 - Igual.
+- Frase hecha para criticar ideas anticuadas.
 
 @ Das Haus ist über ein Jahrhundert alt.
 **Literal:** «La casa es más de un siglo vieja.»
@@ -763,9 +885,11 @@
 
 ## Gramática
 - Medida + **alt**.
+- **über** + acusativo = más de (con cantidades).
 
 ## Ojo
 - Igual patrón que **30 Jahre alt**.
+- **der Altbau** = edificio antiguo (techos altos, muy buscado).
 
 @ Im Winter habe ich Sehnsucht nach dem Meer.
 **Literal:** «En el invierno tengo yo anhelo por el mar.»
@@ -778,6 +902,7 @@
 
 ## Ojo
 - Palabra difícil de traducir; cercana a «añoranza».
+- **sich sehnen nach** = anhelar.
 
 @ Er hat Sehnsucht nach seiner Heimat.
 **Literal:** «Él tiene anhelo por su tierra.»
@@ -787,9 +912,11 @@
 
 ## Gramática
 - **nach** + dativo femenino **seiner**.
+- **seiner** dativo femenino.
 
 ## Ojo
 - **Heimweh** = nostalgia de casa.
+- **das Heimweh** = la nostalgia de la tierra propia (más concreto).
 
 @ Die Sehnsucht nach dem Sommer ist groß.
 **Literal:** «El anhelo por el verano es grande.»
@@ -799,9 +926,11 @@
 
 ## Gramática
 - Sujeto largo.
+- **groß** predicativo sin terminación.
 
 ## Ojo
 - Igual patrón.
+- **Sehnsucht** es una palabra que los alemanes sienten difícil de traducir.
 
 @ Die Auswanderung war eine schwere Entscheidung.
 **Literal:** «La emigración fue una difícil decisión.»
@@ -811,9 +940,11 @@
 
 ## Gramática
 - **eine schwere** nominativo.
+- **eine schwere** nominativo femenino.
 
 ## Ojo
 - **auswandern** = emigrar.
+- **auswandern** (salir del país) vs. **einwandern** (llegar al país).
 
 @ Die Auswanderung nach Deutschland braucht Planung.
 **Literal:** «La emigración a Alemania necesita planificación.»
@@ -823,9 +954,11 @@
 
 ## Gramática
 - **nach** + país.
+- **nach** + país sin artículo.
 
 ## Ojo
 - Igual.
+- **der Auswanderer** = el emigrante.
 
 @ Nach der Auswanderung hat sie eine neue Sprache gelernt.
 **Literal:** «Tras la emigración ha ella un nuevo idioma aprendido.»
@@ -835,9 +968,11 @@
 
 ## Gramática
 - Inversión; Perfekt.
+- **Nach der …** en posición 1 → **hat sie**.
 
 ## Ojo
 - **Sprache** femenino.
+- **die Fremdsprache** = lengua extranjera.
 
 @ Dieses Lebensmittel enthält viel Zucker.
 **Literal:** «Este alimento contiene mucho azúcar.»
@@ -847,9 +982,11 @@
 
 ## Gramática
 - **enthalten** → **enthält**.
+- **enthalten**: es **enthält**; Perfekt **enthalten**.
 
 ## Ojo
 - **der Zucker** masculino.
+- **die Zutatenliste** = lista de ingredientes.
 
 @ Lebensmittel sind teurer geworden.
 **Literal:** «Alimentos son más caros vueltos.»
@@ -859,9 +996,11 @@
 
 ## Gramática
 - **teuer → teurer**.
+- **teuer** → comparativo **teurer** (pierde la **e**).
 
 ## Ojo
 - Igual que **dunkel → dunkler**.
+- **die Inflation** / **die Preissteigerung**.
 
 @ Wir kaufen Lebensmittel für die ganze Woche.
 **Literal:** «Nosotros compramos alimentos para la entera semana.»
@@ -871,9 +1010,11 @@
 
 ## Gramática
 - **für** + acusativo.
+- **die ganze** acusativo femenino.
 
 ## Ojo
 - Igual.
+- **der Wocheneinkauf** = la compra semanal.
 
 @ Der Geschmack ist ungewöhnlich, aber gut.
 **Literal:** «El sabor es inusual, pero bueno.»
@@ -883,9 +1024,11 @@
 
 ## Gramática
 - **aber** sin cambio.
+- **un-** + **gewöhnlich** (habitual).
 
 ## Ojo
 - **Geschmack** también = gusto (estético).
+- **Das schmeckt komisch.** = tiene un sabor raro.
 
 @ Über Geschmack kann man nicht streiten.
 **Literal:** «Sobre gusto puede uno no discutir.»
@@ -895,9 +1038,12 @@
 
 ## Gramática
 - Inversión.
+- **streiten über** + acusativo.
+- **streiten** irregular: **stritt, gestritten**.
 
 ## Ojo
 - Refrán.
+- Equivale a «sobre gustos no hay nada escrito».
 
 @ Die Suppe hat keinen Geschmack.
 **Literal:** «La sopa tiene ningún sabor.»
@@ -907,9 +1053,11 @@
 
 ## Gramática
 - **kein** + masculino.
+- **der Geschmack**, de **schmecken** (tener sabor).
 
 ## Ojo
 - Igual.
+- **fad** = desabrido.
 
 @ Du kannst nicht einfach behaupten, dass das stimmt.
 **Literal:** «Tú puedes no simplemente afirmar, que eso es correcto.»
@@ -919,9 +1067,11 @@
 
 ## Gramática
 - **dass** → verbo al final.
+- **dass** manda el verbo al final: **dass das stimmt**.
 
 ## Ojo
 - **Das stimmt!** = ¡es cierto!
+- **einfach** aquí = así nomás.
 
 @ Er behauptet, er war zu Hause.
 **Literal:** «Él afirma, él estaba en casa.»
@@ -931,9 +1081,11 @@
 
 ## Gramática
 - Sin **dass**, orden normal (verbo en 2).
+- En el habla la subordinada puede ir sin **dass** con orden principal.
 
 ## Ojo
 - Con **dass**: **…, dass er zu Hause war.**
+- Lo formal sería con Konjunktiv: **er sei zu Hause gewesen**.
 
 @ Die Firma behauptet, das Produkt sei sicher.
 **Literal:** «La empresa afirma, el producto sea seguro.»
@@ -943,9 +1095,11 @@
 
 ## Gramática
 - Konjunktiv I = estilo indirecto, distancia del hablante.
+- **sei** = Konjunktiv I de **sein**, se usa para distanciarse de lo que otro afirma.
 
 ## Ojo
 - Se usa mucho en noticias: **Er sagte, er sei müde.**
+- Muy común en las noticias.
 
 @ Wir müssen auch die Kosten berücksichtigen.
 **Literal:** «Nosotros debemos también los costos considerar.»
@@ -955,9 +1109,11 @@
 
 ## Gramática
 - Inseparable.
+- **berücksichtigen** inseparable: **berücksichtigt**.
 
 ## Ojo
 - Palabra clave en el trabajo.
+- **in Betracht ziehen** es sinónimo formal.
 
 @ Bitte berücksichtigen Sie meine Wünsche.
 **Literal:** «Por favor considere usted mis deseos.»
@@ -967,9 +1123,12 @@
 
 ## Gramática
 - Imperativo formal.
+- **meine** acusativo plural.
+- Verbo con prefijo **be-** + **rücksichtigen**: inseparable.
 
 ## Ojo
 - Igual.
+- **der Wunsch**, plural **Wünsche**.
 
 @ Das Wetter haben wir nicht berücksichtigt.
 **Literal:** «El tiempo hemos nosotros no considerado.»
@@ -979,9 +1138,11 @@
 
 ## Gramática
 - Objeto en posición 1.
+- Objeto en posición 1 por énfasis: **Das Wetter haben wir …**
 
 ## Ojo
 - Énfasis en el objeto.
+- **Daran haben wir nicht gedacht.** = no lo pensamos.
 
 @ Wie können wir das Problem verhindern?
 **Literal:** «¿Cómo podemos nosotros el problema impedir?»
@@ -991,9 +1152,11 @@
 
 ## Gramática
 - Modal + infinitivo.
+- **verhindern** inseparable.
 
 ## Ojo
 - **verhindern** (impedir que ocurra) vs. **vermeiden** (evitar algo).
+- **vorbeugen** + dativo = prevenir.
 
 @ Der Helm kann schwere Verletzungen verhindern.
 **Literal:** «El casco puede graves lesiones impedir.»
@@ -1003,9 +1166,11 @@
 
 ## Gramática
 - Plural sin artículo.
+- **schwere** acusativo plural.
 
 ## Ojo
 - Igual.
+- En bicicleta el casco no es obligatorio en Alemania.
 
 @ Wir konnten den Fehler nicht verhindern.
 **Literal:** «Nosotros pudimos el error no impedir.»
@@ -1015,6 +1180,8 @@
 
 ## Gramática
 - Präteritum de **können** (sin umlaut).
+- **konnten** Präteritum de **können**.
 
 ## Ojo
 - Modales en pasado: Präteritum es lo normal.
+- **unvermeidlich** = inevitable.

@@ -1,0 +1,467 @@
++ Ich komme mit, allerdings nur kurz.
+G: **allerdings** tras coma puede ir solo, sin verbo; en una oración completa provoca inversión: **Allerdings bleibe ich nur kurz.**
+O: **allerdings** suena más suave que **aber**; como respuesta sola = ¡por supuesto!
+
++ Die Wohnung ist schön, allerdings etwas laut.
+G: **etwas** + adjetivo = un poco: **etwas laut, etwas teuer**.
+O: Típico en avisos de arriendo leídos entre líneas: **zentral** suele significar **laut**.
+
++ Er war krank, dennoch kam er zur Arbeit.
+G: **dennoch** ocupa la posición 1 de la segunda frase → **kam er**.
+O: **trotzdem** es el sinónimo más común en el habla.
+
++ Es ist spät, dennoch bin ich nicht müde.
+G: Inversión: **dennoch bin ich**. *dennoch ich bin* es un error típico.
+O: **obwohl** (subordinada) dice lo mismo: **Obwohl es spät ist, bin ich nicht müde.**
+
++ Die Nachfrage sinkt, folglich sinken die Preise.
+G: **folglich** = por consiguiente; invierte como **deshalb**.
+O: Registro escrito y formal; en el habla se usa **deshalb** o **also**.
+
++ Er hat nicht gelernt, folglich hat er die Prüfung nicht bestanden.
+G: Tras **folglich** va el verbo conjugado **hat** y el participio al final.
+O: **Die Folge** = la consecuencia; de ahí **folglich**.
+
++ Ich trinke Kaffee, mein Mann hingegen nur Tee.
+G: **hingegen** puede ir tras el sujeto sin cambiar el orden; el verbo repetido se omite.
+O: **dagegen** es sinónimo más común.
+
++ Der Norden ist flach, der Süden hingegen bergig.
+G: Los puntos cardinales son masculinos: **der Norden, der Süden, der Osten, der Westen**.
+O: **bergig** = montañoso (**der Berg** + **-ig**).
+
++ Inzwischen spreche ich fließend Deutsch.
+G: **inzwischen** en posición 1 → inversión: **spreche ich**.
+O: **mittlerweile** es sinónimo exacto.
+
++ Inzwischen ist es dunkel geworden.
+G: **werden** en Perfekt con **sein**: **ist … geworden**.
+O: **Es wird dunkel.** = se está oscureciendo.
+
++ Er wohnt inzwischen in München.
+G: **inzwischen** en el medio también es posible, sin inversión especial.
+O: Implica un cambio: antes vivía en otro lugar.
+
++ Das ist keineswegs selbstverständlich.
+G: **keineswegs** es una negación enfática; reemplaza a **nicht**.
+O: **selbstverständlich** también = por supuesto, como respuesta.
+
++ Ich bin keineswegs müde.
+G: Va en la posición de **nicht**: antes del adjetivo.
+O: Coloquial: **Ich bin überhaupt nicht müde.**
+
++ Das Problem ist keineswegs gelöst.
+G: **gelöst** participio de **lösen** (resolver).
+O: **die Lösung** = la solución.
+
++ Die Regierung plant neue Gesetze.
+G: **neue Gesetze** acusativo plural sin artículo.
+O: **die Bundesregierung** = el gobierno federal.
+
++ Die Regierung hat die Steuern erhöht.
+G: **erhöhen** con objeto; Perfekt **hat erhöht**.
+O: **die Steuer** (impuesto) es femenino; **das Steuer** = el volante.
+
++ Die neue Regierung ist seit Mai im Amt.
+G: **seit** + presente para algo que continúa.
+O: **im Amt sein** = ejercer el cargo.
+
++ Das Gesetz tritt im Januar in Kraft.
+G: **in Kraft treten** es una expresión fija; **tritt** es la 3.ª persona de **treten**.
+O: **außer Kraft** = sin vigencia.
+
++ Das ist gegen das Gesetz.
+G: **gegen** + acusativo.
+O: **illegal / verboten** en el habla diaria.
+
++ Das Parlament hat ein neues Gesetz beschlossen.
+G: **beschließen** irregular: **beschloss, beschlossen**.
+O: El Parlamento federal se llama **der Bundestag**.
+
++ Die Wahl findet im Herbst statt.
+G: **stattfinden** separable.
+O: **die Bundestagswahl** = elección parlamentaria federal.
+
++ Ich habe keine andere Wahl.
+G: **keine andere** acusativo femenino.
+O: **die Wahl** = la elección (votación) y también la opción.
+
++ Gehst du zur Wahl?
+G: **zur** = zu der (femenino).
+O: **wählen gehen** = ir a votar; el voto no es obligatorio en Alemania.
+
++ Was ist deine Meinung?
+G: **deine** nominativo femenino.
+O: Más natural: **Was meinst du?** o **Wie siehst du das?**
+
++ Ich habe meine Meinung geändert.
+G: **ändern** regular: **geändert**.
+O: **Meiner Meinung nach …** = en mi opinión (con inversión después).
+
++ Gleichberechtigung ist ein wichtiges Thema.
+G: **das Thema** neutro; plural **Themen**.
+O: **gleich** + **Berechtigung** (derecho) = igualdad de derechos.
+
++ Die Firma setzt sich für Gleichberechtigung ein.
+G: **sich einsetzen für** + acusativo; separable.
+O: **der Einsatz** = el compromiso o esfuerzo.
+
++ Gleichberechtigung steht im Grundgesetz.
+G: **stehen** = estar escrito.
+O: **das Grundgesetz** = la constitución alemana (artículo 3).
+
++ Die Bevölkerung der Stadt wächst.
+G: **wachsen**: es **wächst** (con umlaut); Perfekt **ist gewachsen**.
+O: **die Einwohnerzahl** = número de habitantes.
+
++ Ein Viertel der Bevölkerung ist über 60.
+G: El verbo concuerda con **ein Viertel** (singular).
+O: **ein Drittel, die Hälfte** = un tercio, la mitad.
+
++ Die Bevölkerung wurde nicht gefragt.
+G: Pasiva Präteritum con **nicht** antes del participio.
+O: **die Volksabstimmung** = plebiscito.
+
++ Viele Einwanderer lernen Deutsch an der Volkshochschule.
+G: **an der** + institución educativa.
+O: La **VHS** ofrece los **Integrationskurse** oficiales.
+
++ Die Stadt wurde von Einwanderern geprägt.
+G: Pasiva con agente: **von** + dativo plural (**Einwanderern** con **-n**).
+O: **prägen** = marcar o dar carácter.
+
++ Seine Herkunft spielt keine Rolle.
+G: **eine Rolle spielen** = importar; negación **keine Rolle**.
+O: **Das spielt keine Rolle.** = da lo mismo.
+
++ Die Herkunft der Produkte steht auf dem Etikett.
+G: **der Produkte** genitivo plural.
+O: **das Herkunftsland** = país de origen.
+
++ Sie spricht offen über ihre Herkunft.
+G: **über** + acusativo.
+O: **Woher kommst du?** es la pregunta cotidiana.
+
++ Vorurteile entstehen oft aus Unwissen.
+G: **entstehen** con **sein** en Perfekt: **sind entstanden**.
+O: **das Vorurteil** = **vor** + **Urteil** (juicio previo).
+
++ Er hat keine Vorurteile gegen Ausländer.
+G: **gegen** + acusativo plural.
+O: **Vorurteile gegenüber** + dativo también es común.
+
++ Die Wirtschaft wächst langsam.
+G: **wachsen** sin objeto.
+O: **das Wirtschaftswachstum** = crecimiento económico.
+
++ Die Wirtschaft braucht mehr Fachkräfte.
+G: **mehr** invariable.
+O: **der Fachkräftemangel** = falta de personal calificado.
+
++ Sie studiert Wirtschaft in Köln.
+G: **studieren** + carrera sin artículo.
+O: **BWL** (Betriebswirtschaftslehre) = ingeniería comercial.
+
++ Der Wettbewerb auf dem Markt ist hart.
+G: **auf dem Markt** dativo.
+O: **die Konkurrenz** = la competencia (empresas rivales).
+
++ Sie hat den Wettbewerb gewonnen.
+G: **gewinnen** irregular: **gewann, gewonnen**.
+O: **der Wettbewerb** = concurso y también competencia económica.
+
++ Der Wettbewerb senkt die Preise.
+G: **senken** + acusativo.
+O: **wettbewerbsfähig** = competitivo.
+
++ Die Nachfrage nach Fachkräften ist hoch.
+G: **nach** + dativo plural (**Fachkräften**).
+O: **gefragt sein** = tener demanda.
+
++ Die Nachfrage nach Wohnungen ist riesig.
+G: **riesig** = enorme (**der Riese** = gigante).
+O: **Wohnungsnot** = escasez de vivienda.
+
++ Angebot und Nachfrage bestimmen den Preis.
+G: Dos sujetos → verbo plural **bestimmen**.
+O: **bestimmen** = determinar o decidir.
+
++ Wir suchen eine Fachkraft für Logistik.
+G: **die Kraft** → **die Fachkraft** (femenino aunque sea hombre).
+O: Fórmula típica de aviso laboral.
+
++ Deutschland sucht Fachkräfte aus dem Ausland.
+G: **aus dem Ausland** = del extranjero; **im Ausland** = en el extranjero.
+O: Ley: **Fachkräfteeinwanderungsgesetz**.
+
++ Als Fachkraft bekommt man schneller ein Visum.
+G: **als** = en calidad de.
+O: **die Blaue Karte EU** = visa para profesionales.
+
++ Der neue Job ist eine große Herausforderung.
+G: **eine große** nominativo femenino.
+O: **herausfordernd** = desafiante.
+
++ Deutsch zu lernen ist eine Herausforderung.
+G: El infinitivo con **zu** es el sujeto de la frase.
+O: También sin **zu**: **Deutsch lernen ist …**
+
++ Ich mag neue Herausforderungen.
+G: **neue** acusativo plural.
+O: Frase típica en entrevistas de trabajo.
+
++ Gutes Deutsch ist eine Voraussetzung für die Stelle.
+G: **Gutes** nominativo neutro sin artículo.
+O: **voraussetzen** = dar por hecho o exigir.
+
++ Welche Voraussetzungen brauche ich für das Studium?
+G: **welche** acusativo plural.
+O: **Zulassungsvoraussetzungen** = requisitos de admisión.
+
++ Ein B1-Zertifikat ist eine Voraussetzung.
+G: Compuesto con guion: **B1-Zertifikat**.
+O: Exámenes comunes: **Goethe, telc, ÖSD**.
+
++ Die Verhandlung dauerte den ganzen Tag.
+G: **den ganzen Tag** acusativo masculino de duración.
+O: **die Verhandlung** también = audiencia judicial.
+
++ Die Verhandlungen waren schwierig.
+G: **waren** plural Präteritum.
+O: **verhandeln** = negociar.
+
++ Ich sehe keinen Zusammenhang zwischen den Zahlen.
+G: **zwischen** + dativo plural (**den Zahlen**).
+O: **zusammenhängen** = estar relacionado.
+
++ In diesem Zusammenhang ist das wichtig.
+G: **diesem** dativo masculino.
+O: Conector formal para textos y presentaciones.
+
++ Gibt es einen Zusammenhang zwischen Schlaf und Stress?
+G: **es gibt** + acusativo **einen**.
+O: **Korrelation** en lenguaje técnico.
+
++ Die Entwicklung der Software dauert ein Jahr.
+G: **der Software** genitivo femenino.
+O: **Softwareentwicklung** como compuesto.
+
++ Die Entwicklung der Stadt war sehr schnell.
+G: **war** Präteritum de **sein**.
+O: **sich entwickeln** = desarrollarse.
+
++ Ich arbeite in der Entwicklung.
+G: **in der** + área de la empresa.
+O: **F&E (Forschung und Entwicklung)** = I+D.
+
++ Jeder kleine Fortschritt zählt.
+G: **jeder kleine** nominativo masculino (tras **jeder** el adjetivo toma **-e**).
+O: **zählen** = contar y también importar.
+
++ Du machst große Fortschritte im Deutschen.
+G: **im Deutschen** = en alemán (idioma sustantivado, dativo).
+O: **Fortschritte machen** = progresar.
+
++ Der technische Fortschritt ist enorm.
+G: **technische** nominativo masculino con artículo definido.
+O: **enorm** = enorme.
+
++ Die Ursache des Problems ist noch unklar.
+G: **des Problems** genitivo neutro con **-s**.
+O: **Ursache und Wirkung** = causa y efecto.
+
++ Was ist die Ursache für den Unfall?
+G: **für** + acusativo masculino.
+O: **der Unfall** = el accidente.
+
++ Keine Ursache!
+G: Expresión fija, sin verbo.
+O: Respuesta a **Danke!**, igual que **Bitte!** o **Gern geschehen!**
+
++ Jede Entscheidung hat eine Folge.
+G: **jede** femenino.
+O: **folgen** = seguir.
+
++ Die Folgen des Klimawandels sind sichtbar.
+G: **des Klimawandels** genitivo masculino con **-s**.
+O: **sichtbar** = visible (**sehen** + **-bar**).
+
++ Das hat ernste Folgen.
+G: **ernste** acusativo plural.
+O: **ernst** = serio; **Ist das dein Ernst?** = ¿hablas en serio?
+
++ Ein Vorteil der Stadt ist der gute Nahverkehr.
+G: **der gute** nominativo masculino (predicativo con **sein**).
+O: **ÖPNV** = transporte público local.
+
++ Das hat Vor- und Nachteile.
+G: El guion reemplaza la parte repetida: **Vorteile und Nachteile**.
+O: **Vor- und Nachteile abwägen** = sopesar pros y contras.
+
++ Der größte Nachteil ist der lange Arbeitsweg.
+G: Superlativo atributivo: **der größte**.
+O: **pendeln** = viajar diario al trabajo.
+
++ Ein Nachteil ist der Preis.
+G: Los dos sustantivos en nominativo (con **sein**).
+O: **Der Haken ist der Preis.** = la trampa es el precio.
+
++ Das Leben auf dem Land hat auch Nachteile.
+G: **auf dem Land** = en el campo.
+O: **aufs Land ziehen** = irse a vivir al campo.
+
++ Der Klimawandel betrifft uns alle.
+G: **betreffen** + acusativo: **uns alle**.
+O: **betroffen sein** = estar afectado.
+
++ Der Klimawandel macht die Sommer heißer.
+G: **machen** + objeto + comparativo.
+O: **die Hitzewelle** = ola de calor.
+
++ Wir müssen etwas gegen den Klimawandel tun.
+G: **etwas tun gegen** + acusativo.
+O: **Klimaschutz** = protección del clima.
+
++ Nachhaltigkeit ist der Firma wichtig.
+G: **wichtig** + dativo (**der Firma**) = importante para alguien.
+O: **Mir ist das wichtig.** sigue el mismo patrón.
+
++ Beim Einkaufen achte ich auf Nachhaltigkeit.
+G: **achten auf** + acusativo.
+O: **Bio** = orgánico.
+
++ Nachhaltigkeit ist ein großes Thema in Deutschland.
+G: **ein großes** nominativo neutro.
+O: **Mülltrennung** (reciclaje en casa) es parte de la vida diaria.
+
++ Wasser ist eine knappe Ressource.
+G: **knapp** = escaso; **eine knappe** nominativo femenino.
+O: **knapp** también = por poco: **knapp gewonnen**.
+
++ Dem Team fehlen die Ressourcen.
+G: **fehlen** + dativo: a quién le falta; lo que falta es el sujeto (plural → **fehlen**).
+O: **Mir fehlt die Zeit.** sigue el mismo patrón.
+
++ Der Verbrauch von Plastik muss sinken.
+G: **sinken** sin objeto.
+O: **Plastik** en alemán = **das Plastik** o **der Kunststoff**.
+
++ Der Verbrauch von Strom ist gestiegen.
+G: **von** + dativo en lugar de genitivo, frecuente en el habla.
+O: **der Stromverbrauch**.
+
++ Das Auto hat einen niedrigen Verbrauch.
+G: **einen niedrigen** acusativo masculino.
+O: **Liter auf 100 Kilometer** = así se mide el consumo.
+
++ Das Erdbeben hat viele Häuser zerstört.
+G: **zerstören** inseparable: **zerstört**.
+O: **die Zerstörung** = la destrucción.
+
++ In Chile gibt es oft Erdbeben.
+G: **Erdbeben** igual en singular y plural.
+O: **das Beben** = el temblor.
+
++ Beim Erdbeben hat das Haus gewackelt.
+G: **wackeln** regular.
+O: **wackelig** = inestable (una mesa).
+
++ Die Dürre bedroht die Ernte.
+G: **bedrohen** inseparable.
+O: **die Ernte** = la cosecha.
+
++ Wegen der Dürre gibt es wenig Wasser.
+G: **wegen** + genitivo (**der Dürre**).
+O: **wenig** + singular.
+
++ Die Dürre dauert schon drei Jahre.
+G: **schon** + presente = lleva … (duración continua).
+O: **seit drei Jahren** también se puede usar.
+
++ Sport steigert das Wohlbefinden.
+G: **steigern** = aumentar (con objeto).
+O: **sich wohlfühlen** = sentirse bien.
+
++ Yoga ist gut für das Wohlbefinden.
+G: **gut für** + acusativo.
+O: **das Yoga** es neutro.
+
++ Das Wohlbefinden der Mitarbeiter ist wichtig.
+G: **der Mitarbeiter** genitivo plural.
+O: **Work-Life-Balance** se dice igual.
+
++ Die Belastung im Job ist sehr hoch.
+G: **im Job** dativo.
+O: **belastend** = agobiante.
+
++ Die Pflege ist eine große Belastung für die Familie.
+G: **für** + acusativo femenino.
+O: **die Pflege** = el cuidado (de enfermos o mayores).
+
++ Lärm ist eine Belastung für die Gesundheit.
+G: **Lärm** sin artículo = ruido en general.
+O: **die Ruhezeit** = horario de silencio (22–6 h).
+
++ Nach der Operation brauchst du Erholung.
+G: **Erholung** sin artículo.
+O: **sich erholen** = recuperarse o descansar.
+
++ Ich brauche dringend Erholung.
+G: **dringend** = con urgencia.
+O: **Ich bin urlaubsreif.** = necesito vacaciones.
+
++ Gute Erholung!
+G: Acusativo de deseo: **(Ich wünsche dir) gute Erholung**.
+O: Se dice a alguien que sale de vacaciones o está enfermo.
+
++ Die Ausstellung im Museum ist beeindruckend.
+G: **beeindruckend** participio presente como adjetivo.
+O: **ausstellen** = exponer.
+
++ Die Ausstellung ist bis März zu sehen.
+G: **sein + zu** + infinitivo = se puede (pasiva modal).
+O: Típico en carteles de museos.
+
++ Wir gehen zur Eröffnung der Ausstellung.
+G: **zur** = zu der; **der Ausstellung** genitivo.
+O: **die Vernissage** = la inauguración de una exposición de arte.
+
++ Die Veranstaltung beginnt um 19 Uhr.
+G: **um** + hora.
+O: **der Veranstalter** = el organizador.
+
++ Die Veranstaltung ist kostenlos.
+G: **kostenlos** predicativo.
+O: **Eintritt frei** = entrada liberada.
+
++ Wegen Regen fällt die Veranstaltung aus.
+G: En el habla **wegen** sin artículo suele ir sin genitivo visible: **wegen Regen**.
+O: **ausfallen** = suspenderse.
+
++ Im Fernsehen gibt es zu viel Werbung.
+G: **im Fernsehen** = en la televisión.
+O: **der Werbespot** = el comercial.
+
++ Ich klicke nie auf Werbung.
+G: **klicken auf** + acusativo.
+O: **der Werbeblocker** = bloqueador de publicidad.
+
++ Sie arbeitet in der Werbung.
+G: **in der** + rubro.
+O: **die Werbeagentur** = agencia de publicidad.
+
++ Jede Woche lese ich eine Zeitschrift über Technik.
+G: **Jede Woche** en posición 1 → **lese ich**.
+O: **die Zeitschrift** (revista) vs. **die Zeitung** (diario).
+
++ Die Zeitschrift erscheint monatlich.
+G: **erscheinen** = publicarse; Perfekt con **sein**.
+O: **wöchentlich, monatlich, jährlich**.
+
++ Beim Arzt lese ich alte Zeitschriften.
+G: **alte** acusativo plural.
+O: Cliché alemán: las revistas viejas del **Wartezimmer**.
+
++ Jeder Bürger darf seine Meinung sagen.
+G: **dürfen** = tener permiso o derecho.
+O: **die Meinungsfreiheit** = la libertad de expresión.
