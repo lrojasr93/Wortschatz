@@ -122,10 +122,38 @@ function speak(text){
   if(S.mute){var now=Date.now();if(now-(speak._t||0)>4000){speak._t=now;toast(tl('Sound is off. Turn it on in Me → Progress.'))}return}
   try{
     var u=new SpeechSynthesisUtterance(text);
-    u.lang='de-DE'; u.rate=.9;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
+    u.lang='de-DE'; u.rate=.9; var vv=TTS.v||ttsVoice(); if(vv) u.voice=vv;
+    // cancel() right before speak() makes some engines (Chrome on Android) start late: only stop what is actually playing
+    if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel();
+    speechSynthesis.speak(u);
   }catch(e){}
 }
+// Faster first playback: pick the German voice ahead of time (a voice on the device, not a network one, starts sooner)
+// and wake the speech engine with a silent utterance on the first touch, so the first tapped word plays at once.
+var TTS={v:null,warm:0};
+function ttsVoice(){
+  try{
+    var vs=(speechSynthesis.getVoices()||[]).filter(function(v){return String(v.lang).replace('_','-').toLowerCase().indexOf('de')===0});
+    var de=vs.filter(function(v){return /^de-de/i.test(String(v.lang).replace('_','-'))});
+    TTS.v=de.find(function(v){return v.localService})||vs.find(function(v){return v.localService})||de[0]||vs[0]||null;
+  }catch(e){}
+  return TTS.v;
+}
+function ttsWarm(){
+  if(TTS.warm||S.mute) return;
+  try{
+    TTS.warm=1; ttsVoice();
+    var u=new SpeechSynthesisUtterance(' '); u.lang='de-DE'; u.volume=0; if(TTS.v) u.voice=TTS.v;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+try{
+  if('speechSynthesis' in window){
+    ttsVoice();
+    if(speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged',ttsVoice);
+    ['pointerdown','touchstart','keydown'].forEach(function(ev){document.addEventListener(ev,ttsWarm,{capture:true,passive:true})});
+  }
+}catch(e){}
 var ICON='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 
 function buildSession(practice){
