@@ -1025,6 +1025,18 @@ function learnTable(v){
   return h+tl('</tbody></table><p class="vcap">Tap any form to hear it. <span class="vi">Marked</span> forms are irregular. Perfect = ')+(x.sein?'<b>sein</b>':'haben')+' + <b'+(x.strong?' class="vi"':'')+'>'+esc(x.part)+'</b></p></div>';
 }
 function vlPool(){return vPool().filter(function(v){return !(S.vlearn&&S.vlearn[v.inf])})}
+// Verbs named in each lesson (by lesson index): tap one to see all of its forms
+var VXL={0:['machen','arbeiten','heißen','lernen','wohnen'],1:['sprechen','sehen','fahren','laufen','essen','geben','helfen','nehmen','lesen','schlafen'],2:['aufstehen','anrufen','einkaufen','anfangen','fernsehen','mitkommen'],3:['können','müssen','wollen','dürfen','sollen','mögen'],4:['machen','lernen','arbeiten','gehen','kommen','sprechen'],5:['machen','lernen','sprechen','gehen','studieren','besuchen','verstehen','einkaufen','fahren','kommen'],6:['fahren','wissen','gehen','bleiben','schreiben','fliegen','trinken','schließen','bringen','denken','kennen']};
+function vxBox(k,sel){
+  var vs=vgV(VXL[k]||[]); if(!vs.length) return ''; sel=Math.min(sel||0,vs.length-1); var v=vs[sel], e=VEX[v.inf];
+  var h='<div class="vx" data-vx="'+k+'"><p class="qlabel" style="margin-top:14px">'+gx(['The verbs of this lesson','Los verbos de esta lección'])+'</p><p class="sub vghint">👆 '+gx(['Tap a verb to see all its forms.','Toca un verbo para ver todas sus formas.'])+'</p>';
+  h+='<div class="chips vgvs" role="group">'+vs.map(function(x,i){return '<button class="chip" data-a="vxsel" data-k="'+k+'" data-v="'+i+'" aria-pressed="'+(i===sel)+'"><b>'+esc(x.inf)+'</b> · '+esc(x.en)+'</button>'}).join('')+'</div>';
+  h+='<p class="qlabel" style="margin-top:8px">'+gx(['Forms of ','Formas de '])+'<b>'+esc(v.inf)+'</b></p>'+learnTable(v);
+  if(e) h+='<div class="exrow"><p class="ex">'+esc(e[0])+'</p><button class="icon" data-a="vsay" data-t="'+esc(e[0])+'" aria-label="'+esc(e[0])+'">'+ICON+'</button></div><p class="exen">'+esc(e[1])+'</p>';
+  return h+'</div>';
+}
+// The lesson text gets small translations after verb names (vlTr); the buttons are added after that, so they don't
+function vxFill(html){return html.replace(/<i data-vxph="(\d+)"><\/i>/g,function(m,k){return vxBox(+k,(ui.vx||{})[k])})}
 function vLesson(){
   var t=function(rows){return '<div class="vtw"><table class="vt"><tbody>'+rows.map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td><td>'+(r[2]||'')+'</td></tr>'}).join('')+'</tbody></table></div>'};
   var ex=function(s){return '<div class="exrow"><p class="ex">'+esc(s)+'</p><button class="icon" data-a="vsay" data-t="'+esc(s)+tl('" aria-label="Pronounce">')+ICON+'</button></div>'};
@@ -1073,7 +1085,7 @@ function vLesson(){
     h+=lvHead(lv,i,ci);
     var fx=ss.some(function(x){return x.k===ui.vlFocus});
     if(i>ci&&!fx&&!(ui.rshow&&ui.rshow[lv])){n+=ss.length;h+='<button class="btn ghost wide" data-a="rshow" data-v="'+lv+'">'+tl('Show the LV lessons anyway').replace('LV',lv)+'</button>';return}
-    ss.forEach(function(x){n++;var fo=x.k===ui.vlFocus;h+='<details class="rule a-none"'+(fo?' id="vlf"':'')+((ui.vlFocus==null?x.o&&i===ci:fo)?' open':'')+'><summary><span>'+n+' · '+x.t+'</span></summary><div class="rule-body">'+vlTr(x.b)+'<button class="btn wide" data-a="vlpr" data-v="'+x.k+'" style="margin-top:12px">'+tl('Practice this lesson')+' · 10</button></div></details>'});
+    ss.forEach(function(x){n++;var fo=x.k===ui.vlFocus;h+='<details class="rule a-none"'+(fo?' id="vlf"':'')+((ui.vlFocus==null?x.o&&i===ci:fo)?' open':'')+'><summary><span>'+n+' · '+x.t+'</span></summary><div class="rule-body">'+vxFill(vlTr(x.b+(VXL[x.k]?'<i data-vxph="'+x.k+'"></i>':'')))+'<button class="btn wide" data-a="vlpr" data-v="'+x.k+'" style="margin-top:12px">'+tl('Practice this lesson')+' · 10</button></div></details>'});
     if(dk) h+=rcard(dk,true);
   });
   h+=tl('<button class="btn wide" data-a="vlesson">Back to verbs</button>');
@@ -2712,6 +2724,7 @@ var A={
   vghome:function(){ui.vq=null;ui.vgs=null;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
   vgopen:function(d){ui.vq=null;ui.vgs=+d.v;ui.vgex=0;ui.vmode='guide';render();document.getElementById('main').scrollTop=0},
   vgex:function(d){ui.vgex=+d.v;render()},
+  vxsel:function(d){ui.vx=ui.vx||{};ui.vx[d.k]=+d.v;var el=document.querySelector('[data-vx="'+d.k+'"]');if(el)el.outerHTML=vxBox(+d.k,+d.v)},
   vgstart:function(d){var k=+d.v;ui.vgs=k;ui.vmode='guide';ui.vq={qs:vgQs(k),i:0,score:0,res:null,gp:k};render();document.getElementById('main').scrollTop=0},
   vgpick:function(d){var q=ui.vq;if(!q||q.res)return;var c=q.qs[q.i],ok=vnorm(d.v)===vnorm(vForm(c.v,c.t,c.p));q.res={ok:ok,given:d.v};if(ok)q.score++;mist('verb:'+c.v.inf+'|'+c.t+'|'+c.p,ok);tick();render()},
   vlesson:function(){if(ui.vlesson&&ui.ruleBack){A.ruleback();return}ui.vlesson=!ui.vlesson;if(!ui.vlesson){ui.vlFocus=null;if(ui.vlBack){ui.tab=ui.vlBack;ui.vlBack=null}}render();document.getElementById('main').scrollTop=0},
