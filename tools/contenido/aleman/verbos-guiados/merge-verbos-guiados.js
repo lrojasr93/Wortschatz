@@ -53,7 +53,7 @@ rep("/^(qpick|plpick|rdpick|tapick)$/","/^(qpick|plpick|rdpick|tapick|vgpick)$/"
 // styles
 var css='.vglv{margin:18px 0 8px;font-size:1rem}\n.vgl{display:grid;gap:8px}\n.vgs{display:flex;align-items:center;gap:12px}\n.vgs .vgt{flex:1;display:flex;flex-direction:column;gap:2px}\n'+
   '.vgn{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);font-weight:700;font-size:.9rem}\n.vgn.ok{background:var(--ok-bg);border-color:var(--das)}\n'+
-  '.vgcur{border-color:var(--das);box-shadow:inset 0 0 0 2px var(--das)}\n.vgb{flex:none;font-weight:700;font-size:.9rem;opacity:.8}\n.vgvs{flex-wrap:wrap;overflow:visible}\n.vgvs .chip{white-space:nowrap}\n.vgback{margin:2px 0 10px}\n</style>';
+  '.vgcur{border-color:var(--das);box-shadow:inset 0 0 0 2px var(--das)}\n.vgb{flex:none;font-weight:700;font-size:.9rem;opacity:.8}\n.vgvs{flex-wrap:wrap;overflow:visible}\n.vgvs .chip{white-space:nowrap}\n.vgback{margin:2px 0 10px}\n.vginfo{margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}\n</style>';
 var si=L.findIndex(function(l){return l.indexOf('</style>')>-1}); if(si<0) throw new Error('style');
 L[si]=L[si].replace('</style>',css);
 fs.writeFileSync(process.argv[3],L.join('\n'));
