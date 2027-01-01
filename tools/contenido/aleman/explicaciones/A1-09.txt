@@ -1,0 +1,823 @@
+@ Ich lese meine E-Mails am Morgen.
+**Literal:** «Yo leo mis correos en la mañana.»
+
+## Palabra por palabra
+- **lese** = leo. **meine E-Mails** = mis correos.
+
+## Gramática
+- Plural de **E-Mail**: **E-Mails** (con -s).
+- Posesivo plural → **meine**.
+- Aquí el tiempo va al final; también es natural **Ich lese am Morgen meine E-Mails** (tiempo antes del objeto).
+
+## Ojo
+- **ich lese** sin cambio de vocal (solo du **liest**, er **liest**).
+
+@ Ich habe morgen einen Termin.
+**Literal:** «Yo tengo mañana una cita.»
+
+## Palabra por palabra
+- **morgen** = mañana. **einen Termin** = una cita.
+
+## Gramática
+- Orden: tiempo antes del objeto.
+- **der Termin** → **einen** (acusativo masc.).
+
+## Ojo
+- **der Termin** = cita con hora; no «término».
+
+@ Ich muss den Termin verschieben.
+**Literal:** «Yo tengo que la cita desplazar.»
+
+## Palabra por palabra
+- **verschieben** = postergar, cambiar de fecha.
+
+## Gramática
+- Modal **muss** + infinitivo al final.
+- **verschieben** inseparable (**ver-**): Perfekt **hat verschoben**.
+- **den Termin**: acusativo masculino.
+
+## Ojo
+- Cancelar: **absagen**: **Ich muss den Termin absagen.**
+
+@ Der Termin beim Arzt ist um drei.
+**Literal:** «La cita en el médico es a las tres.»
+
+## Palabra por palabra
+- **beim Arzt** = con el médico.
+
+## Gramática
+- **Der Termin beim Arzt** es el sujeto completo.
+- **um drei** = a las tres.
+
+## Ojo
+- Un solo compuesto: **der Arzttermin**.
+
+@ Die Kinder sind in der Schule.
+**Literal:** «Los niños están en la escuela.»
+
+## Palabra por palabra
+- **in der Schule** = en la escuela.
+
+## Gramática
+- **in** + dativo (ubicación).
+- Plural → **sind**.
+
+## Ojo
+- Ir: **in die Schule** o **zur Schule**.
+
+@ Die Schule beginnt um acht.
+**Literal:** «La escuela comienza a las ocho.»
+
+## Palabra por palabra
+- **beginnt** = comienza.
+
+## Gramática
+- **beginnen** no separable. Sinónimo: **anfangen** (separable).
+
+## Ojo
+- En Alemania las clases empiezan temprano, a menudo a las 8:00.
+
+@ Mein Sohn geht gern zur Schule.
+**Literal:** «Mi hijo va con gusto a la escuela.»
+
+## Palabra por palabra
+- **gern** = con gusto.
+
+## Gramática
+- **gern** después del verbo = le gusta.
+- **zur** = **zu der**.
+
+## Ojo
+- «A mi hijo le gusta…» → el hijo es el sujeto en alemán.
+
+@ Sie studiert an der Universität.
+**Literal:** «Ella estudia en la universidad.»
+
+## Palabra por palabra
+- **an der Universität** = en la universidad.
+
+## Gramática
+- Con universidad se usa **an** + dativo (no **in**): **an der Uni**.
+- **studieren** = estudiar una carrera.
+
+## Ojo
+- Igual: **an der Schule unterrichten** (enseñar en la escuela).
+
+@ Die Universität ist im Zentrum.
+**Literal:** «La universidad está en el centro.»
+
+## Palabra por palabra
+- **im Zentrum** = en el centro.
+
+## Gramática
+- Aquí se habla del edificio (ubicación) → **im Zentrum**.
+- Palabras en **-tät** son femeninas.
+
+## Ojo
+- **-tät** = «-dad»: Universität, Qualität, Realität.
+
+@ Ich habe an der Universität Mathematik studiert.
+**Literal:** «Yo he en la universidad matemáticas estudiado.»
+
+## Palabra por palabra
+- **studiert** = estudiado. **Mathematik** = matemáticas.
+
+## Gramática
+- Perfekt: **habe … studiert** (verbo en -ieren sin ge-).
+- Orden: lugar y objeto entre **habe** y el participio.
+- La carrera sin artículo.
+
+## Ojo
+- En español plural «matemáticas»; en alemán singular **Mathematik** (coloquial **Mathe**).
+
+@ Das Buch ist spannend.
+**Literal:** «El libro es emocionante.»
+
+## Palabra por palabra
+- **spannend** = emocionante, que atrapa.
+
+## Gramática
+- **spannend** es participio presente de **spannen** (tensar).
+
+## Ojo
+- Para libros y películas: **spannend**. Para una persona emocionada: **aufgeregt**.
+
+@ Ich lese gerade ein Buch auf Deutsch.
+**Literal:** «Yo leo justo ahora un libro en alemán.»
+
+## Palabra por palabra
+- **gerade** = en este momento. **auf Deutsch** = en alemán.
+
+## Gramática
+- **gerade** + presente = acción en curso (como «estoy leyendo»).
+- Idioma de un texto: **auf** + idioma: **auf Deutsch**, **auf Spanisch**.
+
+## Ojo
+- No se dice *in Deutsch* (se oye, pero lo estándar es **auf Deutsch**).
+
+@ Kannst du mir das Buch leihen?
+**Literal:** «¿Puedes tú a mí el libro prestar?»
+
+## Palabra por palabra
+- **leihen** = prestar.
+
+## Gramática
+- Dativo (**mir**) antes del acusativo (**das Buch**).
+- Modal + infinitivo final.
+
+## Ojo
+- Devolver: **zurückgeben**.
+
+@ Ich habe eine Frage.
+**Literal:** «Yo tengo una pregunta.»
+
+## Palabra por palabra
+- **die Frage** = la pregunta.
+
+## Gramática
+- Femenino → **eine**.
+
+## Ojo
+- Expresión útil en clase o en el trabajo.
+
+@ Darf ich eine Frage stellen?
+**Literal:** «¿Puedo (me está permitido) yo una pregunta poner?»
+
+## Palabra por palabra
+- **darf** = puedo (permiso). **stellen** = poner, plantear.
+
+## Gramática
+- **eine Frage stellen** = hacer una pregunta (no *machen*).
+- **dürfen** = tener permiso; más educado que **können** aquí.
+- Modal primero en pregunta, infinitivo al final.
+
+## Ojo
+- Combinaciones fijas: **eine Frage stellen**, **eine Entscheidung treffen**.
+
+@ Das ist eine gute Frage.
+**Literal:** «Eso es una buena pregunta.»
+
+## Palabra por palabra
+- **eine gute Frage** = una buena pregunta.
+
+## Gramática
+- Nominativo con **sein**; femenino **eine** + **-e**.
+
+## Ojo
+- Se dice también para ganar tiempo antes de responder.
+
+@ Die Antwort ist richtig.
+**Literal:** «La respuesta es correcta.»
+
+## Palabra por palabra
+- **die Antwort** = la respuesta. **richtig** = correcto.
+
+## Gramática
+- **Antwort** femenino.
+
+## Ojo
+- Lo contrario: **falsch**.
+
+@ Ich warte noch auf eine Antwort.
+**Literal:** «Yo espero todavía por una respuesta.»
+
+## Palabra por palabra
+- **auf eine Antwort** = una respuesta.
+
+## Gramática
+- **warten auf** + acusativo.
+- **noch** = todavía.
+
+## Ojo
+- Responder a alguien: **jemandem antworten** (dativo); responder a algo: **auf etwas antworten**.
+
+@ Ich weiß die Antwort nicht.
+**Literal:** «Yo sé la respuesta no.»
+
+## Palabra por palabra
+- **weiß** = sé, de **wissen**.
+
+## Gramática
+- **wissen** es irregular: ich **weiß**, du **weißt**, er **weiß**.
+- **nicht** al final niega toda la frase; va después del objeto definido.
+
+## Ojo
+- **wissen** (saber un dato) vs. **kennen** (conocer). **Ich kenne die Antwort** también es posible.
+
+@ Deutsch ist eine schöne Sprache.
+**Literal:** «Alemán es un bonito idioma.»
+
+## Palabra por palabra
+- **eine schöne Sprache** = un idioma bonito.
+
+## Gramática
+- **Deutsch** sin artículo como sujeto (idioma).
+- Nominativo femenino con **eine** + **-e**.
+
+## Ojo
+- En español «el alemán»; en alemán sin artículo.
+
+@ Ich spreche drei Sprachen.
+**Literal:** «Yo hablo tres idiomas.»
+
+## Palabra por palabra
+- **drei Sprachen** = tres idiomas.
+
+## Gramática
+- Plural de **Sprache**: **Sprachen**.
+
+## Ojo
+- Pregunta: **Wie viele Sprachen sprichst du?**
+
+@ Welche Sprache sprecht ihr zu Hause?
+**Literal:** «¿Qué idioma hablan ustedes en casa?»
+
+## Palabra por palabra
+- **welche** = qué, cuál. **sprecht** = hablan (ihr). **ihr** = ustedes (informal plural).
+
+## Gramática
+- **welcher/welche/welches** se declina como **der**: femenino acusativo → **welche**.
+- **ihr sprecht**: la forma de **ihr** termina en **-t** y no cambia la vocal.
+
+## Ojo
+- **ihr** = vosotros/ustedes informal. Con usted plural formal: **Sie sprechen**.
+
+@ Ich gehe in den Supermarkt.
+**Literal:** «Yo voy al supermercado.»
+
+## Palabra por palabra
+- **in den Supermarkt** = al supermercado.
+
+## Gramática
+- **in** + acusativo (movimiento): **der Supermarkt** → **den**.
+- No se contrae: **in den** (solo **in das** → **ins**).
+
+## Ojo
+- Estar: **im Supermarkt** (dativo).
+
+@ Der Supermarkt ist bis 22 Uhr offen.
+**Literal:** «El supermercado está hasta las 22 abierto.»
+
+## Palabra por palabra
+- **bis 22 Uhr** = hasta las 22. **offen** = abierto.
+
+## Gramática
+- **bis** + hora.
+- **offen** = abierto (estado); verbo **öffnen** = abrir.
+
+## Ojo
+- En Alemania los supermercados cierran a las 20–22 h y los domingos.
+
+@ Im Supermarkt kaufe ich Obst und Milch.
+**Literal:** «En el supermercado compro yo fruta y leche.»
+
+## Palabra por palabra
+- **Obst und Milch** = fruta y leche.
+
+## Gramática
+- Lugar primero → inversión.
+
+## Ojo
+- Recuerda: **im** (dónde) vs. **in den** (adónde).
+
+@ Die Bank öffnet um neun.
+**Literal:** «El banco abre a las nueve.»
+
+## Palabra por palabra
+- **die Bank** = el banco. **öffnet** = abre.
+
+## Gramática
+- **öffnen**: raíz en -n tras consonante → **öffnet** (con -e-).
+- **Bank** (institución) femenino, plural **Banken**.
+
+## Ojo
+- **Bank** (asiento) tiene plural **Bänke**.
+
+@ Ich muss Geld von der Bank holen.
+**Literal:** «Yo tengo que dinero del banco buscar.»
+
+## Palabra por palabra
+- **von der Bank** = del banco. **holen** = ir a buscar.
+
+## Gramática
+- **von** + dativo: **die Bank** → **der Bank**.
+- Modal + infinitivo al final.
+
+## Ojo
+- Sacar del cajero: **Geld abheben** (am Automaten).
+
+@ Wir sitzen auf einer Bank im Park.
+**Literal:** «Nosotros estamos sentados en una banca en el parque.»
+
+## Palabra por palabra
+- **sitzen** = estar sentado. **auf einer Bank** = en una banca.
+
+## Gramática
+- **sitzen** (estado) + **auf** + dativo: **einer Bank**.
+- Dos indicaciones de lugar seguidas: primero el más concreto.
+
+## Ojo
+- La misma palabra **Bank** = banco (dinero) y banca (asiento).
+
+@ Ich bringe den Brief zur Post.
+**Literal:** «Yo llevo la carta al correo.»
+
+## Palabra por palabra
+- **den Brief** = la carta (**der Brief**). **zur Post** = al correo.
+
+## Gramática
+- **bringen** + acusativo; **der Brief** → **den Brief**.
+- **zur** = **zu der** (**die Post**).
+
+## Ojo
+- **Brief** es masculino (en español femenino).
+
+@ Die Post kommt jeden Morgen.
+**Literal:** «El correo viene cada mañana.»
+
+## Palabra por palabra
+- **die Post** = el correo (cartas).
+
+## Gramática
+- **Post** = correspondencia y también la oficina de correos.
+- **jeden Morgen** acusativo de tiempo.
+
+## Ojo
+- Cartero: **der Briefträger** o **der Postbote**.
+
+@ Ist heute Post für mich da?
+**Literal:** «¿Hay hoy correo para mí ahí?»
+
+## Palabra por palabra
+- **da sein** = estar, haber llegado. **für mich** = para mí.
+
+## Gramática
+- **da sein** = estar presente.
+- **für** + acusativo: **mich**.
+- Pregunta de sí/no.
+
+## Ojo
+- Alternativa: **Habe ich heute Post?**
+
+@ Er liegt im Krankenhaus.
+**Literal:** «Él está acostado en el hospital.»
+
+## Palabra por palabra
+- **liegt** = está (acostado). **das Krankenhaus** = el hospital.
+
+## Gramática
+- **im Krankenhaus liegen** = estar internado.
+- **Krankenhaus** = **krank** + **Haus** → neutro.
+
+## Ojo
+- Trabajar en el hospital no usa **liegen**: **Sie arbeitet im Krankenhaus.**
+
+@ Das Krankenhaus ist in der Nähe.
+**Literal:** «El hospital está en la cercanía.»
+
+## Palabra por palabra
+- **in der Nähe** = cerca.
+
+## Gramática
+- **in der Nähe** es expresión fija (dativo). Cerca de algo: **in der Nähe vom Bahnhof**.
+
+## Ojo
+- **die Nähe** viene de **nah** (cerca).
+
+@ Meine Schwester arbeitet im Krankenhaus.
+**Literal:** «Mi hermana trabaja en el hospital.»
+
+## Palabra por palabra
+- **arbeitet** = trabaja.
+
+## Gramática
+- **im** = **in dem**.
+
+## Ojo
+- Enfermera: **die Krankenschwester** o **die Pflegekraft**.
+
+@ Das Museum ist am Montag zu.
+**Literal:** «El museo está el lunes cerrado.»
+
+## Palabra por palabra
+- **das Museum** = el museo. **zu** = cerrado.
+
+## Gramática
+- **zu** coloquial = cerrado.
+- Plural irregular: **die Museen**.
+
+## Ojo
+- Formal: **geschlossen**.
+
+@ Wir besuchen heute ein Museum.
+**Literal:** «Nosotros visitamos hoy un museo.»
+
+## Palabra por palabra
+- **besuchen** = visitamos.
+
+## Gramática
+- **besuchen** + acusativo.
+- Neutro → **ein**.
+
+## Ojo
+- **besuchen** sirve para personas y lugares.
+
+@ Der Eintritt ins Museum ist frei.
+**Literal:** «La entrada al museo es libre.»
+
+## Palabra por palabra
+- **der Eintritt** = la entrada (precio/acceso). **frei** = gratis.
+
+## Gramática
+- **ins** = **in das** (dirección: entrar en).
+- **frei** = gratuito en este contexto.
+
+## Ojo
+- **der Eingang** = la entrada (puerta); **der Eintritt** = el acceso pagado.
+
+@ Gehen wir heute ins Kino?
+**Literal:** «¿Vamos nosotros hoy al cine?»
+
+## Palabra por palabra
+- **gehen wir** = vamos.
+
+## Gramática
+- Verbo primero + **wir** = propuesta: «¿vamos?».
+- **ins Kino** (acusativo, dirección).
+
+## Ojo
+- Sin signo de pregunta es una invitación: **Gehen wir!** = ¡vamos!
+
+@ Im Kino läuft ein neuer Film.
+**Literal:** «En el cine corre una nueva película.»
+
+## Palabra por palabra
+- **läuft** = se exhibe, está en cartelera.
+
+## Gramática
+- **laufen** = «correr», pero también «estar en cartelera/funcionar».
+- **ein neuer Film**: nominativo masculino (sujeto) → **-er**.
+
+## Ojo
+- **Was läuft im Kino?** = ¿qué dan en el cine?
+
+@ Das Kino ist heute voll.
+**Literal:** «El cine está hoy lleno.»
+
+## Palabra por palabra
+- **voll** = lleno.
+
+## Gramática
+- Tiempo entre verbo y adjetivo.
+
+## Ojo
+- **ausverkauft** = agotado (entradas).
+
+@ Die Kinder spielen im Park.
+**Literal:** «Los niños juegan en el parque.»
+
+## Palabra por palabra
+- **im Park** = en el parque.
+
+## Gramática
+- **im** = **in dem** (**der Park**).
+
+## Ojo
+- Plural: **die Parks**.
+
+@ Ich jogge jeden Morgen im Park.
+**Literal:** «Yo troto cada mañana en el parque.»
+
+## Palabra por palabra
+- **jogge** = troto, de **joggen**.
+
+## Gramática
+- Orden: tiempo (**jeden Morgen**) → lugar (**im Park**).
+
+## Ojo
+- **joggen** se pronuncia «shoguen» o «dshoguen».
+
+@ Der Park ist sehr grün.
+**Literal:** «El parque es muy verde.»
+
+## Palabra por palabra
+- **grün** = verde.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **grün** también: el partido **die Grünen** (los Verdes).
+
+@ Samstags ist Markt.
+**Literal:** «Los sábados es mercado.»
+
+## Palabra por palabra
+- **samstags** = los sábados. **Markt** = mercado.
+
+## Gramática
+- **ist Markt** sin artículo = «hay mercado» (evento).
+- **samstags** en minúscula (costumbre) + inversión.
+
+## Ojo
+- También: **Samstags gibt es einen Markt.**
+
+@ Auf dem Markt ist das Gemüse frisch.
+**Literal:** «En el mercado está la verdura fresca.»
+
+## Palabra por palabra
+- **auf dem Markt** = en el mercado.
+
+## Gramática
+- **auf** + dativo (lugar).
+- Inversión: sujeto **das Gemüse** después del verbo.
+
+## Ojo
+- Con **Markt**: **auf**, no **in**.
+
+@ Wir gehen am Samstag auf den Markt.
+**Literal:** «Nosotros vamos el sábado al mercado.»
+
+## Palabra por palabra
+- **auf den Markt** = al mercado (acusativo).
+
+## Gramática
+- **auf** + acusativo (movimiento): **den Markt**.
+- Tiempo (**am Samstag**) antes del lugar.
+
+## Ojo
+- Dónde: **auf dem Markt**; adónde: **auf den Markt**.
+
+@ Das Geschäft macht um acht zu.
+**Literal:** «La tienda cierra a las ocho.»
+
+## Palabra por palabra
+- **das Geschäft** = la tienda. **macht … zu** = cierra, de **zumachen**.
+
+## Gramática
+- **zumachen** separable: **zu** al final.
+
+## Ojo
+- **das Geschäft** también = negocio: **Geschäfte machen** = hacer negocios.
+
+@ Das Geschäft hat am Sonntag zu.
+**Literal:** «La tienda tiene el domingo cerrado.»
+
+## Palabra por palabra
+- **hat zu** = está cerrado (coloquial, de **zuhaben**).
+
+## Gramática
+- **zuhaben** / **aufhaben** (coloquial) = estar cerrado / abierto un negocio.
+
+## Ojo
+- Formal: **Das Geschäft ist sonntags geschlossen.**
+
+@ In diesem Geschäft gibt es schöne Schuhe.
+**Literal:** «En esta tienda da ello bonitos zapatos.»
+
+## Palabra por palabra
+- **in diesem Geschäft** = en esta tienda. **es gibt** = hay.
+
+## Gramática
+- **in** + dativo neutro: **diesem**.
+- **es gibt** + acusativo plural: **schöne Schuhe** (sin artículo → **-e**).
+- Inversión: **gibt** 2.º, **es** 3.º.
+
+## Ojo
+- **es gibt** nunca pierde el **es**.
+
+@ Ist der Platz frei?
+**Literal:** «¿Está el lugar libre?»
+
+## Palabra por palabra
+- **der Platz** = el asiento, el lugar.
+
+## Gramática
+- Pregunta de sí/no: verbo primero.
+
+## Ojo
+- **der Platz** = asiento, espacio, plaza. Respuesta: **Ja, bitte.** / **Nein, besetzt.** (ocupado).
+
+@ Wir treffen uns auf dem Platz vor der Kirche.
+**Literal:** «Nosotros nos encontramos en la plaza delante de la iglesia.»
+
+## Palabra por palabra
+- **auf dem Platz** = en la plaza. **vor der Kirche** = frente a la iglesia.
+
+## Gramática
+- **sich treffen** (reflexivo).
+- **auf** y **vor** + dativo (ubicación). **die Kirche** → **der Kirche**.
+
+## Ojo
+- **Platz** como plaza va con **auf**.
+
+@ Nehmen Sie bitte Platz.
+**Literal:** «Tome usted por favor lugar.»
+
+## Palabra por palabra
+- **Platz nehmen** = tomar asiento.
+
+## Gramática
+- Imperativo formal. **Platz** sin artículo en la expresión fija.
+
+## Ojo
+- Es la forma formal; informal: **Setz dich!**
+
+@ Wir treffen uns im Café.
+**Literal:** «Nosotros nos encontramos en el café.»
+
+## Palabra por palabra
+- **das Café** = la cafetería.
+
+## Gramática
+- **Café** (lugar, con acento) es neutro; **der Kaffee** (bebida) masculino.
+
+## Ojo
+- Se escriben distinto: **Café** (lugar) y **Kaffee** (bebida).
+
+@ Das Café hat leckeren Kuchen.
+**Literal:** «El café tiene rico pastel.»
+
+## Palabra por palabra
+- **leckeren Kuchen** = pastel rico.
+
+## Gramática
+- Acusativo masculino sin artículo → **-en**: **leckeren Kuchen**.
+
+## Ojo
+- **Kaffee und Kuchen** es una tradición alemana de la tarde.
+
+@ Ich arbeite manchmal im Café.
+**Literal:** «Yo trabajo a veces en el café.»
+
+## Palabra por palabra
+- **manchmal** = a veces.
+
+## Gramática
+- Frecuencia antes del lugar.
+
+## Ojo
+- Inversión posible: **Manchmal arbeite ich im Café.**
+
+@ Ich arbeite in einem Büro.
+**Literal:** «Yo trabajo en una oficina.»
+
+## Palabra por palabra
+- **in einem Büro** = en una oficina.
+
+## Gramática
+- **in** + dativo neutro indefinido → **einem**.
+
+## Ojo
+- «En una oficina» (cualquiera) vs. **im Büro** (en la oficina, la mía).
+
+@ Wo arbeitest du?
+**Literal:** «¿Dónde trabajas tú?»
+
+## Palabra por palabra
+- **arbeitest** = trabajas.
+
+## Gramática
+- **arbeiten**: du **arbeitest** (raíz en -t → -est).
+
+## Ojo
+- Respuesta: **Ich arbeite bei Google / in einer Bank.**
+
+@ Ich arbeite heute von zu Hause.
+**Literal:** «Yo trabajo hoy desde en casa.»
+
+## Palabra por palabra
+- **von zu Hause** = desde casa.
+
+## Gramática
+- **von zu Hause** es una expresión fija que combina dos preposiciones.
+
+## Ojo
+- También: **Ich bin heute im Homeoffice.**
+
+@ Das Baby schläft schon.
+**Literal:** «El bebé duerme ya.»
+
+## Palabra por palabra
+- **schon** = ya.
+
+## Gramática
+- Presente para un estado actual: «ya está dormido».
+
+## Ojo
+- Estado: **Das Baby ist eingeschlafen** (se quedó dormido).
+
+@ Hast du gut geschlafen?
+**Literal:** «¿Has tú bien dormido?»
+
+## Palabra por palabra
+- **geschlafen** = dormido.
+
+## Gramática
+- Perfekt con **haben**: **hast … geschlafen**.
+- Participio irregular: **ge-schlaf-en**.
+
+## Ojo
+- Se pregunta cada mañana en familia o en casa de huéspedes.
+
+@ Ich schlafe acht Stunden pro Nacht.
+**Literal:** «Yo duermo ocho horas por noche.»
+
+## Palabra por palabra
+- **acht Stunden** = ocho horas. **pro Nacht** = por noche.
+
+## Gramática
+- Duración en acusativo.
+- **pro** + sustantivo sin artículo.
+
+## Ojo
+- **ich schlafe** (sin ä); du **schläfst**.
+
+@ Die Kinder spielen draußen.
+**Literal:** «Los niños juegan afuera.»
+
+## Palabra por palabra
+- **draußen** = afuera.
+
+## Gramática
+- **draußen** (afuera) / **drinnen** (adentro): adverbios de lugar.
+
+## Ojo
+- **draußen** con **ß**.
+
+@ Spielst du ein Instrument?
+**Literal:** «¿Tocas tú un instrumento?»
+
+## Palabra por palabra
+- **das Instrument** = el instrumento.
+
+## Gramática
+- **spielen** = tocar (música). Neutro → **ein**.
+
+## Ojo
+- Respuesta: **Ja, ich spiele Klavier.**
+
+@ Wir spielen am Abend Karten.
+**Literal:** «Nosotros jugamos en la tarde cartas.»
+
+## Palabra por palabra
+- **Karten** = cartas (naipes).
+
+## Gramática
+- Tiempo antes del objeto. **Karten spielen** sin artículo.
+
+## Ojo
+- Juego de mesa: **ein Brettspiel**.
+
+@ Ich kaufe Brot.
+**Literal:** «Yo compro pan.»
+
+## Palabra por palabra
+- **kaufe** = compro.
+
+## Gramática
+- Frase básica: sujeto – verbo – objeto.
+- **Brot** sin artículo (en general).
+
+## Ojo
+- **kaufen** (comprar) vs. **verkaufen** (vender).

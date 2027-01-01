@@ -1,0 +1,992 @@
+@ Was kaufst du im Supermarkt?
+**Literal:** «¿Qué compras tú en el supermercado?»
+
+## Palabra por palabra
+- **kaufst** = compras. **im Supermarkt** = en el supermercado.
+
+## Gramática
+- W-Frage: **Was** (1) **kaufst** (2) **du** (3).
+- **im** = **in dem** (ubicación).
+
+## Ojo
+- Terminación du: **-st**.
+
+@ Ich habe ein neues Fahrrad gekauft.
+**Literal:** «Yo he una nueva bicicleta comprado.»
+
+## Palabra por palabra
+- **gekauft** = comprado.
+
+## Gramática
+- Perfekt: **habe … gekauft** (participio regular **ge-kauf-t**).
+- **ein neues Fahrrad**: acusativo neutro → **-es**.
+- Todo el objeto queda entre el auxiliar y el participio.
+
+## Ojo
+- En español «me compré» (reflexivo); en alemán sin reflexivo. Si quieres remarcarlo: **Ich habe mir ein Fahrrad gekauft.**
+
+@ Kann ich mit Karte bezahlen?
+**Literal:** «¿Puedo yo con tarjeta pagar?»
+
+## Palabra por palabra
+- **bezahlen** = pagar.
+
+## Gramática
+- Modal + infinitivo final.
+- **bezahlen** y **zahlen** significan lo mismo; **bezahlen** lleva objeto: **die Rechnung bezahlen**.
+
+## Ojo
+- Al pedir la cuenta: **Zahlen, bitte!** o **Die Rechnung, bitte.**
+
+@ Ich bezahle bar.
+**Literal:** «Yo pago en efectivo.»
+
+## Palabra por palabra
+- **bar** = en efectivo.
+
+## Gramática
+- **bar** es adverbio: no cambia.
+
+## Ojo
+- **das Bargeld** = el efectivo. **bar** ≠ **die Bar** (el bar).
+
+@ Heute bezahle ich das Essen.
+**Literal:** «Hoy pago yo la comida.»
+
+## Palabra por palabra
+- **das Essen** = la comida.
+
+## Gramática
+- Inversión tras **heute**.
+- **das Essen** acusativo neutro.
+
+## Ojo
+- También: **Heute lade ich dich ein.** (yo invito).
+
+@ Wir fahren nach München.
+**Literal:** «Nosotros vamos a Múnich.»
+
+## Palabra por palabra
+- **fahren** = ir (en vehículo).
+
+## Gramática
+- **nach** + ciudad.
+
+## Ojo
+- **fahren** implica vehículo; a pie sería **gehen** (pero a otra ciudad siempre **fahren**).
+
+@ Wir fahren am Wochenende ans Meer.
+**Literal:** «Nosotros vamos el fin de semana al mar.»
+
+## Palabra por palabra
+- **ans Meer** = al mar.
+
+## Gramática
+- **an** + acusativo (dirección): **an das** → **ans**.
+- Tiempo antes del lugar.
+
+## Ojo
+- «Ir a la playa» = **an den Strand fahren**.
+
+@ Kannst du Auto fahren?
+**Literal:** «¿Puedes tú auto manejar?»
+
+## Palabra por palabra
+- **Auto fahren** = manejar.
+
+## Gramática
+- **können** = saber hacer algo (habilidad).
+- **Auto fahren** sin artículo (actividad).
+
+## Ojo
+- Licencia: **der Führerschein**.
+
+@ Morgen fliege ich nach Berlin.
+**Literal:** «Mañana vuelo yo a Berlín.»
+
+## Palabra por palabra
+- **fliege** = vuelo.
+
+## Gramática
+- Inversión tras **morgen**. Presente con valor futuro.
+
+## Ojo
+- Perfekt con **sein**: **Ich bin nach Berlin geflogen.**
+
+@ Der Vogel fliegt über das Haus.
+**Literal:** «El pájaro vuela sobre la casa.»
+
+## Palabra por palabra
+- **der Vogel** = el pájaro. **über das Haus** = por encima de la casa.
+
+## Gramática
+- **über** + acusativo = movimiento por encima (de un lado a otro).
+- Con dativo sería posición: **Die Lampe hängt über dem Tisch.**
+
+## Ojo
+- **Vogel** se pronuncia «fóguel».
+
+@ Wir fliegen im Sommer nach Spanien.
+**Literal:** «Nosotros volamos en el verano a España.»
+
+## Palabra por palabra
+- **im Sommer** = en verano.
+
+## Gramática
+- Tiempo antes del lugar.
+
+## Ojo
+- **Spanien** sin artículo.
+
+@ Sie liest ein Buch.
+**Literal:** «Ella lee un libro.»
+
+## Palabra por palabra
+- **liest** = lee.
+
+## Gramática
+- **lesen** e → ie con er/sie.
+
+## Ojo
+- **Sie liest** (ella) vs. **Sie lesen** (usted/ellos).
+
+@ Ich lese jeden Morgen die Zeitung.
+**Literal:** «Yo leo cada mañana el diario.»
+
+## Palabra por palabra
+- **die Zeitung** = el diario.
+
+## Gramática
+- Tiempo antes del objeto.
+
+## Ojo
+- **Zeitschrift** = revista.
+
+@ Liest du gern?
+**Literal:** «¿Lees tú con gusto?»
+
+## Palabra por palabra
+- **gern** = con gusto.
+
+## Gramática
+- **gern** con verbo = gustar hacer.
+
+## Ojo
+- Respuesta: **Ja, sehr gern!**
+
+@ Ich schreibe einen Brief.
+**Literal:** «Yo escribo una carta.»
+
+## Palabra por palabra
+- **einen Brief** = una carta.
+
+## Gramática
+- **der Brief** (masculino) → **einen**.
+
+## Ojo
+- Presente = «estoy escribiendo».
+
+@ Schreib mir eine Nachricht.
+**Literal:** «Escríbeme un mensaje.»
+
+## Palabra por palabra
+- **schreib** = escribe. **die Nachricht** = el mensaje, la noticia.
+
+## Gramática
+- Imperativo du: **Schreib!**
+- Dativo **mir** + acusativo **eine Nachricht**.
+
+## Ojo
+- **die Nachrichten** (plural) = las noticias (TV).
+
+@ Wie schreibt man das?
+**Literal:** «¿Cómo escribe uno eso?»
+
+## Palabra por palabra
+- **man** = uno, se.
+
+## Gramática
+- **man** + 3.ª persona = «se»: **schreibt man** = se escribe.
+- W-Frage: verbo 2.º.
+
+## Ojo
+- Para deletrear: **Können Sie das buchstabieren?**
+
+@ Ich höre Musik.
+**Literal:** «Yo escucho música.»
+
+## Palabra por palabra
+- **höre** = escucho. **die Musik** = la música.
+
+## Gramática
+- **hören** = oír y escuchar.
+
+## Ojo
+- Acento en la segunda sílaba: **Mu-sík**.
+
+@ Hörst du mich?
+**Literal:** «¿Me oyes tú?»
+
+## Palabra por palabra
+- **mich** = me.
+
+## Gramática
+- **hören** + acusativo.
+
+## Ojo
+- Por teléfono: **Ich höre dich schlecht.** = te escucho mal.
+
+@ Ich höre gern Radio beim Kochen.
+**Literal:** «Yo escucho con gusto radio al cocinar.»
+
+## Palabra por palabra
+- **beim Kochen** = cocinando.
+
+## Gramática
+- **beim** + infinitivo sustantivado (con mayúscula) = mientras hago eso.
+- **Radio hören** sin artículo.
+
+## Ojo
+- **das Radio** neutro.
+
+@ Darf ich etwas fragen?
+**Literal:** «¿Puedo yo algo preguntar?»
+
+## Palabra por palabra
+- **etwas** = algo.
+
+## Gramática
+- **dürfen** (permiso) + infinitivo al final.
+
+## Ojo
+- Muy educado. Con Sie: **Darf ich Sie etwas fragen?**
+
+@ Frag doch den Lehrer.
+**Literal:** «Pregunta pues al profesor.»
+
+## Palabra por palabra
+- **frag** = pregunta (imperativo). **doch** = pues (partícula).
+
+## Gramática
+- **doch** en imperativo = «¿por qué no…?»: suaviza y anima.
+- **fragen** + acusativo: **den Lehrer**.
+
+## Ojo
+- **doch** tiene muchos usos; aquí es consejo amistoso.
+
+@ Er fragt mich nach dem Weg.
+**Literal:** «Él me pregunta por el camino.»
+
+## Palabra por palabra
+- **nach dem Weg** = por el camino.
+
+## Gramática
+- **fragen** + acusativo (persona) + **nach** + dativo (cosa).
+
+## Ojo
+- «Preguntar por» = **fragen nach**, nunca *fragen für*.
+
+@ Bitte antworte mir bald.
+**Literal:** «Por favor respóndeme pronto.»
+
+## Palabra por palabra
+- **antworte** = responde. **bald** = pronto.
+
+## Gramática
+- **antworten** + dativo (a quién): **mir**.
+- Imperativo du con raíz en -t: **Antworte!** (con -e).
+
+## Ojo
+- **bald** = pronto; **früh** = temprano.
+
+@ Sie antwortet nicht auf meine E-Mail.
+**Literal:** «Ella responde no a mi correo.»
+
+## Palabra por palabra
+- **auf meine E-Mail** = a mi correo.
+
+## Gramática
+- **antworten auf** + acusativo (la cosa).
+- **nicht** antes de la parte con preposición.
+
+## Ojo
+- Persona con dativo, cosa con **auf**: **Sie antwortet mir auf die Frage.**
+
+@ Antworten Sie bitte auf Deutsch.
+**Literal:** «Responda usted por favor en alemán.»
+
+## Palabra por palabra
+- **auf Deutsch** = en alemán.
+
+## Gramática
+- Imperativo formal.
+- **auf** + idioma.
+
+## Ojo
+- Instrucción típica de examen.
+
+@ Ich verstehe dich gut.
+**Literal:** «Yo te entiendo bien.»
+
+## Palabra por palabra
+- **dich** = te.
+
+## Gramática
+- **verstehen** + acusativo.
+
+## Ojo
+- Ojo: **Ich verstehe dich** también = comprendo tu situación.
+
+@ Verstehst du, was ich meine?
+**Literal:** «¿Entiendes tú, qué yo quiero decir?»
+
+## Palabra por palabra
+- **was ich meine** = lo que quiero decir.
+
+## Gramática
+- Subordinada con **was**: verbo **meine** al final.
+- Coma antes de la subordinada.
+
+## Ojo
+- Coloquial: **Weißt du, was ich meine?**
+
+@ Ich verstehe die Frage nicht.
+**Literal:** «Yo entiendo la pregunta no.»
+
+## Palabra por palabra
+- **die Frage** = la pregunta.
+
+## Gramática
+- **nicht** después del objeto definido, al final.
+
+## Ojo
+- Orden: *Ich verstehe nicht die Frage* es incorrecto.
+
+@ Ich weiß es nicht.
+**Literal:** «Yo lo sé no.»
+
+## Palabra por palabra
+- **weiß** = sé. **es** = lo.
+
+## Gramática
+- **wissen**: ich **weiß** (sin -e).
+- **nicht** al final.
+
+## Ojo
+- Coloquial: **Keine Ahnung!** = ni idea.
+
+@ Weißt du, wo der Bahnhof ist?
+**Literal:** «¿Sabes tú, dónde la estación está?»
+
+## Palabra por palabra
+- **weißt** = sabes.
+
+## Gramática
+- Pregunta indirecta: **wo der Bahnhof ist** (verbo al final).
+- La pregunta principal: **Weißt du** (verbo primero).
+
+## Ojo
+- Pregunta indirecta = más educada que **Wo ist der Bahnhof?**
+
+@ Das weiß ich schon.
+**Literal:** «Eso sé yo ya.»
+
+## Palabra por palabra
+- **schon** = ya.
+
+## Gramática
+- **das** (objeto) en posición 1 para destacar → verbo 2.º, sujeto 3.º.
+
+## Ojo
+- Poner el objeto primero es muy natural en alemán hablado.
+
+@ Kennst du Berlin?
+**Literal:** «¿Conoces tú Berlín?»
+
+## Palabra por palabra
+- **kennst** = conoces.
+
+## Gramática
+- **kennen** + acusativo (lugar conocido).
+
+## Ojo
+- **kennen** para lugares y personas; **wissen** para datos.
+
+@ Ich kenne ihn seit zehn Jahren.
+**Literal:** «Yo lo conozco desde diez años.»
+
+## Palabra por palabra
+- **ihn** = lo (a él). **seit zehn Jahren** = desde hace diez años.
+
+## Gramática
+- **ihn** = acusativo de **er**.
+- **seit** + dativo plural: **Jahren** (con -n).
+- Presente con **seit**.
+
+## Ojo
+- **ihn** (lo) / **ihm** (le, dativo). Se confunden mucho.
+
+@ Kennst du ein gutes Restaurant?
+**Literal:** «¿Conoces tú un buen restaurante?»
+
+## Palabra por palabra
+- **ein gutes Restaurant** = un buen restaurante.
+
+## Gramática
+- Acusativo neutro con **ein** → **-es**.
+
+## Ojo
+- Pedir recomendación: **Kannst du ein gutes Restaurant empfehlen?**
+
+@ Ich finde meinen Schlüssel nicht.
+**Literal:** «Yo encuentro mi llave no.»
+
+## Palabra por palabra
+- **meinen Schlüssel** = mi llave (**der Schlüssel**).
+
+## Gramática
+- Acusativo masculino → **meinen**.
+- **nicht** al final.
+
+## Ojo
+- **Schlüssel** es masculino (en español femenino).
+
+@ Ich finde das Buch sehr gut.
+**Literal:** «Yo encuentro el libro muy bueno.»
+
+## Palabra por palabra
+- **finden** = opinar, parecer.
+
+## Gramática
+- **finden** + objeto + adjetivo = opinar sobre algo: **Ich finde das gut.**
+- El adjetivo final no lleva terminación.
+
+## Ojo
+- **Wie findest du…?** = ¿qué te parece…?
+
+@ Wo finde ich die Toiletten?
+**Literal:** «¿Dónde encuentro yo los baños?»
+
+## Palabra por palabra
+- **die Toiletten** = los baños.
+
+## Gramática
+- W-Frage; plural.
+
+## Ojo
+- Muy común en plural en lugares públicos.
+
+@ Ich suche eine Wohnung.
+**Literal:** «Yo busco un departamento.»
+
+## Palabra por palabra
+- **suche** = busco.
+
+## Gramática
+- **suchen** + acusativo directo.
+
+## Ojo
+- No *suchen für*: directo.
+
+@ Was suchst du?
+**Literal:** «¿Qué buscas tú?»
+
+## Palabra por palabra
+- **suchst** = buscas.
+
+## Gramática
+- W-Frage.
+
+## Ojo
+- **du suchst**: raíz **such** + **st**.
+
+@ Wir suchen einen Parkplatz.
+**Literal:** «Nosotros buscamos un estacionamiento.»
+
+## Palabra por palabra
+- **der Parkplatz** = el estacionamiento.
+
+## Gramática
+- Compuesto con **der Platz** → masculino → **einen**.
+
+## Ojo
+- **parken** = estacionar.
+
+@ Gib mir bitte das Buch.
+**Literal:** «Dame por favor el libro.»
+
+## Palabra por palabra
+- **gib** = da (imperativo).
+
+## Gramática
+- **geben** cambia e → i también en imperativo: **Gib!** (no *Geb!*).
+- Dativo **mir** + acusativo **das Buch**.
+
+## Ojo
+- Igual: **nehmen** → **Nimm!**, **sprechen** → **Sprich!**
+
+@ Kannst du mir deine Nummer geben?
+**Literal:** «¿Puedes tú a mí tu número dar?»
+
+## Palabra por palabra
+- **deine Nummer** = tu número.
+
+## Gramática
+- **die Nummer** femenino → **deine**.
+- Modal + infinitivo final.
+
+## Ojo
+- **die Handynummer** = número de celular.
+
+@ Es gibt heute Fisch.
+**Literal:** «Da ello hoy pescado.»
+
+## Palabra por palabra
+- **es gibt** = hay.
+
+## Gramática
+- **es gibt** + acusativo = hay (existencia).
+- **es** fijo, verbo **gibt** 3.ª persona siempre (aunque el objeto sea plural).
+
+## Ojo
+- **Es gibt viele Leute** (no *es geben*).
+
+@ Ich nehme den Bus.
+**Literal:** «Yo tomo el bus.»
+
+## Palabra por palabra
+- **nehme** = tomo.
+
+## Gramática
+- **nehmen** + acusativo masculino → **den**.
+
+## Ojo
+- **ich nehme** sin cambio; du **nimmst**.
+
+@ Ich nehme die Suppe.
+**Literal:** «Yo tomo la sopa.»
+
+## Palabra por palabra
+- **nehmen** = pedir (en restaurante).
+
+## Gramática
+- **Ich nehme…** es la forma normal de pedir en un restaurante.
+
+## Ojo
+- También: **Ich hätte gern die Suppe.**
+
+@ Nimm doch einen Regenschirm mit.
+**Literal:** «Llévate pues un paraguas.»
+
+## Palabra por palabra
+- **nimm … mit** = llévate, de **mitnehmen**. **der Regenschirm** = el paraguas.
+
+## Gramática
+- Imperativo du con cambio e → i: **Nimm!**
+- **mitnehmen** separable: **mit** al final.
+- **doch** = consejo amable.
+
+## Ojo
+- **mitnehmen** = llevar contigo; **bringen** = llevar algo a alguien.
+
+@ Kannst du mir helfen?
+**Literal:** «¿Puedes tú a mí ayudar?»
+
+## Palabra por palabra
+- **helfen** = ayudar.
+
+## Gramática
+- **helfen** + dativo: **mir**.
+
+## Ojo
+- Nunca *mich helfen*.
+
+@ Ich helfe dir beim Umzug.
+**Literal:** «Yo te ayudo en la mudanza.»
+
+## Palabra por palabra
+- **beim Umzug** = con la mudanza (**der Umzug**).
+
+## Gramática
+- **helfen** + dativo (persona) + **bei** + dativo (tarea).
+- **beim** = **bei dem**.
+
+## Ojo
+- «Ayudar con algo» = **helfen bei**, no *mit*.
+
+@ Kann ich Ihnen helfen?
+**Literal:** «¿Puedo yo a usted ayudar?»
+
+## Palabra por palabra
+- **Ihnen** = a usted (dativo).
+
+## Gramática
+- Dativo formal **Ihnen** con mayúscula.
+
+## Ojo
+- Lo que dicen en las tiendas. Respuesta: **Danke, ich schaue nur.** (solo miro).
+
+@ Ich warte auf den Zug.
+**Literal:** «Yo espero por el tren.»
+
+## Palabra por palabra
+- **auf den Zug** = el tren.
+
+## Gramática
+- **warten auf** + acusativo.
+
+## Ojo
+- Preposición fija: **auf**.
+
+@ Warte bitte auf mich!
+**Literal:** «¡Espera por favor por mí!»
+
+## Palabra por palabra
+- **auf mich** = a mí.
+
+## Gramática
+- Imperativo du **Warte!** + **auf** + acusativo **mich**.
+
+## Ojo
+- **Warte mal!** = ¡espera un momento!
+
+@ Wir warten schon zwanzig Minuten.
+**Literal:** «Nosotros esperamos ya veinte minutos.»
+
+## Palabra por palabra
+- **schon** = ya. **zwanzig Minuten** = veinte minutos.
+
+## Gramática
+- **schon** + presente + duración = «llevamos X esperando».
+
+## Ojo
+- También con **seit**: **seit zwanzig Minuten**.
+
+@ Wir bleiben zu Hause.
+**Literal:** «Nosotros quedamos en casa.»
+
+## Palabra por palabra
+- **bleiben** = quedarse.
+
+## Gramática
+- **bleiben** no es reflexivo.
+- **zu Hause** (ubicación).
+
+## Ojo
+- Perfekt con **sein**: **Wir sind zu Hause geblieben.**
+
+@ Bleib noch ein bisschen!
+**Literal:** «¡Quédate todavía un poco!»
+
+## Palabra por palabra
+- **bleib** = quédate. **noch ein bisschen** = un poco más.
+
+## Gramática
+- Imperativo du: **Bleib!**
+
+## Ojo
+- **noch** aquí = «más».
+
+@ Wie lange bleibst du in Berlin?
+**Literal:** «¿Cuánto tiempo quedas tú en Berlín?»
+
+## Palabra por palabra
+- **wie lange** = cuánto tiempo.
+
+## Gramática
+- **wie lange** para duración. W-Frage.
+
+## Ojo
+- Respuesta: **Zwei Wochen.** / **Bis Freitag.**
+
+@ Heute koche ich Suppe.
+**Literal:** «Hoy cocino yo sopa.»
+
+## Palabra por palabra
+- **Suppe** = sopa.
+
+## Gramática
+- Inversión; sin artículo.
+
+## Ojo
+- Presente con valor de futuro: «voy a hacer».
+
+@ Mein Vater kocht sehr gut.
+**Literal:** «Mi padre cocina muy bien.»
+
+## Palabra por palabra
+- **sehr gut** = muy bien.
+
+## Gramática
+- **gut** como adverbio.
+
+## Ojo
+- **gut** = bueno y bien.
+
+@ Wer kocht heute?
+**Literal:** «¿Quién cocina hoy?»
+
+## Palabra por palabra
+- **wer** = quién.
+
+## Gramática
+- **wer** es el sujeto → verbo 3.ª singular.
+
+## Ojo
+- **wer** ≠ **wo**.
+
+@ Ich liebe dich.
+**Literal:** «Yo te amo.»
+
+## Palabra por palabra
+- **liebe** = amo. **dich** = te.
+
+## Gramática
+- **lieben** + acusativo.
+
+## Ojo
+- **lieben** es fuerte (amor). Para amigos: **Ich hab dich lieb.**
+
+@ Ich liebe meine Familie.
+**Literal:** «Yo amo a mi familia.»
+
+## Palabra por palabra
+- **meine Familie** = mi familia.
+
+## Gramática
+- Acusativo femenino **meine**, sin «a».
+
+## Ojo
+- No hay «a personal» en alemán.
+
+@ Sie liebt das Meer.
+**Literal:** «Ella ama el mar.»
+
+## Palabra por palabra
+- **liebt** = ama, le encanta.
+
+## Gramática
+- **lieben** con cosas = encantar.
+
+## Ojo
+- Intensidad: **mögen** < **lieben**.
+
+@ Ich mag Katzen.
+**Literal:** «A mí me gustan gatos.»
+
+## Palabra por palabra
+- **mag** = me gusta.
+
+## Gramática
+- **mögen** + acusativo; sujeto = quien siente el gusto.
+
+## Ojo
+- Plural sin artículo = en general.
+
+@ Magst du Schokolade?
+**Literal:** «¿Te gusta chocolate?»
+
+## Palabra por palabra
+- **magst** = te gusta. **die Schokolade** = el chocolate.
+
+## Gramática
+- **mögen**: du **magst**.
+
+## Ojo
+- **Schokolade** es femenino.
+
+@ Ich mag keinen Kaffee.
+**Literal:** «A mí me gusta ningún café.»
+
+## Palabra por palabra
+- **keinen Kaffee** = nada de café.
+
+## Gramática
+- **kein** en acusativo masculino → **keinen**.
+
+## Ojo
+- También: **Ich mag Kaffee nicht.**
+
+@ Ich kann schwimmen.
+**Literal:** «Yo puedo nadar.»
+
+## Palabra por palabra
+- **kann** = puedo, sé.
+
+## Gramática
+- **können** = saber hacer (habilidad).
+- Infinitivo al final.
+
+## Ojo
+- Español «sé nadar» → alemán **können**, no **wissen**.
+
+@ Kannst du gut kochen?
+**Literal:** «¿Puedes tú bien cocinar?»
+
+## Palabra por palabra
+- **gut kochen** = cocinar bien.
+
+## Gramática
+- **gut** antes del infinitivo final.
+
+## Ojo
+- Habilidad → **können**.
+
+@ Ich kann heute nicht kommen.
+**Literal:** «Yo puedo hoy no venir.»
+
+## Palabra por palabra
+- **nicht kommen** = no venir.
+
+## Gramática
+- **nicht** antes del infinitivo final.
+
+## Ojo
+- Disculpa: **Leider kann ich heute nicht kommen.**
+
+@ Ich muss jetzt gehen.
+**Literal:** «Yo tengo que ahora irme.»
+
+## Palabra por palabra
+- **muss** = tengo que.
+
+## Gramática
+- **müssen** + infinitivo final.
+
+## Ojo
+- **gehen** = irse (no reflexivo).
+
+@ Du musst mehr Wasser trinken.
+**Literal:** «Tú tienes que más agua beber.»
+
+## Palabra por palabra
+- **mehr Wasser** = más agua.
+
+## Gramática
+- **musst** (du) + infinitivo final.
+
+## Ojo
+- **Du musst nicht** = no es necesario (¡no «no debes»!). Prohibición: **Du darfst nicht**.
+
+@ Wir müssen um sieben aufstehen.
+**Literal:** «Nosotros tenemos que a las siete levantarnos.»
+
+## Palabra por palabra
+- **aufstehen** = levantarse.
+
+## Gramática
+- Con modal, el separable va junto al final: **aufstehen**.
+
+## Ojo
+- Sin modal: **Wir stehen um sieben auf.**
+
+@ Wir wollen ins Kino gehen.
+**Literal:** «Nosotros queremos al cine ir.»
+
+## Palabra por palabra
+- **wollen** = queremos.
+
+## Gramática
+- Modal + infinitivo al final; lugar en medio.
+
+## Ojo
+- **wollen** es más directo que **möchten**.
+
+@ Ich will Deutsch lernen.
+**Literal:** «Yo quiero alemán aprender.»
+
+## Palabra por palabra
+- **will** = quiero.
+
+## Gramática
+- **wollen**: ich **will** (sin -e).
+
+## Ojo
+- **will** NO es futuro como en inglés: es «quiero».
+
+@ Was willst du essen?
+**Literal:** «¿Qué quieres tú comer?»
+
+## Palabra por palabra
+- **willst** = quieres.
+
+## Gramática
+- W-Frage + modal + infinitivo final.
+
+## Ojo
+- Más amable: **Was möchtest du essen?**
+
+@ Ich möchte einen Kaffee.
+**Literal:** «Yo quisiera un café.»
+
+## Palabra por palabra
+- **möchte** = quisiera.
+
+## Gramática
+- **möchten** + acusativo: **einen Kaffee**.
+
+## Ojo
+- Forma educada estándar para pedir.
+
+@ Ich möchte ein Zimmer reservieren.
+**Literal:** «Yo quisiera una habitación reservar.»
+
+## Palabra por palabra
+- **reservieren** = reservar.
+
+## Gramática
+- **möchten** + infinitivo al final.
+- **ein Zimmer** acusativo neutro.
+
+## Ojo
+- **reservieren** (-ieren): Perfekt **hat reserviert**.
+
+@ Möchtest du etwas trinken?
+**Literal:** «¿Quisieras tú algo beber?»
+
+## Palabra por palabra
+- **etwas** = algo.
+
+## Gramática
+- Modal primero en la pregunta, infinitivo final.
+
+## Ojo
+- Ofrecer algo con educación.
+
+@ Ich laufe jeden Morgen.
+**Literal:** «Yo corro cada mañana.»
+
+## Palabra por palabra
+- **laufe** = corro.
+
+## Gramática
+- **ich laufe** sin umlaut (solo du/er: läufst, läuft).
+
+## Ojo
+- **laufen** = correr (deporte) en este contexto.
+
+@ Wir laufen zum Bahnhof.
+**Literal:** «Nosotros caminamos a la estación.»
+
+## Palabra por palabra
+- **laufen** = ir a pie (coloquial).
+
+## Gramática
+- **zum** = **zu dem**.
+
+## Ojo
+- En muchas regiones **laufen** = caminar, no correr.
+
+@ Er läuft jeden Sonntag zehn Kilometer.
+**Literal:** «Él corre cada domingo diez kilómetros.»
+
+## Palabra por palabra
+- **läuft** = corre. **zehn Kilometer** = diez kilómetros.
+
+## Gramática
+- **laufen** a → äu: **läuft**.
+- Distancia en acusativo sin preposición.
+- **Kilometer** plural igual.
+
+## Ojo
+- Perfekt con **sein**: **Er ist zehn Kilometer gelaufen.**

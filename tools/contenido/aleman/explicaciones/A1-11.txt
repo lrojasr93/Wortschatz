@@ -1,0 +1,873 @@
+@ Ich reise gern.
+**Literal:** «Yo viajo con gusto.»
+
+## Palabra por palabra
+- **reise** = viajo, de **reisen**. **gern** = con gusto.
+
+## Gramática
+- Verbo + **gern** = gustar hacer algo.
+- **reisen**: du **reist** (raíz en -s → solo -t).
+
+## Ojo
+- Perfekt con **sein**: **Ich bin viel gereist.**
+
+@ Wir reisen im Sommer nach Portugal.
+**Literal:** «Nosotros viajamos en el verano a Portugal.»
+
+## Palabra por palabra
+- **nach Portugal** = a Portugal.
+
+## Gramática
+- Orden: tiempo (**im Sommer**) → lugar (**nach Portugal**).
+
+## Ojo
+- **Portugal** sin artículo.
+
+@ Reist du lieber allein oder mit Freunden?
+**Literal:** «¿Viajas tú preferentemente solo o con amigos?»
+
+## Palabra por palabra
+- **lieber** = preferentemente (comparativo de **gern**). **allein** = solo. **mit Freunden** = con amigos.
+
+## Gramática
+- **gern → lieber → am liebsten**: **lieber** = preferir.
+- **mit** + dativo plural: **Freunde** → **Freunden** (con -n).
+
+## Ojo
+- **allein** (sin compañía) ≠ **nur** (solamente).
+
+@ Wir besuchen unsere Oma.
+**Literal:** «Nosotros visitamos nuestra abuela.»
+
+## Palabra por palabra
+- **unsere Oma** = nuestra abuela.
+
+## Gramática
+- **besuchen** + acusativo sin «a».
+- Femenino → **unsere**.
+
+## Ojo
+- Presente puede ser «vamos a visitar».
+
+@ Ich besuche dich nächste Woche.
+**Literal:** «Yo te visito próxima semana.»
+
+## Palabra por palabra
+- **dich** = te. **nächste Woche** = la próxima semana.
+
+## Gramática
+- Pronombre **dich** antes del tiempo.
+- **nächste Woche** acusativo femenino.
+
+## Ojo
+- Orden: los pronombres cortos van justo después del verbo.
+
+@ Wir besuchen das Schloss.
+**Literal:** «Nosotros visitamos el castillo.»
+
+## Palabra por palabra
+- **das Schloss** = el castillo (palacio).
+
+## Gramática
+- Neutro, acusativo igual.
+
+## Ojo
+- **das Schloss** también = la cerradura. **die Burg** = castillo fortificado.
+
+@ Er verkauft sein Auto.
+**Literal:** «Él vende su auto.»
+
+## Palabra por palabra
+- **verkauft** = vende. **sein** = su (de él).
+
+## Gramática
+- **verkaufen** = **ver-** + **kaufen**: el prefijo cambia el sentido a «vender».
+- **sein** (su, de él) + neutro sin terminación.
+
+## Ojo
+- **sein** (posesivo) = **sein** (verbo ser): el contexto los distingue.
+
+@ Wir verkaufen unsere Wohnung.
+**Literal:** «Nosotros vendemos nuestro departamento.»
+
+## Palabra por palabra
+- **unsere Wohnung** = nuestro departamento.
+
+## Gramática
+- Femenino → **unsere**.
+
+## Ojo
+- Perfekt: **haben verkauft** (sin ge-).
+
+@ Der Bäcker verkauft frisches Brot.
+**Literal:** «El panadero vende fresco pan.»
+
+## Palabra por palabra
+- **der Bäcker** = el panadero.
+
+## Gramática
+- Acusativo neutro sin artículo → **frisches**.
+
+## Ojo
+- **der Bäcker** es también «la panadería» en el habla: **Ich gehe zum Bäcker.**
+
+@ Ich stehe um sieben auf.
+**Literal:** «Yo me levanto a las siete.»
+
+## Palabra por palabra
+- **stehe … auf** = me levanto.
+
+## Gramática
+- **aufstehen** separable, no reflexivo.
+- Hora antes del prefijo final.
+
+## Ojo
+- Error típico: *Ich stehe mich auf*.
+
+@ Wann stehst du auf?
+**Literal:** «¿Cuándo te levantas tú?»
+
+## Palabra por palabra
+- **wann** = cuándo.
+
+## Gramática
+- W-Frage con separable: **Wann** (1) **stehst** (2) **du** (3) **auf** (final).
+
+## Ojo
+- **Um wie viel Uhr stehst du auf?** = ¿a qué hora?
+
+@ Am Sonntag stehe ich spät auf.
+**Literal:** «El domingo me levanto yo tarde.»
+
+## Palabra por palabra
+- **spät** = tarde.
+
+## Gramática
+- Inversión + separable: **Am Sonntag stehe ich spät auf.**
+
+## Ojo
+- Lo contrario: **früh aufstehen**.
+
+@ Ich rufe dich später an.
+**Literal:** «Yo te llamo más tarde.»
+
+## Palabra por palabra
+- **später** = más tarde.
+
+## Gramática
+- **anrufen** + acusativo. **an** al final.
+
+## Ojo
+- **Ich melde mich später** = te escribo/llamo después.
+
+@ Ruf mich bitte heute Abend an.
+**Literal:** «Llámame por favor hoy en la noche.»
+
+## Palabra por palabra
+- **ruf … an** = llama.
+
+## Gramática
+- Imperativo du: **Ruf … an!** con **mich** (acusativo).
+
+## Ojo
+- Formal: **Rufen Sie mich bitte heute Abend an.**
+
+@ Ich rufe meine Mutter jeden Tag an.
+**Literal:** «Yo llamo a mi madre cada día.»
+
+## Palabra por palabra
+- **meine Mutter** = mi madre.
+
+## Gramática
+- **anrufen** + acusativo (**meine Mutter**).
+- Sustantivo objeto antes del tiempo aquí; también posible **Ich rufe jeden Tag meine Mutter an.**
+
+## Ojo
+- Los pronombres van antes del tiempo; los sustantivos pueden ir después.
+
+@ Das Essen ist gut.
+**Literal:** «La comida está buena.»
+
+## Palabra por palabra
+- **gut** = bueno.
+
+## Gramática
+- Neutro; adjetivo sin terminación.
+
+## Ojo
+- Más expresivo: **Das Essen ist lecker!**
+
+@ Du sprichst gut Deutsch!
+**Literal:** «¡Tú hablas bien alemán!»
+
+## Palabra por palabra
+- **sprichst** = hablas.
+
+## Gramática
+- **gut** (adverbio) antes del idioma.
+
+## Ojo
+- Respuesta modesta: **Danke, ich übe noch.** (todavía practico).
+
+@ Gute Idee!
+**Literal:** «¡Buena idea!»
+
+## Palabra por palabra
+- **die Idee** = la idea.
+
+## Gramática
+- Femenino sin artículo → **gute**.
+
+## Ojo
+- **Idee** se pronuncia «i-dé».
+
+@ Das Wetter ist schlecht.
+**Literal:** «El tiempo está malo.»
+
+## Palabra por palabra
+- **schlecht** = malo.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **schlecht** (malo) vs. **böse** (malvado, enojado).
+
+@ Mir ist schlecht.
+**Literal:** «A mí es malo.»
+
+## Palabra por palabra
+- **mir** = a mí.
+
+## Gramática
+- **dativo + ist + adjetivo** = sensación física: **Mir ist schlecht** = tengo náuseas, me siento mal.
+
+## Ojo
+- **Ich bin schlecht** = soy malo (en algo). ¡Muy distinto!
+
+@ Das ist keine schlechte Idee.
+**Literal:** «Eso es ninguna mala idea.»
+
+## Palabra por palabra
+- **keine schlechte Idee** = no es mala idea.
+
+## Gramática
+- **kein** niega **eine**: **eine schlechte Idee** → **keine schlechte Idee**.
+- Femenino nominativo tras **keine** → **-e**.
+
+## Ojo
+- Forma de aprobar algo con moderación.
+
+@ Sie ist noch jung.
+**Literal:** «Ella es todavía joven.»
+
+## Palabra por palabra
+- **jung** = joven.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Comparativo: **jünger**.
+
+@ Meine Eltern sind noch jung.
+**Literal:** «Mis padres son todavía jóvenes.»
+
+## Palabra por palabra
+- **meine Eltern** = mis padres.
+
+## Gramática
+- Plural → **sind**; el adjetivo no cambia en plural tras **sein**.
+
+## Ojo
+- En español «jóvenes» (plural), en alemán **jung** sin cambio.
+
+@ Als ich jung war, habe ich viel gelesen.
+**Literal:** «Cuando yo joven era, he yo mucho leído.»
+
+## Palabra por palabra
+- **als** = cuando (en el pasado, una vez o una época). **gelesen** = leído.
+
+## Gramática
+- **als** introduce una subordinada: verbo al final (**war**).
+- Si la frase empieza con la subordinada, la principal empieza con el verbo: **…, habe ich…** (la subordinada ocupa la posición 1).
+- **als** se usa para el pasado único o una etapa; **wenn** para repeticiones o el presente/futuro.
+
+## Ojo
+- En español «leía» (imperfecto); en alemán basta el Perfekt o Präteritum.
+
+@ Der Tag war lang.
+**Literal:** «El día fue largo.»
+
+## Palabra por palabra
+- **lang** = largo.
+
+## Gramática
+- Präteritum **war**.
+
+## Ojo
+- **Was für ein langer Tag!** = ¡qué día tan largo!
+
+@ Sie hat lange Haare.
+**Literal:** «Ella tiene largos pelos.»
+
+## Palabra por palabra
+- **die Haare** = el pelo (plural).
+
+## Gramática
+- En alemán el pelo suele ir en plural: **Haare**.
+- Plural sin artículo → **lange**.
+
+## Ojo
+- Español «pelo largo» singular → alemán plural **lange Haare**.
+
+@ Die Reise dauert sehr lang.
+**Literal:** «El viaje dura muy largo.»
+
+## Palabra por palabra
+- **dauert** = dura.
+
+## Gramática
+- Con **dauern** se usa el adverbio **lange** en estándar: **Die Reise dauert sehr lange**; **lang** es coloquial.
+
+## Ojo
+- **Wie lange dauert…?** = ¿cuánto dura…?
+
+@ Der Film ist kurz.
+**Literal:** «La película es corta.»
+
+## Palabra por palabra
+- **kurz** = corto.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Cortometraje: **der Kurzfilm**.
+
+@ Ich habe nur kurz Zeit.
+**Literal:** «Yo tengo solo corto tiempo.»
+
+## Palabra por palabra
+- **nur kurz** = solo un momento.
+
+## Gramática
+- **kurz** como adverbio = brevemente.
+
+## Ojo
+- **Hast du kurz Zeit?** = ¿tienes un minuto?
+
+@ Die Hose ist zu kurz.
+**Literal:** «El pantalón es demasiado corto.»
+
+## Palabra por palabra
+- **die Hose** = el pantalón.
+
+## Gramática
+- **Hose** es femenino y singular (en español a veces «los pantalones»).
+
+## Ojo
+- Shorts: **kurze Hose**.
+
+@ Der Kaffee ist heiß.
+**Literal:** «El café está caliente.»
+
+## Palabra por palabra
+- **heiß** = muy caliente.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **heiß** con **ß**.
+
+@ Heute ist es sehr heiß.
+**Literal:** «Hoy es ello muy caluroso.»
+
+## Palabra por palabra
+- **es ist heiß** = hace calor.
+
+## Gramática
+- Inversión; **es** necesario.
+
+## Ojo
+- **Mir ist heiß** = tengo calor.
+
+@ Vorsicht, der Teller ist heiß!
+**Literal:** «¡Cuidado, el plato está caliente!»
+
+## Palabra por palabra
+- **der Teller** = el plato.
+
+## Gramática
+- **Teller** masculino.
+
+## Ojo
+- **Vorsicht!** advertencia inmediata.
+
+@ Die Übung ist leicht.
+**Literal:** «El ejercicio es fácil.»
+
+## Palabra por palabra
+- **die Übung** = el ejercicio. **leicht** = fácil.
+
+## Gramática
+- **-ung** → femenino.
+
+## Ojo
+- **leicht** = fácil y liviano.
+
+@ Der Koffer ist ganz leicht.
+**Literal:** «La maleta es totalmente liviana.»
+
+## Palabra por palabra
+- **ganz leicht** = muy liviano.
+
+## Gramática
+- **ganz** intensifica.
+
+## Ojo
+- Aquí **leicht** = liviano.
+
+@ Das ist leicht zu verstehen.
+**Literal:** «Eso es fácil de entender.»
+
+## Palabra por palabra
+- **zu verstehen** = de entender.
+
+## Gramática
+- **sein** + adjetivo + **zu** + infinitivo = «es fácil/difícil de…».
+- El **zu** va antes del infinitivo (no se usa «de»).
+
+## Ojo
+- **Das ist schwer zu sagen** = es difícil de decir.
+
+@ Deutsch ist nicht so schwer.
+**Literal:** «Alemán es no tan difícil.»
+
+## Palabra por palabra
+- **schwer** = difícil.
+
+## Gramática
+- **nicht so** = no tan.
+
+## Ojo
+- **schwer** = difícil y pesado.
+
+@ Die Prüfung war schwer.
+**Literal:** «El examen fue difícil.»
+
+## Palabra por palabra
+- **die Prüfung** = el examen.
+
+## Gramática
+- **-ung** → femenino. Präteritum **war**.
+
+## Ojo
+- Aprobar: **bestehen**; reprobar: **durchfallen**.
+
+@ Die Tasche ist zu schwer.
+**Literal:** «El bolso es demasiado pesado.»
+
+## Palabra por palabra
+- **die Tasche** = el bolso.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- **die Tasche** = bolso y bolsillo.
+
+@ Deine Freundin ist nett.
+**Literal:** «Tu amiga es simpática.»
+
+## Palabra por palabra
+- **deine Freundin** = tu amiga.
+
+## Gramática
+- Femenino → **deine**.
+
+## Ojo
+- **nett** suave y positivo.
+
+@ Das ist sehr nett von dir.
+**Literal:** «Eso es muy amable de ti.»
+
+## Palabra por palabra
+- **von dir** = de tu parte.
+
+## Gramática
+- **von** + dativo: **dir**.
+
+## Ojo
+- Formal: **Das ist sehr nett von Ihnen.**
+
+@ Unsere Nachbarn sind nett.
+**Literal:** «Nuestros vecinos son simpáticos.»
+
+## Palabra por palabra
+- **die Nachbarn** = los vecinos.
+
+## Gramática
+- Plural → **unsere**; verbo **sind**.
+- **Nachbar** es débil: plural **Nachbarn**.
+
+## Ojo
+- Vecina: **die Nachbarin**.
+
+@ Die Leute sind freundlich.
+**Literal:** «La gente es amable.»
+
+## Palabra por palabra
+- **freundlich** = amable.
+
+## Gramática
+- **Leute** plural → **sind**.
+
+## Ojo
+- «La gente es» singular en español → plural en alemán.
+
+@ Die Verkäuferin ist sehr freundlich.
+**Literal:** «La vendedora es muy amable.»
+
+## Palabra por palabra
+- **die Verkäuferin** = la vendedora.
+
+## Gramática
+- **verkaufen** → **Verkäufer** (+ umlaut) → **Verkäuferin**.
+
+## Ojo
+- Masculino: **der Verkäufer**.
+
+@ Mit freundlichen Grüßen
+**Literal:** «Con amables saludos»
+
+## Palabra por palabra
+- **mit** = con. **freundlichen Grüßen** = saludos cordiales.
+
+## Gramática
+- **mit** + dativo plural sin artículo: adjetivo **-en** y sustantivo **-n**: **freundlichen Grüßen**.
+- Fórmula fija para cerrar cartas y correos formales.
+
+## Ojo
+- Sin coma después, y el nombre va en la línea siguiente. Informal: **Viele Grüße**.
+
+@ Das ist richtig.
+**Literal:** «Eso es correcto.»
+
+## Palabra por palabra
+- **richtig** = correcto.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- También: **Genau!**, **Stimmt!**
+
+@ Du hast richtig geantwortet.
+**Literal:** «Tú has correctamente respondido.»
+
+## Palabra por palabra
+- **geantwortet** = respondido.
+
+## Gramática
+- Perfekt: **hast … geantwortet** (ge- + antwort + -et).
+- **richtig** como adverbio.
+
+## Ojo
+- **antworten** es regular aunque empiece con «ant».
+
+@ Ist das der richtige Bus?
+**Literal:** «¿Es ese el correcto bus?»
+
+## Palabra por palabra
+- **der richtige Bus** = el bus correcto.
+
+## Gramática
+- Nominativo con **sein**; tras **der** → **-e**.
+
+## Ojo
+- Pregunta útil antes de subir: **Fährt dieser Bus zum Bahnhof?**
+
+@ Die Antwort ist falsch.
+**Literal:** «La respuesta es falsa.»
+
+## Palabra por palabra
+- **falsch** = incorrecto.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **falsch** = incorrecto, no solo «falso».
+
+@ Ich habe die falsche Nummer gewählt.
+**Literal:** «Yo he el número equivocado marcado.»
+
+## Palabra por palabra
+- **gewählt** = marcado, elegido (de **wählen**).
+
+## Gramática
+- Perfekt **habe … gewählt**.
+- Acusativo femenino **die falsche Nummer** (tras **die** → **-e**).
+
+## Ojo
+- **wählen** = marcar (teléfono), elegir y votar.
+
+@ Das ist falsch geschrieben.
+**Literal:** «Eso está mal escrito.»
+
+## Palabra por palabra
+- **geschrieben** = escrito.
+
+## Gramática
+- Participio como estado con **sein**.
+- **falsch** como adverbio.
+
+## Ojo
+- Participio irregular: **schreiben → geschrieben**.
+
+@ Das ist sehr wichtig.
+**Literal:** «Eso es muy importante.»
+
+## Palabra por palabra
+- **wichtig** = importante.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **-ig** se pronuncia «-ij» en el norte, «-ik» en el sur.
+
+@ Die Familie ist mir sehr wichtig.
+**Literal:** «La familia es a mí muy importante.»
+
+## Palabra por palabra
+- **mir** = para mí (dativo).
+
+## Gramática
+- **etwas ist + dativo + wichtig** = algo es importante para alguien.
+- El dativo reemplaza a «para mí».
+
+## Ojo
+- También: **Die Familie ist für mich sehr wichtig.**
+
+@ Ich habe eine wichtige Besprechung.
+**Literal:** «Yo tengo una importante reunión.»
+
+## Palabra por palabra
+- **die Besprechung** = la reunión.
+
+## Gramática
+- Acusativo femenino con **eine** → **-e**.
+
+## Ojo
+- Sinónimos: **das Meeting**, **die Sitzung**.
+
+@ Das Buch ist interessant.
+**Literal:** «El libro es interesante.»
+
+## Palabra por palabra
+- **interessant** = interesante.
+
+## Gramática
+- Sin terminación tras **sein**.
+
+## Ojo
+- Estar interesado: **sich interessieren für**.
+
+@ Das ist eine interessante Idee.
+**Literal:** «Esa es una interesante idea.»
+
+## Palabra por palabra
+- **eine interessante Idee** = una idea interesante.
+
+## Gramática
+- Femenino nominativo con **eine** → **-e**.
+
+## Ojo
+- El adjetivo va delante del sustantivo.
+
+@ Der Vortrag war sehr interessant.
+**Literal:** «La charla fue muy interesante.»
+
+## Palabra por palabra
+- **der Vortrag** = la charla, conferencia.
+
+## Gramática
+- **Vortrag** masculino. Präteritum **war**.
+
+## Ojo
+- Dar una charla: **einen Vortrag halten**.
+
+@ Die Rose ist rot.
+**Literal:** «La rosa es roja.»
+
+## Palabra por palabra
+- **rot** = rojo.
+
+## Gramática
+- Colores tras **sein** sin terminación.
+
+## Ojo
+- No concuerda en género: **rot** para todo.
+
+@ Ihr Gesicht wird rot.
+**Literal:** «Su cara se vuelve roja.»
+
+## Palabra por palabra
+- **das Gesicht** = la cara. **wird** = se vuelve.
+
+## Gramática
+- **werden** + adjetivo = volverse: **rot werden** = ruborizarse.
+- **ihr** = de ella.
+
+## Ojo
+- **werden**: er **wird** (irregular).
+
+@ Ich trinke lieber Rotwein.
+**Literal:** «Yo bebo preferentemente vino tinto.»
+
+## Palabra por palabra
+- **lieber** = preferiblemente.
+
+## Gramática
+- **lieber** = comparativo de **gern**: prefiero.
+
+## Ojo
+- «Prefiero X a Y»: **Ich trinke lieber Rotwein als Weißwein.**
+
+@ Das Meer ist blau.
+**Literal:** «El mar es azul.»
+
+## Palabra por palabra
+- **blau** = azul.
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **blau sein** (coloquial) = estar borracho.
+
+@ Der Himmel ist heute ganz blau.
+**Literal:** «El cielo está hoy totalmente azul.»
+
+## Palabra por palabra
+- **der Himmel** = el cielo.
+
+## Gramática
+- **Himmel** masculino.
+
+## Ojo
+- **der Himmel** = cielo y paraíso.
+
+@ Mein Auto ist blau.
+**Literal:** «Mi auto es azul.»
+
+## Palabra por palabra
+- **blau** = azul.
+
+## Gramática
+- Neutro → **mein**.
+
+## Ojo
+- Delante: **ein blaues Auto**.
+
+@ Das Gras ist grün.
+**Literal:** «El pasto es verde.»
+
+## Palabra por palabra
+- **das Gras** = el pasto.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- **der Rasen** = el césped cortado.
+
+@ Im Frühling ist alles grün.
+**Literal:** «En la primavera está todo verde.»
+
+## Palabra por palabra
+- **der Frühling** = la primavera. **alles** = todo.
+
+## Gramática
+- **im** + estación; inversión.
+- **alles** como sujeto → **ist**.
+
+## Ojo
+- **Frühling** masculino (en español femenino).
+
+@ Die Ampel ist grün, wir können gehen.
+**Literal:** «El semáforo está verde, nosotros podemos ir.»
+
+## Palabra por palabra
+- **die Ampel** = el semáforo.
+
+## Gramática
+- Dos oraciones principales con coma.
+- Modal **können** + **gehen** al final.
+
+## Ojo
+- **Ampel** es femenino.
+
+@ Ich trinke den Kaffee schwarz.
+**Literal:** «Yo bebo el café negro.»
+
+## Palabra por palabra
+- **schwarz** = negro (sin leche).
+
+## Gramática
+- El adjetivo al final describe cómo lo tomas (predicativo): no se declina.
+- Comparar: **Ich trinke schwarzen Kaffee** (declinado, delante).
+
+## Ojo
+- Café negro = sin leche (puede tener azúcar).
+
+@ Er trägt einen schwarzen Anzug.
+**Literal:** «Él lleva un negro traje.»
+
+## Palabra por palabra
+- **der Anzug** = el traje.
+
+## Gramática
+- Acusativo masculino con **einen** → **-en**.
+
+## Ojo
+- **tragen** a → ä: **trägt**.
+
+@ Die Katze ist ganz schwarz.
+**Literal:** «La gata es totalmente negra.»
+
+## Palabra por palabra
+- **ganz schwarz** = completamente negro.
+
+## Gramática
+- Sin terminación tras **sein**.
+
+## Ojo
+- **schwarz** con **sch** + **w** («shvarts»).
+
+@ Im Winter ist alles weiß.
+**Literal:** «En el invierno está todo blanco.»
+
+## Palabra por palabra
+- **weiß** = blanco.
+
+## Gramática
+- Inversión; **alles** sujeto.
+
+## Ojo
+- **weiß** (blanco) se escribe igual que **weiß** (sé, de wissen).
+
+@ Ich trinke lieber Weißwein.
+**Literal:** «Yo bebo preferentemente vino blanco.»
+
+## Palabra por palabra
+- **der Weißwein** = el vino blanco.
+
+## Gramática
+- Compuesto masculino por **der Wein**.
+
+## Ojo
+- Rosado: **Roséwein**.
