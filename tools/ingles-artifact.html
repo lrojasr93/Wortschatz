@@ -1587,9 +1587,18 @@ function speak(text){
   try{
     var u=new SpeechSynthesisUtterance(text);
     u.lang=voiceLang(); u.rate=voiceRate(); var vv=pickVoice(u.lang); if(vv) u.voice=vv;
-    speechSynthesis.cancel(); speechSynthesis.speak(u);
+    // cancel() right before speak() makes some engines (Chrome on Android) start late: only stop what is actually playing
+    if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel();
+    speechSynthesis.speak(u);
   }catch(e){}
 }
+// Faster first playback: wake the speech engine with a silent utterance on the first touch
+var ttsWarmed=0;
+function ttsWarm(){
+  if(ttsWarmed||S.mute) return;
+  try{ttsWarmed=1;var u=new SpeechSynthesisUtterance(' ');u.lang=voiceLang();u.volume=0;var vv=pickVoice(u.lang);if(vv)u.voice=vv;speechSynthesis.speak(u)}catch(e){}
+}
+try{if('speechSynthesis' in window)['pointerdown','touchstart','keydown'].forEach(function(ev){document.addEventListener(ev,ttsWarm,{capture:true,passive:true})})}catch(e){}
 var ICON='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 
 function buildSession(practice){
