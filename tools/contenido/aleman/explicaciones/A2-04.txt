@@ -1,0 +1,861 @@
+@ Der Schnee ist weiß.
+**Literal:** «La nieve es blanca.»
+
+## Palabra por palabra
+- **der Schnee** = la nieve.
+
+## Gramática
+- **Schnee** masculino (en español femenino).
+
+## Ojo
+- **Es schneit** = nieva.
+
+@ Die Kinder spielen im Schnee.
+**Literal:** «Los niños juegan en la nieve.»
+
+## Palabra por palabra
+- **im Schnee** = en la nieve.
+
+## Gramática
+- **im** = **in dem** (masculino).
+
+## Ojo
+- Muñeco de nieve: **der Schneemann**.
+
+@ In den Bergen liegt schon Schnee.
+**Literal:** «En las montañas yace ya nieve.»
+
+## Palabra por palabra
+- **in den Bergen** = en las montañas. **liegt** = hay (yace).
+
+## Gramática
+- **in** + dativo plural: **den Bergen** (artículo **den** + **-n**).
+- La nieve «yace» (**liegen**) donde el español dice «hay».
+- Inversión: sujeto **Schnee** al final.
+
+## Ojo
+- Dativo plural siempre con **-n** final.
+
+@ Der Wind ist stark.
+**Literal:** «El viento es fuerte.»
+
+## Palabra por palabra
+- **der Wind** = el viento. **stark** = fuerte.
+
+## Gramática
+- Masculino; sin terminación.
+
+## Ojo
+- **Es ist windig** = hace viento.
+
+@ Heute weht ein kalter Wind.
+**Literal:** «Hoy sopla un frío viento.»
+
+## Palabra por palabra
+- **weht** = sopla, de **wehen**.
+
+## Gramática
+- Inversión; sujeto **ein kalter Wind** (nominativo masc. con **ein** → **-er**).
+
+## Ojo
+- No confundir **wehen** (soplar) con **wehtun** (doler).
+
+@ Der Wind kommt aus dem Norden.
+**Literal:** «El viento viene del norte.»
+
+## Palabra por palabra
+- **aus dem Norden** = del norte.
+
+## Gramática
+- Puntos cardinales masculinos con artículo: **der Norden, Süden, Osten, Westen**.
+- **aus** + dativo → **dem**.
+
+## Ojo
+- «En el norte» = **im Norden**.
+
+@ Der Baum ist sehr hoch.
+**Literal:** «El árbol es muy alto.»
+
+## Palabra por palabra
+- **hoch** = alto.
+
+## Gramática
+- **hoch** para cosas (árboles, edificios); **groß** para personas.
+
+## Ojo
+- Delante pierde la c: **ein hoher Baum**.
+
+@ Vor dem Haus steht ein großer Baum.
+**Literal:** «Delante de la casa está un gran árbol.»
+
+## Palabra por palabra
+- **vor dem Haus** = frente a la casa.
+
+## Gramática
+- **vor** + dativo (ubicación).
+- Sujeto al final: **ein großer Baum** (nominativo → **-er**).
+- **stehen** para árboles.
+
+## Ojo
+- Español «hay» → alemán **steht**.
+
+@ Im Herbst verlieren die Bäume ihre Blätter.
+**Literal:** «En el otoño pierden los árboles sus hojas.»
+
+## Palabra por palabra
+- **verlieren** = pierden. **ihre Blätter** = sus hojas.
+
+## Gramática
+- **ihre** = su/sus de ellos (plural). **das Blatt** → plural **Blätter**.
+- Inversión; sujeto **die Bäume** tras el verbo.
+
+## Ojo
+- **ihr** sirve para «de ella» y «de ellos».
+
+@ Die Blumen riechen gut.
+**Literal:** «Las flores huelen bien.»
+
+## Palabra por palabra
+- **riechen** = oler.
+
+## Gramática
+- Plural de **die Blume**: **Blumen**.
+
+## Ojo
+- **riechen nach** = oler a: **Es riecht nach Kaffee.**
+
+@ Ich schenke dir Blumen.
+**Literal:** «Yo te regalo flores.»
+
+## Palabra por palabra
+- **schenke** = regalo, de **schenken**.
+
+## Gramática
+- **schenken** + dativo (**dir**) + acusativo (**Blumen**).
+
+## Ojo
+- **das Geschenk** = el regalo.
+
+@ Die Blume braucht Wasser.
+**Literal:** «La flor necesita agua.»
+
+## Palabra por palabra
+- **braucht** = necesita.
+
+## Gramática
+- Singular → **braucht**.
+
+## Ojo
+- Regar: **gießen**.
+
+@ Wir wandern auf den Berg.
+**Literal:** «Nosotros caminamos hacia la montaña (arriba).»
+
+## Palabra por palabra
+- **wandern** = hacer senderismo. **auf den Berg** = montaña arriba.
+
+## Gramática
+- **auf** + acusativo = movimiento hacia la cima.
+
+## Ojo
+- **wandern** ≠ «vagar»: es caminar por la naturaleza.
+
+@ Der Berg ist über 2000 Meter hoch.
+**Literal:** «La montaña es sobre 2000 metros alta.»
+
+## Palabra por palabra
+- **über** = más de. **Meter** = metros.
+
+## Gramática
+- Medida + adjetivo: **2000 Meter hoch** (como **drei Jahre alt**).
+- **über** + número = más de.
+
+## Ojo
+- Se lee: **zweitausend Meter**.
+
+@ Im Winter fahren wir in die Berge.
+**Literal:** «En el invierno vamos nosotros a las montañas.»
+
+## Palabra por palabra
+- **in die Berge** = a la montaña.
+
+## Gramática
+- **in** + acusativo plural (dirección).
+- Alemán usa plural **die Berge** para «la montaña» como zona.
+
+## Ojo
+- Estar: **in den Bergen**.
+
+@ Wir schwimmen im See.
+**Literal:** «Nosotros nadamos en el lago.»
+
+## Palabra por palabra
+- **im See** = en el lago.
+
+## Gramática
+- **der See** (lago) → **im**.
+
+## Ojo
+- **die See** = el mar (poco usado).
+
+@ Der See ist im Sommer warm.
+**Literal:** «El lago está en el verano tibio.»
+
+## Palabra por palabra
+- **warm** = tibio.
+
+## Gramática
+- Tiempo entre verbo y adjetivo.
+
+## Ojo
+- Masculino **der See** aquí.
+
+@ Um den See führt ein schöner Weg.
+**Literal:** «Alrededor del lago lleva un bonito camino.»
+
+## Palabra por palabra
+- **um** = alrededor de. **führt** = lleva, conduce.
+
+## Gramática
+- **um** + acusativo: **den See**.
+- Sujeto **ein schöner Weg** al final (nominativo).
+
+## Ojo
+- **um** también = a (hora): **um acht**.
+
+@ Wir gehen im Wald spazieren.
+**Literal:** «Nosotros vamos en el bosque a pasear.»
+
+## Palabra por palabra
+- **der Wald** = el bosque.
+
+## Gramática
+- **im** (dativo) porque el paseo ocurre dentro.
+- **spazieren** al final.
+
+## Ojo
+- Plural: **die Wälder**.
+
+@ Im Wald ist es kühl.
+**Literal:** «En el bosque es ello fresco.»
+
+## Palabra por palabra
+- **kühl** = fresco.
+
+## Gramática
+- **es ist** + adjetivo; inversión.
+
+## Ojo
+- **kühl** (fresco) < **kalt** (frío).
+
+@ Wir sammeln Pilze im Wald.
+**Literal:** «Nosotros recogemos hongos en el bosque.»
+
+## Palabra por palabra
+- **sammeln** = recoger, coleccionar. **die Pilze** = los hongos.
+
+## Gramática
+- Plural sin artículo; lugar al final.
+
+## Ojo
+- **der Pilz** masculino.
+
+@ Der Hund bellt.
+**Literal:** «El perro ladra.»
+
+## Palabra por palabra
+- **bellt** = ladra.
+
+## Gramática
+- Sujeto + verbo.
+
+## Ojo
+- Refrán: **Hunde, die bellen, beißen nicht.**
+
+@ Ich gehe mit dem Hund spazieren.
+**Literal:** «Yo voy con el perro a pasear.»
+
+## Palabra por palabra
+- **mit dem Hund** = con el perro.
+
+## Gramática
+- **mit** + dativo; **spazieren** al final.
+
+## Ojo
+- También: **Ich gehe mit dem Hund Gassi** (coloquial, sacar al perro).
+
+@ Hast du Angst vor Hunden?
+**Literal:** «¿Tienes tú miedo delante de perros?»
+
+## Palabra por palabra
+- **Angst vor** = miedo a.
+
+## Gramática
+- **Angst haben vor** + **dativo**: **vor Hunden** (dativo plural con -n).
+
+## Ojo
+- La preposición es **vor**, no *von*.
+
+@ Die Katze schläft.
+**Literal:** «La gata duerme.»
+
+## Palabra por palabra
+- **schläft** = duerme.
+
+## Gramática
+- **schlafen** a → ä.
+
+## Ojo
+- Presente = «está durmiendo».
+
+@ Die Katze trinkt Milch.
+**Literal:** «La gata bebe leche.»
+
+## Palabra por palabra
+- **trinkt** = bebe.
+
+## Gramática
+- Sin artículo para **Milch**.
+
+## Ojo
+- Los animales también «trinken».
+
+@ Unsere Katze heißt Mimi.
+**Literal:** «Nuestra gata se llama Mimi.»
+
+## Palabra por palabra
+- **unsere** = nuestra.
+
+## Gramática
+- Femenino → **unsere**.
+
+## Ojo
+- **heißen** no reflexivo.
+
+@ Die Apotheke ist geschlossen.
+**Literal:** «La farmacia está cerrada.»
+
+## Palabra por palabra
+- **die Apotheke** = la farmacia. **geschlossen** = cerrado.
+
+## Gramática
+- **geschlossen** participio de **schließen**, como estado.
+
+## Ojo
+- Farmacia de turno: **die Notdienst-Apotheke**.
+
+@ Ich hole Medikamente in der Apotheke.
+**Literal:** «Yo busco medicamentos en la farmacia.»
+
+## Palabra por palabra
+- **holen** = ir a buscar. **die Medikamente** = los remedios.
+
+## Gramática
+- **in** + dativo.
+
+## Ojo
+- Los medicamentos con receta se compran solo en **Apotheke**, no en el supermercado.
+
+@ Wo ist die nächste Apotheke?
+**Literal:** «¿Dónde está la más cercana farmacia?»
+
+## Palabra por palabra
+- **die nächste** = la más cercana.
+
+## Gramática
+- Superlativo de **nah**.
+
+## Ojo
+- Muy útil de viaje.
+
+@ Die Kirche ist sehr alt.
+**Literal:** «La iglesia es muy antigua.»
+
+## Palabra por palabra
+- **die Kirche** = la iglesia.
+
+## Gramática
+- Femenino.
+
+## Ojo
+- **alt** = viejo y antiguo.
+
+@ Am Sonntag gehen sie in die Kirche.
+**Literal:** «El domingo van ellos a la iglesia.»
+
+## Palabra por palabra
+- **in die Kirche** = a la iglesia.
+
+## Gramática
+- **in** + acusativo (dirección).
+- **sie gehen** = ellos van (verbo plural).
+
+## Ojo
+- Verbo plural **gehen** muestra que **sie** = ellos.
+
+@ Die Kirche steht mitten im Dorf.
+**Literal:** «La iglesia está en medio en el pueblo.»
+
+## Palabra por palabra
+- **mitten in** = en medio de. **das Dorf** = el pueblo.
+
+## Gramática
+- **mitten** + **in** + dativo.
+- Edificios: **stehen**.
+
+## Ojo
+- Refrán: **die Kirche im Dorf lassen** = no exagerar.
+
+@ Ruf die Polizei!
+**Literal:** «¡Llama a la policía!»
+
+## Palabra por palabra
+- **ruf** = llama (imperativo de **rufen**).
+
+## Gramática
+- **rufen** (pedir que venga) + acusativo.
+
+## Ojo
+- Número de emergencia: **110** (policía), **112** (ambulancia/bomberos).
+
+@ Die Polizei kommt sofort.
+**Literal:** «La policía viene inmediatamente.»
+
+## Palabra por palabra
+- **sofort** = de inmediato.
+
+## Gramática
+- **Polizei** femenino singular → **kommt**.
+
+## Ojo
+- **sofort** = ya mismo.
+
+@ Die Polizei sucht den Dieb.
+**Literal:** «La policía busca al ladrón.»
+
+## Palabra por palabra
+- **der Dieb** = el ladrón.
+
+## Gramática
+- Acusativo masculino → **den Dieb**, sin «a».
+
+## Ojo
+- **stehlen** = robar.
+
+@ Was hast du gesagt?
+**Literal:** «¿Qué has tú dicho?»
+
+## Palabra por palabra
+- **gesagt** = dicho.
+
+## Gramática
+- Perfekt regular: **ge-sag-t**.
+
+## Ojo
+- Más educado: **Wie bitte?** (¿perdón?).
+
+@ Kannst du das noch einmal sagen?
+**Literal:** «¿Puedes tú eso otra vez decir?»
+
+## Palabra por palabra
+- **noch einmal** = otra vez.
+
+## Gramática
+- Modal + infinitivo final; **das** y **noch einmal** en medio.
+
+## Ojo
+- También: **Kannst du das wiederholen?**
+
+@ Sie sagt, sie kommt später.
+**Literal:** «Ella dice, ella viene más tarde.»
+
+## Palabra por palabra
+- **sagt** = dice.
+
+## Gramática
+- Estilo indirecto sin **dass**: la frase citada mantiene V2.
+- Con **dass**: **Sie sagt, dass sie später kommt.**
+- Formal/escrito se usaría Konjunktiv I: **sie komme später**.
+
+## Ojo
+- Al hablar, lo normal es sin **dass** o con **dass** + indicativo.
+
+@ Ich denke an dich.
+**Literal:** «Yo pienso en ti.»
+
+## Palabra por palabra
+- **denken an** = pensar en.
+
+## Gramática
+- **denken an** + acusativo: **dich**.
+
+## Ojo
+- Preposición **an**, no *in*.
+
+@ Was denkst du darüber?
+**Literal:** «¿Qué piensas tú sobre eso?»
+
+## Palabra por palabra
+- **darüber** = sobre eso.
+
+## Gramática
+- **da(r)** + preposición reemplaza a «eso»: **über das** → **darüber**.
+- **denken über** = opinar sobre.
+
+## Ojo
+- Se usa **da-** para cosas; para personas: **über ihn**.
+
+@ Ich denke, das ist eine gute Idee.
+**Literal:** «Yo pienso, eso es una buena idea.»
+
+## Palabra por palabra
+- **ich denke** = creo.
+
+## Gramática
+- Sin **dass** → orden V2 en la segunda parte.
+- Con **dass**: **Ich denke, dass das eine gute Idee ist.**
+
+## Ojo
+- **denken** y **glauben** sirven para opinar.
+
+@ Ich glaube, es regnet.
+**Literal:** «Yo creo, ello llueve.»
+
+## Palabra por palabra
+- **glaube** = creo.
+
+## Gramática
+- Sin **dass**, V2 normal; **es** necesario.
+
+## Ojo
+- **glauben** = creer (opinión) y creer (fe).
+
+@ Ich glaube dir.
+**Literal:** «Yo te creo.»
+
+## Palabra por palabra
+- **dir** = a ti.
+
+## Gramática
+- **glauben** + **dativo** para personas: **Ich glaube dir.**
+- Para cosas, acusativo: **Ich glaube das nicht.**
+
+## Ojo
+- Error típico: *Ich glaube dich*.
+
+@ Glaubst du, er kommt noch?
+**Literal:** «¿Crees tú, él viene todavía?»
+
+## Palabra por palabra
+- **noch** = todavía (aún).
+
+## Gramática
+- Pregunta + frase sin **dass**, con V2.
+
+## Ojo
+- **noch** aquí = «a estas alturas».
+
+@ Bring bitte Wein mit.
+**Literal:** «Trae por favor vino contigo.»
+
+## Palabra por palabra
+- **bring … mit** = trae, de **mitbringen**.
+
+## Gramática
+- Imperativo du + separable.
+
+## Ojo
+- **mitbringen** = traer (a una fiesta, visita).
+
+@ Ich bringe dich zum Bahnhof.
+**Literal:** «Yo te llevo a la estación.»
+
+## Palabra por palabra
+- **bringe** = llevo.
+
+## Gramática
+- **bringen** + acusativo (persona) + destino.
+
+## Ojo
+- **bringen** sirve para llevar y traer (el contexto decide).
+
+@ Der Kellner bringt die Rechnung.
+**Literal:** «El mesero trae la cuenta.»
+
+## Palabra por palabra
+- **der Kellner** = el mesero.
+
+## Gramática
+- Sujeto **der Kellner**, objeto **die Rechnung**.
+
+## Ojo
+- Femenino: **die Kellnerin**.
+
+@ Öffne bitte das Fenster.
+**Literal:** «Abre por favor la ventana.»
+
+## Palabra por palabra
+- **öffne** = abre (imperativo).
+
+## Gramática
+- Imperativo de **öffnen** mantiene la **-e**: **Öffne!**
+
+## Ojo
+- Coloquial: **Mach das Fenster auf.**
+
+@ Die Bank öffnet um neun Uhr.
+**Literal:** «El banco abre a las nueve.»
+
+## Palabra por palabra
+- **öffnet** = abre.
+
+## Gramática
+- Con -e- entre raíz y -t.
+
+## Ojo
+- Horarios: **Öffnungszeiten**.
+
+@ Kannst du die Flasche öffnen?
+**Literal:** «¿Puedes tú la botella abrir?»
+
+## Palabra por palabra
+- **die Flasche** = la botella.
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- Abrebotellas: **der Flaschenöffner**.
+
+@ Der Laden schließt um sechs.
+**Literal:** «La tienda cierra a las seis.»
+
+## Palabra por palabra
+- **der Laden** = la tienda. **schließt** = cierra.
+
+## Gramática
+- **schließen**: raíz en -ß → **schließt**.
+
+## Ojo
+- **Laden** masculino; **Geschäft** neutro: ambos = tienda.
+
+@ Schließ bitte die Tür.
+**Literal:** «Cierra por favor la puerta.»
+
+## Palabra por palabra
+- **schließ** = cierra (imperativo).
+
+## Gramática
+- Imperativo du.
+
+## Ojo
+- Con llave: **abschließen**.
+
+@ Das Museum schließt um 18 Uhr.
+**Literal:** «El museo cierra a las 18.»
+
+## Palabra por palabra
+- **schließt** = cierra.
+
+## Gramática
+- Hora con **um**.
+
+## Ojo
+- **geschlossen** = cerrado (estado).
+
+@ Der Kurs beginnt am Montag.
+**Literal:** «El curso comienza el lunes.»
+
+## Palabra por palabra
+- **beginnt** = comienza.
+
+## Gramática
+- **am** + día.
+
+## Ojo
+- **beginnen** Perfekt: **hat begonnen**.
+
+@ Der Film beginnt um acht.
+**Literal:** «La película comienza a las ocho.»
+
+## Palabra por palabra
+- **um acht** = a las ocho.
+
+## Gramática
+- Hora con **um**.
+
+## Ojo
+- Sinónimo: **fängt an**.
+
+@ Wann beginnt die Arbeit?
+**Literal:** «¿Cuándo comienza el trabajo?»
+
+## Palabra por palabra
+- **wann** = cuándo.
+
+## Gramática
+- W-Frage; sujeto tras el verbo.
+
+## Ojo
+- Horario laboral: **die Arbeitszeit**.
+
+@ Darf ich hier rauchen?
+**Literal:** «¿Me está permitido aquí fumar?»
+
+## Palabra por palabra
+- **rauchen** = fumar.
+
+## Gramática
+- **dürfen** = permiso. Modal primero en pregunta.
+
+## Ojo
+- Prohibido: **Rauchen verboten.**
+
+@ Hier darf man nicht parken.
+**Literal:** «Aquí está permitido a uno no estacionar.»
+
+## Palabra por palabra
+- **man** = se. **nicht dürfen** = no estar permitido.
+
+## Gramática
+- **nicht dürfen** = prohibición (no se puede).
+- Inversión con **hier**.
+
+## Ojo
+- **nicht müssen** = no es necesario (¡distinto!).
+
+@ Darf ich das Fenster öffnen?
+**Literal:** «¿Puedo yo la ventana abrir?»
+
+## Palabra por palabra
+- **darf ich** = ¿puedo?
+
+## Gramática
+- Modal + infinitivo final.
+
+## Ojo
+- Pedir permiso con educación: **dürfen**.
+
+@ Es wird kalt.
+**Literal:** «Ello se vuelve frío.»
+
+## Palabra por palabra
+- **wird** = se vuelve, de **werden**.
+
+## Gramática
+- **werden** + adjetivo = cambio: «empieza a hacer frío».
+- **es** sujeto vacío.
+
+## Ojo
+- **Es ist kalt** (estado) vs. **Es wird kalt** (cambio).
+
+@ Ich werde Lehrer.
+**Literal:** «Yo me vuelvo profesor.»
+
+## Palabra por palabra
+- **werde** = voy a ser, me hago.
+
+## Gramática
+- **werden** + profesión (sin artículo) = llegar a ser.
+
+## Ojo
+- No es futuro de otro verbo: **werden** solo = convertirse.
+
+@ Sie wird morgen dreißig.
+**Literal:** «Ella se vuelve mañana treinta.»
+
+## Palabra por palabra
+- **wird** = cumple (se vuelve).
+
+## Gramática
+- Cumpleaños: **werden** + edad: **Sie wird dreißig.**
+
+## Ojo
+- Alemán no usa «cumplir»: **Ich werde 30.**
+
+@ Ich habe seinen Namen vergessen.
+**Literal:** «Yo he su nombre olvidado.»
+
+## Palabra por palabra
+- **seinen Namen** = su nombre (de él).
+
+## Gramática
+- **der Name** débil: acusativo **den Namen** → **seinen Namen**.
+- Perfekt **habe … vergessen**.
+
+## Ojo
+- Dos terminaciones -en: en el posesivo y en el sustantivo.
+
+@ Vergiss den Schlüssel nicht!
+**Literal:** «¡Olvida la llave no!»
+
+## Palabra por palabra
+- **vergiss** = olvida (imperativo).
+
+## Gramática
+- Imperativo de **vergessen** con e → i: **Vergiss!**
+- Imperativo negativo: **nicht** al final.
+
+## Ojo
+- Muy común: **Vergiss nicht, … zu …**
+
+@ Ich vergesse immer neue Wörter.
+**Literal:** «Yo olvido siempre nuevas palabras.»
+
+## Palabra por palabra
+- **vergesse** = olvido.
+
+## Gramática
+- **ich vergesse** (sin cambio).
+- Plural sin artículo → **neue**.
+
+## Ojo
+- ¡Por eso existe la repetición espaciada de esta app!
+
+@ Kannst du mir den Weg zeigen?
+**Literal:** «¿Puedes tú a mí el camino mostrar?»
+
+## Palabra por palabra
+- **zeigen** = mostrar.
+
+## Gramática
+- **zeigen** + dativo + acusativo.
+
+## Ojo
+- **den Weg** acusativo masculino.
+
+@ Zeig mir deine Fotos!
+**Literal:** «¡Muéstrame tus fotos!»
+
+## Palabra por palabra
+- **zeig** = muestra. **deine Fotos** = tus fotos.
+
+## Gramática
+- Imperativo du; plural **Fotos** → **deine**.
+
+## Ojo
+- **das Foto** neutro; plural con **-s**.
+
+@ Ich zeige dir die Stadt.
+**Literal:** «Yo te muestro la ciudad.»
+
+## Palabra por palabra
+- **dir** = a ti.
+
+## Gramática
+- Dativo (**dir**) + acusativo (**die Stadt**).
+
+## Ojo
+- Orden: pronombre dativo antes del sustantivo acusativo.
+
+@ Ich bin sehr glücklich.
+**Literal:** «Yo soy muy feliz.»
+
+## Palabra por palabra
+- **glücklich** = feliz.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **Glück haben** = tener suerte.

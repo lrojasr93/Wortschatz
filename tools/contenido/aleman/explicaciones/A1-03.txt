@@ -1,0 +1,852 @@
+@ Ich telefoniere mit meiner Schwester.
+**Literal:** «Yo telefoneo con mi hermana.»
+
+## Palabra por palabra
+- **telefoniere** = hablo por teléfono, de **telefonieren**. **mit meiner Schwester** = con mi hermana (dativo).
+
+## Gramática
+- **telefonieren mit** + dativo = hablar por teléfono con alguien. **meine** → dativo femenino **meiner**.
+- Verbo en **-ieren**: Perfekt sin ge-: **Ich habe mit ihr telefoniert.**
+- El presente alemán cubre «estoy hablando»: no existe una forma como «estoy + -ando».
+
+## Ojo
+- **anrufen** = llamar (la acción de marcar), con acusativo: **Ich rufe meine Schwester an.**
+
+@ Der Mann liest Zeitung.
+**Literal:** «El hombre lee periódico.»
+
+## Palabra por palabra
+- **der Mann** = el hombre. **liest** = lee, de **lesen**. **die Zeitung** = el periódico.
+
+## Gramática
+- **lesen** cambia la vocal: du **liest**, er **liest**.
+- **Zeitung lesen** sin artículo es una expresión fija (leer el diario como actividad). También se puede decir **die Zeitung**.
+- **-ung** → femenino: **die Zeitung**.
+
+## Ojo
+- **der Mann** = hombre y también esposo (**mein Mann** = mi marido).
+
+@ Der Mann wartet auf den Bus.
+**Literal:** «El hombre espera por el bus.»
+
+## Palabra por palabra
+- **wartet** = espera. **auf den Bus** = al bus (acusativo).
+
+## Gramática
+- **warten auf** + acusativo: **der Bus** → **den Bus**.
+- **warten**: raíz en -t → er **wartet** (con -e-).
+- Aquí **der Mann** es sujeto (nominativo) y **den Bus** va con preposición.
+
+## Ojo
+- En español «espera el bus» sin preposición; en alemán siempre **auf**.
+
+@ Wer ist der Mann dort?
+**Literal:** «¿Quién es el hombre allá?»
+
+## Palabra por palabra
+- **wer** = quién. **ist** = es. **dort** = allá, allí.
+
+## Gramática
+- W-Frage: **Wer** (1) **ist** (2) **der Mann dort** (3).
+- **wer** = quién (nominativo). Sus otras formas: **wen** (a quién, acusativo), **wem** (a quién, dativo).
+- **dort** puede ir detrás del sustantivo para señalarlo.
+
+## Ojo
+- **wer** = quién, **wo** = dónde. Se confunden mucho por el inglés «where».
+
+@ Die Frau spricht Deutsch.
+**Literal:** «La mujer habla alemán.»
+
+## Palabra por palabra
+- **die Frau** = la mujer. **spricht** = habla, de **sprechen**. **Deutsch** = alemán (idioma).
+
+## Gramática
+- **sprechen** cambia e → i: du **sprichst**, er **spricht**.
+- Los idiomas van con mayúscula y sin artículo: **Deutsch**, **Spanisch**, **Englisch**.
+
+## Ojo
+- El adjetivo «alemán» va con minúscula: **das deutsche Brot**. El idioma con mayúscula: **Ich lerne Deutsch.**
+
+@ Die Frau trägt eine rote Jacke.
+**Literal:** «La mujer lleva una roja chaqueta.»
+
+## Palabra por palabra
+- **trägt** = lleva puesto, de **tragen**. **eine rote Jacke** = una chaqueta roja (**die Jacke**).
+
+## Gramática
+- **tragen** cambia a → ä: du **trägst**, er **trägt**.
+- **tragen** = llevar ropa puesta (y también cargar).
+- Acusativo femenino con **eine** → adjetivo **-e**: **eine rote Jacke**.
+- El color va delante del sustantivo.
+
+## Ojo
+- Los colores se declinan como cualquier adjetivo: **ein roter Pullover**, **ein rotes Kleid**.
+
+@ Das ist meine Frau, Maria.
+**Literal:** «Esta es mi esposa, María.»
+
+## Palabra por palabra
+- **das ist** = este/esta es. **meine Frau** = mi esposa.
+
+## Gramática
+- **Das ist…** sirve para presentar a cualquier persona o cosa, sin importar el género: **Das ist mein Mann / meine Frau / mein Kind**.
+- Con posesivo, **Frau** = esposa. **meine** por femenino.
+
+## Ojo
+- No se dice *Sie ist meine Frau* para presentar; lo natural es **Das ist…**
+
+@ Der Lehrer erklärt die Grammatik.
+**Literal:** «El profesor explica la gramática.»
+
+## Palabra por palabra
+- **der Lehrer** = el profesor. **erklärt** = explica, de **erklären**. **die Grammatik** = la gramática.
+
+## Gramática
+- **erklären** tiene el prefijo inseparable **er-**: no se separa y el Perfekt no lleva ge-: **hat erklärt**.
+- **die Grammatik** es acusativo femenino (no cambia).
+- **Lehrer**: sustantivo de persona con **-er**, masculino.
+
+## Ojo
+- Femenino: **die Lehrerin**. Para explicarle a alguien, dativo: **Er erklärt mir die Grammatik.**
+
+@ Unser Lehrer kommt aus Österreich.
+**Literal:** «Nuestro profesor viene de Austria.»
+
+## Palabra por palabra
+- **unser** = nuestro. **aus Österreich** = de Austria.
+
+## Gramática
+- **unser** es el posesivo de **wir**. Se declina como **ein**: **unser** Lehrer, **unsere** Lehrerin.
+- **aus** + dativo; **Österreich** sin artículo (país neutro).
+
+## Ojo
+- **Österreich** = «reino del este». Los austriacos hablan alemán con otro acento y algunas palabras propias.
+
+@ Ich frage den Lehrer.
+**Literal:** «Yo pregunto al profesor.»
+
+## Palabra por palabra
+- **frage** = pregunto, de **fragen**. **den Lehrer** = al profesor (acusativo).
+
+## Gramática
+- **fragen** lleva **acusativo** para la persona a quien se pregunta (en español es «a», indirecto). **der Lehrer** → **den Lehrer**.
+- Se pregunta **nach** algo: **Ich frage den Lehrer nach dem Wort.**
+
+## Ojo
+- Error típico: *Ich frage dem Lehrer*. Con **fragen** siempre acusativo.
+
+@ Ich bin müde.
+**Literal:** «Yo estoy cansado.»
+
+## Palabra por palabra
+- **bin** = estoy, de **sein**. **müde** = cansado, con sueño.
+
+## Gramática
+- **sein** = ser y estar. **ich bin** es la forma de primera persona.
+- El adjetivo no cambia con el género: **Ich bin müde** lo dice un hombre o una mujer.
+
+## Ojo
+- **müde** = cansado/con sueño. Agotado: **erschöpft** o coloquial **kaputt**.
+
+@ Wir sind im Büro.
+**Literal:** «Nosotros estamos en la oficina.»
+
+## Palabra por palabra
+- **sind** = estamos. **im Büro** = en la oficina (**das Büro**).
+
+## Gramática
+- **wir sind**: plural de sein.
+- **im** = **in dem**; **das Büro** (neutro) → dativo **dem**.
+
+## Ojo
+- **Büro** es neutro (en español femenino). Ir a la oficina: **ins Büro gehen** (acusativo).
+
+@ Bist du schon zu Hause?
+**Literal:** «¿Estás tú ya en casa?»
+
+## Palabra por palabra
+- **bist** = estás. **schon** = ya. **zu Hause** = en casa.
+
+## Gramática
+- Pregunta de sí/no: **Bist** primero.
+- **zu Hause** = estar en casa (sin movimiento). **nach Hause** = ir a casa.
+- **du bist**: forma de sein para du.
+
+## Ojo
+- En Austria y Suiza también se escribe **zuhause**.
+
+@ Ich habe Hunger.
+**Literal:** «Yo tengo hambre.»
+
+## Palabra por palabra
+- **habe** = tengo. **der Hunger** = el hambre.
+
+## Gramática
+- Igual que en español: **Hunger haben**, **Durst haben** (sed), **Angst haben** (miedo). Sin artículo.
+- **Hunger** es masculino.
+
+## Ojo
+- Pero «tengo frío» NO es con haben: **Mir ist kalt** (a mí está frío).
+
+@ Hast du Geschwister?
+**Literal:** «¿Tienes tú hermanos (hermanos y hermanas)?»
+
+## Palabra por palabra
+- **hast** = tienes. **die Geschwister** = hermanos (incluye hermanos y hermanas).
+
+## Gramática
+- **Geschwister** se usa casi siempre en plural.
+- Sin artículo porque es pregunta general.
+
+## Ojo
+- Respuesta: **Ja, ich habe einen Bruder und eine Schwester.** / **Nein, ich bin Einzelkind** (hijo único).
+
+@ Wir haben einen Hund.
+**Literal:** «Nosotros tenemos un perro.»
+
+## Palabra por palabra
+- **haben** = tenemos. **einen Hund** = un perro (**der Hund**).
+
+## Gramática
+- **haben** + acusativo; masculino → **einen**.
+
+## Ojo
+- Pronunciación: la **d** final suena como **t**: «hunt». Plural: **die Hunde**.
+
+@ Wir gehen nach Hause.
+**Literal:** «Nosotros vamos hacia casa.»
+
+## Palabra por palabra
+- **gehen** = vamos (a pie). **nach Hause** = a casa.
+
+## Gramática
+- **nach Hause** con movimiento (a casa). Expresión fija con la -e final.
+- En español «nos vamos» es reflexivo, en alemán no: **Wir gehen.**
+
+## Ojo
+- **gehen** suele implicar ir caminando o irse; en vehículo, **fahren**: **Wir fahren nach Hause.**
+
+@ Ich gehe heute ins Kino.
+**Literal:** «Yo voy hoy al cine.»
+
+## Palabra por palabra
+- **heute** = hoy. **ins** = **in das**. **das Kino** = el cine.
+
+## Gramática
+- **in** + acusativo para la dirección: **in das Kino** → **ins Kino**.
+- Orden: tiempo (**heute**) antes de lugar (**ins Kino**).
+
+## Ojo
+- Estar en el cine: **im Kino** (dativo).
+
+@ Gehst du mit?
+**Literal:** «¿Vas tú con (nosotros)?»
+
+## Palabra por palabra
+- **gehst** = vas. **mit** = con (aquí es prefijo del verbo **mitgehen**).
+
+## Gramática
+- **mitgehen** es separable: **Gehst du mit?** El prefijo queda al final aunque la frase sea corta.
+- Pregunta de sí/no: verbo primero.
+
+## Ojo
+- También muy común: **Kommst du mit?** Los dos significan «¿vienes/vas con nosotros?».
+
+@ Kommst du heute Abend?
+**Literal:** «¿Vienes tú hoy noche?»
+
+## Palabra por palabra
+- **kommst** = vienes. **heute Abend** = esta noche (esta tarde-noche).
+
+## Gramática
+- **heute** + parte del día: **heute Morgen**, **heute Nachmittag**, **heute Abend** (parte del día con mayúscula).
+- Presente para el futuro cercano.
+
+## Ojo
+- **heute Nacht** es la noche tarde (dormir); para una salida a las 20 h se dice **heute Abend**.
+
+@ Ich komme aus Chile.
+**Literal:** «Yo vengo de Chile.»
+
+## Palabra por palabra
+- **komme** = vengo. **aus** = de (origen).
+
+## Gramática
+- **kommen aus** + lugar = ser de (origen). **aus** + dativo; países neutros sin artículo.
+- Pregunta: **Woher kommst du?**
+
+## Ojo
+- «Soy chileno» = **Ich bin Chilene** (**Chilenin** para mujer).
+
+@ Der Bus kommt in fünf Minuten.
+**Literal:** «El bus viene en cinco minutos.»
+
+## Palabra por palabra
+- **in fünf Minuten** = en cinco minutos.
+
+## Gramática
+- **in** + tiempo (dativo) = dentro de cierto tiempo, en el futuro: **in fünf Minuten**, **in einer Woche**.
+- **die Minute** → plural **Minuten**; en dativo plural ya termina en -n.
+
+## Ojo
+- Para el pasado se usa **vor**: **vor fünf Minuten** = hace cinco minutos.
+
+@ Was machst du?
+**Literal:** «¿Qué haces tú?»
+
+## Palabra por palabra
+- **was** = qué. **machst** = haces, de **machen**.
+
+## Gramática
+- W-Frage: **Was** (1) **machst** (2) **du** (3).
+- **machen** regular: ich mache, du machst, er macht.
+
+## Ojo
+- Puede significar «¿qué estás haciendo?» y también «¿a qué te dedicas?» (más claro: **Was machst du beruflich?**).
+
+@ Was machst du am Wochenende?
+**Literal:** «¿Qué haces tú en el fin de semana?»
+
+## Palabra por palabra
+- **am Wochenende** = el fin de semana (**das Wochenende**).
+
+## Gramática
+- **am** = **an dem**: con días y fines de semana se usa **an** + dativo.
+- Presente para planes futuros.
+
+## Ojo
+- **Wochenende** = **Woche** (semana) + **Ende** (fin) → neutro por **das Ende**.
+
+@ Ich mache meine Hausaufgaben.
+**Literal:** «Yo hago mis tareas.»
+
+## Palabra por palabra
+- **meine** = mis. **die Hausaufgaben** = las tareas (**Haus** casa + **Aufgabe** tarea).
+
+## Gramática
+- **Hausaufgaben** en plural casi siempre. Posesivo plural → **meine**.
+- **machen** = hacer; combinación fija: **Hausaufgaben machen**.
+
+## Ojo
+- **die Aufgabe** sola = tarea, ejercicio, función.
+
+@ Ich lerne Deutsch.
+**Literal:** «Yo aprendo alemán.»
+
+## Palabra por palabra
+- **lerne** = aprendo / estudio. **Deutsch** = alemán.
+
+## Gramática
+- Presente = «aprendo» y también «estoy aprendiendo».
+- Idioma sin artículo y con mayúscula.
+
+## Ojo
+- **lernen** = aprender o estudiar (para un examen); **studieren** = estudiar en la universidad.
+
+@ Wir lernen jeden Tag zehn Wörter.
+**Literal:** «Nosotros aprendemos cada día diez palabras.»
+
+## Palabra por palabra
+- **jeden Tag** = cada día. **zehn Wörter** = diez palabras.
+
+## Gramática
+- **jeden Tag** en acusativo (tiempo sin preposición).
+- **das Wort** tiene dos plurales: **Wörter** (palabras sueltas) y **Worte** (palabras dichas, como un discurso).
+- Orden: tiempo antes del objeto.
+
+## Ojo
+- Para vocabulario siempre **Wörter**.
+
+@ Wo hast du Deutsch gelernt?
+**Literal:** «¿Dónde has tú alemán aprendido?»
+
+## Palabra por palabra
+- **hast … gelernt** = aprendiste (Perfekt de **lernen**).
+
+## Gramática
+- Perfekt: **haben** en 2.ª posición + participio al final.
+- Participio regular: **ge-** + lern + **-t** = **gelernt**.
+- W-Frage: **Wo** (1) **hast** (2) **du** (3) … **gelernt** (final).
+
+## Ojo
+- En español «¿dónde aprendiste?» (pretérito); en alemán hablado: Perfekt.
+
+@ Wir essen um sieben.
+**Literal:** «Nosotros comemos a las siete.»
+
+## Palabra por palabra
+- **um** = a (hora exacta). **sieben** = siete.
+
+## Gramática
+- La hora exacta siempre con **um**: **um sieben (Uhr)**, **um halb acht**.
+- Se puede omitir **Uhr** cuando está claro.
+
+## Ojo
+- No confundir **um** (a las) con **am** (el día): **am Montag um sieben**.
+
+@ Was essen wir heute?
+**Literal:** «¿Qué comemos nosotros hoy?»
+
+## Palabra por palabra
+- **was** = qué. **essen** = comemos. **heute** = hoy.
+
+## Gramática
+- W-Frage: **Was** (1) **essen** (2) **wir** (3) **heute**.
+- **wir essen** igual que el infinitivo.
+
+## Ojo
+- También: **Was gibt es heute zum Essen?** = ¿Qué hay hoy de comer?
+
+@ Ich esse kein Fleisch.
+**Literal:** «Yo como ninguna carne.»
+
+## Palabra por palabra
+- **kein** = ningún. **Fleisch** = carne (neutro).
+
+## Gramática
+- **kein** reemplaza a la ausencia de artículo: **Ich esse Fleisch** → **Ich esse kein Fleisch**.
+- **das Fleisch** neutro → **kein** sin terminación en acusativo.
+
+## Ojo
+- No se dice *Ich esse nicht Fleisch*. **nicht** se usa para verbos, adjetivos o sustantivos con artículo definido.
+
+@ Er trinkt Tee.
+**Literal:** «Él bebe té.»
+
+## Palabra por palabra
+- **er** = él. **trinkt** = bebe. **der Tee** = el té.
+
+## Gramática
+- Terminación de er/sie/es: **-t**: trink**t**.
+- **Tee** sin artículo (en general).
+
+## Ojo
+- «Tomar té» en Chile = **Tee trinken** en alemán. **Tee** es masculino.
+
+@ Was möchtest du trinken?
+**Literal:** «¿Qué quisieras tú beber?»
+
+## Palabra por palabra
+- **möchtest** = quisieras. **trinken** = beber.
+
+## Gramática
+- W-Frage + modal: **Was** (1) **möchtest** (2) **du** (3) … **trinken** (final).
+- **möchten** funciona como modal: infinitivo al final.
+
+## Ojo
+- El mesero dirá **Was möchten Sie trinken?** (formal).
+
+@ Wir trinken ein Glas Wein.
+**Literal:** «Nosotros bebemos un vaso de vino.»
+
+## Palabra por palabra
+- **ein Glas** = un vaso / una copa. **der Wein** = el vino.
+
+## Gramática
+- Medida + sustancia sin «de»: **ein Glas Wein**.
+- **das Glas** neutro → acusativo **ein**.
+
+## Ojo
+- **Glas** sirve para vaso y copa. Una botella: **eine Flasche Wein**.
+
+@ Sprichst du Englisch?
+**Literal:** «¿Hablas tú inglés?»
+
+## Palabra por palabra
+- **sprichst** = hablas. **Englisch** = inglés.
+
+## Gramática
+- **sprechen** e → i: du **sprichst**.
+- Pregunta de sí/no: verbo primero.
+
+## Ojo
+- Formal: **Sprechen Sie Englisch?**
+
+@ Ich spreche ein bisschen Deutsch.
+**Literal:** «Yo hablo un poquito alemán.»
+
+## Palabra por palabra
+- **spreche** = hablo. **ein bisschen** = un poco.
+
+## Gramática
+- **ein bisschen** no cambia nunca y va directo delante del sustantivo, sin «de»: **ein bisschen Deutsch**, **ein bisschen Zucker**.
+- **ich spreche** sin cambio de vocal (solo cambia con du y er).
+
+## Ojo
+- También: **ein wenig** (más formal). Con minúscula: **bisschen**.
+
+@ Bitte sprechen Sie langsam.
+**Literal:** «Por favor hable usted lento.»
+
+## Palabra por palabra
+- **sprechen Sie** = hable (usted). **langsam** = lento, despacio.
+
+## Gramática
+- Imperativo formal: verbo (infinitivo) + **Sie**: **Sprechen Sie!**
+- **bitte** puede ir al inicio sin cambiar el orden.
+
+## Ojo
+- Con du: **Sprich bitte langsam!**
+
+@ Wir wohnen in der Stadt.
+**Literal:** «Nosotros vivimos en la ciudad.»
+
+## Palabra por palabra
+- **wohnen** = vivimos. **in der Stadt** = en la ciudad.
+
+## Gramática
+- **in** + dativo: **die Stadt** → **der Stadt**.
+- **wohnen** regular.
+
+## Ojo
+- «En el campo» = **auf dem Land** (con **auf**, no **in**).
+
+@ Wo wohnst du?
+**Literal:** «¿Dónde vives tú?»
+
+## Palabra por palabra
+- **wo** = dónde. **wohnst** = vives.
+
+## Gramática
+- W-Frage: **Wo** (1) **wohnst** (2) **du** (3).
+- Terminación du: **-st**.
+
+## Ojo
+- Respuesta: **Ich wohne in Santiago.** / **Ich wohne in der Hauptstraße.**
+
+@ Ich wohne seit einem Jahr in Berlin.
+**Literal:** «Yo vivo desde un año en Berlín.»
+
+## Palabra por palabra
+- **seit** = desde (hace). **einem Jahr** = un año (dativo).
+
+## Gramática
+- **seit** + dativo: **das Jahr** → **einem Jahr**.
+- Con **seit**, alemán usa **presente** para algo que empezó en el pasado y sigue: **Ich wohne seit…** (en español «vivo desde hace»).
+- Orden: tiempo (**seit einem Jahr**) antes del lugar (**in Berlin**).
+
+## Ojo
+- Error típico: *Ich habe seit einem Jahr gewohnt*. Si todavía vives allí, usa presente.
+
+@ Ich sehe den Berg.
+**Literal:** «Yo veo la montaña.»
+
+## Palabra por palabra
+- **sehe** = veo. **den Berg** = la montaña (**der Berg**).
+
+## Gramática
+- **sehen** + acusativo: **der Berg** → **den Berg**.
+- **Berg** es masculino (en español femenino).
+
+## Ojo
+- **sehen** cambia con du/er: du **siehst**, er **sieht**.
+
+@ Ich sehe dich morgen.
+**Literal:** «Yo te veo mañana.»
+
+## Palabra por palabra
+- **dich** = te (acusativo de du). **morgen** = mañana (el día siguiente).
+
+## Gramática
+- Pronombre acusativo **dich** justo después del verbo.
+- Presente para el futuro: **morgen** ya indica cuándo.
+
+## Ojo
+- **morgen** (minúscula) = mañana, el día siguiente. **der Morgen** (mayúscula) = la mañana. **morgen früh** = mañana por la mañana.
+
+@ Siehst du das Schild?
+**Literal:** «¿Ves tú el letrero?»
+
+## Palabra por palabra
+- **siehst** = ves. **das Schild** = el letrero, la señal.
+
+## Gramática
+- **sehen** e → ie: du **siehst**.
+- **das Schild** neutro → acusativo igual.
+
+## Ojo
+- **das Schild** (letrero) ≠ **der Schild** (escudo). El género cambia el significado.
+
+@ Ich brauche Hilfe.
+**Literal:** «Yo necesito ayuda.»
+
+## Palabra por palabra
+- **brauche** = necesito. **die Hilfe** = la ayuda.
+
+## Gramática
+- **brauchen** + acusativo; sin artículo (ayuda en general).
+
+## Ojo
+- Urgente: **Hilfe!** = ¡Socorro!
+
+@ Brauchst du Hilfe?
+**Literal:** «¿Necesitas tú ayuda?»
+
+## Palabra por palabra
+- **brauchst** = necesitas.
+
+## Gramática
+- Pregunta de sí/no: verbo primero.
+- Terminación **-st** para du.
+
+## Ojo
+- Formal: **Brauchen Sie Hilfe?** Respuesta: **Ja, gern!** o **Nein, danke, es geht.**
+
+@ Wir brauchen noch Milch.
+**Literal:** «Nosotros necesitamos todavía leche.»
+
+## Palabra por palabra
+- **noch** = todavía / además. **Milch** = leche.
+
+## Gramática
+- **noch** aquí significa «aún falta»: «todavía necesitamos (comprar) leche».
+- **brauchen** + acusativo, sin artículo.
+
+## Ojo
+- **noch** es muy flexible: **noch ein Kaffee** = otro café más.
+
+@ Das Haus ist groß.
+**Literal:** «La casa es grande.»
+
+## Palabra por palabra
+- **groß** = grande.
+
+## Gramática
+- Adjetivo tras **sein** sin terminación.
+- **das Haus** neutro.
+
+## Ojo
+- **groß** se escribe con **ß** porque la **o** es larga.
+
+@ Mein Bruder ist sehr groß.
+**Literal:** «Mi hermano es muy grande.»
+
+## Palabra por palabra
+- **groß** = alto (personas) / grande (cosas).
+
+## Gramática
+- Para la estatura de personas se usa **groß**, no *hoch*. **hoch** es para edificios y montañas.
+- Adjetivo sin terminación tras **sein**.
+
+## Ojo
+- «Bajo» de estatura = **klein**.
+
+@ Berlin ist eine große Stadt.
+**Literal:** «Berlín es una grande ciudad.»
+
+## Palabra por palabra
+- **eine große Stadt** = una ciudad grande.
+
+## Gramática
+- Con **sein**, nominativo: **eine große Stadt**.
+- Femenino con **eine** → adjetivo **-e**.
+
+## Ojo
+- Adjetivo delante del sustantivo lleva terminación; después de **sein**, no: **Die Stadt ist groß.**
+
+@ Die Katze ist klein.
+**Literal:** «La gata es pequeña.»
+
+## Palabra por palabra
+- **die Katze** = el gato / la gata. **klein** = pequeño.
+
+## Gramática
+- **Katze** es femenino aunque se refiera a un gato macho (el macho específico es **der Kater**).
+
+## Ojo
+- Plural: **die Katzen**.
+
+@ Ich habe eine kleine Wohnung.
+**Literal:** «Yo tengo un pequeño departamento.»
+
+## Palabra por palabra
+- **eine kleine Wohnung** = un departamento pequeño (**die Wohnung**).
+
+## Gramática
+- Acusativo femenino con **eine** → adjetivo **-e**.
+- **-ung** → femenino.
+
+## Ojo
+- **die Wohnung** = departamento/piso; **das Haus** = casa.
+
+@ Das Zimmer ist zu klein.
+**Literal:** «La habitación es demasiado pequeña.»
+
+## Palabra por palabra
+- **zu klein** = demasiado pequeño.
+
+## Gramática
+- **zu** + adjetivo = demasiado.
+- Adjetivo sin terminación tras **sein**.
+
+## Ojo
+- **sehr klein** = muy pequeño (neutral); **zu klein** = demasiado, no sirve.
+
+@ Ich habe ein neues Handy.
+**Literal:** «Yo tengo un nuevo celular.»
+
+## Palabra por palabra
+- **ein neues Handy** = un celular nuevo (**das Handy**).
+
+## Gramática
+- **das Handy** es neutro. Acusativo neutro con **ein** → adjetivo **-es**.
+
+## Ojo
+- **Handy** es una palabra alemana (¡no se usa así en inglés!). Se pronuncia «jendi».
+
+@ Das ist mein neuer Kollege.
+**Literal:** «Este es mi nuevo colega.»
+
+## Palabra por palabra
+- **mein neuer Kollege** = mi nuevo colega (**der Kollege**).
+
+## Gramática
+- Con **sein** → nominativo. **mein** no muestra el masculino, así que el adjetivo lo muestra: **neuer** (-er).
+- Regla: cuando el artículo no tiene terminación (ein, mein, kein), el adjetivo toma la del artículo definido: der → -er, das → -es.
+
+## Ojo
+- Femenino: **meine neue Kollegin**.
+
+@ Die Schuhe sind ganz neu.
+**Literal:** «Los zapatos son totalmente nuevos.»
+
+## Palabra por palabra
+- **die Schuhe** = los zapatos (plural de **der Schuh**). **ganz** = completamente.
+
+## Gramática
+- Plural → **sind**.
+- **ganz** + adjetivo = completamente / bastante (según el tono).
+
+## Ojo
+- **ganz neu** = recién comprados. **ganz gut** puede significar «bastante bien».
+
+@ Der Baum ist alt.
+**Literal:** «El árbol es viejo.»
+
+## Palabra por palabra
+- **der Baum** = el árbol. **alt** = viejo.
+
+## Gramática
+- Masculino, nominativo **der**. Adjetivo sin terminación.
+
+## Ojo
+- Plural con umlaut: **die Bäume**.
+
+@ Wie alt bist du?
+**Literal:** «¿Cuán viejo eres tú?»
+
+## Palabra por palabra
+- **wie alt** = qué edad (cuán viejo). **bist** = eres.
+
+## Gramática
+- La edad se pregunta con **sein**: **Wie alt bist du?** (no con haben).
+- **wie** + adjetivo forma preguntas: **wie groß**, **wie weit**, **wie lange**.
+
+## Ojo
+- Respuesta: **Ich bin dreißig (Jahre alt).**
+
+@ Mein Auto ist schon alt.
+**Literal:** «Mi auto es ya viejo.»
+
+## Palabra por palabra
+- **das Auto** = el auto. **schon** = ya.
+
+## Gramática
+- **Auto** es neutro → **mein**.
+- **schon** se coloca antes del adjetivo.
+
+## Ojo
+- Plural: **die Autos** (con -s, típico de palabras extranjeras).
+
+@ Das Wetter ist schön.
+**Literal:** «El tiempo es bonito.»
+
+## Palabra por palabra
+- **das Wetter** = el tiempo (clima). **schön** = bonito, bueno.
+
+## Gramática
+- Para el clima alemán usa **sein**, no «hacer»: **Das Wetter ist schön.** / **Es ist kalt.**
+- **Wetter** es neutro.
+
+## Ojo
+- **das Wetter** (clima de hoy) ≠ **die Zeit** (tiempo que pasa).
+
+@ Du hast eine schöne Wohnung.
+**Literal:** «Tú tienes un bonito departamento.»
+
+## Palabra por palabra
+- **hast** = tienes. **eine schöne Wohnung** = un departamento bonito.
+
+## Gramática
+- Acusativo femenino con **eine** → **-e**.
+- Orden normal: sujeto **du** (1), verbo **hast** (2).
+
+## Ojo
+- Cumplido muy común al visitar a alguien.
+
+@ Schöne Grüße an deine Familie!
+**Literal:** «¡Bonitos saludos a tu familia!»
+
+## Palabra por palabra
+- **schöne Grüße** = saludos (**der Gruß**, plural **Grüße**). **an** = a. **deine Familie** = tu familia.
+
+## Gramática
+- **Grüße an** + acusativo: **an deine Familie** (femenino, no cambia).
+- Plural sin artículo → adjetivo **-e**: **schöne Grüße**.
+- Frase sin verbo (se sobreentiende «te mando»).
+
+## Ojo
+- En correos: **Viele Grüße** o **Liebe Grüße** al final.
+
+@ Der Zug ist schnell.
+**Literal:** «El tren es rápido.»
+
+## Palabra por palabra
+- **schnell** = rápido.
+
+## Gramática
+- Adjetivo sin terminación tras **sein**.
+
+## Ojo
+- Lo contrario: **langsam** (lento).
+
+@ Er läuft sehr schnell.
+**Literal:** «Él corre muy rápido.»
+
+## Palabra por palabra
+- **läuft** = corre / camina, de **laufen**.
+
+## Gramática
+- **laufen** a → äu: du **läufst**, er **läuft**.
+- **schnell** aquí es adverbio (cómo corre) y no cambia.
+- En alemán adjetivo y adverbio son la misma forma: «rápido/rápidamente» = **schnell**.
+
+## Ojo
+- **laufen** = correr, y en el sur también «caminar». Correr como deporte: **joggen** o **rennen** (correr muy rápido).
+
+@ Komm schnell, der Film fängt an!
+**Literal:** «¡Ven rápido, la película empieza!»
+
+## Palabra por palabra
+- **komm** = ven (imperativo). **der Film** = la película. **fängt … an** = empieza, de **anfangen**.
+
+## Gramática
+- Imperativo de **kommen** con du: **Komm!**
+- **anfangen** es separable e irregular: er **fängt an** (a → ä).
+- Dos oraciones principales unidas con coma: cada una con el verbo en su lugar.
+
+## Ojo
+- Sinónimo: **beginnen** (no separable): **Der Film beginnt.**
+
+@ Guten Tag, Herr Schmidt!
+**Literal:** «¡Buen día, señor Schmidt!»
+
+## Palabra por palabra
+- **Guten Tag** = buen día / buenas tardes. **Herr** = señor.
+
+## Gramática
+- **Guten Tag** en acusativo masculino (**der Tag**) → **guten**.
+- Se usa aproximadamente entre las 10 y las 18 h, en situaciones formales o neutras.
+
+## Ojo
+- En el sur de Alemania y Austria se oye **Grüß Gott!**; en el norte **Moin!**

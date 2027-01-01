@@ -1,5 +1,5 @@
 {
- "version": "497906e45c",
+ "version": "caba072001",
  "files": {
   "stories": "stories.json",
   "placement": "placement.json",
@@ -7,6 +7,7 @@
   "wotd": "wotd.json",
   "conversations": "conversations.json",
   "idioms": "idioms.json",
+  "expl": "expl.json",
   "words": "words.json",
   "es": "es.json",
   "jobs": [

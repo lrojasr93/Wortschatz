@@ -1,0 +1,861 @@
+@ Hast du schon Hunger?
+**Literal:** «¿Tienes tú ya hambre?»
+
+## Palabra por palabra
+- **schon** = ya. **Hunger** = hambre.
+
+## Gramática
+- Pregunta de sí/no; **schon** antes del sustantivo.
+- **Hunger haben** sin artículo.
+
+## Ojo
+- Respuesta negativa: **Noch nicht.** (todavía no).
+
+@ Ich habe keinen Hunger mehr.
+**Literal:** «Yo tengo ningún hambre más.»
+
+## Palabra por palabra
+- **keinen … mehr** = ya no.
+
+## Gramática
+- **kein … mehr** = ya no (con sustantivos); **nicht mehr** = ya no (con verbos/adjetivos).
+- **der Hunger** masculino acusativo → **keinen**.
+
+## Ojo
+- «Ya no» no se traduce con **schon**: es **nicht mehr / kein… mehr**.
+
+@ Hast du Durst?
+**Literal:** «¿Tienes tú sed?»
+
+## Palabra por palabra
+- **der Durst** = la sed.
+
+## Gramática
+- **Durst haben** sin artículo, como **Hunger haben**.
+
+## Ojo
+- **Durst** es masculino (en español femenino).
+
+@ Ich habe großen Durst.
+**Literal:** «Yo tengo gran sed.»
+
+## Palabra por palabra
+- **großen Durst** = mucha sed.
+
+## Gramática
+- Acusativo masculino sin artículo → **großen**.
+
+## Ojo
+- «Mucha sed» = **großen Durst**, no *viel Durst*.
+
+@ Trink Wasser, wenn du Durst hast.
+**Literal:** «Bebe agua, cuando tú sed tienes.»
+
+## Palabra por palabra
+- **trink** = bebe (imperativo). **wenn** = cuando/si.
+
+## Gramática
+- Subordinada con **wenn**: verbo conjugado al final: **wenn du Durst hast**.
+- **wenn** sirve para «cuando» (repetido/presente/futuro) y «si» (condición).
+- En español subjuntivo («cuando tengas»); en alemán indicativo.
+
+## Ojo
+- **wann** = ¿cuándo? (pregunta); **wenn** = cuando (conjunción).
+
+@ Das Schlafzimmer ist ruhig.
+**Literal:** «El dormitorio es tranquilo.»
+
+## Palabra por palabra
+- **das Schlafzimmer** = el dormitorio (**schlafen** + **Zimmer**).
+
+## Gramática
+- Compuesto neutro por **das Zimmer**.
+
+## Ojo
+- Otros: **Wohnzimmer** (sala), **Arbeitszimmer** (escritorio), **Kinderzimmer**.
+
+@ Das Schlafzimmer ist oben.
+**Literal:** «El dormitorio está arriba.»
+
+## Palabra por palabra
+- **oben** = arriba.
+
+## Gramática
+- Adverbio de lugar: **oben** / **unten** (abajo).
+
+## Ojo
+- Hacia arriba: **nach oben**.
+
+@ Im Schlafzimmer steht ein großes Bett.
+**Literal:** «En el dormitorio está parada una gran cama.»
+
+## Palabra por palabra
+- **steht** = hay (está). **ein großes Bett** = una cama grande.
+
+## Gramática
+- Alemán describe muebles con **stehen** donde español dice «hay».
+- Nominativo neutro (sujeto) con **ein** → **-es**.
+- Inversión: sujeto al final.
+
+## Ojo
+- Alternativa: **Im Schlafzimmer gibt es ein großes Bett** (acusativo, igual en neutro).
+
+@ Wir sitzen im Wohnzimmer.
+**Literal:** «Nosotros estamos sentados en la sala.»
+
+## Palabra por palabra
+- **sitzen** = estar sentado. **das Wohnzimmer** = la sala.
+
+## Gramática
+- **sitzen** (estado) + **im** (dativo).
+
+## Ojo
+- Sentarse: **sich setzen** + acusativo: **Wir setzen uns ins Wohnzimmer.**
+
+@ Das Wohnzimmer ist sehr hell.
+**Literal:** «La sala es muy luminosa.»
+
+## Palabra por palabra
+- **hell** = luminoso.
+
+## Gramática
+- Neutro; adjetivo sin terminación.
+
+## Ojo
+- En anuncios: **helle Wohnung** = departamento luminoso.
+
+@ Der Fernseher steht im Wohnzimmer.
+**Literal:** «El televisor está parado en la sala.»
+
+## Palabra por palabra
+- **der Fernseher** = el televisor.
+
+## Gramática
+- **stehen** para aparatos que están apoyados.
+
+## Ojo
+- **das Fernsehen** = la televisión (medio); **der Fernseher** = el aparato.
+
+@ Das Sofa ist sehr bequem.
+**Literal:** «El sofá es muy cómodo.»
+
+## Palabra por palabra
+- **das Sofa** = el sofá.
+
+## Gramática
+- **Sofa** neutro; plural **Sofas**.
+
+## Ojo
+- Sinónimo: **die Couch**.
+
+@ Ich schlafe heute auf dem Sofa.
+**Literal:** «Yo duermo hoy sobre el sofá.»
+
+## Palabra por palabra
+- **auf dem Sofa** = en el sofá.
+
+## Gramática
+- **auf** + dativo (ubicación).
+- Tiempo antes del lugar.
+
+## Ojo
+- Con el sofá se usa **auf** (encima), no **in**.
+
+@ Wir kaufen ein neues Sofa.
+**Literal:** «Nosotros compramos un nuevo sofá.»
+
+## Palabra por palabra
+- **ein neues Sofa** = un sofá nuevo.
+
+## Gramática
+- Acusativo neutro con **ein** → **-es**.
+
+## Ojo
+- Neutro: **ein**, **neues**.
+
+@ Der Kühlschrank ist leer.
+**Literal:** «El refrigerador está vacío.»
+
+## Palabra por palabra
+- **leer** = vacío.
+
+## Gramática
+- Masculino (por **der Schrank**).
+
+## Ojo
+- **leer** nunca significa «leer».
+
+@ Stell die Milch in den Kühlschrank.
+**Literal:** «Pon (de pie) la leche en el refrigerador.»
+
+## Palabra por palabra
+- **stell** = pon (parado), de **stellen**.
+
+## Gramática
+- **stellen** (acción de poner de pie) + **in** + **acusativo** (dirección): **in den Kühlschrank**.
+- Pareja: **stellen** (poner) → **stehen** (estar parado).
+
+## Ojo
+- Poner acostado: **legen**; colgar: **hängen**.
+
+@ Der Kühlschrank ist kaputt.
+**Literal:** «El refrigerador está descompuesto.»
+
+## Palabra por palabra
+- **kaputt** = descompuesto.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **funktioniert nicht** = no funciona.
+
+@ Der Topf steht auf dem Herd.
+**Literal:** «La olla está parada sobre la cocina.»
+
+## Palabra por palabra
+- **der Topf** = la olla. **der Herd** = la cocina (estufa).
+
+## Gramática
+- **stehen** + **auf** + dativo.
+
+## Ojo
+- **Topf** y **Herd** son masculinos.
+
+@ Der Herd ist noch heiß.
+**Literal:** «La cocina está todavía caliente.»
+
+## Palabra por palabra
+- **noch heiß** = todavía caliente.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Horno: **der Backofen**.
+
+@ Mach bitte den Herd aus.
+**Literal:** «Apaga por favor la cocina.»
+
+## Palabra por palabra
+- **mach … aus** = apaga.
+
+## Gramática
+- Imperativo + separable; **den Herd** acusativo.
+
+## Ojo
+- Encender: **anmachen**.
+
+@ Die Treppe ist steil.
+**Literal:** «La escalera es empinada.»
+
+## Palabra por palabra
+- **die Treppe** = la escalera. **steil** = empinado.
+
+## Gramática
+- **Treppe** singular femenino (en español a veces «las escaleras»).
+
+## Ojo
+- Escalera portátil: **die Leiter**.
+
+@ Ich gehe die Treppe hoch.
+**Literal:** «Yo voy la escalera arriba.»
+
+## Palabra por palabra
+- **hochgehen** = subir.
+
+## Gramática
+- **die Treppe** en acusativo sin preposición: el camino recorrido.
+- **hoch** al final como partícula separable.
+
+## Ojo
+- Bajar: **die Treppe runtergehen**.
+
+@ Der Aufzug ist kaputt, wir nehmen die Treppe.
+**Literal:** «El ascensor está roto, nosotros tomamos la escalera.»
+
+## Palabra por palabra
+- **der Aufzug** = el ascensor.
+
+## Gramática
+- Dos oraciones principales con coma (sin conjunción); ambas con V2.
+
+## Ojo
+- Se podría usar **deshalb**: **…, deshalb nehmen wir die Treppe.**
+
+@ Die Katze schläft auf dem Boden.
+**Literal:** «La gata duerme sobre el suelo.»
+
+## Palabra por palabra
+- **der Boden** = el piso, el suelo.
+
+## Gramática
+- **auf** + dativo.
+
+## Ojo
+- **der Boden** también = tierra (suelo agrícola).
+
+@ Das Buch liegt auf dem Boden.
+**Literal:** «El libro está tirado en el suelo.»
+
+## Palabra por palabra
+- **liegt** = está (acostado).
+
+## Gramática
+- **liegen** para objetos planos.
+
+## Ojo
+- Si el libro está parado en una estantería: **steht im Regal**.
+
+@ Der Boden ist nass.
+**Literal:** «El piso está mojado.»
+
+## Palabra por palabra
+- **nass** = mojado.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Señal típica: **Vorsicht, nasser Boden!**
+
+@ Der Teller ist sauber.
+**Literal:** «El plato está limpio.»
+
+## Palabra por palabra
+- **sauber** = limpio.
+
+## Gramática
+- **Teller** masculino.
+
+## Ojo
+- Sucio: **schmutzig** o coloquial **dreckig**.
+
+@ Stell die Teller auf den Tisch.
+**Literal:** «Pon los platos sobre la mesa.»
+
+## Palabra por palabra
+- **die Teller** = los platos (plural).
+
+## Gramática
+- **stellen** + **auf** + acusativo (dirección): **auf den Tisch**.
+
+## Ojo
+- Los platos se «ponen de pie» (**stellen**) aunque sean planos: es el verbo habitual para vajilla.
+
+@ Mein Teller ist leer.
+**Literal:** «Mi plato está vacío.»
+
+## Palabra por palabra
+- **mein Teller** = mi plato.
+
+## Gramática
+- Masculino → **mein**.
+
+## Ojo
+- Significa también «terminé de comer».
+
+@ Eine Tasse Kaffee, bitte.
+**Literal:** «Una taza café, por favor.»
+
+## Palabra por palabra
+- **die Tasse** = la taza.
+
+## Gramática
+- Medida sin «de».
+
+## Ojo
+- Con verbo: **Ich möchte eine Tasse Kaffee.**
+
+@ Die Tasse ist heiß.
+**Literal:** «La taza está caliente.»
+
+## Palabra por palabra
+- **heiß** = caliente.
+
+## Gramática
+- Femenino; sin terminación.
+
+## Ojo
+- Plural: **die Tassen**.
+
+@ Ich trinke eine Tasse Tee.
+**Literal:** «Yo bebo una taza té.»
+
+## Palabra por palabra
+- **eine Tasse Tee** = una taza de té.
+
+## Gramática
+- Acusativo femenino **eine**; sin «de».
+
+## Ojo
+- Mismo patrón: **ein Stück Kuchen**, **eine Flasche Wein**.
+
+@ Das Messer ist scharf.
+**Literal:** «El cuchillo está afilado.»
+
+## Palabra por palabra
+- **das Messer** = el cuchillo. **scharf** = afilado.
+
+## Gramática
+- **Messer** neutro (en español masculino).
+
+## Ojo
+- Sin filo: **stumpf**.
+
+@ Kannst du mir das Messer geben?
+**Literal:** «¿Puedes tú a mí el cuchillo dar?»
+
+## Palabra por palabra
+- **mir** = a mí.
+
+## Gramática
+- Dativo (**mir**) antes de acusativo (**das Messer**).
+
+## Ojo
+- En la mesa: **Kannst du mir mal das Messer geben?** (**mal** suaviza).
+
+@ Ich schneide das Brot mit dem Messer.
+**Literal:** «Yo corto el pan con el cuchillo.»
+
+## Palabra por palabra
+- **schneide** = corto, de **schneiden**.
+
+## Gramática
+- **mit** + dativo neutro: **dem Messer** (instrumento).
+
+## Ojo
+- Perfekt irregular: **hat geschnitten**.
+
+@ Ich brauche eine Gabel.
+**Literal:** «Yo necesito un tenedor.»
+
+## Palabra por palabra
+- **die Gabel** = el tenedor.
+
+## Gramática
+- **Gabel** femenino (en español masculino).
+
+## Ojo
+- Los cubiertos: **das Besteck**: **Messer, Gabel, Löffel**.
+
+@ Die Gabel liegt links vom Teller.
+**Literal:** «El tenedor está a la izquierda del plato.»
+
+## Palabra por palabra
+- **links vom** = a la izquierda del.
+
+## Gramática
+- **links von** + dativo: **vom** = **von dem**.
+
+## Ojo
+- Igual: **rechts von**, **in der Nähe von**.
+
+@ Ich esse Nudeln mit der Gabel.
+**Literal:** «Yo como fideos con el tenedor.»
+
+## Palabra por palabra
+- **mit der Gabel** = con tenedor.
+
+## Gramática
+- **mit** + dativo femenino → **der**.
+- Alemán pone el artículo con el instrumento.
+
+## Ojo
+- Español «con tenedor» sin artículo; alemán **mit der Gabel**.
+
+@ Wo ist der Löffel?
+**Literal:** «¿Dónde está la cuchara?»
+
+## Palabra por palabra
+- **der Löffel** = la cuchara.
+
+## Gramática
+- **Löffel** masculino (en español femenino).
+
+## Ojo
+- Cucharita: **der Teelöffel**.
+
+@ Ich esse die Suppe mit dem Löffel.
+**Literal:** «Yo como la sopa con la cuchara.»
+
+## Palabra por palabra
+- **mit dem Löffel** = con cuchara.
+
+## Gramática
+- **mit** + dativo masculino → **dem**.
+
+## Ojo
+- «Tomar sopa» en alemán es **essen** (no trinken).
+
+@ Ein Löffel Zucker, bitte.
+**Literal:** «Una cuchara azúcar, por favor.»
+
+## Palabra por palabra
+- **ein Löffel Zucker** = una cucharada de azúcar.
+
+## Gramática
+- Medida sin «de».
+
+## Ojo
+- También: **ein Teelöffel Zucker**.
+
+@ Unser Nachbar ist sehr nett.
+**Literal:** «Nuestro vecino es muy amable.»
+
+## Palabra por palabra
+- **der Nachbar** = el vecino.
+
+## Gramática
+- **unser** sin terminación (masculino nominativo).
+
+## Ojo
+- **Nachbar** es débil: **den/dem Nachbarn**.
+
+@ Mein Nachbar hat einen Hund.
+**Literal:** «Mi vecino tiene un perro.»
+
+## Palabra por palabra
+- **einen Hund** = un perro.
+
+## Gramática
+- Sujeto **mein Nachbar** (nominativo); objeto **einen Hund** (acusativo).
+
+## Ojo
+- Dos masculinos en la misma frase: se distinguen por el caso.
+
+@ Die Nachbarn sind sehr laut.
+**Literal:** «Los vecinos son muy ruidosos.»
+
+## Palabra por palabra
+- **laut** = ruidoso, fuerte.
+
+## Gramática
+- Plural **Nachbarn** → **sind**.
+
+## Ojo
+- En Alemania hay «horas de silencio»: **die Ruhezeit** (22–6 h).
+
+@ Das Café ist an der Ecke.
+**Literal:** «El café está en la esquina.»
+
+## Palabra por palabra
+- **an der Ecke** = en la esquina.
+
+## Gramática
+- **an** + dativo (junto a la esquina, por fuera). **die Ecke** → **der**.
+
+## Ojo
+- **in der Ecke** = en el rincón (por dentro de una habitación).
+
+@ An der Ecke ist eine Bäckerei.
+**Literal:** «En la esquina es una panadería.»
+
+## Palabra por palabra
+- **eine Bäckerei** = una panadería.
+
+## Gramática
+- Inversión; sujeto **eine Bäckerei** al final.
+- Alemán usa **ist** para ubicar algo; también **gibt es eine Bäckerei**.
+
+## Ojo
+- **-ei** → femenino: **Bäckerei**, **Metzgerei** (carnicería).
+
+@ Biegen Sie an der nächsten Ecke links ab.
+**Literal:** «Doble usted en la próxima esquina a la izquierda.»
+
+## Palabra por palabra
+- **an der nächsten Ecke** = en la próxima esquina.
+
+## Gramática
+- **abbiegen** separable; imperativo formal.
+- Dativo femenino tras **der** → **nächsten**.
+
+## Ojo
+- **nächste** = próxima y más cercana.
+
+@ Die Ampel ist rot.
+**Literal:** «El semáforo está rojo.»
+
+## Palabra por palabra
+- **die Ampel** = el semáforo.
+
+## Gramática
+- Femenino; color sin terminación.
+
+## Ojo
+- «Amarillo» del semáforo en alemán: **gelb**.
+
+@ An der Ampel gehen Sie rechts.
+**Literal:** «En el semáforo va usted a la derecha.»
+
+## Palabra por palabra
+- **an der Ampel** = en el semáforo.
+
+## Gramática
+- Inversión: **An der Ampel** (1) **gehen** (2) **Sie** (3). No es imperativo, es indicativo (pero se usa como indicación).
+
+## Ojo
+- Dar direcciones con presente + Sie es muy común.
+
+@ Warte, bis die Ampel grün ist.
+**Literal:** «Espera, hasta que el semáforo verde está.»
+
+## Palabra por palabra
+- **bis** = hasta que.
+
+## Gramática
+- **bis** como conjunción introduce subordinada: verbo al final (**ist**).
+- Coma antes de **bis**.
+
+## Ojo
+- Español «hasta que esté» (subjuntivo); alemán indicativo.
+
+@ Mein Onkel wohnt in Hamburg.
+**Literal:** «Mi tío vive en Hamburgo.»
+
+## Palabra por palabra
+- **der Onkel** = el tío.
+
+## Gramática
+- Masculino → **mein**.
+
+## Ojo
+- Plural igual: **die Onkel**.
+
+@ Mein Onkel hat einen Bauernhof.
+**Literal:** «Mi tío tiene una granja.»
+
+## Palabra por palabra
+- **der Bauernhof** = la granja (**Bauer** campesino + **Hof**).
+
+## Gramática
+- Masculino → **einen**.
+
+## Ojo
+- **der Bauer** = el agricultor.
+
+@ Mein Onkel ist der Bruder meiner Mutter.
+**Literal:** «Mi tío es el hermano de mi madre.»
+
+## Palabra por palabra
+- **meiner Mutter** = de mi madre (genitivo).
+
+## Gramática
+- **Genitivo** (posesión, «de»): femenino **meine** → **meiner**. El genitivo va detrás del sustantivo: **der Bruder meiner Mutter**.
+- Al hablar también se usa **von** + dativo: **der Bruder von meiner Mutter**.
+
+## Ojo
+- Genitivo femenino = **der/einer/meiner**, igual que el dativo femenino.
+
+@ Meine Tante ist Ärztin.
+**Literal:** «Mi tía es médica.»
+
+## Palabra por palabra
+- **die Tante** = la tía.
+
+## Gramática
+- Profesión sin artículo.
+
+## Ojo
+- **Ärztin** con umlaut.
+
+@ Meine Tante kommt zu Besuch.
+**Literal:** «Mi tía viene de visita.»
+
+## Palabra por palabra
+- **zu Besuch kommen** = venir de visita.
+
+## Gramática
+- Expresión fija sin artículo: **zu Besuch**.
+
+## Ojo
+- **der Besuch** = la visita (y también la persona que visita).
+
+@ Ich habe drei Tanten.
+**Literal:** «Yo tengo tres tías.»
+
+## Palabra por palabra
+- **Tanten** = tías.
+
+## Gramática
+- Plural femenino en -e → **-n**.
+
+## Ojo
+- Primos: **die Cousins** / **die Cousinen**.
+
+@ Der Chef ist heute nicht da.
+**Literal:** «El jefe está hoy no ahí.»
+
+## Palabra por palabra
+- **der Chef** = el jefe. **da** = presente.
+
+## Gramática
+- **da sein** = estar presente; **nicht da** = ausente.
+- **nicht** antes de **da**.
+
+## Ojo
+- **Chef** se pronuncia «shef». Femenino: **die Chefin**.
+
+@ Mein Chef ist im Urlaub.
+**Literal:** «Mi jefe está en las vacaciones.»
+
+## Palabra por palabra
+- **im Urlaub** = de vacaciones.
+
+## Gramática
+- **im Urlaub sein** = estar de vacaciones (dativo).
+
+## Ojo
+- Irse de vacaciones: **in den Urlaub fahren**.
+
+@ Ich muss mit dem Chef sprechen.
+**Literal:** «Yo tengo que con el jefe hablar.»
+
+## Palabra por palabra
+- **mit dem Chef** = con el jefe.
+
+## Gramática
+- **sprechen mit** + dativo.
+- Modal + infinitivo final.
+
+## Ojo
+- Hablar sobre algo: **sprechen über** + acusativo.
+
+@ Sie hat blaue Augen.
+**Literal:** «Ella tiene azules ojos.»
+
+## Palabra por palabra
+- **die Augen** = los ojos (plural de **das Auge**).
+
+## Gramática
+- Plural sin artículo → **blaue**.
+- **Auge** neutro.
+
+## Ojo
+- Alemán no usa artículo aquí («tiene los ojos azules» → **hat blaue Augen**).
+
+@ Mach die Augen zu.
+**Literal:** «Cierra los ojos.»
+
+## Palabra por palabra
+- **mach … zu** = cierra.
+
+## Gramática
+- Separable con imperativo.
+- Partes del cuerpo con artículo definido, no posesivo.
+
+## Ojo
+- Abrir: **Mach die Augen auf.**
+
+@ Meine Augen sind müde.
+**Literal:** «Mis ojos están cansados.»
+
+## Palabra por palabra
+- **meine Augen** = mis ojos.
+
+## Gramática
+- Plural → **meine**, **sind**.
+
+## Ojo
+- Aquí el posesivo es natural porque hablas de cómo están.
+
+@ Das Ohr tut weh.
+**Literal:** «El oído hace dolor.»
+
+## Palabra por palabra
+- **das Ohr** = la oreja/el oído.
+
+## Gramática
+- **wehtun** separable: **tut … weh**.
+- Con persona: **Mir tut das Ohr weh.**
+
+## Ojo
+- Dolor de oído: **Ohrenschmerzen**.
+
+@ Ich höre auf dem linken Ohr schlecht.
+**Literal:** «Yo oigo en el izquierdo oído mal.»
+
+## Palabra por palabra
+- **auf dem linken Ohr** = del oído izquierdo.
+
+## Gramática
+- Expresión fija: **auf einem Ohr hören**.
+- Dativo tras **dem** → **linken**.
+
+## Ojo
+- **links** (adverbio) → **linke** (adjetivo declinado).
+
+@ Der Hund hat lange Ohren.
+**Literal:** «El perro tiene largas orejas.»
+
+## Palabra por palabra
+- **Ohren** = orejas.
+
+## Gramática
+- Plural de **Ohr**: **Ohren**. Plural sin artículo → **lange**.
+
+## Ojo
+- **Ohr** sirve para oreja y oído.
+
+@ Meine Nase ist kalt.
+**Literal:** «Mi nariz está fría.»
+
+## Palabra por palabra
+- **die Nase** = la nariz.
+
+## Gramática
+- Femenino → **meine**.
+
+## Ojo
+- Sonarse: **sich die Nase putzen**.
+
+@ Meine Nase läuft.
+**Literal:** «Mi nariz corre.»
+
+## Palabra por palabra
+- **läuft** = gotea (corre).
+
+## Gramática
+- **laufen** a → äu: **läuft**.
+
+## Ojo
+- Expresión fija para resfrío. Resfrío: **der Schnupfen**.
+
+@ Er hat eine große Nase.
+**Literal:** «Él tiene una grande nariz.»
+
+## Palabra por palabra
+- **eine große Nase** = una nariz grande.
+
+## Gramática
+- Acusativo femenino con **eine** → **-e**.
+
+## Ojo
+- **die Nase voll haben** = estar harto.
+
+@ Mach den Mund auf.
+**Literal:** «Abre la boca.»
+
+## Palabra por palabra
+- **der Mund** = la boca.
+
+## Gramática
+- **Mund** masculino → acusativo **den**.
+
+## Ojo
+- El dentista: **Bitte den Mund weit aufmachen.**
+
+@ Mit vollem Mund spricht man nicht.
+**Literal:** «Con llena boca habla uno no.»
+
+## Palabra por palabra
+- **mit vollem Mund** = con la boca llena. **man** = uno (se).
+
+## Gramática
+- **mit** + dativo sin artículo → adjetivo **-em**: **vollem**.
+- Inversión: **Mit vollem Mund** (1) **spricht** (2) **man** (3).
+- **man** = regla general («no se habla»).
+
+## Ojo
+- **spricht** (e → i) con **man**, igual que con er.

@@ -1,0 +1,847 @@
+@ Sie hat einen kleinen Mund.
+**Literal:** «Ella tiene una pequeña boca.»
+
+## Palabra por palabra
+- **einen kleinen Mund** = una boca pequeña.
+
+## Gramática
+- Acusativo masculino: **einen** + adjetivo **-en**.
+- **Mund** masculino (en español femenino).
+
+## Ojo
+- El género cambia las terminaciones: por eso conviene memorizar **der Mund**.
+
+@ Ich putze mir die Zähne.
+**Literal:** «Yo me limpio los dientes.»
+
+## Palabra por palabra
+- **putze** = limpio, de **putzen**. **mir** = me (dativo). **die Zähne** = los dientes.
+
+## Gramática
+- Con partes del cuerpo se usa **dativo reflexivo** + artículo: **Ich putze mir die Zähne** (no *meine Zähne*).
+- El dativo (**mir**) indica a quién pertenece.
+- Plural de **der Zahn**: **Zähne**.
+
+## Ojo
+- Mismo patrón: **Ich wasche mir die Hände**, **Ich kämme mir die Haare**.
+
+@ Mir tut ein Zahn weh.
+**Literal:** «A mí hace un diente dolor.»
+
+## Palabra por palabra
+- **mir** = a mí. **tut … weh** = duele.
+
+## Gramática
+- **wehtun** + dativo (persona) + sujeto (lo que duele): **Mir tut ein Zahn weh.**
+- Empieza con **mir** (dativo), verbo 2.º, sujeto **ein Zahn** 3.º.
+
+## Ojo
+- Plural: **Mir tun die Zähne weh** (verbo en plural **tun**).
+
+@ Ich gehe zum Zahnarzt.
+**Literal:** «Yo voy al dentista.»
+
+## Palabra por palabra
+- **der Zahnarzt** = el dentista (**Zahn** + **Arzt**).
+
+## Gramática
+- **zu** + persona: **zum Zahnarzt**.
+
+## Ojo
+- Estar: **beim Zahnarzt**.
+
+@ Er hat kurze Haare.
+**Literal:** «Él tiene cortos pelos.»
+
+## Palabra por palabra
+- **kurze Haare** = pelo corto.
+
+## Gramática
+- **Haare** en plural; adjetivo **-e** (plural sin artículo).
+
+## Ojo
+- El español usa singular; el alemán, plural.
+
+@ Sie hat lange, schwarze Haare.
+**Literal:** «Ella tiene largos, negros pelos.»
+
+## Palabra por palabra
+- **lange, schwarze** = largo y negro.
+
+## Gramática
+- Dos adjetivos seguidos con coma llevan la misma terminación: **lange, schwarze**.
+
+## Ojo
+- También: **lange schwarze Haare** (sin coma).
+
+@ Ich wasche mir die Haare.
+**Literal:** «Yo me lavo los pelos.»
+
+## Palabra por palabra
+- **wasche** = lavo. **mir** = me.
+
+## Gramática
+- Dativo reflexivo + artículo con partes del cuerpo.
+- Sin objeto sería acusativo: **Ich wasche mich** (me lavo).
+
+## Ojo
+- **waschen** a → ä: du **wäschst**.
+
+@ Wasch dir das Gesicht.
+**Literal:** «Lávate la cara.»
+
+## Palabra por palabra
+- **wasch** = lava (imperativo). **dir** = te (dativo).
+
+## Gramática
+- Imperativo du: **Wasch!** (sin ä).
+- **dir** (dativo) porque hay objeto directo (**das Gesicht**).
+
+## Ojo
+- Sin objeto: **Wasch dich!** (acusativo).
+
+@ Sie hat ein freundliches Gesicht.
+**Literal:** «Ella tiene una amable cara.»
+
+## Palabra por palabra
+- **das Gesicht** = la cara.
+
+## Gramática
+- Acusativo neutro con **ein** → **-es**.
+
+## Ojo
+- **Gesicht** neutro (en español femenino).
+
+@ Sein Gesicht ist ganz rot.
+**Literal:** «Su cara es totalmente roja.»
+
+## Palabra por palabra
+- **sein** = su (de él).
+
+## Gramática
+- **sein** + neutro nominativo sin terminación.
+
+## Ojo
+- «Tiene la cara roja» → alemán «su cara es roja».
+
+@ Gib mir die Hand.
+**Literal:** «Dame la mano.»
+
+## Palabra por palabra
+- **die Hand** = la mano.
+
+## Gramática
+- **gib** (e → i en imperativo) + dativo **mir** + acusativo **die Hand**.
+
+## Ojo
+- En Alemania se da la mano al saludar formalmente: **jemandem die Hand geben**.
+
+@ Wasch dir die Hände!
+**Literal:** «¡Lávate las manos!»
+
+## Palabra por palabra
+- **die Hände** = las manos.
+
+## Gramática
+- Plural de **Hand**: **Hände** (umlaut).
+- Dativo reflexivo **dir**.
+
+## Ojo
+- Frase típica a los niños antes de comer.
+
+@ Ich schreibe mit der linken Hand.
+**Literal:** «Yo escribo con la izquierda mano.»
+
+## Palabra por palabra
+- **mit der linken Hand** = con la mano izquierda.
+
+## Gramática
+- **mit** + dativo femenino **der** + adjetivo **-en**.
+
+## Ojo
+- Zurdo: **Linkshänder**.
+
+@ Mein Arm ist gebrochen.
+**Literal:** «Mi brazo está quebrado.»
+
+## Palabra por palabra
+- **gebrochen** = quebrado (de **brechen**).
+
+## Gramática
+- Participio como estado con **sein**.
+- **brechen** irregular: **gebrochen**.
+
+## Ojo
+- También: **Ich habe mir den Arm gebrochen.**
+
+@ Sie nimmt das Baby in den Arm.
+**Literal:** «Ella toma el bebé en el brazo.»
+
+## Palabra por palabra
+- **in den Arm nehmen** = tomar en brazos, abrazar.
+
+## Gramática
+- **in** + acusativo (movimiento hacia el brazo).
+- **nehmen** e → i: **nimmt**.
+
+## Ojo
+- **jemanden in den Arm nehmen** = abrazar a alguien.
+
+@ Mein rechter Arm tut weh.
+**Literal:** «Mi derecho brazo hace dolor.»
+
+## Palabra por palabra
+- **rechter** = derecho.
+
+## Gramática
+- Nominativo masculino con **mein** → adjetivo **-er**.
+
+## Ojo
+- También: **Mir tut der rechte Arm weh.**
+
+@ Das Bein tut weh.
+**Literal:** «La pierna hace dolor.»
+
+## Palabra por palabra
+- **das Bein** = la pierna.
+
+## Gramática
+- **Bein** neutro.
+
+## Ojo
+- Con persona: **Mir tut das Bein weh.**
+
+@ Ich habe mir das Bein gebrochen.
+**Literal:** «Yo me he la pierna quebrado.»
+
+## Palabra por palabra
+- **mir** = me. **gebrochen** = quebrado.
+
+## Gramática
+- Perfekt con **haben** + dativo reflexivo + artículo.
+
+## Ojo
+- «Quebrarse» = **sich (dativo) etwas brechen**.
+
+@ Der Tisch hat vier Beine.
+**Literal:** «La mesa tiene cuatro piernas.»
+
+## Palabra por palabra
+- **Beine** = piernas/patas.
+
+## Gramática
+- Plural **Beine**.
+
+## Ojo
+- Alemán usa **Beine** también para muebles (en español «patas»).
+
+@ Ich gehe zu Fuß.
+**Literal:** «Yo voy a pie.»
+
+## Palabra por palabra
+- **zu Fuß** = a pie.
+
+## Gramática
+- Expresión fija sin artículo.
+
+## Ojo
+- Nunca *mit dem Fuß* para «a pie».
+
+@ Meine Füße sind kalt.
+**Literal:** «Mis pies están fríos.»
+
+## Palabra por palabra
+- **die Füße** = los pies.
+
+## Gramática
+- Plural de **der Fuß**: **Füße**.
+
+## Ojo
+- «Tengo los pies fríos» → «mis pies están fríos».
+
+@ Zum Bahnhof sind es zehn Minuten zu Fuß.
+**Literal:** «A la estación son ello diez minutos a pie.»
+
+## Palabra por palabra
+- **sind es** = son.
+
+## Gramática
+- Distancias en tiempo: **Es sind zehn Minuten** (verbo en plural por **Minuten**).
+- Inversión: **Zum Bahnhof** (1) **sind** (2) **es** (3).
+
+## Ojo
+- También: **Bis zum Bahnhof braucht man zehn Minuten zu Fuß.**
+
+@ Ich habe Rückenschmerzen.
+**Literal:** «Yo tengo dolores de espalda.»
+
+## Palabra por palabra
+- **Rückenschmerzen** = dolor de espalda.
+
+## Gramática
+- Plural compuesto sin artículo.
+
+## Ojo
+- **der Rücken** = la espalda (masculino).
+
+@ Mein Rücken tut weh.
+**Literal:** «Mi espalda hace dolor.»
+
+## Palabra por palabra
+- **mein Rücken** = mi espalda.
+
+## Gramática
+- Masculino → **mein**.
+
+## Ojo
+- «Me duele la espalda» tiene dos versiones: esta y **Ich habe Rückenschmerzen.**
+
+@ Ich schlafe auf dem Rücken.
+**Literal:** «Yo duermo sobre la espalda.»
+
+## Palabra por palabra
+- **auf dem Rücken** = de espaldas.
+
+## Gramática
+- **auf** + dativo.
+
+## Ojo
+- De lado: **auf der Seite**; boca abajo: **auf dem Bauch**.
+
+@ Mein Bauch ist voll.
+**Literal:** «Mi barriga está llena.»
+
+## Palabra por palabra
+- **der Bauch** = la barriga.
+
+## Gramática
+- Masculino → **mein**.
+
+## Ojo
+- Más común: **Ich bin satt.** (estoy lleno).
+
+@ Ich habe Bauchschmerzen.
+**Literal:** «Yo tengo dolores de barriga.»
+
+## Palabra por palabra
+- **Bauchschmerzen** = dolor de estómago.
+
+## Gramática
+- Compuesto en plural.
+
+## Ojo
+- **der Magen** = el estómago (órgano).
+
+@ Das Baby schläft auf dem Bauch.
+**Literal:** «El bebé duerme sobre la barriga.»
+
+## Palabra por palabra
+- **auf dem Bauch** = boca abajo.
+
+## Gramática
+- **auf** + dativo.
+
+## Ojo
+- Expresión de posición.
+
+@ Obst ist gesund.
+**Literal:** «Fruta es sana.»
+
+## Palabra por palabra
+- **Obst** = fruta.
+
+## Gramática
+- Colectivo singular sin artículo → **ist**.
+
+## Ojo
+- En general, sin artículo.
+
+@ Bleib gesund!
+**Literal:** «¡Quédate sano!»
+
+## Palabra por palabra
+- **bleib** = quédate.
+
+## Gramática
+- Imperativo de **bleiben** + adjetivo.
+
+## Ojo
+- Despedida cariñosa, muy usada desde la pandemia.
+
+@ Ich esse gesund und mache Sport.
+**Literal:** «Yo como sano y hago deporte.»
+
+## Palabra por palabra
+- **gesund** = sano (adverbio). **Sport machen** = hacer deporte.
+
+## Gramática
+- **gesund** como adverbio (cómo como).
+- **und** + segundo verbo con el mismo sujeto.
+
+## Ojo
+- **Sport** sin artículo.
+
+@ Ich brauche neue Kleidung.
+**Literal:** «Yo necesito nueva ropa.»
+
+## Palabra por palabra
+- **die Kleidung** = la ropa.
+
+## Gramática
+- Femenino singular sin artículo → **neue**.
+
+## Ojo
+- **Kleidung** es colectivo singular; una prenda: **ein Kleidungsstück**.
+
+@ Die Kleidung ist im Schrank.
+**Literal:** «La ropa está en el armario.»
+
+## Palabra por palabra
+- **im Schrank** = en el armario.
+
+## Gramática
+- **im** dativo.
+
+## Ojo
+- También: **Kleider** (plural, ropa en general, coloquial).
+
+@ Im Sommer trage ich leichte Kleidung.
+**Literal:** «En el verano llevo yo liviana ropa.»
+
+## Palabra por palabra
+- **leichte Kleidung** = ropa liviana.
+
+## Gramática
+- Inversión; acusativo femenino sin artículo → **-e**.
+
+## Ojo
+- **tragen** = llevar puesto.
+
+@ Ich bügle mein Hemd.
+**Literal:** «Yo plancho mi camisa.»
+
+## Palabra por palabra
+- **bügle** = plancho, de **bügeln**.
+
+## Gramática
+- Verbos en **-eln** pierden la **e** con ich: **ich bügle** (no *bügele*, aunque se acepta).
+- Neutro → **mein**.
+
+## Ojo
+- **das Bügeleisen** = la plancha.
+
+@ Er trägt ein blaues Hemd.
+**Literal:** «Él lleva una azul camisa.»
+
+## Palabra por palabra
+- **ein blaues Hemd** = una camisa azul.
+
+## Gramática
+- Acusativo neutro con **ein** → **-es**.
+
+## Ojo
+- **Hemd** neutro.
+
+@ Die Hose ist zu lang.
+**Literal:** «El pantalón es demasiado largo.»
+
+## Palabra por palabra
+- **zu lang** = demasiado largo.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- **die Hose** singular = un pantalón.
+
+@ Ich suche eine schwarze Hose.
+**Literal:** «Yo busco un negro pantalón.»
+
+## Palabra por palabra
+- **eine schwarze Hose** = un pantalón negro.
+
+## Gramática
+- Acusativo femenino **eine** + **-e**.
+
+## Ojo
+- Género: pantalón (masc.) → **Hose** (fem.).
+
+@ Die Hose passt mir nicht.
+**Literal:** «El pantalón me queda no.»
+
+## Palabra por palabra
+- **passt** = queda (de talla), de **passen**.
+
+## Gramática
+- **passen** + dativo: **mir**.
+- **nicht** al final.
+
+## Ojo
+- **passen** = quedar de talla; **stehen** + dativo = quedar bien (estilo): **Die Hose steht dir.**
+
+@ Sie trägt einen roten Rock.
+**Literal:** «Ella lleva una roja falda.»
+
+## Palabra por palabra
+- **der Rock** = la falda.
+
+## Gramática
+- Acusativo masculino: **einen roten**.
+
+## Ojo
+- **Rock** (falda) es masculino; **die Rockmusik** es otra cosa.
+
+@ Der Rock ist zu kurz.
+**Literal:** «La falda es demasiado corta.»
+
+## Palabra por palabra
+- **zu kurz** = demasiado corta.
+
+## Gramática
+- Nominativo masculino.
+
+## Ojo
+- Minifalda: **der Minirock**.
+
+@ Im Sommer trägt sie gern einen Rock.
+**Literal:** «En el verano lleva ella con gusto una falda.»
+
+## Palabra por palabra
+- **trägt** = lleva.
+
+## Gramática
+- Inversión; **gern** tras el sujeto; **einen Rock** acusativo.
+
+## Ojo
+- **tragen** a → ä.
+
+@ Das Kleid ist sehr schön.
+**Literal:** «El vestido es muy bonito.»
+
+## Palabra por palabra
+- **das Kleid** = el vestido.
+
+## Gramática
+- Neutro.
+
+## Ojo
+- Plural **die Kleider** también significa «ropa».
+
+@ Sie kauft ein Kleid für die Hochzeit.
+**Literal:** «Ella compra un vestido para la boda.»
+
+## Palabra por palabra
+- **die Hochzeit** = la boda.
+
+## Gramática
+- **für** + acusativo femenino → **die**.
+
+## Ojo
+- **Hochzeit** no es «tiempo alto»: significa boda.
+
+@ Das blaue Kleid steht dir gut.
+**Literal:** «El azul vestido te queda bien.»
+
+## Palabra por palabra
+- **steht dir gut** = te queda bien.
+
+## Gramática
+- **stehen** + dativo = quedar bien (estética).
+- Nominativo neutro tras **das** → **blaue**.
+
+## Ojo
+- **passen** (talla) vs. **stehen** (estilo).
+
+@ Nimm eine Jacke mit.
+**Literal:** «Llévate una chaqueta.»
+
+## Palabra por palabra
+- **nimm … mit** = lleva contigo.
+
+## Gramática
+- Imperativo **nimm** + separable **mit**.
+
+## Ojo
+- **Jacke** femenino.
+
+@ Meine Jacke ist zu dünn.
+**Literal:** «Mi chaqueta es demasiado delgada.»
+
+## Palabra por palabra
+- **dünn** = delgado.
+
+## Gramática
+- Sin terminación tras **sein**.
+
+## Ojo
+- Lo contrario: **dick** (grueso).
+
+@ Zieh deine Jacke an, es ist kalt.
+**Literal:** «Ponte tu chaqueta, es frío.»
+
+## Palabra por palabra
+- **zieh … an** = ponte.
+
+## Gramática
+- **anziehen** + acusativo (**deine Jacke**), sin reflexivo porque hay objeto.
+- Dos oraciones principales con coma.
+
+## Ojo
+- **Zieh dich an** (vístete) vs. **Zieh die Jacke an** (ponte la chaqueta).
+
+@ Im Winter trage ich einen Mantel.
+**Literal:** «En invierno llevo yo un abrigo.»
+
+## Palabra por palabra
+- **der Mantel** = el abrigo.
+
+## Gramática
+- Acusativo masculino → **einen**.
+
+## Ojo
+- Plural: **die Mäntel**.
+
+@ Der Mantel hängt an der Tür.
+**Literal:** «El abrigo cuelga en la puerta.»
+
+## Palabra por palabra
+- **hängt** = cuelga.
+
+## Gramática
+- **an** + dativo para algo colgado.
+
+## Ojo
+- Colgar: **Ich hänge den Mantel an die Tür.** (acusativo).
+
+@ Ich brauche einen warmen Mantel.
+**Literal:** «Yo necesito un cálido abrigo.»
+
+## Palabra por palabra
+- **einen warmen Mantel** = un abrigo calentito.
+
+## Gramática
+- Acusativo masculino: **einen** + **-en**.
+
+## Ojo
+- **warm** = abrigador en ropa.
+
+@ Die Schuhe sind neu.
+**Literal:** «Los zapatos son nuevos.»
+
+## Palabra por palabra
+- **die Schuhe** = los zapatos.
+
+## Gramática
+- Plural de **der Schuh**.
+
+## Ojo
+- El adjetivo no cambia en plural tras **sein**.
+
+@ Ich ziehe meine Schuhe aus.
+**Literal:** «Yo me quito mis zapatos.»
+
+## Palabra por palabra
+- **ziehe … aus** = me quito, de **ausziehen**.
+
+## Gramática
+- **ausziehen** separable + acusativo.
+
+## Ojo
+- En casas alemanas es común quitarse los zapatos.
+
+@ Diese Schuhe sind sehr bequem.
+**Literal:** «Estos zapatos son muy cómodos.»
+
+## Palabra por palabra
+- **diese** = estos.
+
+## Gramática
+- **dieser** en plural nominativo → **diese**.
+
+## Ojo
+- **dies-** se declina como **der/die/das**.
+
+@ Der Pullover ist warm.
+**Literal:** «El suéter es cálido.»
+
+## Palabra por palabra
+- **der Pullover** = el suéter.
+
+## Gramática
+- Masculino.
+
+## Ojo
+- Coloquial: **der Pulli**.
+
+@ Ich trage einen dicken Pullover.
+**Literal:** «Yo llevo un grueso suéter.»
+
+## Palabra por palabra
+- **dicken** = grueso.
+
+## Gramática
+- Acusativo masculino: **einen dicken**.
+
+## Ojo
+- **dick** también = gordo.
+
+@ Meine Oma strickt mir einen Pullover.
+**Literal:** «Mi abuela me teje un suéter.»
+
+## Palabra por palabra
+- **strickt** = teje, de **stricken**. **mir** = para mí.
+
+## Gramática
+- Dativo (**mir**) = para quién; acusativo (**einen Pullover**) = qué.
+
+## Ojo
+- El dativo sin preposición puede significar «para mí».
+
+@ Meine Tasche ist schwer.
+**Literal:** «Mi bolso es pesado.»
+
+## Palabra por palabra
+- **die Tasche** = el bolso.
+
+## Gramática
+- Femenino → **meine**.
+
+## Ojo
+- **schwer** = pesado.
+
+@ Das Handy ist in meiner Tasche.
+**Literal:** «El celular está en mi bolso.»
+
+## Palabra por palabra
+- **in meiner Tasche** = en mi bolso.
+
+## Gramática
+- **in** + dativo femenino: **meiner**.
+
+## Ojo
+- Bolsillo del pantalón también es **Tasche**: **in der Hosentasche**.
+
+@ Kannst du meine Tasche tragen?
+**Literal:** «¿Puedes tú mi bolso cargar?»
+
+## Palabra por palabra
+- **tragen** = cargar.
+
+## Gramática
+- Modal + infinitivo final; acusativo femenino **meine**.
+
+## Ojo
+- **tragen** = cargar y llevar puesto.
+
+@ Ich finde meine Brille nicht.
+**Literal:** «Yo encuentro mis lentes no.»
+
+## Palabra por palabra
+- **die Brille** = los lentes (singular en alemán).
+
+## Gramática
+- **Brille** es femenino **singular**: **meine Brille** (unos lentes).
+- **nicht** al final.
+
+## Ojo
+- Español plural «los lentes» → alemán singular **die Brille**.
+
+@ Ohne Brille sehe ich nichts.
+**Literal:** «Sin lentes veo yo nada.»
+
+## Palabra por palabra
+- **ohne** = sin. **nichts** = nada.
+
+## Gramática
+- **ohne** + acusativo; sin artículo aquí.
+- Inversión: **Ohne Brille** (1) **sehe** (2) **ich** (3).
+- Alemán usa una sola negación: **nichts** (no «no veo nada»).
+
+## Ojo
+- Error típico: *Ich sehe nicht nichts*. Una sola negación.
+
+@ Die Brille liegt neben dem Bett.
+**Literal:** «Los lentes están al lado de la cama.»
+
+## Palabra por palabra
+- **liegt** = está (acostada).
+
+## Gramática
+- Singular **Brille** → **liegt**.
+- **neben** + dativo.
+
+## Ojo
+- Lentes de sol: **die Sonnenbrille**.
+
+@ Ich trinke nie Kaffee.
+**Literal:** «Yo bebo nunca café.»
+
+## Palabra por palabra
+- **nie** = nunca.
+
+## Gramática
+- **nie** ya niega: no se añade **nicht** ni **kein**.
+
+## Ojo
+- «No tomo nunca café» → **Ich trinke nie Kaffee** (una negación).
+
+@ Ich war noch nie in Wien.
+**Literal:** «Yo estuve todavía nunca en Viena.»
+
+## Palabra por palabra
+- **noch nie** = nunca (hasta ahora).
+
+## Gramática
+- **noch nie** = nunca en la vida hasta hoy.
+- Con **sein** se usa **war** (Präteritum).
+
+## Ojo
+- «¿Has estado alguna vez…?» = **Warst du schon mal in Wien?**
+
+@ Er hat nie Zeit.
+**Literal:** «Él tiene nunca tiempo.»
+
+## Palabra por palabra
+- **nie** = nunca.
+
+## Gramática
+- **nie** reemplaza a **keine**.
+
+## Ojo
+- **Er hat keine Zeit** (ahora) vs. **Er hat nie Zeit** (nunca).
+
+@ Die Sonne scheint.
+**Literal:** «El sol brilla.»
+
+## Palabra por palabra
+- **scheint** = brilla, de **scheinen**.
+
+## Gramática
+- **Sonne** femenino.
+
+## Ojo
+- **scheinen** también = parecer: **Er scheint müde zu sein.**
+
+@ Die Sonne geht um sechs Uhr auf.
+**Literal:** «El sol sale a las seis.»
+
+## Palabra por palabra
+- **geht … auf** = sale, de **aufgehen**.
+
+## Gramática
+- Separable; **auf** al final.
+
+## Ojo
+- Ponerse: **untergehen**.
+
+@ Wir sitzen in der Sonne.
+**Literal:** «Nosotros estamos sentados en el sol.»
+
+## Palabra por palabra
+- **in der Sonne** = al sol.
+
+## Gramática
+- **in** + dativo femenino.
+
+## Ojo
+- A la sombra: **im Schatten**.

@@ -1,0 +1,810 @@
+@ Heute ist Samstag.
+**Literal:** «Hoy es sábado.»
+
+## Palabra por palabra
+- **heute** = hoy. **Samstag** = sábado.
+
+## Gramática
+- Día sin artículo después de **ist**: **Heute ist Samstag.**
+- **heute** en posición 1 → verbo 2.º.
+
+## Ojo
+- En el norte también se dice **Sonnabend**. Los días van con mayúscula.
+
+@ Heute regnet es.
+**Literal:** «Hoy llueve (ello).»
+
+## Palabra por palabra
+- **regnet** = llueve.
+
+## Gramática
+- **es regnet**: **es** obligatorio. Con **heute** delante: **Heute** (1) **regnet** (2) **es** (3).
+- El **es** no desaparece al invertir (a diferencia del español, que no tiene sujeto).
+
+## Ojo
+- Error típico: *Heute regnet.* Falta **es**.
+
+@ Was kochen wir heute?
+**Literal:** «¿Qué cocinamos nosotros hoy?»
+
+## Palabra por palabra
+- **was** = qué. **kochen** = cocinamos.
+
+## Gramática
+- W-Frage: **Was** (1) **kochen** (2) **wir** (3) **heute**.
+
+## Ojo
+- Igual de natural: **Was essen wir heute?**
+
+@ Bis morgen!
+**Literal:** «¡Hasta mañana!»
+
+## Palabra por palabra
+- **bis** = hasta. **morgen** = mañana.
+
+## Gramática
+- **morgen** con minúscula = mañana (día siguiente).
+
+## Ojo
+- **Bis morgen früh!** = ¡hasta mañana en la mañana!
+
+@ Morgen habe ich frei.
+**Literal:** «Mañana tengo yo libre.»
+
+## Palabra por palabra
+- **frei haben** = tener el día libre.
+
+## Gramática
+- **frei haben** expresión fija, **frei** al final.
+- Inversión tras **morgen**.
+
+## Ojo
+- **Ich bin frei** puede significar «estoy disponible» o «soy libre».
+
+@ Ich rufe dich morgen an.
+**Literal:** «Yo te llamo mañana.»
+
+## Palabra por palabra
+- **rufe … an** = llamo. **dich** = te.
+
+## Gramática
+- **anrufen** + acusativo. **an** al final, después del tiempo.
+- Orden: pronombre → tiempo → prefijo.
+
+## Ojo
+- Perfekt: **Ich habe dich angerufen.**
+
+@ Gestern war ich im Kino.
+**Literal:** «Ayer estuve yo en el cine.»
+
+## Palabra por palabra
+- **gestern** = ayer. **war** = estuve/fui. **im Kino** = en el cine.
+
+## Gramática
+- Con **sein** se usa el Präteritum **war** para contar el pasado.
+- «Fui al cine» en alemán se dice «estuve en el cine»: **war im Kino** (dativo, ubicación).
+- Inversión tras **gestern**.
+
+## Ojo
+- También: **Gestern bin ich ins Kino gegangen.** (Perfekt con movimiento).
+
+@ Gestern war es sehr kalt.
+**Literal:** «Ayer fue ello muy frío.»
+
+## Palabra por palabra
+- **es war kalt** = hizo frío.
+
+## Gramática
+- Clima en pasado: **es war** + adjetivo.
+- **es** obligatorio, detrás del verbo tras la inversión.
+
+## Ojo
+- «Hacer frío» no usa **machen**.
+
+@ Gestern habe ich lange gearbeitet.
+**Literal:** «Ayer he yo largo trabajado.»
+
+## Palabra por palabra
+- **lange** = mucho tiempo, hasta tarde. **gearbeitet** = trabajado.
+
+## Gramática
+- Perfekt: **habe … gearbeitet**.
+- Participio de **arbeiten**: **ge-arbeit-et** (con -e- porque la raíz termina en -t).
+
+## Ojo
+- **lange arbeiten** = trabajar hasta tarde/mucho rato.
+
+@ Ich habe jetzt keine Zeit.
+**Literal:** «Yo tengo ahora ningún tiempo.»
+
+## Palabra por palabra
+- **jetzt** = ahora.
+
+## Gramática
+- Tiempo antes del objeto; **keine Zeit** (femenino).
+
+## Ojo
+- Suaviza: **Leider habe ich jetzt keine Zeit.**
+
+@ Jetzt verstehe ich es.
+**Literal:** «Ahora entiendo yo ello.»
+
+## Palabra por palabra
+- **es** = lo.
+
+## Gramática
+- Inversión con **jetzt**. **es** (lo) como objeto neutro.
+
+## Ojo
+- Expresión útil: **Ach so!** = ¡ah, ya entiendo!
+
+@ Wir müssen jetzt los.
+**Literal:** «Nosotros tenemos que ahora irnos.»
+
+## Palabra por palabra
+- **müssen** = tenemos que. **los** = (irse).
+
+## Gramática
+- Modal + **los** sin verbo de movimiento (coloquial).
+
+## Ojo
+- **Los geht’s!** = ¡vamos! ¡empezamos!
+
+@ Er kommt immer zu spät.
+**Literal:** «Él viene siempre demasiado tarde.»
+
+## Palabra por palabra
+- **immer** = siempre. **zu spät** = tarde (demasiado tarde).
+
+## Gramática
+- **zu spät kommen** = llegar tarde. El **zu** es obligatorio en este sentido.
+- **immer** va después del verbo.
+
+## Ojo
+- **spät** solo = tarde (hora avanzada): **Es ist spät.**
+
+@ Sie ist immer freundlich.
+**Literal:** «Ella es siempre amable.»
+
+## Palabra por palabra
+- **freundlich** = amable.
+
+## Gramática
+- **immer** entre verbo y adjetivo.
+
+## Ojo
+- **sie ist** (ella es) vs. **Sie sind** (usted es): el verbo delata cuál es.
+
+@ Ich trinke immer Wasser beim Essen.
+**Literal:** «Yo bebo siempre agua en el comer.»
+
+## Palabra por palabra
+- **beim Essen** = al comer, durante la comida.
+
+## Gramática
+- **beim** = **bei dem**: **bei** + infinitivo sustantivado = mientras se hace algo: **beim Essen**, **beim Lesen**.
+
+## Ojo
+- Muy útil: **beim Autofahren** = manejando.
+
+@ Wir gehen oft spazieren.
+**Literal:** «Nosotros vamos a menudo a pasear.»
+
+## Palabra por palabra
+- **oft** = a menudo.
+
+## Gramática
+- **oft** después del verbo; **spazieren** al final.
+
+## Ojo
+- Comparativo: **öfter** = más a menudo.
+
+@ Wie oft gehst du ins Kino?
+**Literal:** «¿Cuán a menudo vas tú al cine?»
+
+## Palabra por palabra
+- **wie oft** = con qué frecuencia.
+
+## Gramática
+- **wie** + adverbio forma la pregunta.
+- **ins Kino** (movimiento).
+
+## Ojo
+- Respuesta: **einmal im Monat** (una vez al mes).
+
+@ Im Herbst regnet es oft.
+**Literal:** «En el otoño llueve ello a menudo.»
+
+## Palabra por palabra
+- **der Herbst** = el otoño.
+
+## Gramática
+- Inversión; **es** detrás del verbo, **oft** después.
+
+## Ojo
+- **Herbst** es masculino como todas las estaciones.
+
+@ Manchmal koche ich.
+**Literal:** «A veces cocino yo.»
+
+## Palabra por palabra
+- **manchmal** = a veces.
+
+## Gramática
+- Inversión: **Manchmal** (1) **koche** (2) **ich** (3).
+
+## Ojo
+- Frecuencias: **nie** (nunca), **selten** (rara vez), **manchmal**, **oft**, **immer**.
+
+@ Manchmal habe ich keine Lust.
+**Literal:** «A veces tengo yo ningunas ganas.»
+
+## Palabra por palabra
+- **die Lust** = las ganas.
+
+## Gramática
+- **Lust haben** = tener ganas; negado con **keine**.
+- Ganas de algo: **Lust auf** + acusativo, o **Lust, … zu** + infinitivo.
+
+## Ojo
+- **Hast du Lust, ins Kino zu gehen?** = ¿tienes ganas de ir al cine?
+
+@ Manchmal fahre ich mit dem Rad zur Arbeit.
+**Literal:** «A veces voy yo con la bici al trabajo.»
+
+## Palabra por palabra
+- **das Rad** = la bici.
+
+## Gramática
+- Orden tras el verbo: sujeto → modo (**mit dem Rad**) → lugar (**zur Arbeit**).
+
+## Ojo
+- **das Rad** también es «la rueda».
+
+@ Ich stehe früh auf.
+**Literal:** «Yo me levanto temprano.»
+
+## Palabra por palabra
+- **stehe … auf** = me levanto, de **aufstehen**. **früh** = temprano.
+
+## Gramática
+- **aufstehen** separable y **no reflexivo**: **Ich stehe auf** (no *mich*).
+- **auf** al final.
+
+## Ojo
+- Perfekt con **sein**: **Ich bin früh aufgestanden.**
+
+@ Der Zug fährt sehr früh.
+**Literal:** «El tren sale muy temprano.»
+
+## Palabra por palabra
+- **fährt** = sale, circula.
+
+## Gramática
+- **fahren** para salidas de vehículos.
+
+## Ojo
+- También: **Der Zug fährt um fünf Uhr ab.**
+
+@ Wir sind zu früh angekommen.
+**Literal:** «Nosotros somos demasiado temprano llegados.»
+
+## Palabra por palabra
+- **zu früh** = demasiado temprano. **angekommen** = llegado.
+
+## Gramática
+- Perfekt con **sein**: verbos de movimiento o cambio (**ankommen**, **gehen**, **fahren**).
+- Participio de separable: **an-ge-kommen** (ge entre prefijo y raíz).
+
+## Ojo
+- Error típico: *Wir haben angekommen*. Con **ankommen** siempre **sein**.
+
+@ Es ist schon spät.
+**Literal:** «Es ya tarde.»
+
+## Palabra por palabra
+- **schon** = ya. **spät** = tarde.
+
+## Gramática
+- **es ist** + adjetivo para la hora/el momento.
+
+## Ojo
+- **zu spät** = demasiado tarde.
+
+@ Entschuldigung, ich bin zu spät.
+**Literal:** «Perdón, yo estoy demasiado tarde.»
+
+## Palabra por palabra
+- **zu spät** = atrasado.
+
+## Gramática
+- Coloquial: **Ich bin zu spät.** Más correcto: **Ich bin zu spät gekommen.** (Perfekt).
+
+## Ojo
+- Se usa al llegar atrasado. En Alemania la puntualidad importa mucho.
+
+@ Wie spät ist es?
+**Literal:** «¿Cuán tarde es?»
+
+## Palabra por palabra
+- **wie spät** = qué hora.
+
+## Gramática
+- Pregunta fija por la hora, igual que **Wie viel Uhr ist es?**
+
+## Ojo
+- Respuesta: **Es ist Viertel nach drei** (3:15).
+
+@ Wie ist das Wetter heute?
+**Literal:** «¿Cómo es el tiempo hoy?»
+
+## Palabra por palabra
+- **das Wetter** = el clima.
+
+## Gramática
+- **Wie ist…?** para pedir una descripción.
+
+## Ojo
+- Respuestas: **sonnig**, **bewölkt** (nublado), **regnerisch** (lluvioso).
+
+@ Das Wetter ist heute schön.
+**Literal:** «El tiempo está hoy bonito.»
+
+## Palabra por palabra
+- **schön** = bueno (clima).
+
+## Gramática
+- Tiempo entre verbo y adjetivo.
+
+## Ojo
+- Mal tiempo: **schlecht**.
+
+@ Bei schlechtem Wetter bleiben wir zu Hause.
+**Literal:** «Con mal tiempo nos quedamos en casa.»
+
+## Palabra por palabra
+- **bei schlechtem Wetter** = con mal tiempo.
+
+## Gramática
+- **bei** + dativo sin artículo: adjetivo toma terminación de **dem** → **-em**: **schlechtem Wetter**.
+- Inversión: todo **Bei schlechtem Wetter** es la posición 1.
+
+## Ojo
+- Igual: **bei gutem Wetter**.
+
+@ Ich mag den Regen.
+**Literal:** «A mí me gusta la lluvia.»
+
+## Palabra por palabra
+- **der Regen** = la lluvia.
+
+## Gramática
+- **mögen** + acusativo: **der Regen** → **den Regen**.
+- **Regen** es masculino (en español femenino).
+
+## Ojo
+- **mögen**: ich **mag** (sin -e).
+
+@ Nach dem Regen kommt die Sonne.
+**Literal:** «Después de la lluvia viene el sol.»
+
+## Palabra por palabra
+- **nach dem Regen** = después de la lluvia. **die Sonne** = el sol.
+
+## Gramática
+- **nach** (tiempo) + dativo.
+- Inversión: sujeto **die Sonne** al final.
+- **Sonne** es femenino (en español masculino).
+
+## Ojo
+- También es un refrán: después de lo malo llega lo bueno.
+
+@ Im Regen werde ich nass.
+**Literal:** «En la lluvia me pongo yo mojado.»
+
+## Palabra por palabra
+- **werde** = me vuelvo, de **werden**. **nass** = mojado.
+
+## Gramática
+- **werden** + adjetivo = volverse, ponerse: **nass werden**, **müde werden**.
+- **werden**: ich werde, du **wirst**, er **wird**.
+
+## Ojo
+- **werden** también forma el futuro; aquí significa «ponerse».
+
+@ Das Meer ist warm.
+**Literal:** «El mar está templado.»
+
+## Palabra por palabra
+- **das Meer** = el mar.
+
+## Gramática
+- **Meer** neutro.
+
+## Ojo
+- **die Ostsee** (mar Báltico) y **die Nordsee** (mar del Norte).
+
+@ Ich schwimme gern im Meer.
+**Literal:** «Yo nado con gusto en el mar.»
+
+## Palabra por palabra
+- **im Meer** = en el mar.
+
+## Gramática
+- **im** = **in dem** (dentro del agua).
+- **gern** = me gusta.
+
+## Ojo
+- **im Meer** (dentro) vs. **am Meer** (en la costa).
+
+@ Das Hotel liegt direkt am Meer.
+**Literal:** «El hotel está directamente junto al mar.»
+
+## Palabra por palabra
+- **direkt** = justo, directamente. **am Meer** = frente al mar.
+
+## Gramática
+- **am** = **an dem**: en la orilla.
+
+## Ojo
+- **liegen** para ubicación de edificios.
+
+@ Heute ist es warm.
+**Literal:** «Hoy es ello cálido.»
+
+## Palabra por palabra
+- **warm** = cálido.
+
+## Gramática
+- Clima con **es ist**; inversión.
+
+## Ojo
+- **warm** = agradable; **heiß** = mucho calor.
+
+@ Die Suppe ist noch warm.
+**Literal:** «La sopa está todavía tibia.»
+
+## Palabra por palabra
+- **die Suppe** = la sopa.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **noch** = todavía.
+
+@ Zieh dich warm an!
+**Literal:** «¡Vístete abrigado!»
+
+## Palabra por palabra
+- **zieh … an** = vístete, de **sich anziehen**. **warm** = abrigado.
+
+## Gramática
+- **sich anziehen** reflexivo y separable. Imperativo du: **Zieh dich … an!**
+- **warm** como adverbio (cómo vestirse).
+
+## Ojo
+- **anziehen** = ponerse ropa; **ausziehen** = quitarse; **umziehen** = cambiarse.
+
+@ Das Wasser ist kalt.
+**Literal:** «El agua está fría.»
+
+## Palabra por palabra
+- **kalt** = frío.
+
+## Gramática
+- Neutro; adjetivo sin terminación.
+
+## Ojo
+- Comparativo: **kälter**.
+
+@ Mir ist kalt.
+**Literal:** «A mí es frío.»
+
+## Palabra por palabra
+- **mir** = a mí (dativo).
+
+## Gramática
+- Sensación de frío/calor: **dativo** + **ist** + adjetivo: **Mir ist kalt**, **Mir ist warm**.
+- Aquí no hay sujeto real (se omite **es**).
+
+## Ojo
+- **Ich bin kalt** significa «soy una persona fría». ¡Cuidado!
+
+@ Im Januar ist es sehr kalt.
+**Literal:** «En enero es ello muy frío.»
+
+## Palabra por palabra
+- **im Januar** = en enero.
+
+## Gramática
+- Meses con **im**; inversión; **es** detrás del verbo.
+
+## Ojo
+- En Austria: **Jänner**.
+
+@ Ich gehe zur Arbeit.
+**Literal:** «Yo voy al trabajo.»
+
+## Palabra por palabra
+- **zur Arbeit** = al trabajo.
+
+## Gramática
+- **zur** = **zu der** (femenino).
+
+## Ojo
+- Estar en el trabajo: **bei der Arbeit** o **auf der Arbeit**.
+
+@ Die Arbeit macht mir Spaß.
+**Literal:** «El trabajo me hace diversión.»
+
+## Palabra por palabra
+- **Spaß machen** = divertir, gustar. **mir** = a mí.
+
+## Gramática
+- **etwas macht + dativo + Spaß** = algo me gusta/me divierte. La cosa es el sujeto.
+- **mir** dativo.
+
+## Ojo
+- **Viel Spaß!** = ¡que te diviertas!
+
+@ Ich suche eine neue Arbeit.
+**Literal:** «Yo busco un nuevo trabajo.»
+
+## Palabra por palabra
+- **eine neue Arbeit** = un trabajo nuevo.
+
+## Gramática
+- Femenino con **eine** → **-e**.
+
+## Ojo
+- Más formal: **eine neue Stelle** (un puesto).
+
+@ Das Büro ist im ersten Stock.
+**Literal:** «La oficina está en el primer piso.»
+
+## Palabra por palabra
+- **im ersten Stock** = en el primer piso.
+
+## Gramática
+- Tras **dem** (dativo) → **-en**: **ersten**.
+
+## Ojo
+- El «primer piso» alemán está sobre la planta baja (**Erdgeschoss**).
+
+@ Ich bin noch im Büro.
+**Literal:** «Yo estoy todavía en la oficina.»
+
+## Palabra por palabra
+- **noch** = todavía.
+
+## Gramática
+- **noch** antes del lugar.
+
+## Ojo
+- Típico mensaje: **Ich bin noch im Büro, komme später.**
+
+@ Heute arbeite ich nicht im Büro, sondern zu Hause.
+**Literal:** «Hoy trabajo yo no en la oficina, sino en casa.»
+
+## Palabra por palabra
+- **sondern** = sino.
+
+## Gramática
+- **nicht … sondern** = no… sino. **sondern** se usa después de una negación para corregir.
+- **sondern** no cambia el orden.
+- **aber** sería «pero»: no sirve aquí.
+
+## Ojo
+- Teletrabajo: **Homeoffice** (palabra usada en alemán).
+
+@ Was ist dein Beruf?
+**Literal:** «¿Qué es tu profesión?»
+
+## Palabra por palabra
+- **der Beruf** = la profesión.
+
+## Gramática
+- W-Frage; **dein** sin terminación (masculino, nominativo).
+
+## Ojo
+- Más natural: **Was machst du beruflich?**
+
+@ Mein Beruf ist sehr interessant.
+**Literal:** «Mi profesión es muy interesante.»
+
+## Palabra por palabra
+- **interessant** = interesante.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Doble **s** en **interessant**.
+
+@ Was sind Sie von Beruf?
+**Literal:** «¿Qué es usted de profesión?»
+
+## Palabra por palabra
+- **von Beruf** = de profesión.
+
+## Gramática
+- Pregunta formal fija; **von Beruf** sin artículo.
+- **Sie sind** (formal).
+
+## Ojo
+- Respuesta: **Ich bin Datenwissenschaftler (von Beruf).**
+
+@ Die Firma ist groß.
+**Literal:** «La empresa es grande.»
+
+## Palabra por palabra
+- **die Firma** = la empresa.
+
+## Gramática
+- Femenino; plural **die Firmen**.
+
+## Ojo
+- Más formal: **das Unternehmen**.
+
+@ Ich arbeite bei einer kleinen Firma.
+**Literal:** «Yo trabajo en una pequeña empresa.»
+
+## Palabra por palabra
+- **bei einer kleinen Firma** = en una empresa pequeña.
+
+## Gramática
+- Empleador con **bei** + dativo: **bei Siemens**, **bei einer Firma**.
+- Dativo femenino **einer** + adjetivo **-en**.
+
+## Ojo
+- No *in einer Firma* para el empleador; **bei** es lo natural.
+
+@ Die Firma sucht neue Mitarbeiter.
+**Literal:** «La empresa busca nuevos empleados.»
+
+## Palabra por palabra
+- **die Mitarbeiter** = los empleados, colaboradores.
+
+## Gramática
+- Plural sin artículo → adjetivo **-e**: **neue Mitarbeiter**.
+- **Mitarbeiter** plural igual.
+
+## Ojo
+- Inclusivo: **Mitarbeiterinnen und Mitarbeiter** o **Mitarbeitende**.
+
+@ Ich habe kein Geld.
+**Literal:** «Yo tengo ningún dinero.»
+
+## Palabra por palabra
+- **das Geld** = el dinero.
+
+## Gramática
+- **kein** + neutro sin terminación.
+
+## Ojo
+- **Geld** neutro (en español masculino).
+
+@ Ich spare Geld für den Urlaub.
+**Literal:** «Yo ahorro dinero para las vacaciones.»
+
+## Palabra por palabra
+- **spare** = ahorro. **für den Urlaub** = para las vacaciones.
+
+## Gramática
+- **für** + acusativo masculino → **den**.
+
+## Ojo
+- **sparen** también es «ahorrar tiempo/energía».
+
+@ Kannst du mir Geld leihen?
+**Literal:** «¿Puedes tú a mí dinero prestar?»
+
+## Palabra por palabra
+- **leihen** = prestar.
+
+## Gramática
+- **leihen** + dativo (a quién) + acusativo (qué).
+- Modal + infinitivo al final.
+
+## Ojo
+- **sich etwas leihen** = pedir prestado: **Ich leihe mir ein Buch.**
+
+@ Der Computer ist langsam.
+**Literal:** «El computador es lento.»
+
+## Palabra por palabra
+- **der Computer** = el computador.
+
+## Gramática
+- Masculino; adjetivo sin terminación.
+
+## Ojo
+- Plural igual: **die Computer**.
+
+@ Ich arbeite den ganzen Tag am Computer.
+**Literal:** «Yo trabajo el entero día en el computador.»
+
+## Palabra por palabra
+- **den ganzen Tag** = todo el día. **am Computer** = en el computador.
+
+## Gramática
+- Duración en acusativo: **den ganzen Tag** (masculino).
+- **am Computer**: **an** + dativo (frente a la máquina).
+
+## Ojo
+- Trabajar frente a algo: **an** (am Schreibtisch, am Computer).
+
+@ Mach bitte den Computer aus.
+**Literal:** «Apaga por favor el computador.»
+
+## Palabra por palabra
+- **mach … aus** = apaga, de **ausmachen**.
+
+## Gramática
+- Imperativo du + separable: **Mach … aus!**
+- **den Computer** acusativo.
+
+## Ojo
+- Encender: **anmachen**. Más técnico: **ausschalten / einschalten**.
+
+@ Mein Handy ist leer.
+**Literal:** «Mi celular está vacío.»
+
+## Palabra por palabra
+- **leer** = vacío, sin batería.
+
+## Gramática
+- Neutro → **mein**.
+
+## Ojo
+- **Der Akku ist leer** = la batería está agotada.
+
+@ Ruf mich auf dem Handy an.
+**Literal:** «Llámame en el celular.»
+
+## Palabra por palabra
+- **auf dem Handy** = al celular.
+
+## Gramática
+- Imperativo du: **Ruf … an!**
+- **auf dem Handy anrufen**: **auf** + dativo.
+
+## Ojo
+- También: **Ruf mich unter dieser Nummer an.**
+
+@ Mach bitte dein Handy aus.
+**Literal:** «Apaga por favor tu celular.»
+
+## Palabra por palabra
+- **dein Handy** = tu celular.
+
+## Gramática
+- Neutro acusativo → **dein** sin terminación.
+
+## Ojo
+- Silenciar: **auf lautlos stellen**.
+
+@ Ich schreibe eine E-Mail.
+**Literal:** «Yo escribo un correo.»
+
+## Palabra por palabra
+- **die E-Mail** = el correo electrónico.
+
+## Gramática
+- **E-Mail** es femenino (en Austria y Suiza a veces neutro).
+
+## Ojo
+- Se escribe con guion y mayúsculas: **E-Mail**.
+
+@ Hast du meine E-Mail bekommen?
+**Literal:** «¿Has tú mi correo recibido?»
+
+## Palabra por palabra
+- **bekommen** = recibido.
+
+## Gramática
+- Perfekt de **bekommen**: participio igual al infinitivo (**be-** inseparable, sin ge-).
+
+## Ojo
+- **bekommen** = recibir, no «become».

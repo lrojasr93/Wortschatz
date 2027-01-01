@@ -1,0 +1,981 @@
+@ Das Training dauert drei Stunden.
+**Literal:** «El entrenamiento dura tres horas.»
+
+## Palabra por palabra
+- **das Training** = el entrenamiento.
+
+## Gramática
+- Duración en acusativo.
+- **das Training** neutro; tiempo en acusativo: **drei Stunden**.
+
+## Ojo
+- Sirve para deporte y para modelos.
+- En la oficina también **Schulung** = capacitación.
+
+@ Das Modell sagt die Nachfrage vorher.
+**Literal:** «El modelo dice la demanda antes.»
+
+## Palabra por palabra
+- **vorhersagen** = predecir.
+
+## Gramática
+- Separable: **sagt … vorher**.
+- **vorhersagen** separable; también se usa **voraussagen**.
+
+## Ojo
+- **vorhersagen** y **voraussagen** son sinónimos.
+- **Angebot und Nachfrage** = oferta y demanda.
+
+@ Niemand kann die Zukunft genau vorhersagen.
+**Literal:** «Nadie puede el futuro exactamente predecir.»
+
+## Palabra por palabra
+- **genau** = con exactitud.
+
+## Gramática
+- Modal + separable en infinitivo final: **vorhersagen** junto.
+- Con modal, el separable se queda unido al final: **vorhersagen**.
+
+## Ojo
+- **niemand** + singular.
+- **genau** = exactamente; como respuesta, **Genau!** = ¡exacto!
+
+@ Der Unterschied ist statistisch signifikant.
+**Literal:** «La diferencia es estadísticamente significativa.»
+
+## Palabra por palabra
+- **der Unterschied** = la diferencia.
+
+## Gramática
+- **statistisch** como adverbio modifica al adjetivo, sin terminación.
+- **statistisch** es un adverbio que modifica a **signifikant** y no se declina.
+
+## Ojo
+- **Unterschied** masculino (español femenino).
+- **Unterschied zwischen A und B** = diferencia entre A y B (dativo).
+
+@ Das Ergebnis ist nicht signifikant.
+**Literal:** «El resultado es no significativo.»
+
+## Palabra por palabra
+- **nicht signifikant** = no significativo.
+
+## Gramática
+- **nicht** antes del adjetivo.
+- **nicht** va antes del adjetivo predicativo.
+
+## Ojo
+- Igual patrón.
+- **Das ist nicht der Rede wert.** = no vale la pena mencionarlo.
+
+@ Der Patient hat Fieber.
+**Literal:** «El paciente tiene fiebre.»
+
+## Palabra por palabra
+- **der Patient** = el paciente.
+
+## Gramática
+- **Patient** es n-Deklination: acusativo/dativo **den/dem Patienten**.
+- **der Patient** es un sustantivo débil: **den / dem / des Patienten**.
+
+## Ojo
+- Sílaba tónica: «patsiént».
+- **Fieber** va sin artículo: *ein Fieber* no se usa en este sentido.
+
+@ Der Patient darf heute nach Hause.
+**Literal:** «El paciente puede hoy a casa.»
+
+## Palabra por palabra
+- **darf** = tiene permiso. **nach Hause** = a casa.
+
+## Gramática
+- Modal sin verbo de movimiento (se sobreentiende **gehen**).
+- Con un modal se puede omitir el verbo de movimiento: **darf nach Hause (gehen)**.
+
+## Ojo
+- **dürfen** = permiso; **können** = capacidad.
+- **nach Hause** = hacia la casa; **zu Hause** = en la casa.
+
+@ Die Patientin wartet im Wartezimmer.
+**Literal:** «La paciente espera en la sala de espera.»
+
+## Palabra por palabra
+- **das Wartezimmer** = la sala de espera.
+
+## Gramática
+- Raíz en **-t** → **wartet**.
+- **warten** + **im** (lugar, dativo); esperar a alguien = **warten auf** + acusativo.
+
+## Ojo
+- **warten auf** = esperar a alguien.
+- **Wartezimmer** = **warten** + **Zimmer** (cuarto para esperar).
+
+@ Die Patientin hat keine Schmerzen mehr.
+**Literal:** «La paciente tiene ningunos dolores más.»
+
+## Palabra por palabra
+- **kein … mehr** = ya no.
+
+## Gramática
+- **kein-** + sustantivo + **mehr** = ya no (con sustantivos); con verbos **nicht mehr**.
+- **kein … mehr** = ya no; **Schmerzen** suele ir en plural.
+
+## Ojo
+- «Ya no» nunca es *schon nicht*.
+- Pregunta del médico: **Haben Sie noch Schmerzen?**
+
+@ Die Praxis öffnet um acht.
+**Literal:** «El consultorio abre a las ocho.»
+
+## Palabra por palabra
+- **die Praxis** = el consultorio. **öffnet** = abre.
+
+## Gramática
+- Raíz en **-n** tras consonante → **öffnet**.
+- **öffnen** = abrir (también **aufmachen**, coloquial); **um** + hora.
+
+## Ojo
+- **Praxis** también = práctica.
+- **die Praxis** = la consulta médica; el hospital es **das Krankenhaus**.
+
+@ Die Praxis ist am Mittwochnachmittag geschlossen.
+**Literal:** «El consultorio está el miércoles en la tarde cerrado.»
+
+## Palabra por palabra
+- **der Mittwochnachmittag** = miércoles en la tarde.
+
+## Gramática
+- Día + parte del día en una palabra.
+- **am** + día o parte del día: **am Montag, am Abend**.
+
+## Ojo
+- Muchos consultorios alemanes cierran miércoles tarde.
+- Muchas consultas en Alemania cierran el miércoles en la tarde.
+
+@ Bitte nehmen Sie im Wartezimmer Platz.
+**Literal:** «Por favor tome usted en la sala de espera asiento.»
+
+## Palabra por palabra
+- **Platz nehmen** = tomar asiento.
+
+## Gramática
+- Imperativo formal; **Platz** al final (como parte del verbo).
+- **Platz nehmen** es una expresión fija, **Platz** va sin artículo.
+
+## Ojo
+- Frase formal típica de recepción.
+- Es formal; lo coloquial es **Setzen Sie sich bitte.**
+
+@ Das Wartezimmer ist heute voll.
+**Literal:** «La sala de espera está hoy llena.»
+
+## Palabra por palabra
+- **voll** = lleno.
+
+## Gramática
+- **heute** entre verbo y adjetivo.
+- **voll** (lleno) / **leer** (vacío).
+
+## Ojo
+- **Zimmer** neutro → **das**.
+- **Ich bin voll** en el habla = estoy borracho; para «estoy lleno» se dice **Ich bin satt.**
+
+@ Die Krankenschwester misst den Blutdruck.
+**Literal:** «La enfermera mide la presión sanguínea.»
+
+## Palabra por palabra
+- **die Krankenschwester** = la enfermera. **messen** = medir. **der Blutdruck** = la presión.
+
+## Gramática
+- **messen** e → i: **misst**.
+- **messen**: du **misst**, er **misst**; Perfekt **gemessen**.
+
+## Ojo
+- Término actual neutro: **die Pflegekraft**.
+- Hoy el término oficial es **Pflegefachkraft** o **Pflegerin**.
+
+@ Die Krankenschwester gibt mir eine Decke.
+**Literal:** «La enfermera da me una manta.»
+
+## Palabra por palabra
+- **die Decke** = la manta.
+
+## Gramática
+- Dativo **mir** + acusativo **eine Decke**.
+- Dativo (**mir**) antes del acusativo (**eine Decke**).
+
+## Ojo
+- **Decke** también = techo interior.
+- **die Decke** = frazada y también cielo raso.
+
+@ Der Krankenpfleger bringt die Medikamente.
+**Literal:** «El enfermero trae los medicamentos.»
+
+## Palabra por palabra
+- **der Krankenpfleger** = el enfermero.
+
+## Gramática
+- Plural **Medikamente**.
+- **bringen** es irregular mixto: **brachte, hat gebracht**.
+
+## Ojo
+- **Pfleger** de **pflegen** (cuidar).
+- **das Medikament** neutro, plural **-e**.
+
+@ Der Krankenpfleger hat Nachtdienst.
+**Literal:** «El enfermero tiene servicio nocturno.»
+
+## Palabra por palabra
+- **der Nachtdienst** = turno de noche.
+
+## Gramática
+- Sin artículo con **haben**.
+- **Dienst haben** va sin artículo: **Frühdienst, Spätdienst, Nachtdienst**.
+
+## Ojo
+- **Dienst haben** = estar de turno.
+- **der Schichtdienst** = trabajo por turnos.
+
+@ Die Untersuchung dauert zehn Minuten.
+**Literal:** «El examen dura diez minutos.»
+
+## Palabra por palabra
+- **die Untersuchung** = el examen médico.
+
+## Gramática
+- **untersuchen** → **Untersuchung**.
+- **die Untersuchung** viene de **untersuchen** (inseparable).
+
+## Ojo
+- Examen escolar = **Prüfung**.
+- **die Vorsorgeuntersuchung** = chequeo preventivo.
+
+@ Für die Untersuchung müssen Sie nüchtern sein.
+**Literal:** «Para el examen deben usted en ayunas ser.»
+
+## Palabra por palabra
+- **nüchtern** = en ayunas.
+
+## Gramática
+- Modal + **sein** al final.
+- El modal va en posición 2 y **sein** queda al final.
+
+## Ojo
+- **nüchtern** también = sobrio, no borracho.
+- **nüchtern** = en ayunas; también sobrio (no borracho).
+
+@ Die Diagnose ist noch unklar.
+**Literal:** «El diagnóstico es todavía poco claro.»
+
+## Palabra por palabra
+- **unklar** = poco claro.
+
+## Gramática
+- **Diagnose** femenino.
+- **un-** niega el adjetivo: **klar → unklar**.
+
+## Ojo
+- Español masculino, alemán femenino.
+- **eine Diagnose stellen** = hacer un diagnóstico.
+
+@ Der Arzt erklärt mir die Diagnose.
+**Literal:** «El médico explica me el diagnóstico.»
+
+## Palabra por palabra
+- **erklärt** = explica.
+
+## Gramática
+- **erklären** + dativo + acusativo.
+- **erklären** + dativo (a quién) + acusativo (qué).
+
+## Ojo
+- Pronombre dativo antes del sustantivo acusativo.
+- Si no entiendes: **Können Sie das bitte einfacher erklären?**
+
+@ Die Behandlung wirkt gut.
+**Literal:** «El tratamiento actúa bien.»
+
+## Palabra por palabra
+- **wirken** = surtir efecto.
+
+## Gramática
+- **die Behandlung** (-ung).
+- **wirken** = hacer efecto; Perfekt **hat gewirkt**.
+
+## Ojo
+- **Das wirkt** = esto funciona (medicamento).
+- **die Wirkung** = el efecto; **die Nebenwirkung** = el efecto secundario.
+
+@ Die Behandlung zahlt die Krankenkasse.
+**Literal:** «El tratamiento paga la caja de salud.»
+
+## Palabra por palabra
+- **die Krankenkasse** = el seguro médico.
+
+## Gramática
+- Objeto en posición 1; sujeto **die Krankenkasse** tras el verbo. Como ambos son femeninos, el contexto decide quién paga.
+- El objeto va delante por énfasis; el sujeto es **die Krankenkasse** (lo indica el sentido, porque ambos son femeninos).
+
+## Ojo
+- Ambigüedad típica: el orden libre funciona porque el sentido es claro.
+- **gesetzlich / privat versichert** = con seguro público o privado.
+
+@ Die Therapie dauert drei Monate.
+**Literal:** «La terapia dura tres meses.»
+
+## Palabra por palabra
+- **die Therapie** = la terapia.
+
+## Gramática
+- Duración en acusativo.
+- **die Therapie**, plural **Therapien** (se pronuncia «te-ra-PÍ-en»).
+
+## Ojo
+- Se pronuncia «terapí».
+- **die Physiotherapie** o **Physio** = kinesiología.
+
+@ Nach der Therapie geht es ihr besser.
+**Literal:** «Después de la terapia va eso a ella mejor.»
+
+## Palabra por palabra
+- **es geht ihr besser** = se siente mejor.
+
+## Gramática
+- **es geht** + dativo (**ihr**).
+- Inversión: **geht es ihr**.
+- **es geht** + dativo: **ihr** (a ella), **ihm** (a él).
+
+## Ojo
+- *Sie geht besser* significa «camina mejor».
+- **Wie geht es dir?** usa la misma construcción.
+
+@ Nehmen Sie das Medikament zweimal täglich.
+**Literal:** «Tome usted el medicamento dos veces diariamente.»
+
+## Palabra por palabra
+- **zweimal** = dos veces. **täglich** = al día.
+
+## Gramática
+- Imperativo formal.
+- **zweimal** se escribe junto; **täglich** es un adverbio.
+
+## Ojo
+- **einmal, zweimal, dreimal** + **täglich/am Tag**.
+- En el prospecto: **dreimal täglich eine Tablette**.
+
+@ Dieses Medikament macht müde.
+**Literal:** «Este medicamento hace cansado.»
+
+## Palabra por palabra
+- **macht müde** = da sueño.
+
+## Gramática
+- **machen** + adjetivo sin objeto.
+- **machen** + adjetivo = volver: **macht müde, macht glücklich**.
+
+## Ojo
+- Igual: **Das macht dick** (engorda).
+- **der Beipackzettel** = el prospecto del remedio.
+
+@ Ich schreibe Ihnen ein Rezept.
+**Literal:** «Yo escribo le a usted una receta.»
+
+## Palabra por palabra
+- **das Rezept** = la receta (médica y de cocina).
+
+## Gramática
+- Dativo **Ihnen** + acusativo.
+- **Ihnen** = dativo formal; **ein Rezept** acusativo neutro.
+
+## Ojo
+- También **verschreiben** = recetar.
+- **das Rezept** = la receta médica y también la receta de cocina.
+
+@ Ohne Rezept bekommen Sie das nicht.
+**Literal:** «Sin receta reciben usted eso no.»
+
+## Palabra por palabra
+- **ohne** = sin.
+
+## Gramática
+- Inversión; **nicht** al final.
+- **ohne** siempre rige acusativo.
+
+## Ojo
+- **rezeptpflichtig** = requiere receta.
+- **rezeptfrei** = de venta libre; **verschreibungspflichtig** = con receta.
+
+@ Nehmen Sie eine Tablette nach dem Essen.
+**Literal:** «Tome usted una pastilla después de la comida.»
+
+## Palabra por palabra
+- **die Tablette** = la pastilla.
+
+## Gramática
+- **nach** + dativo: **dem Essen**.
+- **nach** + dativo: **nach dem Essen**; **vor dem Essen** = antes de comer.
+
+## Ojo
+- «Después de comer» = **nach dem Essen**.
+- **auf nüchternen Magen** = con el estómago vacío.
+
+@ Die Tabletten sind gegen Kopfschmerzen.
+**Literal:** «Las pastillas son contra dolores de cabeza.»
+
+## Palabra por palabra
+- **gegen** = contra, para.
+
+## Gramática
+- **gegen** + acusativo.
+- **gegen** + acusativo: **gegen Kopfschmerzen, gegen Fieber**.
+
+## Ojo
+- «Para el dolor» = **gegen**, no *für*.
+- Ibuprofeno y paracetamol se compran en la **Apotheke**, no en el supermercado.
+
+@ Sie bekommen eine Spritze.
+**Literal:** «Usted recibe una inyección.»
+
+## Palabra por palabra
+- **die Spritze** = la inyección.
+
+## Gramática
+- **bekommen** + acusativo.
+- **bekommen** = recibir: no confundir con *become*.
+
+## Ojo
+- Español usa «le vamos a poner»; alemán lo dice desde el paciente.
+- **die Spritze** = la inyección (y la jeringa).
+
+@ Ich habe Angst vor Spritzen.
+**Literal:** «Yo tengo miedo ante inyecciones.»
+
+## Palabra por palabra
+- **Angst vor** = miedo a.
+
+## Gramática
+- **Angst vor** + dativo.
+- **Angst vor** + dativo: **vor Spritzen**, **vor dem Zahnarzt**.
+
+## Ojo
+- «Miedo a/de» = **vor**, no *von*.
+- **Keine Angst!** = ¡no tengas miedo!
+
+@ Die Impfung ist kostenlos.
+**Literal:** «La vacunación es gratuita.»
+
+## Palabra por palabra
+- **die Impfung** = la vacuna(ción). **kostenlos** = gratis.
+
+## Gramática
+- **-los** = sin.
+- **-los** = sin: **kostenlos, arbeitslos, hoffnungslos**.
+
+## Ojo
+- **impfen** = vacunar.
+- **der Impfpass** = el carnet de vacunas.
+
+@ Hast du schon die Impfung gegen Grippe?
+**Literal:** «¿Tienes tú ya la vacuna contra gripe?»
+
+## Palabra por palabra
+- **die Grippe** = la gripe.
+
+## Gramática
+- **gegen** + acusativo.
+- **schon** en preguntas = ya.
+- **gegen** + acusativo sin artículo para enfermedades: **gegen Grippe, gegen Masern**.
+
+## Ojo
+- Más común: **Bist du schon gegen Grippe geimpft?**
+
+@ Die Krankheit ist nicht ansteckend.
+**Literal:** «La enfermedad es no contagiosa.»
+
+## Palabra por palabra
+- **ansteckend** = contagioso.
+
+## Gramática
+- Participio presente como adjetivo.
+- **anstecken** separable: **Er hat mich angesteckt.**
+
+## Ojo
+- **sich anstecken** = contagiarse.
+- **Ich will dich nicht anstecken.** = no te quiero contagiar.
+
+@ Die Krankheit ist heilbar.
+**Literal:** «La enfermedad es curable.»
+
+## Palabra por palabra
+- **heilbar** = curable.
+
+## Gramática
+- **-bar** = que se puede.
+- **-bar** = que se puede: **heilbar, machbar, essbar**.
+- **-heit** forma sustantivos femeninos: **krank → die Krankheit, frei → die Freiheit**.
+
+## Ojo
+- **heilen** = curar.
+- **unheilbar** = incurable.
+
+@ Welche Symptome haben Sie?
+**Literal:** «¿Cuáles síntomas tiene usted?»
+
+## Palabra por palabra
+- **das Symptom** = el síntoma.
+
+## Gramática
+- Plural **welche**.
+- **welche** en plural concuerda con **Symptome**.
+
+## Ojo
+- Médicos también dicen **Beschwerden**.
+- Respuesta: **Ich habe Husten und Halsschmerzen.**
+
+@ Die Symptome sind nach drei Tagen weg.
+**Literal:** «Los síntomas son después de tres días idos.»
+
+## Palabra por palabra
+- **weg** = ido, desaparecido.
+
+## Gramática
+- **nach** + dativo plural **Tagen** (-n).
+- **nach** + dativo plural: **Tagen** (dativo plural con **-n**).
+
+## Ojo
+- **weg sein** = haberse ido.
+- **weg sein** = haberse ido o desaparecido: **Mein Schlüssel ist weg.**
+
+@ Das Kind hat hohes Fieber.
+**Literal:** «El niño tiene alta fiebre.»
+
+## Palabra por palabra
+- **hoch → hohes** (pierde la c al declinar).
+
+## Gramática
+- Sin artículo, neutro → **-es**.
+- **hoch** pierde la **c** al declinarse: **hohes Fieber, ein hoher Preis**.
+
+## Ojo
+- **hoch** declinado es **hoh-**.
+- Sobre 39 °C se considera **hohes Fieber**.
+
+@ Ich habe 39 Grad Fieber.
+**Literal:** «Yo tengo 39 grados fiebre.»
+
+## Palabra por palabra
+- **Grad** = grados.
+
+## Gramática
+- **Grad** no cambia en plural.
+- **Grad** no cambia en plural tras un número.
+- Orden fijo: cantidad + **Grad** + **Fieber**; en el habla también **Ich habe 39 Fieber**.
+
+## Ojo
+- Sin «de».
+- Se lee «neununddreißig Grad».
+
+@ Wo genau ist der Schmerz?
+**Literal:** «¿Dónde exactamente es el dolor?»
+
+## Palabra por palabra
+- **genau** = exactamente.
+
+## Gramática
+- **genau** tras **wo**.
+- **genau** tras la palabra interrogativa precisa la pregunta.
+
+## Ojo
+- También: **Wo tut es weh?**
+- Respuesta: **Hier, auf der linken Seite.**
+
+@ Der Schmerz ist stechend.
+**Literal:** «El dolor es punzante.»
+
+## Palabra por palabra
+- **stechend** = punzante (de **stechen**, pinchar).
+
+## Gramática
+- Participio presente.
+- **stechend** es un participio presente (**stechen** + **-d**) usado como adjetivo.
+
+## Ojo
+- Otros: **dumpf** (sordo), **brennend** (ardiente).
+- Otros: **dumpf** (sordo), **brennend** (ardor), **pochend** (pulsátil).
+
+@ Der Husten ist schlimmer geworden.
+**Literal:** «La tos es peor vuelta.»
+
+## Palabra por palabra
+- **der Husten** = la tos. **schlimmer** = peor.
+
+## Gramática
+- Perfekt de **werden** con **sein**.
+- Perfekt de **werden** con **sein**: **ist … geworden**.
+
+## Ojo
+- **Husten** masculino.
+- **schlimm** se usa para cosas malas; **schlecht** es más general.
+
+@ Gegen Husten hilft Tee mit Honig.
+**Literal:** «Contra tos ayuda té con miel.»
+
+## Palabra por palabra
+- **der Honig** = la miel.
+
+## Gramática
+- Inversión; sujeto **Tee mit Honig**.
+- El sujeto **Tee** va tras el verbo; el complemento **gegen Husten** está en posición 1.
+
+## Ojo
+- Remedio casero clásico.
+- Remedio casero = **Hausmittel**.
+
+@ Ich habe eine Erkältung.
+**Literal:** «Yo tengo un resfriado.»
+
+## Palabra por palabra
+- **die Erkältung** = el resfriado.
+
+## Gramática
+- Acusativo femenino **eine**.
+- También **Ich bin erkältet** (participio como adjetivo).
+
+## Ojo
+- Verbo: **sich erkälten**; **Ich bin erkältet.**
+- **sich erkälten** = resfriarse.
+
+@ Die Erkältung dauert meistens eine Woche.
+**Literal:** «El resfriado dura mayormente una semana.»
+
+## Palabra por palabra
+- **meistens** = normalmente.
+
+## Gramática
+- Adverbio tras el verbo.
+- **meistens** = la mayoría de las veces; **meist** es sinónimo.
+
+## Ojo
+- «Suele» → **meistens**.
+- Dicho: **Mit Arzt dauert sie sieben Tage, ohne eine Woche.**
+
+@ Er liegt mit Grippe im Bett.
+**Literal:** «Él yace con gripe en la cama.»
+
+## Palabra por palabra
+- **liegt im Bett** = está en cama.
+
+## Gramática
+- **mit** + dativo sin artículo.
+- **liegen** (estado) + **im Bett** (dativo).
+
+## Ojo
+- Expresión típica.
+- **die Grippe** = la influenza; un resfrío común es **Erkältung**.
+
+@ Im Winter haben viele Leute Grippe.
+**Literal:** «En el invierno tienen muchas personas gripe.»
+
+## Palabra por palabra
+- **viele Leute** = mucha gente.
+
+## Gramática
+- **Leute** plural → **haben**.
+- **Leute** siempre es plural.
+
+## Ojo
+- «Mucha gente» → plural en alemán.
+- **die Grippewelle** = la ola de influenza.
+
+@ Die Entzündung geht langsam zurück.
+**Literal:** «La inflamación va lentamente atrás.»
+
+## Palabra por palabra
+- **die Entzündung** = la inflamación. **zurückgehen** = disminuir.
+
+## Gramática
+- Separable.
+- **zurückgehen** separable: **Die Entzündung ist zurückgegangen.**
+
+## Ojo
+- **zurückgehen** = bajar (cifras, síntomas).
+- **entzündet** = inflamado: **Der Hals ist entzündet.**
+
+@ Ich habe eine Entzündung im Hals.
+**Literal:** «Yo tengo una inflamación en la garganta.»
+
+## Palabra por palabra
+- **im Hals** = en la garganta.
+
+## Gramática
+- **in** + dativo.
+- **im Hals** = in dem Hals.
+
+## Ojo
+- Amigdalitis: **Mandelentzündung**.
+- **Halsschmerzen** = dolor de garganta.
+
+@ Die Verletzung ist nicht schwer.
+**Literal:** «La lesión es no grave.»
+
+## Palabra por palabra
+- **die Verletzung** = la lesión. **schwer** = grave.
+
+## Gramática
+- **schwer** aquí = grave (no «pesado»).
+- **schwer** = grave (y pesado, difícil).
+
+## Ojo
+- **schwer verletzt** = gravemente herido.
+- **sich verletzen** = lesionarse: **Ich habe mich verletzt.**
+
+@ Er hat sich beim Fußball eine Verletzung zugezogen.
+**Literal:** «Él se ha en el fútbol una lesión contraído.»
+
+## Palabra por palabra
+- **sich etwas zuziehen** = contraer, sufrir.
+
+## Gramática
+- **sich** dativo + acusativo; separable **zu-ge-zogen**.
+- **beim** + actividad.
+- **sich (dativo) etwas zuziehen**; **sich** aquí es dativo.
+
+## Ojo
+- Más simple: **Er hat sich beim Fußball verletzt.**
+
+@ Ihr Blutdruck ist zu hoch.
+**Literal:** «Su presión sanguínea es demasiado alta.»
+
+## Palabra por palabra
+- **Ihr** = su (de usted).
+
+## Gramática
+- **hoch** sin terminación tras **sein**.
+- **Ihr** con mayúscula = su (de usted); **ihr** = su (de ella).
+
+## Ojo
+- **zu hoch / zu niedrig**.
+- **Bluthochdruck** = hipertensión.
+
+@ Ich messe jeden Morgen meinen Blutdruck.
+**Literal:** «Yo mido cada mañana mi presión.»
+
+## Palabra por palabra
+- **messe** = mido.
+
+## Gramática
+- Tiempo antes del objeto.
+- **jeden Morgen** acusativo masculino; **meinen Blutdruck** también.
+
+## Ojo
+- Sin reflexivo (no «me tomo»).
+- **das Blutdruckmessgerät** = el aparato para la presión.
+
+@ Wir nehmen Ihnen Blut ab.
+**Literal:** «Nosotros tomamos le sangre.»
+
+## Palabra por palabra
+- **abnehmen** = sacar (sangre).
+
+## Gramática
+- Separable; dativo **Ihnen**.
+- **abnehmen** separable + dativo: a quién se le saca.
+- El dativo **Ihnen** marca a la persona afectada (dativo de posesión), como **Ich schneide dir die Haare**.
+
+## Ojo
+- **abnehmen** también = bajar de peso.
+
+@ Blut spenden kann Leben retten.
+**Literal:** «Sangre donar puede vidas salvar.»
+
+## Palabra por palabra
+- **spenden** = donar. **retten** = salvar.
+
+## Gramática
+- Grupo de infinitivo como sujeto.
+- El infinitivo **Blut spenden** funciona como sujeto.
+
+## Ojo
+- **Leben** aquí plural (igual al singular).
+- **der Blutspender** = el donante.
+
+@ Das ist ein Notfall!
+**Literal:** «¡Eso es un caso de emergencia!»
+
+## Palabra por palabra
+- **der Notfall** = la emergencia.
+
+## Gramática
+- Nominativo.
+- **ein Notfall** nominativo masculino.
+
+## Ojo
+- **Not** = necesidad, apuro.
+- **die Not** = apuro, necesidad; **der Fall** = caso.
+
+@ Im Notfall rufen Sie 112 an.
+**Literal:** «En el caso de emergencia llame usted 112.»
+
+## Palabra por palabra
+- **im Notfall** = en caso de emergencia.
+
+## Gramática
+- Inversión; separable **rufen … an**.
+- **anrufen** separable; **an** al final.
+
+## Ojo
+- 112 = ambulancia/bomberos; policía 110.
+- Se lee «eins-eins-zwei»; la policía es el 110.
+
+@ Er ist in der Notaufnahme.
+**Literal:** «Él está en la admisión de urgencia.»
+
+## Palabra por palabra
+- **die Notaufnahme** = urgencias.
+
+## Gramática
+- **in** + dativo femenino.
+- **in der** (dativo) = estar en; **in die Notaufnahme** = ir a.
+
+## Ojo
+- **Aufnahme** = admisión.
+- Fuera del horario: **der ärztliche Bereitschaftsdienst** (116 117).
+
+@ In der Notaufnahme wartet man oft lange.
+**Literal:** «En urgencias espera uno a menudo largo.»
+
+## Palabra por palabra
+- **lange** = mucho tiempo.
+
+## Gramática
+- **man** + inversión.
+- **man** + verbo en 3.ª persona singular.
+
+## Ojo
+- **lange** (tiempo) vs. **lang** (longitud).
+- **lange** es un adverbio de tiempo; **lang** es un adjetivo de longitud.
+
+@ Die Operation ist gut verlaufen.
+**Literal:** «La operación es bien transcurrida.»
+
+## Palabra por palabra
+- **verlaufen** = transcurrir.
+
+## Gramática
+- **verlaufen** con **sein**.
+- **verlaufen** forma el Perfekt con **sein**: **ist verlaufen**.
+
+## Ojo
+- **sich verlaufen** = perderse caminando.
+
+@ Vor der Operation darf er nichts essen.
+**Literal:** «Antes de la operación puede él nada comer.»
+
+## Palabra por palabra
+- **nichts** = nada.
+
+## Gramática
+- **vor** + dativo; **darf nichts** = no puede nada.
+- **vor** + dativo para tiempo; **nichts** = nada.
+
+## Ojo
+- **nicht dürfen** = prohibición (no «no necesitar»).
+- **die OP** = abreviatura común de **Operation**.
+
+@ Der Chirurg operiert morgen.
+**Literal:** «El cirujano opera mañana.»
+
+## Palabra por palabra
+- **der Chirurg** = el cirujano.
+
+## Gramática
+- n-Deklination: **den Chirurgen**.
+- **der Chirurg** es un sustantivo débil: **den Chirurgen**.
+
+## Ojo
+- **Ch** se pronuncia «ji» suave: «jirúrk».
+- Se pronuncia «ki-RURK».
+
+@ Die Chirurgin hat zehn Jahre Erfahrung.
+**Literal:** «La cirujana tiene diez años experiencia.»
+
+## Palabra por palabra
+- **die Erfahrung** = la experiencia.
+
+## Gramática
+- Cantidad de tiempo + sustantivo sin «de».
+- **Erfahrung** sin artículo = experiencia en general.
+
+## Ojo
+- Igual: **drei Jahre Berufserfahrung**.
+- **erfahren** (adjetivo) = experimentado.
+
+@ Haben Sie eine Allergie?
+**Literal:** «¿Tiene usted una alergia?»
+
+## Palabra por palabra
+- **die Allergie** = la alergia.
+
+## Gramática
+- Acusativo femenino **eine**.
+- **Allergie** con acento en la última sílaba: «a-ler-GÍ».
+
+## Ojo
+- Sílaba tónica final: «alerguí».
+- **allergisch gegen** + acusativo: **Ich bin allergisch gegen Katzen.**
+
+@ Ich habe eine Allergie gegen Nüsse.
+**Literal:** «Yo tengo una alergia contra nueces.»
+
+## Palabra por palabra
+- **die Nuss** → **Nüsse** = frutos secos.
+
+## Gramática
+- **Allergie gegen** + acusativo.
+- **die Nuss** → plural **die Nüsse**.
+
+## Ojo
+- También: **Ich bin allergisch gegen Nüsse.**
+- **Erdnüsse** = maní.
+
+@ Wie heißt Ihre Krankenversicherung?
+**Literal:** «¿Cómo se llama su seguro médico?»
+
+## Palabra por palabra
+- **die Krankenversicherung** = el seguro de salud.
+
+## Gramática
+- **heißen** con cosas también.
+- **Wie heißt …?** sirve para preguntar el nombre de cosas.
+
+## Ojo
+- Se muestra la tarjeta: **die Versichertenkarte**.
+- Aseguradoras públicas conocidas: **TK, AOK, Barmer**.
+
+@ Die Krankenversicherung ist in Deutschland Pflicht.
+**Literal:** «El seguro médico es en Alemania obligación.»
+
+## Palabra por palabra
+- **Pflicht** = obligatorio.
+
+## Gramática
+- **Pflicht** sin artículo como predicado.
+- **Pflicht** sin artículo tras **sein**.
+
+## Ojo
+- Aplica también a extranjeros residentes.
+- **Pflicht** (obligatorio) / **freiwillig** (voluntario).
+
+@ Ich brauche eine Krankmeldung.
+**Literal:** «Yo necesito una notificación de enfermedad.»
+
+## Palabra por palabra
+- **die Krankmeldung** = licencia médica.
+
+## Gramática
+- Acusativo femenino **eine**.
+- **brauchen** + acusativo femenino **eine**.
+
+## Ojo
+- Oficial: **Arbeitsunfähigkeitsbescheinigung** («AU»), hoy electrónica.
+- **sich krankmelden** = avisar que estás enfermo.

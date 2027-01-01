@@ -1,0 +1,603 @@
++ Das Muster wiederholt sich jede Woche.
+G: **sich wiederholen** es reflexivo e inseparable (acento en **-ho-**): **Das Muster hat sich wiederholt.**
+O: **wieder holen** separado y con acento en **wie-** = ir a buscar de nuevo: **Ich hole das Buch wieder.**
+
++ Wir entfernen die Ausreißer.
+G: **entfernen** es inseparable: **Wir haben die Ausreißer entfernt.**
+O: **die Entfernung** = la distancia; **entfernt** = lejano: **10 km entfernt**.
+
++ Ein einziger Ausreißer verändert den Mittelwert stark.
+G: **einziger** nominativo masculino tras **ein**; **den Mittelwert** acusativo masculino.
+O: Por eso se usa la mediana: **Der Median ist robuster gegen Ausreißer.**
+
++ Die Abfrage ist zu langsam.
+G: **zu** + adjetivo = demasiado; **sehr langsam** = muy lento (sin queja).
+O: **Die Abfrage dauert ewig.** = la consulta se demora una eternidad.
+
++ Ich schreibe eine SQL-Abfrage.
+G: Compuestos con sigla llevan guion: **SQL-Abfrage, CSV-Datei**.
+O: **SQL** se lee en alemán «es-ku-el».
+
++ Ich schreibe den Code in Python.
+G: **der Code** masculino; acusativo **den**.
+O: Lenguajes sin artículo: **in Python, in R, in Java**.
+
++ Der Code ist gut dokumentiert.
+G: **dokumentiert** = participio como adjetivo predicativo.
+O: **die Dokumentation** (o **die Doku**, coloquial).
+
++ Welche Kennzahl ist am wichtigsten?
+G: Superlativo predicativo: **am wichtigsten**; delante de sustantivo: **die wichtigste Kennzahl**.
+O: **KPI** se usa igual en empresas alemanas.
+
++ Das Ergebnis ist signifikant.
+G: **das Ergebnis**, plural **die Ergebnisse** (doble **s**).
+O: En el habla común, **signifikant** suena técnico; se dice **deutlich** o **bedeutend**.
+
++ Die Ergebnisse überraschen uns.
+G: **überraschen** inseparable: **Die Ergebnisse haben uns überrascht.**
+O: **die Überraschung** = la sorpresa; **Was für eine Überraschung!**
+
++ Ich werte die Umfrage aus.
+G: **auswerten** separable: **aus** al final; Perfekt **ausgewertet**.
+O: **die Auswertung** = el análisis o la evaluación de resultados.
+
++ Wir werten die Daten jede Woche aus.
+G: **jede Woche** es acusativo de tiempo, sin preposición.
+O: **wöchentlich** = semanal, se puede decir **Wir werten die Daten wöchentlich aus.**
+
++ Zuerst bereinigen wir die Daten.
+G: **Zuerst** en posición 1 obliga a la inversión: **bereinigen wir**.
+O: Secuencia: **zuerst … dann … danach … zum Schluss**.
+
++ Das Bereinigen der Daten dauert am längsten.
+G: Un infinitivo sustantivado es neutro y va con mayúscula: **das Bereinigen**; **der Daten** es genitivo plural.
+O: **am längsten** es el superlativo de **lang**, con umlaut.
+
++ Wir trainieren das Modell neu.
+G: **neu** como adverbio = de nuevo; en Perfekt: **Wir haben das Modell neu trainiert.**
+O: **trainieren** también = entrenar (deporte).
+
++ Das Training dauert drei Stunden.
+G: **das Training** neutro; tiempo en acusativo: **drei Stunden**.
+O: En la oficina también **Schulung** = capacitación.
+
++ Das Modell sagt die Nachfrage vorher.
+G: **vorhersagen** separable; también se usa **voraussagen**.
+O: **Angebot und Nachfrage** = oferta y demanda.
+
++ Niemand kann die Zukunft genau vorhersagen.
+G: Con modal, el separable se queda unido al final: **vorhersagen**.
+O: **genau** = exactamente; como respuesta, **Genau!** = ¡exacto!
+
++ Der Unterschied ist statistisch signifikant.
+G: **statistisch** es un adverbio que modifica a **signifikant** y no se declina.
+O: **Unterschied zwischen A und B** = diferencia entre A y B (dativo).
+
++ Das Ergebnis ist nicht signifikant.
+G: **nicht** va antes del adjetivo predicativo.
+O: **Das ist nicht der Rede wert.** = no vale la pena mencionarlo.
+
++ Der Patient hat Fieber.
+G: **der Patient** es un sustantivo débil: **den / dem / des Patienten**.
+O: **Fieber** va sin artículo: *ein Fieber* no se usa en este sentido.
+
++ Der Patient darf heute nach Hause.
+G: Con un modal se puede omitir el verbo de movimiento: **darf nach Hause (gehen)**.
+O: **nach Hause** = hacia la casa; **zu Hause** = en la casa.
+
++ Die Patientin wartet im Wartezimmer.
+G: **warten** + **im** (lugar, dativo); esperar a alguien = **warten auf** + acusativo.
+O: **Wartezimmer** = **warten** + **Zimmer** (cuarto para esperar).
+
++ Die Patientin hat keine Schmerzen mehr.
+G: **kein … mehr** = ya no; **Schmerzen** suele ir en plural.
+O: Pregunta del médico: **Haben Sie noch Schmerzen?**
+
++ Die Praxis öffnet um acht.
+G: **öffnen** = abrir (también **aufmachen**, coloquial); **um** + hora.
+O: **die Praxis** = la consulta médica; el hospital es **das Krankenhaus**.
+
++ Die Praxis ist am Mittwochnachmittag geschlossen.
+G: **am** + día o parte del día: **am Montag, am Abend**.
+O: Muchas consultas en Alemania cierran el miércoles en la tarde.
+
++ Bitte nehmen Sie im Wartezimmer Platz.
+G: **Platz nehmen** es una expresión fija, **Platz** va sin artículo.
+O: Es formal; lo coloquial es **Setzen Sie sich bitte.**
+
++ Das Wartezimmer ist heute voll.
+G: **voll** (lleno) / **leer** (vacío).
+O: **Ich bin voll** en el habla = estoy borracho; para «estoy lleno» se dice **Ich bin satt.**
+
++ Die Krankenschwester misst den Blutdruck.
+G: **messen**: du **misst**, er **misst**; Perfekt **gemessen**.
+O: Hoy el término oficial es **Pflegefachkraft** o **Pflegerin**.
+
++ Die Krankenschwester gibt mir eine Decke.
+G: Dativo (**mir**) antes del acusativo (**eine Decke**).
+O: **die Decke** = frazada y también cielo raso.
+
++ Der Krankenpfleger bringt die Medikamente.
+G: **bringen** es irregular mixto: **brachte, hat gebracht**.
+O: **das Medikament** neutro, plural **-e**.
+
++ Der Krankenpfleger hat Nachtdienst.
+G: **Dienst haben** va sin artículo: **Frühdienst, Spätdienst, Nachtdienst**.
+O: **der Schichtdienst** = trabajo por turnos.
+
++ Die Untersuchung dauert zehn Minuten.
+G: **die Untersuchung** viene de **untersuchen** (inseparable).
+O: **die Vorsorgeuntersuchung** = chequeo preventivo.
+
++ Für die Untersuchung müssen Sie nüchtern sein.
+G: El modal va en posición 2 y **sein** queda al final.
+O: **nüchtern** = en ayunas; también sobrio (no borracho).
+
++ Die Diagnose ist noch unklar.
+G: **un-** niega el adjetivo: **klar → unklar**.
+O: **eine Diagnose stellen** = hacer un diagnóstico.
+
++ Der Arzt erklärt mir die Diagnose.
+G: **erklären** + dativo (a quién) + acusativo (qué).
+O: Si no entiendes: **Können Sie das bitte einfacher erklären?**
+
++ Die Behandlung wirkt gut.
+G: **wirken** = hacer efecto; Perfekt **hat gewirkt**.
+O: **die Wirkung** = el efecto; **die Nebenwirkung** = el efecto secundario.
+
++ Die Behandlung zahlt die Krankenkasse.
+G: El objeto va delante por énfasis; el sujeto es **die Krankenkasse** (lo indica el sentido, porque ambos son femeninos).
+O: **gesetzlich / privat versichert** = con seguro público o privado.
+
++ Die Therapie dauert drei Monate.
+G: **die Therapie**, plural **Therapien** (se pronuncia «te-ra-PÍ-en»).
+O: **die Physiotherapie** o **Physio** = kinesiología.
+
++ Nach der Therapie geht es ihr besser.
+G: **es geht** + dativo: **ihr** (a ella), **ihm** (a él).
+O: **Wie geht es dir?** usa la misma construcción.
+
++ Nehmen Sie das Medikament zweimal täglich.
+G: **zweimal** se escribe junto; **täglich** es un adverbio.
+O: En el prospecto: **dreimal täglich eine Tablette**.
+
++ Dieses Medikament macht müde.
+G: **machen** + adjetivo = volver: **macht müde, macht glücklich**.
+O: **der Beipackzettel** = el prospecto del remedio.
+
++ Ich schreibe Ihnen ein Rezept.
+G: **Ihnen** = dativo formal; **ein Rezept** acusativo neutro.
+O: **das Rezept** = la receta médica y también la receta de cocina.
+
++ Ohne Rezept bekommen Sie das nicht.
+G: **ohne** siempre rige acusativo.
+O: **rezeptfrei** = de venta libre; **verschreibungspflichtig** = con receta.
+
++ Nehmen Sie eine Tablette nach dem Essen.
+G: **nach** + dativo: **nach dem Essen**; **vor dem Essen** = antes de comer.
+O: **auf nüchternen Magen** = con el estómago vacío.
+
++ Die Tabletten sind gegen Kopfschmerzen.
+G: **gegen** + acusativo: **gegen Kopfschmerzen, gegen Fieber**.
+O: Ibuprofeno y paracetamol se compran en la **Apotheke**, no en el supermercado.
+
++ Sie bekommen eine Spritze.
+G: **bekommen** = recibir: no confundir con *become*.
+O: **die Spritze** = la inyección (y la jeringa).
+
++ Ich habe Angst vor Spritzen.
+G: **Angst vor** + dativo: **vor Spritzen**, **vor dem Zahnarzt**.
+O: **Keine Angst!** = ¡no tengas miedo!
+
++ Die Impfung ist kostenlos.
+G: **-los** = sin: **kostenlos, arbeitslos, hoffnungslos**.
+O: **der Impfpass** = el carnet de vacunas.
+
++ Hast du schon die Impfung gegen Grippe?
+G: **schon** en preguntas = ya.
+O: Más común: **Bist du schon gegen Grippe geimpft?**
+
++ Die Krankheit ist nicht ansteckend.
+G: **anstecken** separable: **Er hat mich angesteckt.**
+O: **Ich will dich nicht anstecken.** = no te quiero contagiar.
+
++ Die Krankheit ist heilbar.
+G: **-bar** = que se puede: **heilbar, machbar, essbar**.
+O: **unheilbar** = incurable.
+
++ Welche Symptome haben Sie?
+G: **welche** en plural concuerda con **Symptome**.
+O: Respuesta: **Ich habe Husten und Halsschmerzen.**
+
++ Die Symptome sind nach drei Tagen weg.
+G: **nach** + dativo plural: **Tagen** (dativo plural con **-n**).
+O: **weg sein** = haberse ido o desaparecido: **Mein Schlüssel ist weg.**
+
++ Das Kind hat hohes Fieber.
+G: **hoch** pierde la **c** al declinarse: **hohes Fieber, ein hoher Preis**.
+O: Sobre 39 °C se considera **hohes Fieber**.
+
++ Ich habe 39 Grad Fieber.
+G: **Grad** no cambia en plural tras un número.
+O: Se lee «neununddreißig Grad».
+
++ Wo genau ist der Schmerz?
+G: **genau** tras la palabra interrogativa precisa la pregunta.
+O: Respuesta: **Hier, auf der linken Seite.**
+
++ Der Schmerz ist stechend.
+G: **stechend** es un participio presente (**stechen** + **-d**) usado como adjetivo.
+O: Otros: **dumpf** (sordo), **brennend** (ardor), **pochend** (pulsátil).
+
++ Der Husten ist schlimmer geworden.
+G: Perfekt de **werden** con **sein**: **ist … geworden**.
+O: **schlimm** se usa para cosas malas; **schlecht** es más general.
+
++ Gegen Husten hilft Tee mit Honig.
+G: El sujeto **Tee** va tras el verbo; el complemento **gegen Husten** está en posición 1.
+O: Remedio casero = **Hausmittel**.
+
++ Ich habe eine Erkältung.
+G: También **Ich bin erkältet** (participio como adjetivo).
+O: **sich erkälten** = resfriarse.
+
++ Die Erkältung dauert meistens eine Woche.
+G: **meistens** = la mayoría de las veces; **meist** es sinónimo.
+O: Dicho: **Mit Arzt dauert sie sieben Tage, ohne eine Woche.**
+
++ Er liegt mit Grippe im Bett.
+G: **liegen** (estado) + **im Bett** (dativo).
+O: **die Grippe** = la influenza; un resfrío común es **Erkältung**.
+
++ Im Winter haben viele Leute Grippe.
+G: **Leute** siempre es plural.
+O: **die Grippewelle** = la ola de influenza.
+
++ Die Entzündung geht langsam zurück.
+G: **zurückgehen** separable: **Die Entzündung ist zurückgegangen.**
+O: **entzündet** = inflamado: **Der Hals ist entzündet.**
+
++ Ich habe eine Entzündung im Hals.
+G: **im Hals** = in dem Hals.
+O: **Halsschmerzen** = dolor de garganta.
+
++ Die Verletzung ist nicht schwer.
+G: **schwer** = grave (y pesado, difícil).
+O: **sich verletzen** = lesionarse: **Ich habe mich verletzt.**
+
++ Er hat sich beim Fußball eine Verletzung zugezogen.
+G: **sich (dativo) etwas zuziehen**; **sich** aquí es dativo.
+O: Más simple: **Er hat sich beim Fußball verletzt.**
+
++ Ihr Blutdruck ist zu hoch.
+G: **Ihr** con mayúscula = su (de usted); **ihr** = su (de ella).
+O: **Bluthochdruck** = hipertensión.
+
++ Ich messe jeden Morgen meinen Blutdruck.
+G: **jeden Morgen** acusativo masculino; **meinen Blutdruck** también.
+O: **das Blutdruckmessgerät** = el aparato para la presión.
+
++ Wir nehmen Ihnen Blut ab.
+G: **abnehmen** separable + dativo: a quién se le saca.
+O: **abnehmen** también = bajar de peso.
+
++ Blut spenden kann Leben retten.
+G: El infinitivo **Blut spenden** funciona como sujeto.
+O: **der Blutspender** = el donante.
+
++ Das ist ein Notfall!
+G: **ein Notfall** nominativo masculino.
+O: **die Not** = apuro, necesidad; **der Fall** = caso.
+
++ Im Notfall rufen Sie 112 an.
+G: **anrufen** separable; **an** al final.
+O: Se lee «eins-eins-zwei»; la policía es el 110.
+
++ Er ist in der Notaufnahme.
+G: **in der** (dativo) = estar en; **in die Notaufnahme** = ir a.
+O: Fuera del horario: **der ärztliche Bereitschaftsdienst** (116 117).
+
++ In der Notaufnahme wartet man oft lange.
+G: **man** + verbo en 3.ª persona singular.
+O: **lange** es un adverbio de tiempo; **lang** es un adjetivo de longitud.
+
++ Die Operation ist gut verlaufen.
+G: **verlaufen** forma el Perfekt con **sein**: **ist verlaufen**.
+O: **sich verlaufen** = perderse caminando.
+
++ Vor der Operation darf er nichts essen.
+G: **vor** + dativo para tiempo; **nichts** = nada.
+O: **die OP** = abreviatura común de **Operation**.
+
++ Der Chirurg operiert morgen.
+G: **der Chirurg** es un sustantivo débil: **den Chirurgen**.
+O: Se pronuncia «ki-RURK».
+
++ Die Chirurgin hat zehn Jahre Erfahrung.
+G: **Erfahrung** sin artículo = experiencia en general.
+O: **erfahren** (adjetivo) = experimentado.
+
++ Haben Sie eine Allergie?
+G: **Allergie** con acento en la última sílaba: «a-ler-GÍ».
+O: **allergisch gegen** + acusativo: **Ich bin allergisch gegen Katzen.**
+
++ Ich habe eine Allergie gegen Nüsse.
+G: **die Nuss** → plural **die Nüsse**.
+O: **Erdnüsse** = maní.
+
++ Wie heißt Ihre Krankenversicherung?
+G: **Wie heißt …?** sirve para preguntar el nombre de cosas.
+O: Aseguradoras públicas conocidas: **TK, AOK, Barmer**.
+
++ Die Krankenversicherung ist in Deutschland Pflicht.
+G: **Pflicht** sin artículo tras **sein**.
+O: **Pflicht** (obligatorio) / **freiwillig** (voluntario).
+
++ Ich brauche eine Krankmeldung.
+G: **brauchen** + acusativo femenino **eine**.
+O: **sich krankmelden** = avisar que estás enfermo.
+
++ Ich habe heute einen Termin beim Arzt.
+G: **beim** = bei dem: se usa para personas o lugares de servicio.
+O: **zum Arzt gehen** = ir al médico.
+
++ Ich muss meinen Termin beim Arzt absagen.
+G: **absagen** separable, pero unido al final con modal.
+O: Las consultas a veces cobran si no cancelas con 24 h de anticipación.
+
++ Die Ärztin untersucht den Patienten.
+G: **den Patienten** es el acusativo de un sustantivo débil.
+O: **die Ärztin** lleva umlaut, igual que el plural **Ärzte**.
+
++ Wir behandeln die Infektion mit Antibiotika.
+G: **Antibiotika** es el plural de **das Antibiotikum**.
+O: **ein Antibiotikum nehmen** = tomar un antibiótico.
+
++ Welcher Arzt behandelt Sie?
+G: **welcher** nominativo masculino.
+O: **der Hausarzt** = el médico de cabecera (el primero al que se va).
+
++ Tut das weh?
+G: **wehtun** separable: **weh** al final.
+O: Respuesta: **Ja, ein bisschen.** / **Nein, gar nicht.**
+
++ Mir tut der Rücken weh.
+G: El sujeto es **der Rücken** y la persona va en dativo (**mir**).
+O: Plural: **Mir tun die Füße weh.**
+
++ Ich kann schlecht atmen.
+G: **schlecht** + verbo = con dificultad.
+O: **Atemnot** = falta de aire, es motivo de urgencia.
+
++ Atmen Sie tief ein.
+G: **einatmen / ausatmen** separables.
+O: El médico dirá luego: **Und wieder ausatmen.**
+
++ Die Software ist veraltet.
+G: **veraltet** = participio como adjetivo (de **veralten**).
+O: **die Software** femenino en alemán.
+
++ Wir testen die neue Software.
+G: **die neue** acusativo femenino con artículo definido.
+O: **der Test**, plural **die Tests**.
+
++ Die Anwendung stürzt ständig ab.
+G: **abstürzen** separable; Perfekt con **sein**: **ist abgestürzt**.
+O: **ständig** tiene un matiz de queja (todo el tiempo).
+
++ Die Anwendung gibt es für Android und iPhone.
+G: **es gibt** + acusativo; aquí el objeto va en posición 1.
+O: **die App** es más común que **die Anwendung** en el habla.
+
++ Das Programm läuft im Hintergrund.
+G: **laufen** = funcionar (programas, máquinas).
+O: **Was läuft im Kino?** = ¿qué dan en el cine?
+
++ Welches Programm benutzt du für Fotos?
+G: **welches** acusativo neutro.
+O: **benutzen** / **nutzen** son sinónimos.
+
++ Der Entwickler behebt den Fehler.
+G: **beheben** inseparable: **behoben**.
+O: **einen Fehler beheben** = corregir un error (técnico).
+
++ Unser Entwickler arbeitet aus Spanien.
+G: **aus** = desde (origen del trabajo remoto).
+O: **Homeoffice** o **remote arbeiten**.
+
++ Die Entwicklerin schreibt Tests.
+G: **Tests** plural sin artículo = tests en general.
+O: **Unit-Tests** se dice igual.
+
++ Die Entwicklerin hat die App gebaut.
+G: **bauen** regular: **gebaut**.
+O: **entwickeln** es más formal que **bauen**.
+
++ Der Server ist nicht erreichbar.
+G: **erreichbar** = **erreichen** + **-bar**.
+O: **Ich bin telefonisch erreichbar.** = me pueden ubicar por teléfono.
+
++ Der Server läuft in Frankfurt.
+G: **in** + ciudad, sin artículo.
+O: Frankfurt es un nodo clave de internet en Europa (DE-CIX).
+
++ Das Netzwerk ist heute langsam.
+G: **das Netzwerk** es neutro, como **das Werk**.
+O: **Das Internet spinnt.** = el internet está fallando (coloquial).
+
++ Ich bin nicht mit dem Netzwerk verbunden.
+G: **verbunden sein mit** + dativo.
+O: **Verbindung getrennt** = conexión interrumpida.
+
++ Die Schnittstelle liefert JSON.
+G: **liefern** = entregar; regular.
+O: En el trabajo se dice **API** más que **Schnittstelle**.
+
++ Wir bauen eine neue Schnittstelle für die Kunden.
+G: **für die Kunden** acusativo plural.
+O: **der Kunde** es un sustantivo débil: **den Kunden**.
+
++ Speicher die Datei bitte.
+G: Imperativo de **speichern**: **Speicher!** o **Speichere!**
+O: **Strg + S** = Ctrl + S en el teclado alemán.
+
++ Die Datei ist zu groß für eine E-Mail.
+G: **zu groß für** + acusativo.
+O: **komprimieren / zippen** = comprimir.
+
++ Die Datei liegt im Ordner „Projekte“.
+G: **liegen** para archivos = estar guardado.
+O: Las comillas alemanas abren abajo: **„…“**.
+
++ Ich erstelle einen neuen Ordner.
+G: **einen neuen** acusativo masculino.
+O: **der Ordner** = carpeta (física y digital).
+
++ Ändere dein Passwort regelmäßig.
+G: Imperativo **Ändere!** (la **-e** es opcional).
+O: **sicheres Passwort** = contraseña segura.
+
++ Ich habe mein Passwort vergessen.
+G: **vergessen** es irregular con Perfekt igual al infinitivo: **vergessen**.
+O: Botón típico: **Passwort vergessen?**
+
++ Der Benutzer kann sich nicht anmelden.
+G: Con modal, el reflexivo va tras el sujeto: **kann sich nicht anmelden**.
+O: **der Benutzername** = nombre de usuario.
+
++ Jeder Benutzer hat eigene Rechte.
+G: **jeder** masculino nominativo → verbo singular.
+O: **Adminrechte** = permisos de administrador.
+
++ Sicherheit hat höchste Priorität.
+G: Superlativo sin artículo en expresión fija: **höchste Priorität**.
+O: **oberste Priorität** también.
+
++ Die Sicherheit der Daten ist wichtig.
+G: Genitivo plural **der Daten**.
+O: **Datenschutz** = protección de datos (DSGVO).
+
++ Die Aktualisierung dauert zehn Minuten.
+G: **aktualisieren** → **die Aktualisierung**.
+O: En la pantalla: **Bitte schalten Sie das Gerät nicht aus.**
+
++ Nach der Aktualisierung läuft alles schneller.
+G: **Nach der …** en posición 1 → **läuft alles**.
+O: **Update** se usa igual.
+
++ Welche Version benutzt du?
+G: **welche** acusativo femenino.
+O: **die neueste Version** = la versión más reciente.
+
++ Die neue Version kommt nächste Woche.
+G: **nächste Woche** acusativo de tiempo sin preposición.
+O: **erscheinen** = salir (una versión o un libro).
+
++ Ich bekomme eine Fehlermeldung.
+G: **bekommen** = recibir.
+O: **Fehler** + **Meldung** (aviso).
+
++ Was steht in der Fehlermeldung?
+G: **stehen** = decir (un texto): **Was steht im Brief?**
+O: **Da steht, dass …** = ahí dice que…
+
++ Der Speicher ist voll.
+G: **der Speicher** masculino (también «desván»).
+O: **Speicherplatz** = espacio de almacenamiento.
+
++ Mein Handy hat zu wenig Speicher.
+G: **zu wenig** + singular; **zu wenige** + plural.
+O: **das Handy** = el celular (palabra solo alemana).
+
++ Die Daten liegen in der Cloud.
+G: **die Cloud** femenino.
+O: **hochladen** = subir a la nube.
+
++ Ich speichere meine Fotos in der Cloud.
+G: **speichern** en 1.ª persona: **speichere**.
+O: **sichern** = hacer un respaldo.
+
++ Die Tastatur hat ein deutsches Layout.
+G: **ein deutsches** acusativo neutro.
+O: El layout alemán se llama **QWERTZ**.
+
++ Auf der deutschen Tastatur sind Y und Z vertauscht.
+G: **vertauscht** = participio de **vertauschen** como adjetivo.
+O: También tiene teclas propias para **ä, ö, ü, ß**.
+
++ Mein Bildschirm ist zu klein.
+G: **der Bildschirm** = **Bild** + **Schirm**.
+O: **der Monitor** también se usa.
+
++ Ich arbeite mit zwei Bildschirmen.
+G: **mit** + dativo plural: **Bildschirmen** (**-n** extra).
+O: **Dual-Monitor** se usa igual.
+
++ Die Maus funktioniert nicht.
+G: **die Maus**, plural **Mäuse** (también el animal).
+O: **funktionieren** regular.
+
++ Ich brauche eine neue Maus.
+G: **eine neue** acusativo femenino.
+O: **kabellos** = inalámbrico.
+
++ Der Drucker hat kein Papier.
+G: **kein** acusativo neutro.
+O: **Papierstau** = atasco de papel.
+
++ Der Drucker druckt nur schwarz-weiß.
+G: **drucken** (imprimir) vs. **drücken** (presionar).
+O: **farbig / in Farbe** = a color.
+
++ Das Projekt endet im Dezember.
+G: **im** + mes: **im Januar, im Dezember**.
+O: **Ende Dezember** = a fines de diciembre (sin preposición).
+
++ Wer leitet das Projekt?
+G: **wer** es sujeto → nominativo.
+O: **die Projektleitung** = la jefatura del proyecto.
+
++ Vergiss nicht zu speichern!
+G: Imperativo **Vergiss!** (de **vergessen**, cambio e→i).
+O: Igual: **Vergiss nicht, mich anzurufen!**
+
++ Ich habe die Datei nicht gespeichert.
+G: **nicht** antes del participio.
+O: **Alles weg!** = ¡se perdió todo!
+
++ Lade die neue Version herunter.
+G: **herunterladen** separable; **lade** = imperativo de **laden**.
+O: Coloquial: **runterladen**.
+
++ Kann ich das Dokument herunterladen?
+G: Modal + infinitivo separable unido.
+O: **der Download** se usa igual.
+
++ Ich lade das Dokument hoch.
+G: **hochladen** separable.
+O: **der Upload**.
+
++ Bitte lade deine Fotos bis Freitag hoch.
+G: **bis** + día = plazo.
+O: **spätestens Freitag** = a más tardar el viernes.
+
++ Wir installieren das Update heute Abend.
+G: **heute Abend** = esta noche (hasta las 22 h aprox.).
+O: **heute Nacht** = de madrugada.
+
++ Ich muss das Programm neu installieren.
+G: **neu** + verbo = de nuevo.
+O: **deinstallieren** = desinstalar.
+
++ Melde dich mit deiner E-Mail an.
+G: Imperativo reflexivo: **Melde dich … an.**
+O: **sich registrieren** = crear la cuenta.
+
++ Ich kann mich nicht anmelden.
+G: **mich** = reflexivo de 1.ª persona.
+O: **sich einloggen** es más coloquial.
+
++ Ich programmiere seit zehn Jahren.
+G: **seit** + presente: la acción sigue.
+O: **der Programmierer / die Programmiererin**.

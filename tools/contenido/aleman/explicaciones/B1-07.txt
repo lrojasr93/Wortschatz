@@ -1,0 +1,980 @@
+@ Die Krankmeldung schicke ich an die Personalabteilung.
+**Literal:** «La licencia médica envío yo a la sección de personal.»
+
+## Palabra por palabra
+- **die Personalabteilung** = recursos humanos.
+
+## Gramática
+- Objeto en posición 1 → **schicke ich**.
+- **schicken an** + acusativo (destinatario).
+
+## Ojo
+- También se dice **HR** en empresas internacionales.
+
+@ Ich habe heute einen Termin beim Arzt.
+**Literal:** «Yo tengo hoy una cita en el médico.»
+
+## Palabra por palabra
+- **beim Arzt** = en el médico.
+
+## Gramática
+- **bei** + persona/profesión (dativo): **beim Arzt**.
+- **beim** = bei dem: se usa para personas o lugares de servicio.
+
+## Ojo
+- Ir al médico: **zum Arzt gehen**; estar: **beim Arzt sein**.
+- **zum Arzt gehen** = ir al médico.
+
+@ Ich muss meinen Termin beim Arzt absagen.
+**Literal:** «Yo debo mi cita en el médico cancelar.»
+
+## Palabra por palabra
+- **absagen** = cancelar.
+
+## Gramática
+- Modal + separable al final.
+- **absagen** separable, pero unido al final con modal.
+
+## Ojo
+- Cancelar con 24 h de aviso; si no, a veces se cobra.
+- Las consultas a veces cobran si no cancelas con 24 h de anticipación.
+
+@ Die Ärztin untersucht den Patienten.
+**Literal:** «La doctora examina al paciente.»
+
+## Palabra por palabra
+- **untersucht** = examina.
+
+## Gramática
+- n-Deklination: **den Patienten** (acusativo con -en).
+- **den Patienten** es el acusativo de un sustantivo débil.
+
+## Ojo
+- *den Patient* es error.
+- **die Ärztin** lleva umlaut, igual que el plural **Ärzte**.
+
+@ Lassen Sie sich regelmäßig untersuchen.
+**Literal:** «Deje usted se regularmente examinar.»
+
+## Palabra por palabra
+- **sich … lassen** = hacerse (hacer que alguien te haga algo).
+
+## Gramática
+- **lassen** + infinitivo = encargar una acción a otro.
+
+## Ojo
+- **sich die Haare schneiden lassen** = cortarse el pelo (en la peluquería).
+
+@ Wir behandeln die Infektion mit Antibiotika.
+**Literal:** «Nosotros tratamos la infección con antibióticos.»
+
+## Palabra por palabra
+- **behandeln** = tratar.
+
+## Gramática
+- **mit** + dativo plural; **Antibiotika** es plural de **das Antibiotikum**.
+- **Antibiotika** es el plural de **das Antibiotikum**.
+
+## Ojo
+- Plural latino: **-um → -a**.
+- **ein Antibiotikum nehmen** = tomar un antibiótico.
+
+@ Welcher Arzt behandelt Sie?
+**Literal:** «¿Cuál médico trata a usted?»
+
+## Palabra por palabra
+- **welcher** = qué (nominativo masculino).
+
+## Gramática
+- **welcher Arzt** es el sujeto; **Sie** objeto.
+- **welcher** nominativo masculino.
+
+## Ojo
+- Médico de cabecera: **der Hausarzt**.
+- **der Hausarzt** = el médico de cabecera (el primero al que se va).
+
+@ Tut das weh?
+**Literal:** «¿Hace eso dolor?»
+
+## Palabra por palabra
+- **wehtun** = doler.
+
+## Gramática
+- Pregunta: verbo primero, **weh** al final.
+- **wehtun** separable: **weh** al final.
+
+## Ojo
+- Respuesta: **Ja, ein bisschen.**
+- Respuesta: **Ja, ein bisschen.** / **Nein, gar nicht.**
+
+@ Mir tut der Rücken weh.
+**Literal:** «A mí hace la espalda dolor.»
+
+## Palabra por palabra
+- **der Rücken** = la espalda.
+
+## Gramática
+- **mir** dativo en posición 1; sujeto **der Rücken**.
+- El sujeto es **der Rücken** y la persona va en dativo (**mir**).
+
+## Ojo
+- **Rücken** masculino (español femenino).
+- Plural: **Mir tun die Füße weh.**
+
+@ Ich kann schlecht atmen.
+**Literal:** «Yo puedo mal respirar.»
+
+## Palabra por palabra
+- **atmen** = respirar.
+
+## Gramática
+- **schlecht können** = costar.
+- **schlecht** + verbo = con dificultad.
+
+## Ojo
+- «Me cuesta» → **Ich kann schlecht…**
+- **Atemnot** = falta de aire, es motivo de urgencia.
+
+@ Atmen Sie tief ein.
+**Literal:** «Respire usted profundo adentro.»
+
+## Palabra por palabra
+- **einatmen** = inspirar. **tief** = hondo.
+
+## Gramática
+- Separable: **ein** al final.
+- **einatmen / ausatmen** separables.
+
+## Ojo
+- Espirar: **ausatmen**.
+- El médico dirá luego: **Und wieder ausatmen.**
+
+@ Die Software ist veraltet.
+**Literal:** «El software está envejecido.»
+
+## Palabra por palabra
+- **veraltet** = desactualizado.
+
+## Gramática
+- **die Software** femenino.
+- **veraltet** = participio como adjetivo (de **veralten**).
+
+## Ojo
+- Español masculino, alemán femenino.
+- **die Software** femenino en alemán.
+
+@ Wir testen die neue Software.
+**Literal:** «Nosotros probamos el nuevo software.»
+
+## Palabra por palabra
+- **testen** = probar.
+
+## Gramática
+- Acusativo femenino **die neue**.
+- **die neue** acusativo femenino con artículo definido.
+
+## Ojo
+- Igual patrón.
+- **der Test**, plural **die Tests**.
+
+@ Die Anwendung stürzt ständig ab.
+**Literal:** «La aplicación cae constantemente abajo.»
+
+## Palabra por palabra
+- **die Anwendung** = la aplicación. **abstürzen** = colgarse. **ständig** = todo el tiempo.
+
+## Gramática
+- Separable: **stürzt … ab**.
+- **abstürzen** separable; Perfekt con **sein**: **ist abgestürzt**.
+
+## Ojo
+- **abstürzen** también = caerse un avión.
+- **ständig** tiene un matiz de queja (todo el tiempo).
+
+@ Die Anwendung gibt es für Android und iPhone.
+**Literal:** «La aplicación hay para Android y iPhone.»
+
+## Palabra por palabra
+- **es gibt** = hay, existe.
+
+## Gramática
+- Objeto de **es gibt** en posición 1.
+- **es gibt** + acusativo; aquí el objeto va en posición 1.
+
+## Ojo
+- «Está disponible» → **gibt es**.
+- **die App** es más común que **die Anwendung** en el habla.
+
+@ Das Programm läuft im Hintergrund.
+**Literal:** «El programa corre en el fondo.»
+
+## Palabra por palabra
+- **laufen** = ejecutarse. **der Hintergrund** = el fondo.
+
+## Gramática
+- **laufen** a → äu: **läuft**.
+- **laufen** = funcionar (programas, máquinas).
+
+## Ojo
+- **laufen** = funcionar (máquinas, programas).
+- **Was läuft im Kino?** = ¿qué dan en el cine?
+
+@ Welches Programm benutzt du für Fotos?
+**Literal:** «¿Cuál programa usas tú para fotos?»
+
+## Palabra por palabra
+- **benutzen** = usar.
+
+## Gramática
+- **welches** acusativo neutro.
+- **benutzen** es regular: **Ich habe Photoshop benutzt.**
+
+## Ojo
+- **für** + acusativo.
+- **benutzen** / **nutzen** son sinónimos.
+
+@ Der Entwickler behebt den Fehler.
+**Literal:** «El desarrollador corrige el error.»
+
+## Palabra por palabra
+- **der Entwickler** = el desarrollador. **beheben** = reparar, resolver.
+
+## Gramática
+- Inseparable: **behebt**.
+- **beheben** inseparable: **behoben**.
+
+## Ojo
+- También **den Bug fixen** (jerga).
+- **einen Fehler beheben** = corregir un error (técnico).
+
+@ Unser Entwickler arbeitet aus Spanien.
+**Literal:** «Nuestro desarrollador trabaja desde España.»
+
+## Palabra por palabra
+- **aus** = desde.
+
+## Gramática
+- **aus** + dativo, país sin artículo.
+- **aus** = desde (origen del trabajo remoto).
+
+## Ojo
+- Trabajo remoto: **remote arbeiten**, **im Homeoffice**.
+- **Homeoffice** o **remote arbeiten**.
+
+@ Die Entwicklerin schreibt Tests.
+**Literal:** «La desarrolladora escribe pruebas.»
+
+## Palabra por palabra
+- **der Test** → **Tests**.
+
+## Gramática
+- Plural sin artículo.
+- **Tests** plural sin artículo = tests en general.
+
+## Ojo
+- **-in** femenino.
+- **Unit-Tests** se dice igual.
+
+@ Die Entwicklerin hat die App gebaut.
+**Literal:** «La desarrolladora ha la app construido.»
+
+## Palabra por palabra
+- **bauen** = construir.
+
+## Gramática
+- Perfekt regular **gebaut**.
+- **bauen** regular: **gebaut**.
+
+## Ojo
+- **die App** femenino.
+- **entwickeln** es más formal que **bauen**.
+
+@ Der Server ist nicht erreichbar.
+**Literal:** «El servidor es no alcanzable.»
+
+## Palabra por palabra
+- **erreichbar** = accesible.
+
+## Gramática
+- **-bar**.
+- **erreichbar** = **erreichen** + **-bar**.
+
+## Ojo
+- Igual para personas: **Ich bin nicht erreichbar.**
+- **Ich bin telefonisch erreichbar.** = me pueden ubicar por teléfono.
+
+@ Der Server läuft in Frankfurt.
+**Literal:** «El servidor corre en Fráncfort.»
+
+## Palabra por palabra
+- **läuft** = funciona.
+
+## Gramática
+- **in** + ciudad.
+- **in** + ciudad, sin artículo.
+
+## Ojo
+- **Frankfurt am Main** (no confundir con Frankfurt an der Oder).
+- Frankfurt es un nodo clave de internet en Europa (DE-CIX).
+
+@ Das Netzwerk ist heute langsam.
+**Literal:** «La red es hoy lenta.»
+
+## Palabra por palabra
+- **das Netzwerk** = la red.
+
+## Gramática
+- Neutro.
+- **das Netzwerk** es neutro, como **das Werk**.
+
+## Ojo
+- También **das Netz**.
+- **Das Internet spinnt.** = el internet está fallando (coloquial).
+
+@ Ich bin nicht mit dem Netzwerk verbunden.
+**Literal:** «Yo estoy no con la red conectado.»
+
+## Palabra por palabra
+- **verbunden** = conectado.
+
+## Gramática
+- **verbunden mit** + dativo.
+- **verbunden sein mit** + dativo.
+
+## Ojo
+- Participio de **verbinden**.
+- **Verbindung getrennt** = conexión interrumpida.
+
+@ Die Schnittstelle liefert JSON.
+**Literal:** «La interfaz entrega JSON.»
+
+## Palabra por palabra
+- **die Schnittstelle** = la interfaz (API). **liefern** = entregar.
+
+## Gramática
+- Femenino por **Stelle**.
+- **liefern** = entregar; regular.
+
+## Ojo
+- También se dice simplemente **API**.
+- En el trabajo se dice **API** más que **Schnittstelle**.
+
+@ Wir bauen eine neue Schnittstelle für die Kunden.
+**Literal:** «Nosotros construimos una nueva interfaz para los clientes.»
+
+## Palabra por palabra
+- **die Kunden** = los clientes.
+
+## Gramática
+- n-Deklination plural: **Kunden**.
+- **für die Kunden** acusativo plural.
+
+## Ojo
+- Igual patrón.
+- **der Kunde** es un sustantivo débil: **den Kunden**.
+
+@ Speicher die Datei bitte.
+**Literal:** «Guarda el archivo por favor.»
+
+## Palabra por palabra
+- **speichern** = guardar. **die Datei** = el archivo.
+
+## Gramática
+- Imperativo de verbos en **-ern**: **Speicher!** o **Speichere!**
+- Imperativo de **speichern**: **Speicher!** o **Speichere!**
+
+## Ojo
+- **Datei** (archivo digital) vs. **Daten** (datos).
+- **Strg + S** = Ctrl + S en el teclado alemán.
+
+@ Die Datei ist zu groß für eine E-Mail.
+**Literal:** «El archivo es demasiado grande para un correo.»
+
+## Palabra por palabra
+- **zu groß** = demasiado grande.
+
+## Gramática
+- **für** + acusativo femenino **eine**.
+- **zu groß für** + acusativo.
+
+## Ojo
+- **Datei** femenino.
+- **komprimieren / zippen** = comprimir.
+
+@ Die Datei liegt im Ordner „Projekte“.
+**Literal:** «El archivo yace en la carpeta "Proyectos".»
+
+## Palabra por palabra
+- **der Ordner** = la carpeta.
+
+## Gramática
+- **liegen** para archivos.
+- Comillas alemanas: „…“.
+- **liegen** para archivos = estar guardado.
+
+## Ojo
+- **Ordner** masculino (español femenino).
+- Las comillas alemanas abren abajo: **„…“**.
+
+@ Ich erstelle einen neuen Ordner.
+**Literal:** «Yo creo una nueva carpeta.»
+
+## Palabra por palabra
+- **erstellen** = crear.
+
+## Gramática
+- Acusativo masculino **einen neuen**.
+- **einen neuen** acusativo masculino.
+
+## Ojo
+- Menú: **Neuer Ordner**.
+- **der Ordner** = carpeta (física y digital).
+
+@ Ändere dein Passwort regelmäßig.
+**Literal:** «Cambia tu contraseña regularmente.»
+
+## Palabra por palabra
+- **ändern** = cambiar. **regelmäßig** = regularmente.
+
+## Gramática
+- Imperativo **Ändere!**
+- Imperativo **Ändere!** (la **-e** es opcional).
+
+## Ojo
+- **das Passwort** neutro.
+- **sicheres Passwort** = contraseña segura.
+
+@ Ich habe mein Passwort vergessen.
+**Literal:** «Yo he mi contraseña olvidado.»
+
+## Palabra por palabra
+- **vergessen** = olvidado.
+
+## Gramática
+- Perfekt; participio igual al infinitivo.
+- **vergessen** es irregular con Perfekt igual al infinitivo: **vergessen**.
+
+## Ojo
+- Botón: **Passwort vergessen?**
+- Botón típico: **Passwort vergessen?**
+
+@ Der Benutzer kann sich nicht anmelden.
+**Literal:** «El usuario puede se no registrar.»
+
+## Palabra por palabra
+- **der Benutzer** = el usuario. **sich anmelden** = iniciar sesión.
+
+## Gramática
+- Modal + reflexivo + separable al final.
+- Con modal, el reflexivo va tras el sujeto: **kann sich nicht anmelden**.
+
+## Ojo
+- **sich abmelden** = cerrar sesión.
+- **der Benutzername** = nombre de usuario.
+
+@ Jeder Benutzer hat eigene Rechte.
+**Literal:** «Cada usuario tiene propios derechos.»
+
+## Palabra por palabra
+- **eigen** = propio. **das Recht** → **Rechte** = permisos.
+
+## Gramática
+- Sin artículo plural → **eigene**.
+- **jeder** masculino nominativo → verbo singular.
+
+## Ojo
+- **Rechte** = derechos o permisos.
+- **Adminrechte** = permisos de administrador.
+
+@ Sicherheit hat höchste Priorität.
+**Literal:** «Seguridad tiene máxima prioridad.»
+
+## Palabra por palabra
+- **höchste** = máxima.
+
+## Gramática
+- Superlativo de **hoch**: **höchst-**.
+- Superlativo sin artículo en expresión fija: **höchste Priorität**.
+
+## Ojo
+- Sin artículos, frase hecha.
+- **oberste Priorität** también.
+
+@ Die Sicherheit der Daten ist wichtig.
+**Literal:** «La seguridad de los datos es importante.»
+
+## Palabra por palabra
+- **der Daten** = de los datos.
+
+## Gramática
+- Genitivo plural.
+- Genitivo plural **der Daten**.
+
+## Ojo
+- **Datenschutz** = protección de datos (privacidad).
+- **Datenschutz** = protección de datos (DSGVO).
+
+@ Die Aktualisierung dauert zehn Minuten.
+**Literal:** «La actualización dura diez minutos.»
+
+## Palabra por palabra
+- **die Aktualisierung** = la actualización.
+
+## Gramática
+- **aktualisieren** → **-ung**.
+- **aktualisieren** → **die Aktualisierung**.
+
+## Ojo
+- También **das Update**.
+- En la pantalla: **Bitte schalten Sie das Gerät nicht aus.**
+
+@ Nach der Aktualisierung läuft alles schneller.
+**Literal:** «Después de la actualización corre todo más rápido.»
+
+## Palabra por palabra
+- **schneller** = más rápido.
+
+## Gramática
+- Inversión: **läuft alles**.
+- **Nach der …** en posición 1 → **läuft alles**.
+
+## Ojo
+- **alles** singular.
+- **Update** se usa igual.
+
+@ Welche Version benutzt du?
+**Literal:** «¿Cuál versión usas tú?»
+
+## Palabra por palabra
+- **die Version** = la versión.
+
+## Gramática
+- **welche** acusativo femenino.
+- **die Version** se pronuncia «ver-SIÓN», con **v** como **w**.
+
+## Ojo
+- Se pronuncia «versión» con v = «v» suave.
+- **die neueste Version** = la versión más reciente.
+
+@ Die neue Version kommt nächste Woche.
+**Literal:** «La nueva versión viene próxima semana.»
+
+## Palabra por palabra
+- **nächste Woche** = la próxima semana.
+
+## Gramática
+- Tiempo en acusativo sin preposición.
+- **nächste Woche** acusativo de tiempo sin preposición.
+
+## Ojo
+- «Sale» → **kommt** (heraus).
+- **erscheinen** = salir (una versión o un libro).
+
+@ Ich bekomme eine Fehlermeldung.
+**Literal:** «Yo recibo un mensaje de error.»
+
+## Palabra por palabra
+- **die Fehlermeldung** = el mensaje de error.
+
+## Gramática
+- Acusativo femenino **eine**.
+- **bekommen** = recibir.
+
+## Ojo
+- «Me aparece» → **Ich bekomme**.
+- **Fehler** + **Meldung** (aviso).
+
+@ Was steht in der Fehlermeldung?
+**Literal:** «¿Qué está en el mensaje de error?»
+
+## Palabra por palabra
+- **stehen** = estar escrito.
+
+## Gramática
+- **in** + dativo.
+- **stehen** = decir (un texto): **Was steht im Brief?**
+
+## Ojo
+- «¿Qué dice?» = **Was steht da?**
+- **Da steht, dass …** = ahí dice que…
+
+@ Der Speicher ist voll.
+**Literal:** «La memoria está llena.»
+
+## Palabra por palabra
+- **der Speicher** = la memoria, almacenamiento.
+
+## Gramática
+- Masculino.
+- **der Speicher** masculino (también «desván»).
+
+## Ojo
+- **Speicher** también = desván.
+- **Speicherplatz** = espacio de almacenamiento.
+
+@ Mein Handy hat zu wenig Speicher.
+**Literal:** «Mi celular tiene demasiado poca memoria.»
+
+## Palabra por palabra
+- **zu wenig** = muy poco.
+
+## Gramática
+- Sin artículo, incontable.
+- **zu wenig** + singular; **zu wenige** + plural.
+
+## Ojo
+- **zu wenig** ≠ *zu klein*.
+- **das Handy** = el celular (palabra solo alemana).
+
+@ Die Daten liegen in der Cloud.
+**Literal:** «Los datos yacen en la nube.»
+
+## Palabra por palabra
+- **die Cloud** = la nube (informática).
+
+## Gramática
+- Femenino.
+- **die Cloud** femenino.
+
+## Ojo
+- Se usa el inglés; **die Wolke** es la nube del cielo.
+- **hochladen** = subir a la nube.
+
+@ Ich speichere meine Fotos in der Cloud.
+**Literal:** «Yo guardo mis fotos en la nube.»
+
+## Palabra por palabra
+- **speichere** = guardo.
+
+## Gramática
+- **in** + dativo (dónde quedan).
+- **speichern** en 1.ª persona: **speichere**.
+
+## Ojo
+- Aunque hay movimiento, se usa dativo porque importa dónde se guarda.
+- **sichern** = hacer un respaldo.
+
+@ Die Tastatur hat ein deutsches Layout.
+**Literal:** «El teclado tiene una alemana distribución.»
+
+## Palabra por palabra
+- **die Tastatur** = el teclado.
+
+## Gramática
+- Acusativo neutro **ein deutsches**.
+- **ein deutsches** acusativo neutro.
+
+## Ojo
+- **Tastatur** femenino.
+- El layout alemán se llama **QWERTZ**.
+
+@ Auf der deutschen Tastatur sind Y und Z vertauscht.
+**Literal:** «En el alemán teclado son Y y Z intercambiadas.»
+
+## Palabra por palabra
+- **vertauscht** = intercambiadas.
+
+## Gramática
+- **auf** + dativo; adjetivo **-en**.
+- **vertauscht** = participio de **vertauschen** como adjetivo.
+
+## Ojo
+- Teclado QWERTZ; también tiene teclas ä, ö, ü, ß.
+- También tiene teclas propias para **ä, ö, ü, ß**.
+
+@ Mein Bildschirm ist zu klein.
+**Literal:** «Mi pantalla es demasiado pequeña.»
+
+## Palabra por palabra
+- **der Bildschirm** = la pantalla.
+
+## Gramática
+- Masculino (por **Schirm**).
+- **der Bildschirm** = **Bild** + **Schirm**.
+
+## Ojo
+- Español femenino, alemán masculino.
+- **der Monitor** también se usa.
+
+@ Ich arbeite mit zwei Bildschirmen.
+**Literal:** «Yo trabajo con dos pantallas.»
+
+## Palabra por palabra
+- **Bildschirmen** = pantallas (dativo plural).
+
+## Gramática
+- **mit** + dativo plural: se añade **-n**.
+- **mit** + dativo plural: **Bildschirmen** (**-n** extra).
+
+## Ojo
+- Dativo plural siempre termina en **-n**.
+- **Dual-Monitor** se usa igual.
+
+@ Die Maus funktioniert nicht.
+**Literal:** «El mouse funciona no.»
+
+## Palabra por palabra
+- **die Maus** = el mouse, el ratón.
+
+## Gramática
+- Femenino.
+- **die Maus**, plural **Mäuse** (también el animal).
+- **funktionieren** en Perfekt: **hat funktioniert** (sin **ge-**).
+
+## Ojo
+- Plural: **Mäuse**.
+- **funktionieren** regular.
+
+@ Ich brauche eine neue Maus.
+**Literal:** «Yo necesito un nuevo mouse.»
+
+## Palabra por palabra
+- **eine neue** = uno nuevo.
+
+## Gramática
+- Acusativo femenino.
+- **eine neue** acusativo femenino.
+- **brauchen** + acusativo; negación con **keine**: **Ich brauche keine neue Maus.**
+
+## Ojo
+- Igual patrón.
+- **kabellos** = inalámbrico.
+
+@ Der Drucker hat kein Papier.
+**Literal:** «La impresora tiene ningún papel.»
+
+## Palabra por palabra
+- **der Drucker** = la impresora.
+
+## Gramática
+- **kein** neutro acusativo.
+- **kein** acusativo neutro.
+
+## Ojo
+- **Drucker** masculino (español femenino).
+- **Papierstau** = atasco de papel.
+
+@ Der Drucker druckt nur schwarz-weiß.
+**Literal:** «La impresora imprime solo negro-blanco.»
+
+## Palabra por palabra
+- **drucken** = imprimir.
+
+## Gramática
+- Adjetivos compuestos con guion.
+- **drucken** (imprimir) vs. **drücken** (presionar).
+
+## Ojo
+- Orden inverso al español: **schwarz-weiß**.
+- **farbig / in Farbe** = a color.
+
+@ Das Projekt endet im Dezember.
+**Literal:** «El proyecto termina en diciembre.»
+
+## Palabra por palabra
+- **enden** = terminar.
+
+## Gramática
+- **im** + mes.
+- **im** + mes: **im Januar, im Dezember**.
+
+## Ojo
+- **enden** (terminar algo por sí) vs. **beenden** (terminar algo).
+- **Ende Dezember** = a fines de diciembre (sin preposición).
+
+@ Wer leitet das Projekt?
+**Literal:** «¿Quién dirige el proyecto?»
+
+## Palabra por palabra
+- **leiten** = dirigir.
+
+## Gramática
+- **wer** sujeto.
+- **wer** es sujeto → nominativo.
+
+## Ojo
+- **der Projektleiter** = jefe de proyecto.
+- **die Projektleitung** = la jefatura del proyecto.
+
+@ Vergiss nicht zu speichern!
+**Literal:** «¡Olvida no guardar!»
+
+## Palabra por palabra
+- **zu speichern** = guardar.
+
+## Gramática
+- **vergessen** + **zu** + infinitivo.
+- Imperativo **Vergiss!** (de **vergessen**, cambio e→i).
+
+## Ojo
+- Aquí **nicht** va antes de la frase con **zu**.
+- Igual: **Vergiss nicht, mich anzurufen!**
+
+@ Ich habe die Datei nicht gespeichert.
+**Literal:** «Yo he el archivo no guardado.»
+
+## Palabra por palabra
+- **gespeichert** = guardado.
+
+## Gramática
+- **nicht** antes del participio.
+- **speichern** es regular: **speicherte, gespeichert**.
+
+## Ojo
+- Perfekt regular.
+- **Alles weg!** = ¡se perdió todo!
+
+@ Lade die neue Version herunter.
+**Literal:** «Carga la nueva versión hacia abajo.»
+
+## Palabra por palabra
+- **herunterladen** = descargar.
+
+## Gramática
+- Separable: **Lade … herunter**.
+- **herunterladen** separable; **lade** = imperativo de **laden**.
+
+## Ojo
+- Coloquial: **runterladen**.
+
+@ Kann ich das Dokument herunterladen?
+**Literal:** «¿Puedo yo el documento descargar?»
+
+## Palabra por palabra
+- **das Dokument** = el documento.
+
+## Gramática
+- Infinitivo separable junto al final.
+- Modal + infinitivo separable unido.
+
+## Ojo
+- Igual patrón.
+- **der Download** se usa igual.
+
+@ Ich lade das Dokument hoch.
+**Literal:** «Yo cargo el documento hacia arriba.»
+
+## Palabra por palabra
+- **hochladen** = subir.
+
+## Gramática
+- Separable.
+- **hochladen** separable.
+- **laden** cambia en du/er: du **lädst**, er **lädt** … **hoch**.
+
+## Ojo
+- **hoch** (arriba) vs. **herunter** (abajo).
+- **der Upload**.
+
+@ Bitte lade deine Fotos bis Freitag hoch.
+**Literal:** «Por favor sube tus fotos hasta viernes.»
+
+## Palabra por palabra
+- **bis Freitag** = antes del viernes (plazo).
+
+## Gramática
+- **bis** + día sin artículo.
+- **bis** + día = plazo.
+
+## Ojo
+- **bis** = hasta/para (plazo).
+- **spätestens Freitag** = a más tardar el viernes.
+
+@ Wir installieren das Update heute Abend.
+**Literal:** «Nosotros instalamos la actualización hoy noche.»
+
+## Palabra por palabra
+- **installieren** = instalar.
+
+## Gramática
+- Presente con valor futuro.
+- **heute Abend** = esta noche (hasta las 22 h aprox.).
+
+## Ojo
+- **das Update** neutro.
+- **heute Nacht** = de madrugada.
+
+@ Ich muss das Programm neu installieren.
+**Literal:** «Yo debo el programa de nuevo instalar.»
+
+## Palabra por palabra
+- **neu installieren** = reinstalar.
+
+## Gramática
+- Modal + infinitivo.
+- **neu** + verbo = de nuevo.
+
+## Ojo
+- **neu** + verbo = re-.
+- **deinstallieren** = desinstalar.
+
+@ Melde dich mit deiner E-Mail an.
+**Literal:** «Registra te con tu correo.»
+
+## Palabra por palabra
+- **sich anmelden** = iniciar sesión.
+
+## Gramática
+- Imperativo reflexivo separable.
+- **mit** + dativo femenino **deiner**.
+- Imperativo reflexivo: **Melde dich … an.**
+
+## Ojo
+- Botón: **Anmelden**.
+- **sich registrieren** = crear la cuenta.
+
+@ Ich kann mich nicht anmelden.
+**Literal:** «Yo puedo me no registrar.»
+
+## Palabra por palabra
+- **anmelden** = iniciar sesión.
+
+## Gramática
+- Orden: modal – reflexivo – nicht – infinitivo.
+- **mich** = reflexivo de 1.ª persona.
+
+## Ojo
+- Frase típica de soporte.
+- **sich einloggen** es más coloquial.
+
+@ Ich programmiere seit zehn Jahren.
+**Literal:** «Yo programo desde diez años.»
+
+## Palabra por palabra
+- **programmieren** = programar.
+
+## Gramática
+- **seit** + dativo + presente.
+- **seit** + presente: la acción sigue.
+
+## Ojo
+- Igual patrón con **seit**.
+- **der Programmierer / die Programmiererin**.
+
+@ Sie programmiert Apps für Banken.
+**Literal:** «Ella programa apps para bancos.»
+
+## Palabra por palabra
+- **Banken** = bancos.
+
+## Gramática
+- Plural sin artículo.
+- **programmieren** es regular en **-ieren**: el Perfekt no lleva **ge-**: **hat programmiert**.
+
+## Ojo
+- **Banken** (entidades) vs. **Bänke** (asientos).
+- **die Bank** (banco de dinero) tiene plural **Banken**; **die Bank** (banca para sentarse) tiene plural **Bänke**.
+
+@ Der Computer ist abgestürzt.
+**Literal:** «La computadora es caída.»
+
+## Palabra por palabra
+- **abgestürzt** = colgado.
+
+## Gramática
+- **abstürzen** → Perfekt con **sein**.
+- **abstürzen** forma el Perfekt con **sein** porque es un cambio de estado: **ist abgestürzt**.
+
+## Ojo
+- **der Computer** masculino.
+- **Der Rechner hängt.** = el computador está pegado (no responde).

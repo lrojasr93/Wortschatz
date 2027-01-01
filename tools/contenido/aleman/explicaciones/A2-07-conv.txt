@@ -1,0 +1,307 @@
+@ Guten Tag, ich brauche einen Termin. Ich bin krank.
+**Literal:** «Buen día, yo necesito una cita. Yo estoy enfermo.»
+
+## Palabra por palabra
+- **der Termin** = la cita, la hora agendada. **krank** = enfermo.
+
+## Gramática
+- **brauchen** + acusativo masculino: **einen Termin**.
+- **krank sein**: adjetivo sin terminación.
+
+## Ojo
+- «Cita» médica = **Termin**, nunca *Date* (eso es romántico).
+- Para explicar la causa puedes unir: **…, weil ich krank bin** (verbo al final).
+
+@ Ich habe Kopfschmerzen und Fieber.
+**Literal:** «Yo tengo dolores de cabeza y fiebre.»
+
+## Palabra por palabra
+- **die Kopfschmerzen** = el dolor de cabeza. **das Fieber** = la fiebre.
+
+## Gramática
+- Síntomas con **haben** y sin artículo.
+- **Schmerzen** en plural.
+
+## Ojo
+- Otros: **Husten** (tos), **Schnupfen** (resfrío), **Bauchschmerzen**.
+
+@ Seit gestern Abend.
+**Literal:** «Desde ayer tarde-noche.»
+
+## Palabra por palabra
+- **seit** = desde. **gestern Abend** = ayer en la noche.
+
+## Gramática
+- Respuesta corta a **Seit wann…?** sin verbo.
+- **gestern Abend**, **heute Morgen**, **morgen früh**: combinaciones fijas; **Abend** con mayúscula.
+
+## Ojo
+- «Mañana en la mañana» = **morgen früh** (no *morgen Morgen*).
+
+@ Ja, das passt. Ich komme um 15 Uhr. Vielen Dank!
+**Literal:** «Sí, eso calza. Yo vengo a las 15 horas. ¡Muchas gracias!»
+
+## Palabra por palabra
+- **das passt** = me acomoda. **um 15 Uhr** = a las 15.
+
+## Gramática
+- **passen** = convenir (horario); también **Das passt mir** (dativo).
+- **um** + hora.
+
+## Ojo
+- En Alemania se usa mucho el formato de 24 h: **15 Uhr** = «fünfzehn Uhr».
+
+@ Entschuldigung, wie komme ich zum Bahnhof?
+**Literal:** «Disculpa, ¿cómo llego yo a la estación?»
+
+## Palabra por palabra
+- **wie komme ich** = cómo llego. **zum Bahnhof** = a la estación.
+
+## Gramática
+- **kommen zu** + dativo para llegar a un lugar: **zum** (zu dem) **Bahnhof**.
+
+## Ojo
+- Fórmula clave para pedir direcciones: **Wie komme ich zu/zum/zur…?**
+
+@ Ist das weit von hier?
+**Literal:** «¿Es eso lejos de aquí?»
+
+## Palabra por palabra
+- **weit** = lejos. **von hier** = de aquí.
+
+## Gramática
+- Pregunta sí/no con **sein**.
+- **von** + dativo.
+
+## Ojo
+- Cerca: **in der Nähe** o **nah**.
+
+@ Gibt es auch einen Bus?
+**Literal:** «¿Hay también un bus?»
+
+## Palabra por palabra
+- **gibt es** = hay. **auch** = también.
+
+## Gramática
+- **es gibt** + acusativo masculino: **einen Bus**.
+- Pregunta: **Gibt es…?**
+
+## Ojo
+- *Gibt es ein Bus?* es un error típico: va en acusativo.
+
+@ Vielen Dank! Ich gehe zu Fuß.
+**Literal:** «¡Muchas gracias! Yo voy a pie.»
+
+## Palabra por palabra
+- **zu Fuß gehen** = ir caminando.
+
+## Gramática
+- Expresión fija **zu Fuß** (sin artículo).
+- Presente con valor futuro.
+
+## Ojo
+- Con vehículo usa **fahren**: **Ich fahre mit dem Bus.**
+
+@ Am Samstag habe ich Freunde besucht.
+**Literal:** «El sábado he yo amigos visitado.»
+
+## Palabra por palabra
+- **besucht** = visitado (de **besuchen**).
+
+## Gramática
+- Perfekt: **habe** (posición 2) + participio al final.
+- **besuchen** es inseparable (**be-**), así que el participio no lleva **ge-**: **besucht**.
+
+## Ojo
+- «Unos amigos» = **Freunde** sin artículo.
+
+@ Am Sonntag bin ich im Park spazieren gegangen.
+**Literal:** «El domingo soy yo en el parque a pasear ido.»
+
+## Palabra por palabra
+- **spazieren gegangen** = salido a pasear.
+
+## Gramática
+- **gehen** → Perfekt con **sein**: **bin … gegangen**.
+- **spazieren** queda delante del participio.
+
+## Ojo
+- *habe spazieren gegangen* es incorrecto: con **gehen** siempre **sein**.
+
+@ Ich möchte ins Kino gehen.
+**Literal:** «Yo quisiera al cine ir.»
+
+## Palabra por palabra
+- **ins** = in das (a el).
+
+## Gramática
+- **in** + acusativo (dirección): **ins Kino**.
+- Modal + infinitivo final.
+
+## Ojo
+- Estar en el cine: **im Kino** (dativo).
+
+@ Ja, natürlich! Wie wäre es mit Samstagabend?
+**Literal:** «¡Sí, por supuesto! ¿Cómo sería con el sábado en la noche?»
+
+## Palabra por palabra
+- **natürlich** = claro. **Wie wäre es mit…?** = ¿qué tal…?
+
+## Gramática
+- **wäre** = Konjunktiv II de **sein** (sería), para proponer con cortesía.
+- **mit** + dativo; **Samstagabend** una palabra, sin artículo.
+
+## Ojo
+- Fórmula muy útil para proponer: **Wie wäre es mit morgen?**
+
+@ Ja, ich nehme die Suppe und den Fisch.
+**Literal:** «Sí, yo tomo la sopa y el pescado.»
+
+## Palabra por palabra
+- **nehme** = tomo, me sirvo. **der Fisch** = el pescado.
+
+## Gramática
+- **nehmen** + acusativo: **die Suppe** (igual), **den Fisch** (masculino cambia).
+
+## Ojo
+- En restaurante, **Ich nehme…** es la forma más natural de pedir.
+- **Fisch** = pez y pescado.
+
+@ Ich hätte gern ein Mineralwasser mit Kohlensäure.
+**Literal:** «Yo tendría con gusto un agua mineral con ácido carbónico.»
+
+## Palabra por palabra
+- **hätte gern** = quisiera. **die Kohlensäure** = el gas.
+
+## Gramática
+- **hätte** = Konjunktiv II de **haben**: pedido cortés.
+- Acusativo neutro **ein**.
+
+## Ojo
+- Sin gas: **ohne Kohlensäure** o **stilles Wasser**.
+
+@ Es war sehr lecker, aber der Fisch war ein bisschen kalt.
+**Literal:** «Estuvo muy rico, pero el pescado estaba un poco frío.»
+
+## Palabra por palabra
+- **ein bisschen** = un poco. **kalt** = frío.
+
+## Gramática
+- **aber** no cambia el orden: sujeto + verbo.
+- Präteritum **war** dos veces.
+
+## Ojo
+- **ein bisschen** suaviza una queja; muy natural.
+
+@ Ja, wir zahlen getrennt, mit Karte bitte.
+**Literal:** «Sí, nosotros pagamos separado, con tarjeta por favor.»
+
+## Palabra por palabra
+- **getrennt** = por separado. **mit Karte** = con tarjeta.
+
+## Gramática
+- **getrennt** (participio de **trennen**) como adverbio.
+- **mit Karte** sin artículo.
+
+## Ojo
+- Juntos: **zusammen**. El mesero pregunta: **Zusammen oder getrennt?**
+- En muchos lugares alemanes aún se paga **bar** (efectivo).
+
+@ Ich möchte morgen früh nach Köln fahren.
+**Literal:** «Yo quisiera mañana temprano a Colonia viajar.»
+
+## Palabra por palabra
+- **morgen früh** = mañana en la mañana. **nach Köln** = a Colonia.
+
+## Gramática
+- Orden: tiempo (**morgen früh**) antes de lugar (**nach Köln**).
+- **nach** + ciudad sin artículo.
+
+## Ojo
+- **Köln** = Colonia (de ahí «agua de Colonia»).
+
+@ Hin und zurück, bitte.
+**Literal:** «Ida y vuelta, por favor.»
+
+## Palabra por palabra
+- **hin** = hacia allá. **zurück** = de vuelta.
+
+## Gramática
+- Respuesta corta sin verbo.
+
+## Ojo
+- Solo ida: **einfach**. Boleto: **die Fahrkarte**.
+
+@ Gibt es auch einen direkten Zug?
+**Literal:** «¿Hay también un directo tren?»
+
+## Palabra por palabra
+- **direkt** = directo.
+
+## Gramática
+- **es gibt** + acusativo masculino: **einen direkten Zug** (adjetivo -en).
+
+## Ojo
+- «Hacer transbordo» = **umsteigen**.
+
+@ Das ist okay, ich nehme den direkten Zug.
+**Literal:** «Eso está bien, yo tomo el directo tren.»
+
+## Palabra por palabra
+- **den direkten Zug** = el tren directo.
+
+## Gramática
+- Acusativo masculino con **den** → adjetivo **-en**.
+
+## Ojo
+- **nehmen** también = tomar un medio de transporte.
+
+@ Ja, ich suche eine warme Jacke.
+**Literal:** «Sí, yo busco una abrigadora chaqueta.»
+
+## Palabra por palabra
+- **warm** = abrigador. **die Jacke** = la chaqueta.
+
+## Gramática
+- Acusativo femenino **eine** + adjetivo **-e**.
+
+## Ojo
+- **suchen** sin preposición (no *suche für*).
+
+@ Ich habe Größe M.
+**Literal:** «Yo tengo talla M.»
+
+## Palabra por palabra
+- **die Größe** = la talla.
+
+## Gramática
+- **Größe** sin artículo.
+
+## Ojo
+- Se pronuncia la letra M como «em».
+
+@ Kann ich sie anprobieren?
+**Literal:** «¿Puedo yo la probar?»
+
+## Palabra por palabra
+- **anprobieren** = probarse (ropa). **sie** = la (la chaqueta).
+
+## Gramática
+- **sie** retoma **die Jacke** (femenino) → acusativo **sie**.
+- Separable en infinitivo, al final: **anprobieren**.
+
+## Ojo
+- El pronombre sigue el género de la cosa: chaqueta femenina → **sie**; abrigo (**der Mantel**) → **ihn**.
+
+@ Sie passt sehr gut. Ich nehme sie.
+**Literal:** «Ella calza muy bien. Yo la tomo.»
+
+## Palabra por palabra
+- **passt** = queda (de talla). **nehme** = llevo.
+
+## Gramática
+- **sie** (nominativo) y **sie** (acusativo) son iguales en femenino.
+- **passen** + dativo opcional: **Sie passt mir.**
+
+## Ojo
+- **passen** (talla) vs. **stehen** (se ve bien): **Die Farbe steht dir.**

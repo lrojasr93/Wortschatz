@@ -1,0 +1,879 @@
+# Explicaciones A1, parte 1. Formato en merge-explicaciones-de.js
+@ Hallo, wie geht’s?
+**Literal:** «Hola, ¿cómo va (ello)?»
+
+## Palabra por palabra
+- **Hallo** = hola. Informal y neutro, sirve a cualquier hora.
+- **wie** = cómo.
+- **geht’s** = **geht es**, «va ello». Viene del verbo **gehen** (ir).
+
+## Gramática
+- Es una pregunta con palabra interrogativa (W-Frage): **wie** va primero y el verbo conjugado en segundo lugar: **Wie** (1) **geht** (2) **es** (3).
+- **es** es un sujeto vacío, como en **es regnet** (llueve). En español no se dice nada, pero en alemán el verbo siempre necesita sujeto.
+- El apóstrofo junta **geht + es**; es muy común al hablar.
+
+## Ojo
+- Más completo: **Wie geht es dir?** (a un amigo) o **Wie geht es Ihnen?** (formal, con usted).
+- Respuesta típica: **Gut, danke. Und dir?**
+
+@ Hallo, ich bin neu hier.
+**Literal:** «Hola, yo soy nuevo aquí.»
+
+## Palabra por palabra
+- **ich** = yo. **bin** = soy/estoy, del verbo **sein**.
+- **neu** = nuevo/nueva. **hier** = aquí.
+
+## Gramática
+- **sein** es irregular: ich **bin**, du **bist**, er **ist**, wir **sind**, ihr **seid**, sie **sind**.
+- Alemán tiene un solo verbo para «ser» y «estar»: **sein**. «Soy nuevo» y «estoy aquí» usan los dos **bin**.
+- El adjetivo después de **sein** no cambia: **ich bin neu**, **sie ist neu**, **wir sind neu**. No se agrega terminación ni se marca femenino.
+- El sujeto **ich** no se puede omitir como en español («soy nuevo»).
+
+## Ojo
+- **ich** va con minúscula (a diferencia del «I» inglés) salvo al inicio de la frase.
+
+@ Sag mal Hallo zu deiner Oma!
+**Literal:** «¡Di (pues) hola a tu abuela!»
+
+## Palabra por palabra
+- **sag** = di (imperativo de **sagen**, decir, forma «du»).
+- **mal** = partícula que suaviza la orden, como «a ver», «pues». No se traduce.
+- **zu** = a, hacia. **deiner** = tu (dativo femenino). **Oma** = abuela (cariñoso; formal: **Großmutter**).
+
+## Gramática
+- Imperativo con **du**: se toma la forma de du (**du sagst**), se quita **-st** y el pronombre: **Sag!** A veces se agrega -e: **Sage!** (más formal/antiguo).
+- El verbo va en primer lugar, como en toda orden.
+- **zu** siempre exige **dativo**. **die Oma** → dativo **der Oma**, y con posesivo **deiner Oma** (terminación -er del dativo femenino).
+
+## Ojo
+- Forma con usted: **Sagen Sie Ihrer Oma Hallo!**
+
+@ Danke für deine Hilfe.
+**Literal:** «Gracias por tu ayuda.»
+
+## Palabra por palabra
+- **Danke** = gracias. **für** = por/para. **deine** = tu. **Hilfe** = ayuda (**die Hilfe**).
+
+## Gramática
+- **für** siempre exige **acusativo**. Con un sustantivo femenino el acusativo es igual al nominativo: **die Hilfe** → **deine Hilfe**.
+- Si fuera masculino cambiaría: **der Rat** (consejo) → **Danke für deinen Rat**.
+- En alemán todos los sustantivos van con mayúscula: **Hilfe**.
+
+## Ojo
+- «Gracias por» es **danke für**, nunca *danke bei* o *danke von*.
+- Formal: **Danke für Ihre Hilfe.**
+
+@ Danke, das ist sehr nett.
+**Literal:** «Gracias, eso es muy amable.»
+
+## Palabra por palabra
+- **das** = eso/esto (pronombre demostrativo). **ist** = es, de **sein**.
+- **sehr** = muy. **nett** = amable, simpático.
+
+## Gramática
+- **das** aquí no es artículo, sino un pronombre que señala una situación: «eso (que hiciste)».
+- Orden normal: sujeto **das** (1), verbo **ist** (2), resto.
+- El adjetivo después de **sein** no lleva terminación: **das ist nett**, no *nettes*.
+
+## Ojo
+- **nett** es muy frecuente y suave. Para personas: **Sie ist sehr nett** = ella es muy simpática.
+- Variante: **Das ist sehr nett von dir** = muy amable de tu parte.
+
+@ Vielen Dank für das Geschenk!
+**Literal:** «¡Muchas gracias por el regalo!»
+
+## Palabra por palabra
+- **vielen** = muchos (forma del adjetivo **viel**). **Dank** = agradecimiento (**der Dank**).
+- **für** = por. **das Geschenk** = el regalo.
+
+## Gramática
+- **Vielen Dank** es una expresión fija en acusativo: originalmente «(te digo) muchos agradecimientos». Por eso es **vielen** y no *viel*.
+- **für** pide acusativo. **das Geschenk** es neutro, y en neutro el acusativo no cambia: **für das Geschenk**.
+- Con masculino cambiaría el artículo: **für den Kuchen** (por el pastel).
+
+## Ojo
+- También: **Danke schön** o **Danke sehr**. Nunca *Viel Dank*.
+
+@ Ein Kaffee, bitte.
+**Literal:** «Un café, por favor.»
+
+## Palabra por palabra
+- **ein** = un. **Kaffee** = café (**der Kaffee**). **bitte** = por favor.
+
+## Gramática
+- Es una frase sin verbo, típica al pedir algo. Como no hay verbo, se usa el nominativo: **ein Kaffee**.
+- Con verbo, el café pasa a ser complemento directo (acusativo) y el artículo masculino cambia: **Ich möchte einen Kaffee, bitte.** (ein → **einen**).
+- **bitte** puede ir al final o al principio: **Bitte einen Kaffee.** (aquí ya suena a acusativo).
+
+## Ojo
+- En un café es muy normal decir solo **Einen Kaffee, bitte.** con -en, porque se sobreentiende «quisiera». Las dos formas se oyen.
+
+@ Bitte schön, hier ist Ihr Tee.
+**Literal:** «Aquí tiene (con gusto), aquí está su té.»
+
+## Palabra por palabra
+- **Bitte schön** = aquí tiene / de nada (al entregar algo).
+- **hier** = aquí. **ist** = está. **Ihr** = su (de usted). **Tee** = té (**der Tee**).
+
+## Gramática
+- **Ihr** con mayúscula = su (de usted, formal). **ihr** con minúscula = su (de ella) o vosotros.
+- Después de **hier** viene el verbo: **Hier** (1) **ist** (2) **Ihr Tee** (3). El verbo siempre está en segundo lugar, aunque la frase empiece por otra palabra.
+- **der Tee** es sujeto (nominativo), por eso **Ihr** sin terminación.
+
+## Ojo
+- **bitte** tiene tres usos: por favor, de nada (respuesta a danke) y aquí tiene.
+
+@ Kannst du mir bitte helfen?
+**Literal:** «¿Puedes tú a mí por favor ayudar?»
+
+## Palabra por palabra
+- **kannst** = puedes, de **können**. **du** = tú. **mir** = me/a mí (dativo).
+- **bitte** = por favor. **helfen** = ayudar.
+
+## Gramática
+- Pregunta de sí/no: el verbo conjugado va **primero**: **Kannst du…?**
+- Verbo modal (**können**) + infinitivo: el infinitivo **helfen** va al **final** de la frase.
+- **helfen** exige **dativo**: se ayuda «a alguien» → **mir**, **dir**, **ihm**. No se dice *mich helfen*.
+- **können** es irregular: ich **kann**, du **kannst**, er **kann**.
+
+## Ojo
+- Formal: **Können Sie mir bitte helfen?**
+- **bitte** va en medio, después de los pronombres.
+
+@ Entschuldigung, wo ist der Bahnhof?
+**Literal:** «Disculpe, ¿dónde está la estación de tren?»
+
+## Palabra por palabra
+- **Entschuldigung** = disculpe / perdón. **wo** = dónde. **ist** = está.
+- **der Bahnhof** = la estación de tren (de **Bahn**, tren, + **Hof**, patio).
+
+## Gramática
+- W-Frage: **wo** (1), verbo **ist** (2), sujeto **der Bahnhof** (3).
+- **Bahnhof** es masculino porque la última parte de la palabra compuesta es **der Hof**. En los compuestos, el género lo da siempre la última palabra.
+- Para ubicación se usa **sein** (estar): **Wo ist…?**
+
+## Ojo
+- «¿Dónde?» es **wo**, pero «¿adónde?» es **wohin** y «¿de dónde?» es **woher**.
+- Cuidado: **wo** significa dónde, no «quién» (**wer**).
+
+@ Entschuldigung, ist hier noch frei?
+**Literal:** «Disculpe, ¿está aquí todavía libre?»
+
+## Palabra por palabra
+- **ist** = está. **hier** = aquí. **noch** = todavía, aún. **frei** = libre.
+
+## Gramática
+- Pregunta de sí/no: el verbo **ist** va primero.
+- No hay sujeto explícito como «el asiento»: se entiende por el contexto. En alemán coloquial esta frase sin sujeto es totalmente normal (se sobreentiende **es** o **der Platz**).
+- **noch frei** = «todavía libre», es decir, nadie lo ocupó.
+
+## Ojo
+- Versión completa: **Ist dieser Platz noch frei?** (¿Está libre este asiento?)
+- Respuestas: **Ja, bitte!** o **Nein, tut mir leid, hier sitzt schon jemand.**
+
+@ Entschuldigung, das war mein Fehler.
+**Literal:** «Perdón, eso fue mi error.»
+
+## Palabra por palabra
+- **das** = eso. **war** = fue/era, pasado de **sein**. **mein** = mi. **Fehler** = error (**der Fehler**).
+
+## Gramática
+- **war** es el Präteritum de **sein**. Con **sein** se usa casi siempre el Präteritum, también al hablar: ich **war**, du **warst**, er **war**.
+- **mein Fehler**: **der Fehler** es masculino y aquí es nominativo (va con **sein**), por eso **mein** sin terminación.
+- Los sustantivos en **-er** suelen ser masculinos: der Fehler, der Computer, der Lehrer.
+
+## Ojo
+- El plural de **Fehler** es igual: **die Fehler**.
+
+@ Ja, gern.
+**Literal:** «Sí, con gusto.»
+
+## Palabra por palabra
+- **ja** = sí. **gern** (o **gerne**) = con gusto.
+
+## Gramática
+- **gern** es un adverbio, no un verbo. Se usa para aceptar algo y también para decir que algo te gusta hacer: **Ich koche gern** = me gusta cocinar.
+- **gern** y **gerne** significan lo mismo; **gerne** suena un poco más suave.
+
+## Ojo
+- Respuesta típica a **Möchtest du einen Kaffee?** → **Ja, gern!**
+- También se usa como «de nada»: **Danke!** → **Gern!** o **Gern geschehen!**
+
+@ Ja, das stimmt.
+**Literal:** «Sí, eso es correcto.»
+
+## Palabra por palabra
+- **das** = eso. **stimmt** = es correcto, del verbo **stimmen** (ser cierto).
+
+## Gramática
+- **stimmen** es un verbo regular: es **stimmt**. Aquí el sujeto es **das**, por eso la forma de tercera persona.
+- Orden normal: **das** (1), **stimmt** (2).
+
+## Ojo
+- Muy común solo: **Stimmt!** = ¡cierto! ¡es verdad!
+- Negación: **Das stimmt nicht.** = eso no es cierto.
+- Al pagar, **Stimmt so!** significa «quédese con el cambio».
+
+@ Ja, ich komme mit.
+**Literal:** «Sí, yo vengo con (ustedes).»
+
+## Palabra por palabra
+- **ich komme** = vengo. **mit** = con. Juntos forman el verbo **mitkommen** = acompañar, venir también.
+
+## Gramática
+- **mitkommen** es un verbo **separable**: en presente, el prefijo **mit** se separa y va al **final** de la frase: **ich komme mit**.
+- En infinitivo va junto: **Willst du mitkommen?**
+- Es el mismo verbo **kommen** (ich komme, du kommst, er kommt) con un prefijo que cambia el significado.
+
+## Ojo
+- En español «voy contigo», pero en alemán se usa **kommen** (venir), no *gehen*, porque te unes a lo que hace el otro.
+
+@ Nein, danke.
+**Literal:** «No, gracias.»
+
+## Palabra por palabra
+- **nein** = no (respuesta). **danke** = gracias.
+
+## Gramática
+- **nein** se usa solo para responder. Para negar dentro de una frase se usa **nicht** o **kein**: **Ich trinke keinen Kaffee.**
+- La coma entre **Nein** y **danke** es obligatoria, igual que en español.
+
+## Ojo
+- Forma de rechazar algo con educación. Más amable: **Nein, danke, ich bin satt.** (estoy lleno).
+- Si alguien pregunta en negativo y quieres decir «sí», se usa **doch**: **Hast du keinen Hunger?** → **Doch!** (¡Sí tengo!)
+
+@ Nein, das ist nicht mein Koffer.
+**Literal:** «No, eso no es mi maleta.»
+
+## Palabra por palabra
+- **nicht** = no (negación). **mein** = mi. **Koffer** = maleta (**der Koffer**).
+
+## Gramática
+- **nicht** niega la frase; va delante de lo que niega: **nicht mein Koffer**.
+- ¿Por qué no **kein**? **kein** reemplaza a **ein** o a la falta de artículo. Aquí hay un posesivo (**mein**), así que se usa **nicht**.
+  Comparar: **Das ist kein Koffer** (eso no es una maleta) / **Das ist nicht mein Koffer** (no es la mía).
+- **der Koffer** es masculino; con **sein** va en nominativo: **mein** sin terminación.
+
+## Ojo
+- **das** sirve para cualquier género aquí: «eso» señala el objeto, no concuerda con **Koffer**.
+
+@ Nein, heute habe ich keine Zeit.
+**Literal:** «No, hoy tengo yo ningún tiempo.»
+
+## Palabra por palabra
+- **heute** = hoy. **habe** = tengo, de **haben**. **keine** = ningún/ninguna. **Zeit** = tiempo (**die Zeit**).
+
+## Gramática
+- **Inversión**: la frase empieza por **heute**, y el verbo sigue en segundo lugar, así que el sujeto pasa detrás: **Heute** (1) **habe** (2) **ich** (3). No se dice *heute ich habe*.
+- **kein** niega sustantivos sin artículo: **Ich habe Zeit** → **Ich habe keine Zeit**. No se dice *nicht Zeit*.
+- **keine** lleva -e porque **Zeit** es femenino (acusativo femenino = -e).
+
+## Ojo
+- **haben**: ich habe, du **hast**, er **hat**.
+
+@ Guten Morgen, Frau Weber!
+**Literal:** «¡Buena mañana, señora Weber!»
+
+## Palabra por palabra
+- **guten** = buena (forma de **gut**). **Morgen** = mañana (**der Morgen**).
+- **Frau** = señora (y también mujer/esposa). **Weber** = apellido.
+
+## Gramática
+- **Guten Morgen** está en acusativo masculino: viene de «(te deseo) una buena mañana». Por eso **guten** con -en, igual que **Guten Tag** y **Guten Abend**.
+- **Frau** + apellido es la forma formal de dirigirse a una mujer; **Herr** + apellido para un hombre.
+
+## Ojo
+- **Gute Nacht** es diferente: **die Nacht** es femenino, por eso **gute** con -e.
+- **der Morgen** (la mañana) no es lo mismo que **morgen** con minúscula (mañana, el día siguiente).
+
+@ Guten Morgen! Hast du gut geschlafen?
+**Literal:** «¡Buenos días! ¿Has tú bien dormido?»
+
+## Palabra por palabra
+- **hast** = has, de **haben**. **gut** = bien. **geschlafen** = dormido, participio de **schlafen**.
+
+## Gramática
+- Es el **Perfekt**, el pasado que más se usa al hablar: **haben** (conjugado) + participio al **final**: **Hast du … geschlafen?**
+- En pregunta de sí/no, el auxiliar **hast** va primero.
+- **schlafen** es irregular: participio **geschlafen** (ge- + schlaf + -en).
+- **gut** funciona como adverbio (bien) sin cambiar de forma.
+
+## Ojo
+- En español decimos «¿dormiste bien?» (pretérito), pero en alemán hablado se usa el Perfekt, no el Präteritum *schliefst du*.
+
+@ Wir sagen Guten Morgen bis etwa zehn Uhr.
+**Literal:** «Nosotros decimos buenos días hasta aproximadamente diez horas.»
+
+## Palabra por palabra
+- **wir** = nosotros. **sagen** = decimos. **bis** = hasta. **etwa** = aproximadamente, más o menos. **zehn Uhr** = las diez.
+
+## Gramática
+- **sagen** regular: wir **sagen** (igual que el infinitivo).
+- La hora: número + **Uhr**. **Uhr** no lleva plural aquí: **zehn Uhr**, no *zehn Uhren*.
+- **bis** + hora no lleva artículo: **bis zehn Uhr** (no *bis die*).
+- **Guten Morgen** funciona aquí como una cita, un nombre del saludo.
+
+## Ojo
+- Después de las 10–11 se dice **Guten Tag** y desde las 18 aprox. **Guten Abend**.
+
+@ Gute Nacht, schlaf gut.
+**Literal:** «Buena noche, duerme bien.»
+
+## Palabra por palabra
+- **gute** = buena. **Nacht** = noche (**die Nacht**). **schlaf** = duerme (imperativo). **gut** = bien.
+
+## Gramática
+- **Gute Nacht**: **Nacht** es femenino, por eso **gute** con -e (a diferencia de **Guten Morgen**, masculino).
+- **schlaf** es el imperativo de **schlafen** para **du**. Aunque en presente es **du schläfst** (con ä), el imperativo **no** lleva la ä: **Schlaf gut!**
+- El imperativo va primero y sin pronombre.
+
+## Ojo
+- **Gute Nacht** solo se dice al irse a dormir o al despedirse muy tarde. Para saludar en la noche se dice **Guten Abend**.
+
+@ Gute Nacht und träum was Schönes!
+**Literal:** «¡Buena noche y sueña algo bonito!»
+
+## Palabra por palabra
+- **und** = y. **träum** = sueña (imperativo de **träumen**). **was** = algo (coloquial de **etwas**). **Schönes** = (algo) bonito.
+
+## Gramática
+- **träum** es el imperativo con **du**: du träumst → **träum!**
+- **was Schönes** = **etwas Schönes**. Después de **etwas**, **nichts**, **viel**, el adjetivo se escribe con **mayúscula** y lleva **-es**: etwas **Neues**, nichts **Gutes**.
+- **was** como «algo» es coloquial; en la escritura formal se usa **etwas**.
+
+## Ojo
+- Es una despedida cariñosa, para familia y amigos.
+
+@ Ich sage den Kindern Gute Nacht.
+**Literal:** «Yo digo a los niños buena noche.»
+
+## Palabra por palabra
+- **sage** = digo. **den Kindern** = a los niños (dativo plural). **das Kind** = el niño, plural **die Kinder**.
+
+## Gramática
+- **sagen** + a quién (dativo) + qué (acusativo). «A los niños» es dativo.
+- **Dativo plural**: el artículo es **den** y el sustantivo agrega **-n**: die Kinder → **den Kindern**. Esta -n es obligatoria (salvo si el plural ya termina en -n o -s).
+- Orden: el dativo (persona) suele ir antes del acusativo (cosa): **den Kindern** + **Gute Nacht**.
+
+## Ojo
+- No confundas **den** de acusativo masculino (**den Mann**) con **den** de dativo plural (**den Kindern**).
+
+@ Auf Wiedersehen und bis bald!
+**Literal:** «¡Hasta volver a vernos y hasta pronto!»
+
+## Palabra por palabra
+- **auf Wiedersehen** = adiós (formal). **wieder** = otra vez, **sehen** = ver.
+- **bis** = hasta. **bald** = pronto.
+
+## Gramática
+- **Wiedersehen** es el verbo **wiedersehen** convertido en sustantivo (**das Wiedersehen**), por eso va con mayúscula.
+- **bis** + tiempo se usa para despedirse: **bis bald**, **bis morgen**, **bis später**, **bis Montag**.
+
+## Ojo
+- Escribe **wieder** (otra vez) con -ie-. **wider** (sin e) significa «contra». Error frecuente: *Auf Widersehen*.
+- Informal: **Tschüss!**
+
+@ Auf Wiedersehen, Herr Müller!
+**Literal:** «¡Adiós, señor Müller!»
+
+## Palabra por palabra
+- **Herr** = señor. **Müller** = apellido muy común.
+
+## Gramática
+- **Auf Wiedersehen** es la despedida formal, adecuada con alguien a quien tratas de **Sie**.
+- **Herr** + apellido, sin artículo cuando te diriges a la persona. Si hablas de él, se usa artículo: **Der Herr Müller ist nett** (coloquial) o **Herr Müller ist nett**.
+- En dativo y acusativo **Herr** cambia a **Herrn**: **Ich sehe Herrn Müller**.
+
+## Ojo
+- **Herr** se escribe con doble r; **Herrn** en casos distintos del nominativo es un error frecuente de omitir.
+
+@ Am Telefon sagt man „Auf Wiederhören“, nicht „Auf Wiedersehen“.
+**Literal:** «Al teléfono dice uno "hasta volver a oírnos", no "hasta volver a vernos".»
+
+## Palabra por palabra
+- **am** = **an dem**, en el. **Telefon** = teléfono (**das Telefon**).
+- **sagt man** = se dice. **man** = uno, la gente. **hören** = oír.
+
+## Gramática
+- **am Telefon**: **an** + dativo (ubicación). **an dem** se contrae a **am**.
+- Inversión: **Am Telefon** (1) **sagt** (2) **man** (3).
+- **man** es el «se» impersonal del español: **man sagt** = se dice. Siempre con verbo en 3.ª persona singular.
+- **nicht** niega solo una parte: «no (se dice) Auf Wiedersehen».
+
+## Ojo
+- **man** (uno) con una n; **der Mann** (hombre) con dos.
+
+@ Ich verstehe nicht, bitte langsamer.
+**Literal:** «Yo no entiendo, por favor más lento.»
+
+## Palabra por palabra
+- **verstehe** = entiendo, de **verstehen**. **nicht** = no. **langsamer** = más lento, comparativo de **langsam**.
+
+## Gramática
+- **nicht** va al final cuando niega el verbo entero: **Ich verstehe nicht.**
+- Comparativo: adjetivo + **-er**: langsam → **langsamer**, schnell → **schneller**. Igual que «-er» en inglés (slow-er).
+- La segunda parte no tiene verbo: es una petición abreviada de **Bitte sprechen Sie langsamer.**
+
+## Ojo
+- **verstehen** tiene el prefijo inseparable **ver-**; no se separa nunca: ich **verstehe** (no *stehe ver*).
+- Muy útil: **Können Sie das bitte wiederholen?** = ¿Puede repetirlo, por favor?
+
+@ Entschuldigung, ich verstehe nicht.
+**Literal:** «Perdón, yo no entiendo.»
+
+## Palabra por palabra
+- **Entschuldigung** = perdón. **ich verstehe** = yo entiendo. **nicht** = no.
+
+## Gramática
+- **nicht** al final niega toda la acción.
+- **verstehen**: ich verstehe, du verstehst, er versteht. Es irregular en el pasado: verstand, **hat verstanden**.
+- **Entschuldigung** es un sustantivo (**die Entschuldigung**, la disculpa), por eso mayúscula. Viene del verbo **entschuldigen** (disculpar).
+
+## Ojo
+- Si quieres decir qué no entiendes, usa acusativo: **Ich verstehe das Wort nicht.** (**nicht** sigue al final).
+
+@ Ich verstehe nicht, was du meinst.
+**Literal:** «Yo no entiendo, qué tú quieres decir.»
+
+## Palabra por palabra
+- **was** = lo que / qué. **du meinst** = tú quieres decir, del verbo **meinen** (querer decir, opinar).
+
+## Gramática
+- **was du meinst** es una **oración subordinada** (pregunta indirecta). En la subordinada el verbo conjugado va al **final**: was du **meinst**.
+- Antes de la subordinada va siempre **coma**.
+- La principal **Ich verstehe nicht** mantiene el verbo en 2.ª posición.
+
+## Ojo
+- **meinen** ≠ «significar» de una palabra (eso es **bedeuten**): **Was bedeutet das Wort?**
+- Error típico: *was meinst du* dentro de la frase; en subordinada debe ser **was du meinst**.
+
+@ Ich kaufe frisches Brot.
+**Literal:** «Yo compro pan fresco.»
+
+## Palabra por palabra
+- **kaufe** = compro, de **kaufen**. **frisches** = fresco. **Brot** = pan (**das Brot**).
+
+## Gramática
+- **das Brot** es neutro y aquí es complemento directo (acusativo).
+- Sin artículo, el adjetivo lleva la terminación que tendría el artículo: neutro → **-es** (como **das**): **frisches Brot**.
+- Con artículo cambia: **das frische Brot**, **ein frisches Brot**.
+- **kaufen** es regular: ich kaufe, du kaufst, er kauft.
+
+## Ojo
+- Con masculino sería **frischen Käse** (acusativo -en); con femenino **frische Milch**.
+
+@ Das Brot ist noch warm.
+**Literal:** «El pan está todavía caliente.»
+
+## Palabra por palabra
+- **das Brot** = el pan. **ist** = está. **noch** = todavía. **warm** = caliente, tibio.
+
+## Gramática
+- Sujeto **das Brot** (nominativo), verbo **ist** en 2.ª posición.
+- El adjetivo después de **sein** no lleva terminación: **warm**, no *warmes*.
+- **noch** = todavía; su contrario es **schon** (ya) o **nicht mehr** (ya no): **Das Brot ist nicht mehr warm.**
+
+## Ojo
+- **warm** = tibio/caliente agradable. Muy caliente (quema) es **heiß**.
+
+@ Wir essen Brot mit Käse.
+**Literal:** «Nosotros comemos pan con queso.»
+
+## Palabra por palabra
+- **essen** = comemos (wir essen). **mit** = con. **Käse** = queso (**der Käse**).
+
+## Gramática
+- **essen** es irregular solo con du y er: du **isst**, er **isst**. Con **wir** es igual al infinitivo.
+- **mit** exige **dativo**. Aquí **Käse** va sin artículo (queso en general), por eso no se ve el cambio. Con artículo: **mit dem Käse**.
+- **Brot** sin artículo: hablamos de pan en general, como en español.
+
+## Ojo
+- **mit** siempre con dativo: **mit dem Auto**, **mit der Bahn**, **mit den Kindern**.
+
+@ Der Käse schmeckt gut.
+**Literal:** «El queso sabe bien.»
+
+## Palabra por palabra
+- **der Käse** = el queso. **schmeckt** = sabe, de **schmecken**. **gut** = bien.
+
+## Gramática
+- **schmecken** = tener sabor. El sujeto es la comida: **Der Käse schmeckt.**
+- Para decir a quién le gusta se usa dativo: **Der Käse schmeckt mir.** = el queso me gusta (de sabor).
+- **gut** sin terminación, como adverbio.
+
+## Ojo
+- **Käse** es masculino aunque termina en -e (excepción: la mayoría en -e son femeninos).
+- Pregunta típica del mesero: **Schmeckt es Ihnen?** = ¿Le gusta (la comida)?
+
+@ Ich esse gern Käse zum Frühstück.
+**Literal:** «Yo como con gusto queso al desayuno.»
+
+## Palabra por palabra
+- **esse** = como. **gern** = con gusto (me gusta). **zum** = **zu dem**, al/para el. **Frühstück** = desayuno (**das Frühstück**).
+
+## Gramática
+- **verbo + gern** = «me gusta hacer algo»: **Ich esse gern Käse** = me gusta comer queso.
+- **zu** exige dativo: **zu dem Frühstück** → contracción **zum**.
+- **Frühstück** es neutro porque la última parte es **das Stück**. **früh** = temprano.
+
+## Ojo
+- «Me gusta el queso» (sin acción) es **Ich mag Käse**. **gern** va con un verbo.
+- Comidas: **zum Frühstück**, **zum Mittagessen**, **zum Abendessen**.
+
+@ Der Käse kommt aus der Schweiz.
+**Literal:** «El queso viene de la Suiza.»
+
+## Palabra por palabra
+- **kommt** = viene, de **kommen**. **aus** = de (procedencia). **die Schweiz** = Suiza.
+
+## Gramática
+- **aus** exige **dativo**: **die Schweiz** → **aus der Schweiz** (dativo femenino **der**).
+- La mayoría de los países no llevan artículo: **aus Chile**, **aus Deutschland**. Algunos sí: **die Schweiz**, **die Türkei**, **der Iran**, **die USA** (plural).
+
+## Ojo
+- **kommen aus** = venir de, ser de: **Ich komme aus Chile.**
+
+@ Ein Glas Wasser, bitte.
+**Literal:** «Un vaso agua, por favor.»
+
+## Palabra por palabra
+- **ein** = un. **Glas** = vaso (**das Glas**). **Wasser** = agua (**das Wasser**).
+
+## Gramática
+- En alemán, las medidas van **sin «de»**: **ein Glas Wasser** (un vaso de agua), **eine Tasse Kaffee**, **ein Kilo Äpfel**.
+- **das Glas** es neutro, por eso **ein** igual en nominativo y acusativo.
+- Frase sin verbo, típica al pedir.
+
+## Ojo
+- **Wasser** es neutro, aunque en español «el agua» suene masculino.
+- Con gas: **Wasser mit Kohlensäure**; sin gas: **stilles Wasser**.
+
+@ Ich trinke viel Wasser.
+**Literal:** «Yo bebo mucha agua.»
+
+## Palabra por palabra
+- **trinke** = bebo, tomo, de **trinken**. **viel** = mucho/mucha. **Wasser** = agua.
+
+## Gramática
+- **viel** delante de un sustantivo incontable en singular no cambia: **viel Wasser**, **viel Zeit**, **viel Geld**.
+- Con sustantivos contables en plural se usa **viele**: **viele Äpfel**.
+- **trinken** es regular en presente: ich trinke, du trinkst, er trinkt.
+
+## Ojo
+- En Chile decimos «tomar» agua; en alemán es **trinken**. **nehmen** (tomar) se usa para pedir: **Ich nehme ein Wasser.**
+
+@ Das Wasser im See ist sauber.
+**Literal:** «El agua en el lago es limpia.»
+
+## Palabra por palabra
+- **im** = **in dem**, en el. **See** = lago (**der See**). **sauber** = limpio.
+
+## Gramática
+- El sujeto es **Das Wasser im See** (todo el grupo ocupa la posición 1), y el verbo **ist** va en la 2.
+- **in** + dativo para ubicación (¿dónde?): **in dem See** → **im See**.
+- **sauber** sin terminación después de **sein**.
+
+## Ojo
+- **der See** = lago; **die See** = el mar (poético). El mar normal es **das Meer**.
+- **sauber** (limpio) es lo contrario de **schmutzig** (sucio).
+
+@ Ich esse einen Apfel.
+**Literal:** «Yo como una manzana.»
+
+## Palabra por palabra
+- **esse** = como. **einen** = un (acusativo masculino). **Apfel** = manzana (**der Apfel**).
+
+## Gramática
+- **der Apfel** es **masculino** (en español es femenino: cuidado).
+- Es complemento directo → **acusativo**. En acusativo, solo el masculino cambia: **ein** → **einen**.
+- Neutro y femenino no cambian: **ein Ei**, **eine Banane**.
+
+## Ojo
+- Plural con umlaut: **die Äpfel**.
+- Error muy común: *Ich esse ein Apfel*. Con masculino siempre **einen**.
+
+@ Der Apfel ist rot und süß.
+**Literal:** «La manzana es roja y dulce.»
+
+## Palabra por palabra
+- **rot** = rojo/roja. **und** = y. **süß** = dulce.
+
+## Gramática
+- Aquí **der Apfel** es **sujeto** (nominativo), por eso **der**, no *den*.
+- Después de **sein** los adjetivos no llevan terminación ni concuerdan: **rot**, **süß** (no *rote*, *süße*).
+- Solo cuando el adjetivo va delante del sustantivo lleva terminación: **ein roter Apfel**.
+
+## Ojo
+- **süß** se escribe con ß (después de vocal larga). También significa «tierno, lindo»: **Das Baby ist süß.**
+
+@ Möchtest du einen Apfel?
+**Literal:** «¿Quisieras tú una manzana?»
+
+## Palabra por palabra
+- **möchtest** = quisieras/quieres, de **möchten**. **einen Apfel** = una manzana (acusativo).
+
+## Gramática
+- **möchten** es la forma amable de «querer»: ich **möchte**, du **möchtest**, er **möchte** (¡sin -t en er!).
+- Pregunta de sí/no: verbo primero.
+- **möchten** + sustantivo en acusativo: **einen Apfel** (masculino → einen).
+
+## Ojo
+- **möchten** es más educado que **wollen** (**Willst du einen Apfel?** suena más directo).
+- Respuesta: **Ja, gern!** o **Nein, danke.**
+
+@ Trinkst du Milch?
+**Literal:** «¿Bebes tú leche?»
+
+## Palabra por palabra
+- **trinkst** = bebes, tomas. **du** = tú. **Milch** = leche (**die Milch**).
+
+## Gramática
+- Pregunta de sí/no: el verbo conjugado va primero y luego el sujeto: **Trinkst du…?**
+- Terminación de **du**: **-st**: trink**st**, komm**st**, lern**st**.
+- **Milch** sin artículo porque hablamos de leche en general.
+
+## Ojo
+- Negación: **Nein, ich trinke keine Milch.** (kein para sustantivos sin artículo).
+
+@ Die Milch ist im Kühlschrank.
+**Literal:** «La leche está en el refrigerador.»
+
+## Palabra por palabra
+- **die Milch** = la leche. **im** = en el. **Kühlschrank** = refrigerador (**der Kühlschrank**).
+
+## Gramática
+- **im** = **in dem**: **in** + dativo porque indica dónde está (ubicación, sin movimiento).
+- Con movimiento se usa acusativo: **Ich stelle die Milch in den Kühlschrank.** (la pongo en el refrigerador).
+- **Kühlschrank** = **kühl** (frío) + **der Schrank** (armario), por eso masculino.
+
+## Ojo
+- Pregunta clave: ¿**wo**? (dónde) → dativo; ¿**wohin**? (adónde) → acusativo.
+
+@ Ich trinke Kaffee mit Milch.
+**Literal:** «Yo bebo café con leche.»
+
+## Palabra por palabra
+- **trinke** = tomo. **Kaffee** = café. **mit** = con. **Milch** = leche.
+
+## Gramática
+- **mit** + dativo. Sin artículo no se nota, pero con artículo sería **mit der Milch**.
+- Sustantivos sin artículo porque se habla en general.
+- Orden básico: sujeto (1), verbo (2), complementos.
+
+## Ojo
+- «Café con leche» tal cual: **Kaffee mit Milch**. Sin leche: **schwarzer Kaffee** o **Kaffee ohne Milch**.
+- **ohne** (sin) pide acusativo.
+
+@ Ich trinke jeden Morgen Kaffee.
+**Literal:** «Yo bebo cada mañana café.»
+
+## Palabra por palabra
+- **jeden** = cada (acusativo masculino de **jeder**). **Morgen** = mañana (**der Morgen**).
+
+## Gramática
+- Expresiones de tiempo sin preposición van en **acusativo**: **jeden Morgen**, **jeden Tag**, **jede Woche**, **jedes Jahr**.
+- **der Morgen** es masculino → acusativo **jeden**.
+- Orden: tiempo antes que el objeto: **jeden Morgen** + **Kaffee**. En alemán, la regla general es «cuándo» antes de «qué».
+
+## Ojo
+- También puede empezar la frase: **Jeden Morgen trinke ich Kaffee.** (verbo en 2.ª posición, sujeto detrás).
+
+@ Der Kaffee ist zu stark.
+**Literal:** «El café es demasiado fuerte.»
+
+## Palabra por palabra
+- **zu** = demasiado (delante de adjetivo). **stark** = fuerte, cargado.
+
+## Gramática
+- **zu** + adjetivo = demasiado: **zu heiß**, **zu teuer**, **zu stark**.
+- No confundir con la preposición **zu** (a, hacia): **Ich gehe zu Anna.**
+- Adjetivo sin terminación después de **sein**.
+
+## Ojo
+- Lo contrario: **Der Kaffee ist zu schwach** (aguado, muy suave).
+- **sehr** = muy (positivo o neutro); **zu** = demasiado (problema).
+
+@ Wollen wir einen Kaffee trinken?
+**Literal:** «¿Queremos nosotros un café beber?»
+
+## Palabra por palabra
+- **wollen** = queremos. **wir** = nosotros. **einen Kaffee** = un café (acusativo). **trinken** = beber.
+
+## Gramática
+- **Wollen wir…?** es una forma típica de **proponer** algo, como «¿vamos a…?» o «¿tomamos…?».
+- Modal (**wollen**) conjugado primero, infinitivo (**trinken**) al final.
+- **der Kaffee** → acusativo **einen Kaffee**.
+
+## Ojo
+- Alternativas: **Sollen wir einen Kaffee trinken?** o **Lass uns einen Kaffee trinken!**
+- **wollen**: ich **will**, du **willst**, er **will**, wir **wollen**.
+
+@ Er isst kein Fleisch.
+**Literal:** «Él come ninguna carne.»
+
+## Palabra por palabra
+- **er** = él. **isst** = come, de **essen**. **kein** = ningún. **Fleisch** = carne (**das Fleisch**).
+
+## Gramática
+- **essen** cambia la vocal: du **isst**, er **isst** (e → i).
+- **kein** niega sustantivos sin artículo: **Er isst Fleisch** → **Er isst kein Fleisch**. No se dice *nicht Fleisch*.
+- **das Fleisch** es neutro → acusativo **kein** (sin terminación).
+
+## Ojo
+- **isst** (come) se escribe con doble s; **ist** (es) con una.
+- Vegetariano: **Er ist Vegetarier.**
+
+@ Das Fleisch ist zu salzig.
+**Literal:** «La carne es demasiado salada.»
+
+## Palabra por palabra
+- **das Fleisch** = la carne. **zu** = demasiado. **salzig** = salado (de **das Salz**, sal).
+
+## Gramática
+- **das Fleisch** es neutro (en español femenino).
+- **zu** + adjetivo = demasiado.
+- Muchos adjetivos se forman con sustantivo + **-ig**: Salz → **salzig**, Sonne → **sonnig**, Wind → **windig**.
+
+## Ojo
+- Queja típica en un restaurante; suena más amable: **Das Fleisch ist leider etwas zu salzig.**
+
+@ Isst du gern Fleisch?
+**Literal:** «¿Comes tú con gusto carne?»
+
+## Palabra por palabra
+- **isst** = comes. **gern** = con gusto. **Fleisch** = carne.
+
+## Gramática
+- **du isst**: con **du** la terminación sería -st, pero como la raíz termina en -ss, solo se agrega -t: **isst**.
+- **gern** + verbo = gustar hacer algo: **Isst du gern Fleisch?** = ¿Te gusta comer carne?
+- Pregunta de sí/no: verbo primero.
+
+## Ojo
+- Respuestas: **Ja, sehr gern.** / **Nein, nicht so gern.** / **Nein, ich esse kein Fleisch.**
+
+@ Der Fisch ist frisch.
+**Literal:** «El pescado está fresco.»
+
+## Palabra por palabra
+- **der Fisch** = el pescado / el pez. **frisch** = fresco.
+
+## Gramática
+- **Fisch** es masculino. Sujeto en nominativo con **der**.
+- Adjetivo después de **sein** sin terminación.
+- Alemán no distingue «pez» y «pescado»: los dos son **der Fisch**.
+
+## Ojo
+- Se escribe con **sch**, como «sh» inglés: F-i-**sch**. Plural: **die Fische**.
+
+@ Heute essen wir Fisch.
+**Literal:** «Hoy comemos nosotros pescado.»
+
+## Palabra por palabra
+- **heute** = hoy. **essen** = comemos. **wir** = nosotros. **Fisch** = pescado.
+
+## Gramática
+- **Inversión**: empieza con **heute**, el verbo queda en 2.ª posición y el sujeto **wir** va detrás: **Heute essen wir**.
+- Esto es la regla V2: el verbo conjugado siempre es el **segundo elemento**, no importa qué vaya primero.
+
+## Ojo
+- Error típico de hispanohablantes: *Heute wir essen Fisch*. Correcto: **Heute essen wir Fisch.**
+- También correcto: **Wir essen heute Fisch.**
+
+@ Der Fisch schwimmt im Wasser.
+**Literal:** «El pez nada en el agua.»
+
+## Palabra por palabra
+- **schwimmt** = nada, de **schwimmen**. **im** = en el. **Wasser** = agua.
+
+## Gramática
+- **im Wasser** = **in dem Wasser**: **in** + dativo (ubicación). **das Wasser** → dativo **dem** → contracción **im**.
+- **schwimmen**: er **schwimmt** (doble m). Perfekt: **ist geschwommen**.
+
+## Ojo
+- Aquí **Fisch** es el animal (pez). Alemán usa la misma palabra para pez y pescado.
+
+@ Ich mag Kartoffeln.
+**Literal:** «A mí me gustan papas.»
+
+## Palabra por palabra
+- **mag** = me gusta, de **mögen**. **Kartoffeln** = papas (plural de **die Kartoffel**).
+
+## Gramática
+- **mögen** + sustantivo = gustar algo: **Ich mag Kartoffeln.** La persona que gusta es el sujeto (al revés del español).
+- **mögen** es irregular: ich **mag**, du **magst**, er **mag**.
+- Plural femenino en -el → **-n**: Kartoffel → **Kartoffeln**.
+
+## Ojo
+- «Me gustan» es plural en español, pero en alemán el verbo concuerda con **ich**: **mag**, no *mögen*.
+
+@ Die Kartoffeln sind noch hart.
+**Literal:** «Las papas están todavía duras.»
+
+## Palabra por palabra
+- **die Kartoffeln** = las papas. **sind** = están. **noch** = todavía. **hart** = duro.
+
+## Gramática
+- Sujeto plural → **sind** (de **sein**).
+- En plural, el artículo es **die** para todos los géneros.
+- **hart** sin terminación después de **sein**.
+
+## Ojo
+- Lo contrario: **weich** (blando). **Die Kartoffeln sind schon weich.** = ya están blandas.
+
+@ Ich koche Kartoffeln mit Salz.
+**Literal:** «Yo cocino papas con sal.»
+
+## Palabra por palabra
+- **koche** = cocino / cuezo, de **kochen**. **mit** = con. **Salz** = sal (**das Salz**).
+
+## Gramática
+- **kochen** significa cocinar y también hervir/cocer: **Wasser kochen** = hervir agua.
+- **mit** + dativo; **Salz** sin artículo (sal en general).
+- **das Salz** es neutro (en español femenino).
+
+## Ojo
+- **kochen** regular: ich koche, du kochst, er kocht. Perfekt: **hat gekocht**.
+
+@ Ich möchte ein Ei.
+**Literal:** «Yo quisiera un huevo.»
+
+## Palabra por palabra
+- **möchte** = quisiera. **ein** = un. **Ei** = huevo (**das Ei**).
+
+## Gramática
+- **das Ei** es neutro → en acusativo no cambia: **ein Ei**.
+- **ich möchte** es la forma educada de pedir.
+- La palabra **Ei** se pronuncia «ai».
+
+## Ojo
+- Plural irregular: **die Eier**.
+- Pedir un huevo frito: **ein Spiegelei**; huevos revueltos: **Rührei**.
+
+@ Das Ei ist hart gekocht.
+**Literal:** «El huevo está duro cocido.»
+
+## Palabra por palabra
+- **hart** = duro. **gekocht** = cocido, participio de **kochen**.
+
+## Gramática
+- **gekocht** es participio usado como adjetivo (estado): «está cocido».
+- **hart gekocht** = cocido duro. Lo contrario: **weich gekocht** (a la copa).
+- Participio regular: **ge** + raíz + **t**: koch → **gekocht**.
+
+## Ojo
+- No es Perfekt (no hay **hat**): describe cómo está el huevo, con **ist**.
+
+@ Wir brauchen sechs Eier für den Kuchen.
+**Literal:** «Nosotros necesitamos seis huevos para el pastel.»
+
+## Palabra por palabra
+- **brauchen** = necesitamos. **sechs** = seis. **Eier** = huevos. **für** = para. **den Kuchen** = el pastel (acusativo).
+
+## Gramática
+- **brauchen** + acusativo: **Eier** (plural sin artículo).
+- **für** exige acusativo: **der Kuchen** → **für den Kuchen** (masculino cambia a den).
+- Plural de **Ei**: **Eier** (-er).
+
+## Ojo
+- **Kuchen** es masculino. Plural igual: **die Kuchen**.
+- Torta o pastel de cumpleaños: **die Torte**.

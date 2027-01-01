@@ -1,0 +1,864 @@
+@ Die Suppe ist heiß.
+**Literal:** «La sopa está caliente.»
+
+## Palabra por palabra
+- **die Suppe** = la sopa. **heiß** = muy caliente.
+
+## Gramática
+- **Suppe** femenino; adjetivo sin terminación tras **sein**.
+
+## Ojo
+- **heiß** = quema; tibia sería **warm**.
+
+@ Ich koche eine Suppe.
+**Literal:** «Yo cocino una sopa.»
+
+## Palabra por palabra
+- **koche** = cocino. **eine Suppe** = una sopa.
+
+## Gramática
+- **kochen** + acusativo; femenino **eine** no cambia.
+- El presente alemán expresa también «estoy haciendo».
+
+## Ojo
+- **Suppe kochen** (sin artículo) = hacer sopa en general.
+
+@ Im Winter esse ich gern Suppe.
+**Literal:** «En el invierno como yo con gusto sopa.»
+
+## Palabra por palabra
+- **im Winter** = en invierno. **gern** = con gusto.
+
+## Gramática
+- Inversión: **Im Winter** (1) **esse** (2) **ich** (3).
+- **gern** después del sujeto y antes del objeto.
+
+## Ojo
+- «Me gusta comer» = **Ich esse gern**.
+
+@ Kein Zucker, bitte.
+**Literal:** «Ningún azúcar, por favor.»
+
+## Palabra por palabra
+- **kein** = nada de. **der Zucker** = el azúcar.
+
+## Gramática
+- Frase corta sin verbo; nominativo masculino → **kein**.
+- Con verbo: **Ich möchte keinen Zucker** (acusativo → keinen).
+
+## Ojo
+- **Zucker** es masculino.
+
+@ Nimmst du Zucker in den Tee?
+**Literal:** «¿Tomas tú azúcar en el té?»
+
+## Palabra por palabra
+- **nimmst** = tomas, pones. **in den Tee** = en el té.
+
+## Gramática
+- **nehmen** e → i: du **nimmst**.
+- **in** + acusativo porque el azúcar «va hacia» el té (movimiento).
+
+## Ojo
+- También: **Trinkst du den Tee mit Zucker?**
+
+@ Zu viel Zucker ist nicht gesund.
+**Literal:** «Demasiado azúcar no es sano.»
+
+## Palabra por palabra
+- **zu viel** = demasiado. **gesund** = sano.
+
+## Gramática
+- **Zu viel Zucker** es el sujeto.
+- **nicht** delante del adjetivo.
+
+## Ojo
+- También: **ungesund**.
+
+@ Die Rechnung, bitte!
+**Literal:** «¡La cuenta, por favor!»
+
+## Palabra por palabra
+- **die Rechnung** = la cuenta, la factura.
+
+## Gramática
+- Frase sin verbo. **-ung** → femenino.
+
+## Ojo
+- También: **Zahlen, bitte!** En Alemania se suele pagar en la mesa y decir el total con propina: **Machen Sie 20.**
+
+@ Die Rechnung ist sehr hoch.
+**Literal:** «La cuenta es muy alta.»
+
+## Palabra por palabra
+- **hoch** = alto.
+
+## Gramática
+- Montos: **hoch** / **niedrig** (bajo).
+
+## Ojo
+- Delante: **eine hohe Rechnung** (hoch pierde la c).
+
+@ Kann ich die Rechnung mit Karte bezahlen?
+**Literal:** «¿Puedo yo la cuenta con tarjeta pagar?»
+
+## Palabra por palabra
+- **mit Karte** = con tarjeta.
+
+## Gramática
+- Modal **kann** + infinitivo final.
+- Orden en el medio: objeto (**die Rechnung**) → modo (**mit Karte**).
+
+## Ojo
+- **bezahlen** lleva el objeto pagado.
+
+@ Mach bitte die Tür zu.
+**Literal:** «Cierra por favor la puerta.»
+
+## Palabra por palabra
+- **mach … zu** = cierra, de **zumachen**. **die Tür** = la puerta.
+
+## Gramática
+- Imperativo du + separable: **Mach … zu!**
+- **bitte** después del verbo.
+
+## Ojo
+- Formal: **Schließen Sie bitte die Tür.**
+
+@ Die Tür ist zu.
+**Literal:** «La puerta está cerrada.»
+
+## Palabra por palabra
+- **zu** = cerrada.
+
+## Gramática
+- **zu** como adjetivo coloquial de estado.
+
+## Ojo
+- Lo contrario: **Die Tür ist auf/offen.**
+
+@ Jemand klopft an die Tür.
+**Literal:** «Alguien golpea en la puerta.»
+
+## Palabra por palabra
+- **jemand** = alguien. **klopft** = golpea, de **klopfen**.
+
+## Gramática
+- **an** + **acusativo** porque el golpe va dirigido a la puerta.
+- **jemand** → verbo en 3.ª singular.
+
+## Ojo
+- Nadie: **niemand**.
+
+@ Das Fenster ist offen.
+**Literal:** «La ventana está abierta.»
+
+## Palabra por palabra
+- **das Fenster** = la ventana. **offen** = abierto.
+
+## Gramática
+- **Fenster** neutro (en español femenino).
+
+## Ojo
+- **offen** (estado) vs. **öffnen** (abrir).
+
+@ Mach bitte das Fenster auf.
+**Literal:** «Abre por favor la ventana.»
+
+## Palabra por palabra
+- **mach … auf** = abre, de **aufmachen**.
+
+## Gramática
+- Imperativo du + separable **auf** al final.
+
+## Ojo
+- Ventilar: **lüften** (costumbre alemana de abrir ventanas varias veces al día).
+
+@ Vom Fenster sehe ich den Park.
+**Literal:** «Desde la ventana veo yo el parque.»
+
+## Palabra por palabra
+- **vom** = **von dem**, desde el/la.
+
+## Gramática
+- **von** + dativo: **das Fenster** → **vom**.
+- Inversión; **den Park** acusativo.
+
+## Ojo
+- También: **Aus dem Fenster sehe ich…** (mirando hacia afuera).
+
+@ Wo ist mein Schlüssel?
+**Literal:** «¿Dónde está mi llave?»
+
+## Palabra por palabra
+- **mein Schlüssel** = mi llave.
+
+## Gramática
+- **Schlüssel** masculino → **mein**.
+
+## Ojo
+- Plural igual: **die Schlüssel**.
+
+@ Ich habe meinen Schlüssel vergessen.
+**Literal:** «Yo he mi llave olvidado.»
+
+## Palabra por palabra
+- **vergessen** = olvidado.
+
+## Gramática
+- Perfekt de **vergessen**: el participio es igual al infinitivo (prefijo **ver-**, sin ge-).
+- Acusativo masculino → **meinen**.
+
+## Ojo
+- **vergessen**: du/er **vergisst**.
+
+@ Der Schlüssel liegt auf dem Tisch.
+**Literal:** «La llave está tendida sobre la mesa.»
+
+## Palabra por palabra
+- **liegt** = está (acostada).
+
+## Gramática
+- **liegen** para objetos planos sobre una superficie.
+- **auf** + dativo (ubicación).
+
+## Ojo
+- Acción: **Ich lege den Schlüssel auf den Tisch.**
+
+@ Die Lampe ist kaputt.
+**Literal:** «La lámpara está rota.»
+
+## Palabra por palabra
+- **die Lampe** = la lámpara.
+
+## Gramática
+- Femenino.
+
+## Ojo
+- Ampolleta: **die Glühbirne**.
+
+@ Mach bitte die Lampe an.
+**Literal:** «Enciende por favor la lámpara.»
+
+## Palabra por palabra
+- **mach … an** = enciende, de **anmachen**.
+
+## Gramática
+- Separable **an** al final.
+
+## Ojo
+- Apagar: **ausmachen**.
+
+@ Die Lampe steht neben dem Bett.
+**Literal:** «La lámpara está parada al lado de la cama.»
+
+## Palabra por palabra
+- **neben dem Bett** = al lado de la cama.
+
+## Gramática
+- **neben** + dativo (ubicación). **das Bett** → **dem**.
+- **stehen** para objetos verticales.
+
+## Ojo
+- **neben** es preposición de doble caso.
+
+@ Mein Koffer ist schwer.
+**Literal:** «Mi maleta es pesada.»
+
+## Palabra por palabra
+- **schwer** = pesado.
+
+## Gramática
+- **Koffer** masculino → **mein**.
+
+## Ojo
+- **schwer** también = difícil.
+
+@ Ich packe meinen Koffer.
+**Literal:** «Yo empaco mi maleta.»
+
+## Palabra por palabra
+- **packe** = empaco, de **packen**.
+
+## Gramática
+- Acusativo masculino → **meinen**.
+
+## Ojo
+- Deshacer la maleta: **auspacken**.
+
+@ Der Koffer ist noch im Auto.
+**Literal:** «La maleta está todavía en el auto.»
+
+## Palabra por palabra
+- **im Auto** = en el auto.
+
+## Gramática
+- **im** = **in dem**.
+
+## Ojo
+- Maletero: **der Kofferraum** (cuarto de maletas).
+
+@ Hast du deinen Reisepass?
+**Literal:** «¿Tienes tú tu pasaporte?»
+
+## Palabra por palabra
+- **der Reisepass** = el pasaporte.
+
+## Gramática
+- Acusativo masculino → **deinen**.
+
+## Ojo
+- También solo **der Pass**.
+
+@ Mein Reisepass ist abgelaufen.
+**Literal:** «Mi pasaporte está vencido.»
+
+## Palabra por palabra
+- **abgelaufen** = vencido (participio de **ablaufen**).
+
+## Gramática
+- **ablaufen** separable: participio **ab-ge-laufen**.
+- Perfekt con **sein** (cambio de estado).
+
+## Ojo
+- Renovar: **verlängern**.
+
+@ Zeigen Sie bitte Ihren Reisepass.
+**Literal:** «Muestre usted por favor su pasaporte.»
+
+## Palabra por palabra
+- **zeigen** = mostrar.
+
+## Gramática
+- Imperativo formal.
+- **Ihren** acusativo masculino.
+
+## Ojo
+- En frontera: **Ihren Ausweis, bitte.** (carnet).
+
+@ Sprich bitte langsam.
+**Literal:** «Habla por favor lento.»
+
+## Palabra por palabra
+- **sprich** = habla (imperativo).
+
+## Gramática
+- Imperativo de **sprechen** con du mantiene e → i: **Sprich!**
+
+## Ojo
+- No *Sprech!*
+
+@ Der Computer ist sehr langsam.
+**Literal:** «El computador es muy lento.»
+
+## Palabra por palabra
+- **langsam** = lento.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- Se cuelga: **Der Computer hängt.**
+
+@ Fahr bitte langsam.
+**Literal:** «Maneja por favor lento.»
+
+## Palabra por palabra
+- **fahr** = maneja (imperativo).
+
+## Gramática
+- Imperativo de **fahren** con du: **Fahr!** — ¡sin ä! (aunque du **fährst**).
+- Los verbos a → ä pierden el umlaut en imperativo.
+
+## Ojo
+- Igual: **schlafen** → **Schlaf!**, **laufen** → **Lauf!**
+
+@ Das ist zu teuer.
+**Literal:** «Eso es demasiado caro.»
+
+## Palabra por palabra
+- **teuer** = caro.
+
+## Gramática
+- **zu** + adjetivo.
+
+## Ojo
+- Delante: **ein teures Auto** (teuer pierde la e: teur-es).
+
+@ Das Restaurant ist sehr teuer.
+**Literal:** «El restaurante es muy caro.»
+
+## Palabra por palabra
+- **sehr teuer** = muy caro.
+
+## Gramática
+- Sin terminación tras **sein**.
+
+## Ojo
+- Lo contrario: **günstig** o **billig**.
+
+@ Die Miete in München ist teuer.
+**Literal:** «El arriendo en Múnich es caro.»
+
+## Palabra por palabra
+- **die Miete** = el arriendo.
+
+## Gramática
+- **Die Miete in München** = sujeto completo.
+
+## Ojo
+- Múnich tiene los arriendos más caros de Alemania.
+
+@ Das Hotel ist günstig.
+**Literal:** «El hotel es económico.»
+
+## Palabra por palabra
+- **günstig** = económico, conveniente.
+
+## Gramática
+- Adjetivo sin terminación.
+
+## Ojo
+- **günstig** suena positivo; **billig** puede sonar a «de mala calidad».
+
+@ Im Supermarkt ist das Obst günstig.
+**Literal:** «En el supermercado es la fruta barata.»
+
+## Palabra por palabra
+- **günstig** = barato.
+
+## Gramática
+- Inversión: sujeto **das Obst** después del verbo.
+
+## Ojo
+- **im Angebot** = en oferta.
+
+@ Ich suche eine günstige Wohnung.
+**Literal:** «Yo busco un económico departamento.»
+
+## Palabra por palabra
+- **eine günstige Wohnung** = un departamento barato.
+
+## Gramática
+- Acusativo femenino con **eine** → **-e**.
+
+## Ojo
+- En anuncios: **günstige Wohnung zu vermieten**.
+
+@ Ich bin sehr müde.
+**Literal:** «Yo estoy muy cansado.»
+
+## Palabra por palabra
+- **müde** = cansado.
+
+## Gramática
+- **sehr** + adjetivo.
+
+## Ojo
+- **todmüde** = muerto de cansancio.
+
+@ Nach der Arbeit bin ich müde.
+**Literal:** «Después del trabajo estoy yo cansado.»
+
+## Palabra por palabra
+- **nach der Arbeit** = después del trabajo.
+
+## Gramática
+- **nach** + dativo (tiempo); inversión.
+
+## Ojo
+- **nach** = después de; **vor** = antes de.
+
+@ Bist du müde?
+**Literal:** «¿Estás tú cansado?»
+
+## Palabra por palabra
+- **bist** = estás.
+
+## Gramática
+- Pregunta de sí/no.
+
+## Ojo
+- Respuesta: **Ja, ein bisschen.**
+
+@ Wo ist er? Keine Ahnung.
+**Literal:** «¿Dónde está él? Ninguna idea.»
+
+## Palabra por palabra
+- **er** = él. **keine Ahnung** = ni idea (**die Ahnung**).
+
+## Gramática
+- **Keine Ahnung** = forma corta de **Ich habe keine Ahnung.**
+- **kein** + femenino → **keine**.
+
+## Ojo
+- Informal; formal: **Das weiß ich leider nicht.**
+
+@ Keine Ahnung, frag Lisa.
+**Literal:** «Ni idea, pregunta a Lisa.»
+
+## Palabra por palabra
+- **frag** = pregunta (imperativo).
+
+## Gramática
+- **fragen** + acusativo; con nombre propio no se ve, pero es acusativo.
+
+## Ojo
+- **Frag mal Lisa.** (con **mal** suena más suave).
+
+@ Ich habe keine Ahnung, wie das geht.
+**Literal:** «Yo tengo ninguna idea, cómo eso va.»
+
+## Palabra por palabra
+- **wie das geht** = cómo funciona.
+
+## Gramática
+- Subordinada con **wie**: verbo al final (**geht**).
+- **gehen** = funcionar (cosas): **Wie geht das?**
+
+## Ojo
+- **Das geht nicht** = eso no funciona / no se puede.
+
+@ Kein Problem, ich helfe dir.
+**Literal:** «Ningún problema, yo te ayudo.»
+
+## Palabra por palabra
+- **kein Problem** = no hay problema.
+
+## Gramática
+- **das Problem** neutro → **kein**.
+- **helfen** + dativo (**dir**).
+
+## Ojo
+- **Problem** es neutro (en español masculino).
+
+@ Danke! – Kein Problem.
+**Literal:** «¡Gracias! – Ningún problema.»
+
+## Palabra por palabra
+- **Kein Problem** = no hay de qué.
+
+## Gramática
+- Respuesta corta sin verbo.
+
+## Ojo
+- Otras: **Gern geschehen**, **Bitte schön**, **Nichts zu danken**.
+
+@ Das ist kein Problem für mich.
+**Literal:** «Eso es ningún problema para mí.»
+
+## Palabra por palabra
+- **für mich** = para mí.
+
+## Gramática
+- **kein** niega **ein Problem**.
+- **für** + acusativo.
+
+## Ojo
+- Nunca *nicht ein Problem*.
+
+@ Alles klar, bis dann!
+**Literal:** «¡Todo claro, hasta entonces!»
+
+## Palabra por palabra
+- **alles klar** = entendido, perfecto. **bis dann** = hasta luego.
+
+## Gramática
+- Fórmulas sin verbo.
+
+## Ojo
+- **Alles klar?** también es un saludo informal: «¿todo bien?».
+
+@ Alles klar, ich verstehe.
+**Literal:** «Todo claro, yo entiendo.»
+
+## Palabra por palabra
+- **ich verstehe** = entiendo.
+
+## Gramática
+- Tras la coma, frase normal.
+
+## Ojo
+- Variante: **Ach so, verstehe.**
+
+@ Ist alles klar?
+**Literal:** «¿Está todo claro?»
+
+## Palabra por palabra
+- **alles** = todo.
+
+## Gramática
+- Pregunta de sí/no; **alles** es el sujeto.
+
+## Ojo
+- Típico de profesores: **Ist alles klar? Gibt es Fragen?**
+
+@ Die Banane ist gelb.
+**Literal:** «El plátano es amarillo.»
+
+## Palabra por palabra
+- **die Banane** = el plátano. **gelb** = amarillo.
+
+## Gramática
+- **Banane** femenino.
+
+## Ojo
+- **gelb** se pronuncia «guelp».
+
+@ Die Banane ist noch grün.
+**Literal:** «El plátano está todavía verde.»
+
+## Palabra por palabra
+- **noch grün** = todavía verde.
+
+## Gramática
+- **noch** antes del adjetivo.
+
+## Ojo
+- Maduro: **reif**.
+
+@ Ich esse eine Banane zum Frühstück.
+**Literal:** «Yo como un plátano al desayuno.»
+
+## Palabra por palabra
+- **zum Frühstück** = en el desayuno.
+
+## Gramática
+- Acusativo femenino **eine**; **zum** = **zu dem**.
+
+## Ojo
+- Orden: objeto antes de **zum Frühstück** (también al revés es posible).
+
+@ Die Tomaten sind rot.
+**Literal:** «Los tomates son rojos.»
+
+## Palabra por palabra
+- **die Tomaten** = los tomates.
+
+## Gramática
+- Plural de **die Tomate**: **Tomaten**; verbo **sind**.
+
+## Ojo
+- **Tomate** es femenino. En Austria: **Paradeiser**.
+
+@ Ich mache einen Salat mit Tomaten.
+**Literal:** «Yo hago una ensalada con tomates.»
+
+## Palabra por palabra
+- **der Salat** = la ensalada.
+
+## Gramática
+- **Salat** masculino → **einen**.
+- **mit** + dativo plural: **Tomaten** (ya termina en -n).
+
+## Ojo
+- **Salat** también = lechuga.
+
+@ Die Tomate ist sehr reif.
+**Literal:** «El tomate está muy maduro.»
+
+## Palabra por palabra
+- **reif** = maduro.
+
+## Gramática
+- Sin terminación tras **sein**.
+
+## Ojo
+- **reif** también = maduro (persona).
+
+@ Etwas Pfeffer, bitte.
+**Literal:** «Algo de pimienta, por favor.»
+
+## Palabra por palabra
+- **etwas** = un poco de. **der Pfeffer** = la pimienta.
+
+## Gramática
+- **etwas** + sustantivo sin «de» ni artículo = un poco de.
+
+## Ojo
+- **Pfeffer** masculino; la **pf** se pronuncia junta.
+
+@ Salz und Pfeffer stehen auf dem Tisch.
+**Literal:** «Sal y pimienta están paradas en la mesa.»
+
+## Palabra por palabra
+- **stehen** = están.
+
+## Gramática
+- Dos sujetos unidos con **und** → verbo plural **stehen**.
+- **auf** + dativo.
+
+## Ojo
+- Saleros y pimenteros «están de pie» (**stehen**).
+
+@ Der Pfeffer ist sehr scharf.
+**Literal:** «La pimienta es muy picante.»
+
+## Palabra por palabra
+- **scharf** = picante (y afilado).
+
+## Gramática
+- Sin terminación.
+
+## Ojo
+- **scharf** también = nítido (foto) o afilado (cuchillo).
+
+@ Ich liebe Schokolade.
+**Literal:** «Yo amo chocolate.»
+
+## Palabra por palabra
+- **liebe** = me encanta.
+
+## Gramática
+- **lieben** + acusativo sin artículo (en general).
+
+## Ojo
+- Español «el chocolate» con artículo; alemán sin él para lo general.
+
+@ Die Schokolade ist sehr süß.
+**Literal:** «El chocolate es muy dulce.»
+
+## Palabra por palabra
+- **süß** = dulce.
+
+## Gramática
+- **Schokolade** femenino (en español masculino).
+
+## Ojo
+- Amarga: **bitter**; chocolate negro: **Zartbitterschokolade**.
+
+@ Ich trinke eine heiße Schokolade.
+**Literal:** «Yo bebo un caliente chocolate.»
+
+## Palabra por palabra
+- **eine heiße Schokolade** = un chocolate caliente.
+
+## Gramática
+- Acusativo femenino **eine** + **-e**.
+
+## Ojo
+- También: **ein Kakao**.
+
+@ Heute gibt es Hähnchen.
+**Literal:** «Hoy da ello pollo.»
+
+## Palabra por palabra
+- **es gibt** = hay.
+
+## Gramática
+- Inversión: **Heute** (1) **gibt** (2) **es** (3).
+
+## Ojo
+- **es** no desaparece.
+
+@ Das Hähnchen ist sehr lecker.
+**Literal:** «El pollo está muy rico.»
+
+## Palabra por palabra
+- **lecker** = rico.
+
+## Gramática
+- Neutro (-chen).
+
+## Ojo
+- Pollo asado: **Brathähnchen** (en el sur: **Hendl**).
+
+@ Ich kaufe ein Hähnchen im Supermarkt.
+**Literal:** «Yo compro un pollo en el supermercado.»
+
+## Palabra por palabra
+- **ein Hähnchen** = un pollo.
+
+## Gramática
+- Acusativo neutro **ein**; lugar al final.
+
+## Ojo
+- Pechuga: **Hähnchenbrust**.
+
+@ Die Kinder essen gern Nudeln.
+**Literal:** «Los niños comen con gusto fideos.»
+
+## Palabra por palabra
+- **die Nudeln** = los fideos, la pasta.
+
+## Gramática
+- **Nudel** femenino; plural **Nudeln**.
+- **gern** = les gusta.
+
+## Ojo
+- **Pasta** también se usa.
+
+@ Die Nudeln sind fertig.
+**Literal:** «Los fideos están listos.»
+
+## Palabra por palabra
+- **fertig** = listo.
+
+## Gramática
+- Plural → **sind**.
+
+## Ojo
+- «Al dente» se dice igual.
+
+@ Heute koche ich Nudeln mit Tomatensoße.
+**Literal:** «Hoy cocino yo fideos con salsa de tomate.»
+
+## Palabra por palabra
+- **die Tomatensoße** = la salsa de tomate.
+
+## Gramática
+- Inversión; compuesto femenino por **die Soße**.
+- **mit** + dativo sin artículo.
+
+## Ojo
+- También se escribe **Tomatensauce**.
+
+@ Die Speisekarte, bitte.
+**Literal:** «La carta de comidas, por favor.»
+
+## Palabra por palabra
+- **die Speisekarte** = el menú (**Speise** plato + **Karte**).
+
+## Gramática
+- Compuesto femenino.
+
+## Ojo
+- Carta de bebidas: **die Getränkekarte**.
+
+@ Kann ich die Speisekarte sehen?
+**Literal:** «¿Puedo yo la carta ver?»
+
+## Palabra por palabra
+- **sehen** = ver.
+
+## Gramática
+- Modal + infinitivo al final.
+
+## Ojo
+- Más natural: **Könnte ich bitte die Speisekarte haben?**
+
+@ Die Speisekarte gibt es auch auf Englisch.
+**Literal:** «La carta da ello también en inglés.»
+
+## Palabra por palabra
+- **gibt es** = hay. **auf Englisch** = en inglés.
+
+## Gramática
+- El objeto de **es gibt** (**die Speisekarte**) puede ir primero: **Die Speisekarte** (1) **gibt** (2) **es** (3).
+- Sigue siendo acusativo (femenino, no se nota).
+
+## Ojo
+- **auf** + idioma.
+
+@ Ich habe großen Hunger.
+**Literal:** «Yo tengo gran hambre.»
+
+## Palabra por palabra
+- **großen Hunger** = mucha hambre.
+
+## Gramática
+- Acusativo masculino sin artículo → **-en**: **großen**.
+- Alemán dice «hambre grande», no «mucha».
+
+## Ojo
+- También: **Ich habe einen Bärenhunger** (hambre de oso).

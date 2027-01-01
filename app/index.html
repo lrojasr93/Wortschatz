@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Wortschatz">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-iCVnZLyot+4dcyEaBtpWgr3b7KtoTVfJJ5R4LXbk8Y4=' 'sha256-UE7eY2sxrC2JVvF0eTJFCNYsdNL5obf7b1Bqc1Gr37Y='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://rumboalemania.goatcounter.com; connect-src 'self' https://xyprmvlgjfdvuwjgmutu.supabase.co wss://xyprmvlgjfdvuwjgmutu.supabase.co https://rumboalemania.goatcounter.com; font-src 'self'; media-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-iCVnZLyot+4dcyEaBtpWgr3b7KtoTVfJJ5R4LXbk8Y4=' 'sha256-VPCrPKIlhpHBt/mkd1SN+IWbsU7jgEBZtP2ySKh+C6k='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://rumboalemania.goatcounter.com; connect-src 'self' https://xyprmvlgjfdvuwjgmutu.supabase.co wss://xyprmvlgjfdvuwjgmutu.supabase.co https://rumboalemania.goatcounter.com; font-src 'self'; media-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>
 (function(){
@@ -31,7 +31,7 @@
     if(n>=5||seen[msg]||msg==='Script error.')return;seen[msg]=1;n++;
     try{fetch(U,{method:'POST',keepalive:true,headers:{apikey:K,'Content-Type':'application/json',Prefer:'return=minimal'},
       body:JSON.stringify({mensaje:msg,fuente:src||null,pila:stack?cut(String(stack).replace(/https?:\/\/[^\/\s)]+/g,'').replace(/\?v=\w+/g,''),1000):null,
-        version:"497906e45c",navegador:cut(browser(),60),pantalla:cut(window.wsScreen||'',40)||null})}).catch(function(){})}catch(e){}
+        version:"caba072001",navegador:cut(browser(),60),pantalla:cut(window.wsScreen||'',40)||null})}).catch(function(){})}catch(e){}
   }
   addEventListener('error',function(e){if(!e||!e.message)return;send(e.message,e.filename?where(e.filename)+':'+(e.lineno||0)+':'+(e.colno||0):null,e.error&&e.error.stack)});
   addEventListener('unhandledrejection',function(e){var r=e&&e.reason;send('Unhandled: '+(r&&r.message||r),null,r&&r.stack)});
@@ -143,6 +143,14 @@ nav button[aria-current="page"]{color:var(--ink);box-shadow:inset 0 3px 0 var(--
 .gapw.gok{box-shadow:inset 0 -3px 0 var(--das)}
 .gapw.gbad{box-shadow:inset 0 -3px 0 var(--bad)}
 .ghint{font-size:14px;color:var(--muted);margin:10px 0 14px}
+.expl{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 16px 14px;margin-top:12px;line-height:1.5;font-size:16px}
+.expl p,.expl ul{margin:8px 0 0}
+.expl ul{padding-left:20px}
+.expl li{margin:4px 0}
+.expl .exh{font-weight:700;margin-top:14px}
+.expl .link{margin-top:10px}
+.exbtn{margin-top:12px}
+.expl .exbad{color:var(--bad);text-decoration-thickness:1px}
 .gres{background:var(--surface);border:1px solid var(--line);border-left:12px solid var(--c,var(--none));border-radius:6px;padding:14px 16px;display:grid;gap:4px}
 .pl{margin-top:8px;font-size:17px;color:var(--muted)}
 .pl.small{margin-top:0;font-size:14px}

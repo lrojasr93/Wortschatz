@@ -1,0 +1,835 @@
+@ Der Zug kommt heute auf Gleis fünf an.
+**Literal:** «El tren llega hoy en vía cinco.»
+
+## Palabra por palabra
+- **kommt … an** = llega, de **ankommen**. **auf Gleis fünf** = en el andén cinco.
+
+## Gramática
+- **ankommen** separable: **an** al final de la frase, después de todo lo demás.
+- **auf** + dativo (ubicación); con número, sin artículo.
+- Orden: tiempo (**heute**) antes que lugar (**auf Gleis fünf**).
+
+## Ojo
+- Perfekt con **sein**: **Der Zug ist angekommen.**
+
+@ Gute Reise!
+**Literal:** «¡Buen viaje!»
+
+## Palabra por palabra
+- **gute** = buena. **die Reise** = el viaje.
+
+## Gramática
+- Deseo en acusativo (se sobreentiende «te deseo»). **die Reise** femenino → **gute** (el acusativo femenino no cambia).
+
+## Ojo
+- **Reise** es femenino aunque en español «viaje» sea masculino. Similar: **Gute Fahrt!** (al que maneja).
+
+@ Die Reise war lang, aber schön.
+**Literal:** «El viaje fue largo, pero bonito.»
+
+## Palabra por palabra
+- **war** = fue. **lang** = largo. **aber** = pero. **schön** = bonito.
+
+## Gramática
+- **war**: Präteritum de **sein**.
+- **aber** no cambia el orden.
+- Adjetivos sin terminación tras **sein**.
+
+## Ojo
+- **lang** = largo (longitud/tiempo); **lange** (adverbio) = mucho tiempo: **Ich warte schon lange.**
+
+@ Wir planen eine Reise nach Italien.
+**Literal:** «Nosotros planificamos un viaje a Italia.»
+
+## Palabra por palabra
+- **planen** = planificar. **eine Reise** = un viaje.
+
+## Gramática
+- **planen** + acusativo; femenino → **eine**.
+- **nach** + país (destino).
+
+## Ojo
+- Alternativa: **Wir wollen nach Italien reisen.**
+
+@ Im Sommer machen wir Urlaub.
+**Literal:** «En el verano hacemos nosotros vacaciones.»
+
+## Palabra por palabra
+- **im Sommer** = en verano. **Urlaub machen** = tomar vacaciones.
+
+## Gramática
+- Estaciones y meses con **im** (**in dem**): **im Sommer**, **im Mai**.
+- Inversión: **Im Sommer** (1) **machen** (2) **wir** (3).
+- **Urlaub machen** sin artículo, expresión fija.
+
+## Ojo
+- **der Urlaub** = vacaciones del trabajo; **die Ferien** = vacaciones escolares o universitarias (plural).
+
+@ Ich brauche dringend Urlaub.
+**Literal:** «Yo necesito urgentemente vacaciones.»
+
+## Palabra por palabra
+- **dringend** = urgentemente.
+
+## Gramática
+- **dringend** como adverbio, delante del objeto.
+- **Urlaub** es singular en alemán, aunque en español «vacaciones» es plural.
+
+## Ojo
+- Adjetivo: **ein dringender Termin** = una cita urgente.
+
+@ Wo machst du dieses Jahr Urlaub?
+**Literal:** «¿Dónde haces tú este año vacaciones?»
+
+## Palabra por palabra
+- **dieses Jahr** = este año.
+
+## Gramática
+- **dieses Jahr** en acusativo (tiempo, neutro → dieses).
+- W-Frage: verbo 2.º; tiempo antes del objeto.
+
+## Ojo
+- También: **Wohin fährst du dieses Jahr in den Urlaub?**
+
+@ Hast du eine Karte von der Stadt?
+**Literal:** «¿Tienes tú un mapa de la ciudad?»
+
+## Palabra por palabra
+- **die Karte** = mapa (aquí). **von der Stadt** = de la ciudad.
+
+## Gramática
+- **von** + dativo: **die Stadt** → **von der Stadt**.
+- **Karte** tiene muchos sentidos: mapa, tarjeta, carta (menú), boleto, postal.
+
+## Ojo
+- Más preciso: **ein Stadtplan**.
+
+@ Kann ich mit Karte zahlen?
+**Literal:** «¿Puedo yo con tarjeta pagar?»
+
+## Palabra por palabra
+- **mit Karte** = con tarjeta. **zahlen** = pagar.
+
+## Gramática
+- Modal **kann** primero, infinitivo **zahlen** al final.
+- **mit Karte** sin artículo en esta expresión fija.
+
+## Ojo
+- En Alemania todavía muchos lugares aceptan solo efectivo: **nur bar**.
+
+@ Ich schreibe dir eine Karte aus dem Urlaub.
+**Literal:** «Yo te escribo una postal desde las vacaciones.»
+
+## Palabra por palabra
+- **dir** = a ti. **eine Karte** = una postal. **aus dem Urlaub** = desde las vacaciones.
+
+## Gramática
+- **schreiben** + dativo (**dir**) + acusativo (**eine Karte**).
+- **aus** + dativo: **der Urlaub** → **dem Urlaub**.
+
+## Ojo
+- Postal: **die Postkarte** o **die Ansichtskarte**.
+
+@ Kennst du den Weg?
+**Literal:** «¿Conoces tú el camino?»
+
+## Palabra por palabra
+- **kennst** = conoces, de **kennen**. **den Weg** = el camino.
+
+## Gramática
+- **kennen** + acusativo: **der Weg** → **den Weg**.
+- **kennen** = conocer (personas, lugares, cosas); **wissen** = saber (datos).
+
+## Ojo
+- **Weißt du, wo der Bahnhof ist?** (saber un dato) vs. **Kennst du den Weg?** (conocer).
+
+@ Ist das der richtige Weg zum Bahnhof?
+**Literal:** «¿Es ese el correcto camino a la estación?»
+
+## Palabra por palabra
+- **der richtige Weg** = el camino correcto.
+
+## Gramática
+- Con **sein** → nominativo: **der richtige Weg** (tras **der** → adjetivo **-e**).
+- **zum** = **zu dem**.
+
+## Ojo
+- **richtig** = correcto; **falsch** = equivocado.
+
+@ Der Weg ist zu weit zu Fuß.
+**Literal:** «El camino es demasiado lejos a pie.»
+
+## Palabra por palabra
+- **zu weit** = demasiado lejos. **zu Fuß** = a pie.
+
+## Gramática
+- Dos **zu** distintos: **zu weit** (demasiado) y **zu Fuß** (preposición, a pie).
+- **zu Fuß** es expresión fija sin artículo.
+
+## Ojo
+- Ir a pie: **zu Fuß gehen**.
+
+@ Die Abfahrt ist um neun Uhr.
+**Literal:** «La salida es a las nueve.»
+
+## Palabra por palabra
+- **die Abfahrt** = la salida (de un vehículo).
+
+## Gramática
+- **Abfahrt** viene de **abfahren** (salir en vehículo). Los sustantivos de **fahren** en **-fahrt** son femeninos.
+
+## Ojo
+- La salida de un edificio es **der Ausgang**.
+
+@ Die Abfahrt verschiebt sich um zehn Minuten.
+**Literal:** «La salida se desplaza en diez minutos.»
+
+## Palabra por palabra
+- **verschiebt sich** = se posterga, de **sich verschieben**. **um zehn Minuten** = diez minutos.
+
+## Gramática
+- **sich verschieben** (reflexivo) = postergarse.
+- **um** + cantidad = en cuánto cambia algo: **um zehn Minuten**, **um fünf Prozent**.
+
+## Ojo
+- **um** con hora = a las; con diferencia = en (cuánto).
+
+@ Wir treffen uns eine Stunde vor der Abfahrt.
+**Literal:** «Nosotros nos encontramos una hora antes de la salida.»
+
+## Palabra por palabra
+- **eine Stunde** = una hora. **vor der Abfahrt** = antes de la salida.
+
+## Gramática
+- **vor** (tiempo) + dativo: **die Abfahrt** → **der Abfahrt**.
+- **eine Stunde** en acusativo de medida.
+
+## Ojo
+- **die Stunde** = hora (duración); **die Uhr** = hora del reloj.
+
+@ Wann ist die Ankunft?
+**Literal:** «¿Cuándo es la llegada?»
+
+## Palabra por palabra
+- **wann** = cuándo. **die Ankunft** = la llegada.
+
+## Gramática
+- **wann** (cuándo) ≠ **wenn** (cuando/si, conjunción).
+- **Ankunft** viene de **ankommen**, femenino.
+
+## Ojo
+- En los paneles: **Ankunft** (llegadas) y **Abfahrt** (salidas).
+
+@ Die Ankunft ist um 18 Uhr.
+**Literal:** «La llegada es a las 18 horas.»
+
+## Palabra por palabra
+- **um 18 Uhr** = a las 18.
+
+## Gramática
+- En horarios oficiales se usa el formato de 24 horas: **achtzehn Uhr**.
+
+## Ojo
+- Al hablar también: **um sechs (Uhr abends)**.
+
+@ Bei der Ankunft rufe ich dich an.
+**Literal:** «En la llegada te llamo yo.»
+
+## Palabra por palabra
+- **bei der Ankunft** = al llegar.
+
+## Gramática
+- **bei** + dativo = en el momento de: **bei der Ankunft**, **beim Essen**.
+- Inversión: **Bei der Ankunft** (1) **rufe** (2) **ich** (3) **dich** … **an**.
+
+## Ojo
+- Alternativa con subordinada: **Wenn ich ankomme, rufe ich dich an.**
+
+@ Gehen Sie hier links.
+**Literal:** «Vaya usted aquí a la izquierda.»
+
+## Palabra por palabra
+- **gehen Sie** = vaya. **links** = a la izquierda.
+
+## Gramática
+- Imperativo formal: verbo + **Sie**.
+- **links** es adverbio, sin preposición.
+
+## Ojo
+- Con du: **Geh hier links.**
+
+@ Das Bad ist links.
+**Literal:** «El baño está a la izquierda.»
+
+## Palabra por palabra
+- **links** = izquierda.
+
+## Gramática
+- **links** funciona solo: no se dice *an der links*.
+
+## Ojo
+- «A la izquierda de la puerta» = **links von der Tür**.
+
+@ Biegen Sie an der Ampel links ab.
+**Literal:** «Doble usted en el semáforo a la izquierda.»
+
+## Palabra por palabra
+- **abbiegen** = doblar (girar). **an der Ampel** = en el semáforo.
+
+## Gramática
+- **abbiegen** separable: **Biegen Sie … ab**.
+- **an** + dativo: **die Ampel** → **an der Ampel**.
+
+## Ojo
+- **die Ampel** = semáforo, femenino.
+
+@ Das Hotel ist rechts.
+**Literal:** «El hotel está a la derecha.»
+
+## Palabra por palabra
+- **rechts** = derecha.
+
+## Gramática
+- Adverbio de lugar, sin preposición.
+
+## Ojo
+- **rechts** también significa «de derecha» en política.
+
+@ Gehen Sie die zweite Straße rechts.
+**Literal:** «Vaya usted la segunda calle a la derecha.»
+
+## Palabra por palabra
+- **die zweite Straße** = la segunda calle.
+
+## Gramática
+- **die zweite Straße** va en **acusativo** (el camino que recorres), sin preposición. Femenino → no cambia.
+- Ordinal tras **die** → **-e**.
+
+## Ojo
+- Alternativa: **Nehmen Sie die zweite Straße rechts.**
+
+@ Rechts sehen Sie den Dom.
+**Literal:** «A la derecha ven ustedes la catedral.»
+
+## Palabra por palabra
+- **sehen Sie** = ve usted. **der Dom** = la catedral.
+
+## Gramática
+- Empieza con **rechts** → verbo 2.º, sujeto **Sie** 3.º. ¡No es imperativo aunque se parezca!
+- **sehen** + acusativo: **den Dom**.
+
+## Ojo
+- Frase típica de guía turístico. **Dom** es masculino.
+
+@ Gehen Sie immer geradeaus.
+**Literal:** «Vaya usted siempre todo recto.»
+
+## Palabra por palabra
+- **immer** = siempre. **geradeaus** = todo recto.
+
+## Gramática
+- **immer geradeaus** = sin girar, seguir derecho.
+
+## Ojo
+- **geradeaus** se escribe junto.
+
+@ Fahren Sie geradeaus bis zur Ampel.
+**Literal:** «Maneje usted recto hasta el semáforo.»
+
+## Palabra por palabra
+- **bis zur Ampel** = hasta el semáforo.
+
+## Gramática
+- **bis** + otra preposición cuando hay artículo: **bis zur**, **bis zum**.
+- **zur** = **zu der** (femenino).
+
+## Ojo
+- Sin artículo, **bis** va solo: **bis Berlin**, **bis Montag**.
+
+@ Der Bahnhof ist hier geradeaus.
+**Literal:** «La estación está aquí recto.»
+
+## Palabra por palabra
+- **hier geradeaus** = derecho por aquí.
+
+## Gramática
+- Dos adverbios de lugar seguidos: **hier** + **geradeaus**.
+
+## Ojo
+- Muy útil al dar direcciones.
+
+@ Meine Eltern wohnen in Spanien.
+**Literal:** «Mis padres viven en España.»
+
+## Palabra por palabra
+- **die Eltern** = los padres (solo plural). **Spanien** = España.
+
+## Gramática
+- **Eltern** existe solo en plural → **meine** y verbo plural **wohnen**.
+
+## Ojo
+- **die Eltern** = padre y madre. **die Väter** = los padres (varones).
+
+@ Meine Eltern besuchen mich im Mai.
+**Literal:** «Mis padres me visitan en mayo.»
+
+## Palabra por palabra
+- **besuchen** = visitan. **mich** = me. **im Mai** = en mayo.
+
+## Gramática
+- **besuchen** + acusativo: **mich**.
+- Meses con **im**: **im Mai**, **im Juli**.
+
+## Ojo
+- Presente con valor de futuro cuando hay indicación de tiempo.
+
+@ Ich telefoniere jeden Sonntag mit meinen Eltern.
+**Literal:** «Yo hablo por teléfono cada domingo con mis padres.»
+
+## Palabra por palabra
+- **jeden Sonntag** = cada domingo. **mit meinen Eltern** = con mis padres.
+
+## Gramática
+- **mit** + dativo plural: **meine** → **meinen**, y el sustantivo agrega **-n** (Eltern ya termina en -n).
+- Tiempo antes de «con quién».
+
+## Ojo
+- Dativo plural siempre: artículo/posesivo en **-en** + sustantivo en **-n**.
+
+@ Ihr Sohn ist fünf Jahre alt.
+**Literal:** «Su hijo tiene cinco años.»
+
+## Palabra por palabra
+- **Ihr** = su (de usted) o **ihr** = su (de ella). **der Sohn** = el hijo.
+
+## Gramática
+- Al inicio de frase no se distingue **ihr/Ihr** por la mayúscula: el contexto dice si es «de usted» o «de ella».
+- Edad con **sein**.
+
+## Ojo
+- Plural: **die Söhne**.
+
+@ Mein Sohn spielt Gitarre.
+**Literal:** «Mi hijo toca guitarra.»
+
+## Palabra por palabra
+- **spielt** = toca. **die Gitarre** = la guitarra.
+
+## Gramática
+- **spielen** + instrumento, sin artículo: **Gitarre spielen**, **Klavier spielen**.
+
+## Ojo
+- «Tocar» = **spielen** (no *berühren*, que es tocar con la mano).
+
+@ Sie haben einen Sohn und eine Tochter.
+**Literal:** «Ellos tienen un hijo y una hija.»
+
+## Palabra por palabra
+- **sie haben** = ellos tienen. **einen Sohn** = un hijo. **eine Tochter** = una hija.
+
+## Gramática
+- **haben** + acusativo: masculino **einen**, femenino **eine**.
+- **Sie haben** puede ser «ellos tienen» o «usted tiene»: el contexto decide.
+
+## Ojo
+- **Tochter** plural: **Töchter**.
+
+@ Meine Tochter geht zur Schule.
+**Literal:** «Mi hija va a la escuela.»
+
+## Palabra por palabra
+- **zur Schule gehen** = ir a la escuela (ser alumno).
+
+## Gramática
+- **zur** = **zu der** (**die Schule**).
+- Expresión fija: significa que es escolar, no solo que camina hacia allá.
+
+## Ojo
+- Sinónimo: **in die Schule gehen** (en el sur).
+
+@ Unsere Tochter studiert in Köln.
+**Literal:** «Nuestra hija estudia en Colonia.»
+
+## Palabra por palabra
+- **unsere** = nuestra. **Köln** = Colonia.
+
+## Gramática
+- **unsere** con -e porque **Tochter** es femenino.
+- **studieren** = estudiar en la universidad.
+
+## Ojo
+- Muchas ciudades tienen nombre en español distinto: **München** (Múnich), **Köln** (Colonia).
+
+@ Die Tochter sieht aus wie die Mutter.
+**Literal:** «La hija se ve como la madre.»
+
+## Palabra por palabra
+- **sieht … aus** = se ve, parece, de **aussehen**. **wie** = como.
+
+## Gramática
+- **aussehen** separable. Con **wie** para la comparación, el **aus** queda antes de **wie**: **sieht aus wie…**
+- La comparación con **wie** va fuera del «paréntesis» verbal.
+- **die Mutter** nominativo tras **wie** (comparación del sujeto).
+
+## Ojo
+- **aussehen** + adjetivo: **Du siehst müde aus.** = te ves cansado.
+
+@ Meine Oma backt Kuchen.
+**Literal:** «Mi abuela hornea pasteles.»
+
+## Palabra por palabra
+- **backt** = hornea. **Kuchen** = pasteles (plural igual).
+
+## Gramática
+- **backen**: er **backt** (también existe la forma antigua **bäckt**).
+- **Kuchen** sin artículo = pasteles en general.
+
+## Ojo
+- Plural de **Kuchen** igual al singular.
+
+@ Am Wochenende besuche ich meine Oma.
+**Literal:** «El fin de semana visito yo a mi abuela.»
+
+## Palabra por palabra
+- **am Wochenende** = el fin de semana.
+
+## Gramática
+- Inversión: **Am Wochenende** (1) **besuche** (2) **ich** (3).
+- **besuchen** + acusativo, sin «a».
+
+## Ojo
+- Error típico: *Am Wochenende ich besuche*.
+
+@ Meine Oma ist achtzig Jahre alt.
+**Literal:** «Mi abuela es ochenta años vieja.»
+
+## Palabra por palabra
+- **achtzig** = ochenta.
+
+## Gramática
+- Edad con **sein** + **Jahre alt**.
+- Decenas: **zwanzig, dreißig** (¡con ß!), **vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig**.
+
+## Ojo
+- **sechzig** y **siebzig** pierden letras (no *sechszig*, *siebenzig*).
+
+@ Mein Opa erzählt Geschichten.
+**Literal:** «Mi abuelo cuenta historias.»
+
+## Palabra por palabra
+- **erzählt** = cuenta, narra. **die Geschichten** = las historias.
+
+## Gramática
+- **erzählen** (inseparable **er-**): Perfekt **hat erzählt**.
+- **Geschichte** femenino, plural **-n**.
+
+## Ojo
+- **die Geschichte** = historia (relato) y también Historia (asignatura).
+
+@ Mein Opa war Lehrer.
+**Literal:** «Mi abuelo era profesor.»
+
+## Palabra por palabra
+- **war** = era.
+
+## Gramática
+- Profesión sin artículo: **Lehrer**.
+- **war** (Präteritum de **sein**) es lo normal incluso al hablar.
+
+## Ojo
+- «Era» y «fue» se dicen igual: **war**.
+
+@ Der Opa geht mit dem Hund spazieren.
+**Literal:** «El abuelo va con el perro a pasear.»
+
+## Palabra por palabra
+- **spazieren gehen** = ir a pasear. **mit dem Hund** = con el perro.
+
+## Gramática
+- **gehen** + otro infinitivo: **spazieren** va al final. Igual: **essen gehen**, **schwimmen gehen**.
+- **mit** + dativo: **der Hund** → **dem Hund**.
+
+## Ojo
+- Perfekt: **Er ist spazieren gegangen.**
+
+@ Das Baby schläft.
+**Literal:** «El bebé duerme.»
+
+## Palabra por palabra
+- **schläft** = duerme.
+
+## Gramática
+- **schlafen** a → ä: er **schläft**.
+- **Baby** neutro.
+
+## Ojo
+- Presente = «está durmiendo».
+
+@ Das Baby weint.
+**Literal:** «El bebé llora.»
+
+## Palabra por palabra
+- **weint** = llora, de **weinen**.
+
+## Gramática
+- **weinen** regular.
+
+## Ojo
+- **weinen** (llorar) ≠ **der Wein** (vino), aunque se parezcan.
+
+@ Sie bekommt im März ein Baby.
+**Literal:** «Ella recibe en marzo un bebé.»
+
+## Palabra por palabra
+- **bekommt** = recibe / va a tener, de **bekommen**. **im März** = en marzo.
+
+## Gramática
+- **ein Baby bekommen** = tener un bebé (dar a luz).
+- **bekommen** = recibir (¡no «become»!).
+- Tiempo antes del objeto.
+
+## Ojo
+- Falso amigo clásico: **bekommen** = recibir, conseguir.
+
+@ Das Mädchen lacht.
+**Literal:** «La niña ríe.»
+
+## Palabra por palabra
+- **das Mädchen** = la niña, la chica. **lacht** = ríe.
+
+## Gramática
+- **Mädchen** es **neutro** por el diminutivo **-chen**, aunque sea una niña.
+
+## Ojo
+- Pronombre: formalmente **es**, pero en el habla muchos usan **sie**.
+
+@ Das Mädchen heißt Lena.
+**Literal:** «La niña se llama Lena.»
+
+## Palabra por palabra
+- **heißt** = se llama.
+
+## Gramática
+- **das Mädchen**: neutro, verbo 3.ª singular.
+
+## Ojo
+- Recuerda: **heißen** no es reflexivo.
+
+@ Das Mädchen liest ein Buch.
+**Literal:** «La niña lee un libro.»
+
+## Palabra por palabra
+- **liest** = lee. **ein Buch** = un libro (**das Buch**).
+
+## Gramática
+- **lesen** e → ie: **liest**.
+- **das Buch** neutro → acusativo **ein**.
+
+## Ojo
+- Plural: **die Bücher**.
+
+@ Der Junge spielt Fußball.
+**Literal:** «El chico juega fútbol.»
+
+## Palabra por palabra
+- **der Junge** = el niño, el chico. **Fußball** = fútbol.
+
+## Gramática
+- Deportes sin artículo: **Fußball spielen**, **Tennis spielen**.
+- **Junge** es masculino aunque termina en -e (sustantivo débil: **den Jungen**).
+
+## Ojo
+- **jung** (adjetivo) = joven; **der Junge** (sustantivo) = el chico.
+
+@ Der Junge ist zehn Jahre alt.
+**Literal:** «El chico es diez años viejo.»
+
+## Palabra por palabra
+- **zehn Jahre alt** = diez años.
+
+## Gramática
+- Edad con **sein**.
+
+## Ojo
+- Pregunta: **Wie alt ist der Junge?**
+
+@ Der Junge fährt Fahrrad.
+**Literal:** «El chico anda bicicleta.»
+
+## Palabra por palabra
+- **fährt Fahrrad** = anda en bicicleta.
+
+## Gramática
+- **Fahrrad fahren** sin artículo (actividad).
+- **fahren** a → ä: **fährt**.
+
+## Ojo
+- También **Rad fahren**.
+
+@ Er ist ein guter Mensch.
+**Literal:** «Él es un buen ser humano.»
+
+## Palabra por palabra
+- **der Mensch** = la persona, el ser humano. **gut** = bueno.
+
+## Gramática
+- Con **sein** → nominativo. **ein** no muestra el masculino → adjetivo **-er**: **ein guter Mensch**.
+- **Mensch** es masculino aunque se refiera a mujeres también.
+
+## Ojo
+- **Mensch** es sustantivo débil: **den Menschen**, **dem Menschen**.
+
+@ Jeder Mensch ist anders.
+**Literal:** «Cada persona es distinta.»
+
+## Palabra por palabra
+- **jeder** = cada. **anders** = distinto.
+
+## Gramática
+- **jeder** se declina como **der**: nominativo masculino → **jeder**.
+- **anders** tras **sein** = diferente.
+
+## Ojo
+- **anders** (distinto) no se declina; delante del sustantivo se usa **andere**: **ein anderer Mensch**.
+
+@ In der Stadt leben viele Menschen.
+**Literal:** «En la ciudad viven muchas personas.»
+
+## Palabra por palabra
+- **leben** = viven. **viele Menschen** = mucha gente.
+
+## Gramática
+- Empieza con el lugar → verbo 2.º, sujeto **viele Menschen** después.
+- Plural **Menschen** → verbo **leben**.
+
+## Ojo
+- **leben** = vivir en general; para el domicilio es más común **wohnen**.
+
+@ Viele Leute sind hier.
+**Literal:** «Muchas personas están aquí.»
+
+## Palabra por palabra
+- **viele Leute** = mucha gente.
+
+## Gramática
+- **Leute** es plural → **sind**.
+- Más natural: **Hier sind viele Leute.** o **Es sind viele Leute hier.**
+
+## Ojo
+- Español «hay mucha gente» → alemán usa **sein** con **Leute**.
+
+@ Die Leute hier sind sehr freundlich.
+**Literal:** «La gente aquí es muy amable.»
+
+## Palabra por palabra
+- **freundlich** = amable.
+
+## Gramática
+- **Die Leute hier** es el sujeto (plural → **sind**).
+
+## Ojo
+- **freundlich** = amable; **befreundet** = ser amigos.
+
+@ Am Wochenende sind viele Leute im Park.
+**Literal:** «El fin de semana están muchas personas en el parque.»
+
+## Palabra por palabra
+- **im Park** = en el parque.
+
+## Gramática
+- Inversión: **Am Wochenende** (1) **sind** (2) **viele Leute** (3).
+- **im** = **in dem** (dativo).
+
+## Ojo
+- El verbo concuerda con el sujeto plural aunque esté detrás.
+
+@ Ich muss zum Arzt.
+**Literal:** «Yo tengo que al médico.»
+
+## Palabra por palabra
+- **muss** = tengo que. **zum Arzt** = al médico.
+
+## Gramática
+- Con modales se puede omitir el verbo de movimiento: **Ich muss zum Arzt (gehen).**
+- **zum** = **zu dem**: para ir a una persona se usa **zu**.
+
+## Ojo
+- **Arzt** plural con umlaut: **die Ärzte**.
+
+@ Der Arzt sagt, ich soll mich ausruhen.
+**Literal:** «El médico dice, yo debo me descansar.»
+
+## Palabra por palabra
+- **soll** = debo (según otra persona), de **sollen**. **mich ausruhen** = descansar (reflexivo).
+
+## Gramática
+- **sollen** expresa un consejo u orden de otra persona: «el médico dice que debo…».
+- **sich ausruhen** es reflexivo y separable; con modal va junto al final: **mich ausruhen**.
+- Sin **dass**, la frase citada mantiene el orden normal (verbo 2.º).
+
+## Ojo
+- Con **dass**: **Der Arzt sagt, dass ich mich ausruhen soll.** (verbo al final).
+
+@ Ich habe morgen einen Termin beim Arzt.
+**Literal:** «Yo tengo mañana una cita en el médico.»
+
+## Palabra por palabra
+- **beim Arzt** = con el médico.
+
+## Gramática
+- **beim** = **bei dem** (ubicación en la consulta).
+- Orden: tiempo (**morgen**) antes del objeto (**einen Termin**) y del lugar.
+
+## Ojo
+- Ir: **zum Arzt**; estar: **beim Arzt**.
+
+@ Die Ärztin ist sehr freundlich.
+**Literal:** «La médica es muy amable.»
+
+## Palabra por palabra
+- **die Ärztin** = la médica.
+
+## Gramática
+- Femenino con **-in** y umlaut: Arzt → **Ärztin**.
+
+## Ojo
+- Plural: **die Ärztinnen** (doble n).
+
+@ Meine Ärztin heißt Dr. Klein.
+**Literal:** «Mi médica se llama Dra. Klein.»
+
+## Palabra por palabra
+- **Dr.** = doctor/doctora (abreviatura de **Doktor**).
+
+## Gramática
+- **Dr.** no cambia por género.
+- Formal: **Frau Dr. Klein**, **Herr Dr. Klein**.
+
+## Ojo
+- En Alemania el título se usa mucho al dirigirse a alguien: **Guten Tag, Frau Doktor.**
+
+@ Die Ärztin gibt mir ein Rezept.
+**Literal:** «La médica me da una receta.»
+
+## Palabra por palabra
+- **gibt** = da. **mir** = me. **das Rezept** = la receta.
+
+## Gramática
+- **geben** + dativo (**mir**) + acusativo (**ein Rezept**).
+- **geben** e → i: **gibt**.
+
+## Ojo
+- **Rezept** = receta médica y también receta de cocina.
+
+@ Mein Kollege hilft mir.
+**Literal:** «Mi colega me ayuda.»
+
+## Palabra por palabra
+- **der Kollege** = el colega. **hilft** = ayuda. **mir** = a mí.
+
+## Gramática
+- **helfen** + dativo: **mir**.
+- **helfen** e → i: er **hilft**.
+
+## Ojo
+- **Kollege** es sustantivo débil: **den Kollegen**, **dem Kollegen**.

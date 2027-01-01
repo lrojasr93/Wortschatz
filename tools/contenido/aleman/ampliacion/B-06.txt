@@ -1,0 +1,308 @@
++ Was planst du für die Zukunft?
+G: Respuesta con futuro simple en presente: **Nächstes Jahr mache ich einen Master.** El presente con una expresión de tiempo basta para hablar del futuro.
+
++ Kinder sind sehr neugierig.
+G: **neugierig** = **neu** + **Gier** (ansia) + **-ig**: literalmente «ansioso de lo nuevo».
+
++ Sei nicht so neugierig!
+G: Imperativo con **sein**: **sei** (du), **seid** (ihr), **seien Sie** (usted).
+
++ Alles ist möglich.
+G: **alles** es singular: **Alles ist gut**, nunca *Alles sind*.
+
++ Ich bin stolz auf dich.
+G: **auf** + acusativo para el motivo del orgullo: **stolz auf meinen Sohn**.
+
++ Diese Spalte enthält das Datum.
+G: **enthalten** es inseparable: **Die Spalte hat das Datum enthalten.**
+
++ Wir testen die Hypothese.
+G: **die Hypothese**, plural **Hypothesen**; acento en **-the-**.
+
++ Der Algorithmus ist sehr schnell.
+G: Plural **die Algorithmen** (la **-us** cambia a **-en**, como **Rhythmus → Rhythmen**).
+
++ Diese Variable ist nicht wichtig.
+G: **die Variable** es femenino; plural **Variablen**.
+
++ Wir brauchen mehr Trainingsdaten.
+G: **Daten** es solo plural en este sentido; el singular técnico es **der Datenpunkt**.
+
++ Die Auswertung dauert eine Woche.
+G: Sustantivos en **-ung** siempre son femeninos: **die Auswertung, die Zeitung, die Wohnung**.
+
++ Hast du schon die Impfung gegen Grippe?
+G: **gegen** + acusativo sin artículo para enfermedades: **gegen Grippe, gegen Masern**.
+
++ Die Krankheit ist heilbar.
+G: **-heit** forma sustantivos femeninos: **krank → die Krankheit, frei → die Freiheit**.
+
++ Ich habe 39 Grad Fieber.
+G: Orden fijo: cantidad + **Grad** + **Fieber**; en el habla también **Ich habe 39 Fieber**.
+
++ Wir nehmen Ihnen Blut ab.
+G: El dativo **Ihnen** marca a la persona afectada (dativo de posesión), como **Ich schneide dir die Haare**.
+
++ Welches Programm benutzt du für Fotos?
+G: **benutzen** es regular: **Ich habe Photoshop benutzt.**
+
++ Welche Version benutzt du?
+G: **die Version** se pronuncia «ver-SIÓN», con **v** como **w**.
+
++ Die Maus funktioniert nicht.
+G: **funktionieren** en Perfekt: **hat funktioniert** (sin **ge-**).
+
++ Ich brauche eine neue Maus.
+G: **brauchen** + acusativo; negación con **keine**: **Ich brauche keine neue Maus.**
+
++ Ich habe die Datei nicht gespeichert.
+G: **speichern** es regular: **speicherte, gespeichert**.
+
++ Ich lade das Dokument hoch.
+G: **laden** cambia en du/er: du **lädst**, er **lädt** … **hoch**.
+
++ Die Firma macht keinen Gewinn.
+G: **kein** sustituye a **ein**: **einen Gewinn → keinen Gewinn**.
+
++ Ich habe fünf Jahre Erfahrung.
+G: Con **als**: **fünf Jahre Erfahrung als Datenanalyst**.
+
++ Die Maschine ist zu alt.
+G: Comparativo **älter**, superlativo **am ältesten** (con umlaut).
+
++ Die Produktion läuft wieder.
+G: **laufen** cambia a **läuft** en 3.ª persona (a→äu).
+
++ Wir bestellen neue Bauteile.
+G: **bestellen** inseparable: **Wir haben neue Bauteile bestellt.**
+
++ Der Motor startet nicht.
+G: **nicht** al final cuando niega todo el verbo sin complementos.
+
++ Die Temperatur steigt schnell.
+G: **steigen** irregular: **stieg, ist gestiegen**.
+
++ Die Messung war ungenau.
+G: **die Messung** viene de **messen** + **-ung**.
+
++ Wir wiederholen die Messung.
+G: Perfekt: **Wir haben die Messung wiederholt** (sin **ge-**).
+
++ Wir halten uns an den Plan.
+G: Reflexivo acusativo: **ich halte mich, du hältst dich, wir halten uns**.
+
++ Die Zeichnung ist im Maßstab 1:10.
+G: **zeichnen** = dibujar → **die Zeichnung** = el dibujo o plano.
+
++ Die Qualität der Teile ist sehr gut.
+G: El verbo concuerda con **die Qualität** (singular), no con **Teile**.
+
++ Das Material ist sehr leicht.
+G: Plural **die Materialien** (se añade **-ien**).
+
++ Welches Material nehmen wir für das Gehäuse?
+G: **nehmen** = elegir; wir **nehmen**, er **nimmt**.
+
++ Die Brücke ist aus Stahl.
+G: **die Brücke**, plural **Brücken**.
+
++ Die Firma entwickelt Elektroautos.
+G: **entwickeln** inseparable; Perfekt **hat entwickelt**.
+
++ Wir prüfen jedes Teil.
+G: **jedes** solo se usa en singular; plural = **alle Teile**.
+
++ Bitte prüfen Sie die Rechnung.
+G: En el imperativo formal el verbo va primero y luego **Sie**; **bitte** puede ir al inicio o tras **Sie**.
+
++ Die Lehrerin lobt die Klasse.
+G: **loben** regular: **Sie hat die Klasse gelobt.**
+
++ Das Klassenzimmer ist hell.
+G: Compuesto con **-n-**: **Klasse + n + Zimmer**.
+
++ Heute fällt der Unterricht aus.
+G: **ausfallen** irregular: **fällt aus, fiel aus, ist ausgefallen**.
+
++ Die Hausaufgabe ist für Montag.
+G: Plural habitual **die Hausaufgaben**, porque suele haber varias.
+
++ Die Prüfung ist nächste Woche.
+G: Con **in**: **in der nächsten Woche** (más formal).
+
++ Der Lehrer wischt die Tafel ab.
+G: Perfekt separable: **hat die Tafel abgewischt**.
+
++ Ich habe mein Heft zu Hause vergessen.
+G: **mein** acusativo neutro sin terminación.
+
++ Der Stift schreibt nicht mehr.
+G: **schreiben** irregular: **schrieb, geschrieben**.
+
++ Diese Übung ist zu leicht.
+G: **die Übung** de **üben** + **-ung**.
+
++ In der Pause essen wir.
+G: **essen** irregular: du **isst**, er **isst**; Perfekt **gegessen**.
+
++ Wir machen eine kurze Pause.
+G: **eine kurze** acusativo femenino.
+
++ Sie unterrichtet Deutsch und Englisch.
+G: **unterrichten** es inseparable: **hat unterrichtet**.
+
++ Kannst du das noch einmal erklären?
+G: **erklären** + dativo: **Kannst du mir das erklären?**
+
++ Wir üben jeden Tag.
+G: **jeden Tag** acusativo masculino de tiempo.
+
++ Kannst du den Satz wiederholen?
+G: **der Satz**, plural **Sätze** (con umlaut).
+
++ Ich korrigiere die Prüfungen.
+G: Verbos en **-ieren** acentúan la **-ie-**: «ko-ri-GÍ-re».
+
++ Bitte korrigier meine Fehler.
+G: **der Fehler** igual en singular y plural.
+
++ Das ist gegen das Gesetz.
+G: **das Gesetz**, plural **Gesetze**.
+
++ Die Wahl findet im Herbst statt.
+G: **im** + estación; estación en posición 1: **Im Herbst findet die Wahl statt.**
+
++ Ich habe keine andere Wahl.
+G: **ander-** se declina como adjetivo: **keine andere, ein anderer**.
+
++ Der Wettbewerb senkt die Preise.
+G: **der Preis**, plural **Preise**; **Preis** también = premio.
+
++ Ich mag neue Herausforderungen.
+G: **mögen** + acusativo sin infinitivo; **möchte** + infinitivo para deseos.
+
++ Die Verhandlungen waren schwierig.
+G: **schwierig** (difícil, complicado) es más preciso que **schwer** (también pesado).
+
++ Die Entwicklung der Stadt war sehr schnell.
+G: **der Stadt** genitivo femenino (no cambia la terminación).
+
++ Ich arbeite in der Entwicklung.
+G: **die Entwicklung** (área) y **der Entwickler** (persona).
+
++ Was ist die Ursache für den Unfall?
+G: También con genitivo: **die Ursache des Unfalls**.
+
++ Jede Entscheidung hat eine Folge.
+G: **entscheiden → die Entscheidung**.
+
++ Das Leben auf dem Land hat auch Nachteile.
+G: **das Leben** infinitivo sustantivado (neutro).
+
++ Yoga ist gut für das Wohlbefinden.
+G: **das Wohlbefinden** es un infinitivo sustantivado (**wohl + befinden**).
+
++ Die Veranstaltung beginnt um 19 Uhr.
+G: **beginnen** irregular: **begann, hat begonnen**.
+
++ Die Veranstaltung ist kostenlos.
+G: **veranstalten** (organizar) → **die Veranstaltung**.
+
++ Über Geschmack kann man nicht streiten.
+G: **streiten** irregular: **stritt, gestritten**.
+
++ Die Suppe hat keinen Geschmack.
+G: **der Geschmack**, de **schmecken** (tener sabor).
+
++ Bitte berücksichtigen Sie meine Wünsche.
+G: Verbo con prefijo **be-** + **rücksichtigen**: inseparable.
+
++ Das Argument hat mich überzeugt.
+G: **das Argument**, plural **Argumente**.
+
++ Sie hat im Vorstellungsgespräch überzeugt.
+G: **im** = in dem (neutro, **das Gespräch**).
+
++ Die Medien beeinflussen unsere Meinung.
+G: **beeinflussen**: inseparable (**be-**), Perfekt **beeinflusst**.
+
++ Ich vermeide Stress am Wochenende.
+G: **Stress** sin artículo = estrés en general.
+
++ Die Firma fördert junge Talente.
+G: **das Talent**, plural **Talente**.
+
++ Lesen fördert die Fantasie.
+G: **fördern** regular: **hat gefördert**.
+
++ Sie hat die Einladung höflich abgelehnt.
+G: Perfekt separable: **ab-ge-lehnt**.
+
++ Im Winter nehme ich immer zu.
+G: **zunehmen** irregular: **nahm zu, hat zugenommen**.
+
++ Der Verkehr nimmt jedes Jahr zu.
+G: **jedes Jahr** acusativo neutro de tiempo.
+
++ Viel hängt von dieser Entscheidung ab.
+G: **viel** como sujeto neutro → verbo singular.
+
++ Das Konzept ist nicht nachhaltig.
+G: **das Konzept**, plural **Konzepte**.
+
++ Das Thema ist sehr umstritten.
+G: **das Thema**, plural **Themen**.
+
++ Die Entscheidung des Schiedsrichters war umstritten.
+G: **war** Präteritum de **sein**, normal en narración.
+
++ Der Unterschied ist erheblich.
+G: **der Unterschied**, plural **Unterschiede**.
+
++ Sei vorsichtig auf der Straße.
+G: **auf der Straße** (dativo, lugar); **auf die Straße** = hacia la calle.
+
++ Vorsichtig, der Boden ist glatt!
+G: **der Boden** = suelo; plural **Böden**.
+
++ Sie ist von ihrer Idee überzeugt.
+G: **ihrer** dativo femenino (de **ihre**).
+
++ Ich bin nicht ganz überzeugt.
+G: **überzeugt** como adjetivo tras **sein**.
+
++ Er reagiert immer gelassen.
+G: **reagieren** en **-ieren**: **hat reagiert**.
+
++ Im Urlaub bin ich viel gelassener.
+G: **gelassen** → comparativo **gelassener**.
+
++ Die Kunden sind sehr anspruchsvoll.
+G: **der Kunde**, plural **die Kunden**.
+
++ Das Angebot ist sehr vielfältig.
+G: **-fältig** = **-fold** en inglés: **vielfältig, einfältig**.
+
++ Seine Aufgaben sind vielfältig.
+G: **seine** + plural nominativo.
+
++ Mehr Autos bedeuten zwangsläufig mehr Verkehr.
+G: **der Zwang** (obligación) + **läufig** → **zwangsläufig**.
+
++ Ich drücke dir die Daumen für die Prüfung.
+G: **drücken** = presionar, apretar; no confundir con **drucken** (imprimir).
+
++ Auf der Party gestern hat der Bär gesteppt.
+G: **gestern** tras el complemento de lugar: posición flexible en el centro.
+
++ Ich habe die Nase voll vom Regen.
+G: **voll** no se declina aquí (predicativo de **die Nase**).
+
++ Ich habe die Nase voll von dieser Baustelle.
+G: **die Baustelle** = **bauen** + **Stelle** (lugar).
+
++ Der Bus kommt pünktlich? Ich glaube, mein Schwein pfeift!
+G: **Ich glaube, …** seguido de frase principal (sin **dass**).
+
++ Hör auf, um den heißen Brei zu reden.
+G: **den heißen** acusativo masculino tras **um**.
