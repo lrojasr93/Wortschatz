@@ -1,0 +1,289 @@
+# A1: la última frase de Traducir y las respuestas modelo de Conversación A1
+@ Das Hemd ist weiß.
+**Literal:** «La camisa es blanca.»
+
+## Palabra por palabra
+- **das Hemd** = la camisa. **weiß** = blanco.
+
+## Gramática
+- **Hemd** es **neutro** (en español femenino).
+- Colores tras **sein** sin terminación: **weiß**.
+
+## Ojo
+- Delante del sustantivo: **ein weißes Hemd**. Plural: **die Hemden**.
+
+@ Hallo Anna, ich heiße Luis.
+**Literal:** «Hola Anna, yo me llamo Luis.»
+
+## Palabra por palabra
+- **Hallo Anna** = hola, Anna. **ich heiße** = me llamo.
+
+## Gramática
+- El saludo + nombre va antes de la coma y no cuenta para el orden de la frase.
+- **heißen** no es reflexivo: **ich heiße** (no *ich heiße mich*).
+- Responder usando el nombre de la otra persona es amable y natural.
+
+## Ojo
+- También válido: **Hallo, ich bin Luis.** o **Hi Anna! Ich heiße Luis.**
+
+@ Ich bin Datenwissenschaftler.
+**Literal:** «Yo soy científico de datos.»
+
+## Palabra por palabra
+- **der Datenwissenschaftler** = el científico de datos (**Daten** datos + **Wissenschaftler** científico).
+
+## Gramática
+- Profesión sin artículo: **Ich bin Datenwissenschaftler** (no *ein*).
+- Compuesto: el género lo da la última parte (**der Wissenschaftler**).
+- Femenino: **Datenwissenschaftlerin**.
+
+## Ojo
+- En empresas también se dice en inglés: **Ich bin Data Scientist.** Más largo: **Ich arbeite als Datenwissenschaftler.**
+
+@ Ich möchte einen Kaffee mit Milch, bitte.
+**Literal:** «Yo quisiera un café con leche, por favor.»
+
+## Palabra por palabra
+- **möchte** = quisiera. **einen Kaffee** = un café. **mit Milch** = con leche.
+
+## Gramática
+- **möchten** + acusativo: **der Kaffee** → **einen Kaffee**.
+- **mit** + dativo (sin artículo no se nota).
+- **bitte** al final, separado con coma.
+
+## Ojo
+- El error más común aquí es *ein Kaffee*: con verbo, el masculino lleva **einen**.
+
+@ Ja, ich nehme ein Brötchen.
+**Literal:** «Sí, yo tomo un pancito.»
+
+## Palabra por palabra
+- **nehme** = tomo, pido. **ein Brötchen** = un pancito.
+
+## Gramática
+- **nehmen** es el verbo típico para pedir: **Ich nehme…**
+- **das Brötchen** es neutro (-chen), por eso **ein** sin cambio en acusativo.
+
+## Ojo
+- Con croissant (neutro): **Ich nehme ein Croissant.**
+
+@ Ich esse hier, bitte.
+**Literal:** «Yo como aquí, por favor.»
+
+## Palabra por palabra
+- **esse** = como. **hier** = aquí.
+
+## Gramática
+- Respuesta simple a **Zum Mitnehmen oder zum Hieressen?**
+- **ich esse** sin cambio de vocal (solo du/er: isst).
+
+## Ojo
+- Para llevar: **Zum Mitnehmen, bitte.** Comer aquí: **Zum Hieressen.**
+
+@ Ja, ich suche die Milch.
+**Literal:** «Sí, yo busco la leche.»
+
+## Palabra por palabra
+- **suche** = busco. **die Milch** = la leche.
+
+## Gramática
+- **suchen** + acusativo directo. **die Milch** (femenino) no cambia.
+- Con **die** porque es la leche concreta de la tienda.
+
+## Ojo
+- También muy natural: **Ich suche Milch.** (cualquier leche).
+
+@ Danke! Und wo ist das Brot?
+**Literal:** «¡Gracias! ¿Y dónde está el pan?»
+
+## Palabra por palabra
+- **und** = y. **wo** = dónde. **das Brot** = el pan.
+
+## Gramática
+- **und** al inicio no ocupa posición: después viene **wo** (1), **ist** (2).
+- W-Frage normal.
+
+## Ojo
+- **und** no cuenta para el orden V2 (igual que **aber**, **oder**).
+
+@ Wie viel kosten die Äpfel?
+**Literal:** «¿Cuánto cuestan las manzanas?»
+
+## Palabra por palabra
+- **kosten** = cuestan. **die Äpfel** = las manzanas.
+
+## Gramática
+- El sujeto es plural (**die Äpfel**) → verbo en plural **kosten** (no *kostet*).
+- Plural de **der Apfel**: **die Äpfel** (umlaut).
+
+## Ojo
+- El verbo concuerda con el sujeto aunque vaya después.
+
+@ Gut, ich nehme ein Kilo.
+**Literal:** «Bien, yo tomo un kilo.»
+
+## Palabra por palabra
+- **ein Kilo** = un kilo (**das Kilo**).
+
+## Gramática
+- **das Kilo** neutro → **ein**.
+- **Gut** al inicio con coma funciona como interjección: no cuenta para el orden.
+
+## Ojo
+- Con el producto: **ein Kilo Äpfel** (sin «de»).
+
+@ Ja, ich habe eine Reservierung. Mein Name ist Luis Rojas.
+**Literal:** «Sí, yo tengo una reserva. Mi nombre es Luis Rojas.»
+
+## Palabra por palabra
+- **die Reservierung** = la reserva.
+
+## Gramática
+- **-ung** → femenino → **eine**.
+- **Mein Name ist…** es la forma formal de dar tu nombre, adecuada en un hotel.
+
+## Ojo
+- También: **Ich habe auf den Namen Rojas reserviert.** (reservé a nombre de Rojas).
+
+@ Für drei Nächte, bitte.
+**Literal:** «Para tres noches, por favor.»
+
+## Palabra por palabra
+- **für** = para, por. **drei Nächte** = tres noches.
+
+## Gramática
+- **für** + acusativo; en plural no se nota.
+- Plural de **die Nacht**: **Nächte**.
+
+## Ojo
+- Respuesta corta natural a **Für wie viele Nächte?**
+
+@ Ja, ich möchte Frühstück, bitte.
+**Literal:** «Sí, yo quisiera desayuno, por favor.»
+
+## Palabra por palabra
+- **das Frühstück** = el desayuno.
+
+## Gramática
+- **möchten** + acusativo; **Frühstück** sin artículo (el servicio de desayuno).
+
+## Ojo
+- También: **Ja, mit Frühstück, bitte.**
+
+@ Danke! Wo ist der Aufzug?
+**Literal:** «¡Gracias! ¿Dónde está el ascensor?»
+
+## Palabra por palabra
+- **der Aufzug** = el ascensor.
+
+## Gramática
+- W-Frage; **Aufzug** masculino.
+
+## Ojo
+- Sinónimo: **der Fahrstuhl** o **der Lift**.
+
+@ Ja, ich habe eine Schwester und einen Bruder.
+**Literal:** «Sí, yo tengo una hermana y un hermano.»
+
+## Palabra por palabra
+- **eine Schwester** = una hermana. **einen Bruder** = un hermano.
+
+## Gramática
+- **haben** + acusativo: femenino **eine**, masculino **einen**.
+- Los dos objetos llevan su propio artículo según su género.
+
+## Ojo
+- Error típico: *ein Bruder*. Con **haben**, el masculino es **einen**.
+
+@ Meine Familie wohnt in Chile.
+**Literal:** «Mi familia vive en Chile.»
+
+## Palabra por palabra
+- **meine Familie** = mi familia. **wohnt** = vive.
+
+## Gramática
+- **Familie** es singular → **wohnt** (no *wohnen*).
+- **in** + país sin artículo.
+
+## Ojo
+- En español también singular, pero a veces se piensa en plural por «mis familiares».
+
+@ Meine Mutter ist Lehrerin und mein Vater ist Arzt.
+**Literal:** «Mi madre es profesora y mi padre es médico.»
+
+## Palabra por palabra
+- **die Lehrerin** = la profesora. **der Arzt** = el médico.
+
+## Gramática
+- Profesiones sin artículo.
+- Femenino de profesión con **-in**: **Lehrerin**.
+- **meine** (femenino) / **mein** (masculino).
+
+## Ojo
+- **und** une dos oraciones completas; cada una con su verbo **ist** en 2.º lugar.
+
+@ Ja, sehr. Ich rufe sie jeden Sonntag an.
+**Literal:** «Sí, mucho. Yo los llamo cada domingo.»
+
+## Palabra por palabra
+- **sehr** = mucho (aquí). **sie** = los/las (ellos). **jeden Sonntag** = cada domingo.
+
+## Gramática
+- **anrufen** + acusativo: **sie** (acusativo plural = ellos).
+- Separable: **an** al final.
+- **jeden Sonntag**: acusativo de tiempo.
+
+## Ojo
+- **sie** puede ser ella, ellos o (con mayúscula) usted; aquí «ellos» (los padres).
+
+@ Ja, am Nachmittag habe ich Zeit.
+**Literal:** «Sí, en la tarde tengo yo tiempo.»
+
+## Palabra por palabra
+- **am Nachmittag** = en la tarde (después del almuerzo).
+
+## Gramática
+- **Ja,** no cuenta; **am Nachmittag** es la posición 1 → **habe** (2) **ich** (3).
+- **der Nachmittag** → **am**.
+
+## Ojo
+- Partes del día: **Vormittag** (mañana, antes del mediodía), **Mittag**, **Nachmittag**, **Abend**.
+
+@ Gute Idee! Um wie viel Uhr?
+**Literal:** «¡Buena idea! ¿A cuánto reloj?»
+
+## Palabra por palabra
+- **um wie viel Uhr** = a qué hora.
+
+## Gramática
+- **um** + hora también en la pregunta: **Um wie viel Uhr…?**
+- **Gute Idee** sin artículo, femenino → **gute**.
+
+## Ojo
+- **Wie viel Uhr ist es?** (¿qué hora es?) vs. **Um wie viel Uhr?** (¿a qué hora?).
+
+@ Treffen wir uns um sieben vor dem Kino?
+**Literal:** «¿Nos encontramos nosotros a las siete delante del cine?»
+
+## Palabra por palabra
+- **treffen wir uns** = nos juntamos. **vor dem Kino** = frente al cine.
+
+## Gramática
+- Verbo primero + **wir** = propuesta.
+- **sich treffen**: **uns** reflexivo.
+- **vor** + dativo (ubicación). Orden: tiempo → lugar.
+
+## Ojo
+- Igual de natural: **Wollen wir uns um sieben vor dem Kino treffen?**
+
+@ Tschüss, bis Samstag!
+**Literal:** «¡Chao, hasta sábado!»
+
+## Palabra por palabra
+- **bis Samstag** = hasta el sábado.
+
+## Gramática
+- **bis** + día sin artículo.
+
+## Ojo
+- **Bis dann!** = ¡hasta entonces!

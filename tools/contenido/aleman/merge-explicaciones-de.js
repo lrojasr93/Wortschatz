@@ -3,11 +3,10 @@
 // The explanation stays closed until the learner has answered and taps "See explanation".
 // Usage: node merge-explicaciones-de.js <folder with *.txt> <in.html> <out.html>
 // File format (UTF-8): a line "@ <German sentence exactly as in the app>", then the explanation text until the next "@".
-//   Blank line = new paragraph, "- " = bullet, "**x**" = bold, "## Title" = small heading. Lines starting with "#" before the first "@" are comments.
+//   Blank line = new paragraph, "- " = bullet, "**x**" = bold, "*x*" = wrong form (struck through), "## Title" = small heading. Lines starting with "#" before the first "@" are comments.
 // Explanations are in Spanish. They are matched by the sentence text (lowercase, without punctuation), so they survive id changes.
 var fs=require('fs'),path=require('path');
 var dir=process.argv[2], T=fs.readFileSync(process.argv[3],'utf8');
-if(T.indexOf('var EXPL=')>-1) throw new Error('explanations already merged');
 var EXPL={}, n=0;
 fs.readdirSync(dir).filter(function(f){return /\.txt$/.test(f)}).sort().forEach(function(f){
   var cur=null, buf=[];
@@ -18,6 +17,12 @@ fs.readdirSync(dir).filter(function(f){return /\.txt$/.test(f)}).sort().forEach(
   });
   flush();
 });
+// Already merged: only replace the explanation texts, so new batches can be added to an app that has the feature
+if(T.indexOf('\nvar EXPL=')>-1){
+  var m0=T.match(/\nvar EXPL=\{.*\};\n/); if(!m0) throw new Error('EXPL line');
+  T=T.replace(m0[0],function(){return '\nvar EXPL='+JSON.stringify(EXPL)+';\n'});
+  fs.writeFileSync(process.argv[4],T); console.log('explanations updated',n); process.exit(0);
+}
 function rep(a,b){var k=T.split(a).length-1;if(k!==1)throw new Error('rep count '+k+': '+a.slice(0,80));T=T.replace(a,function(){return b})}
 var J=JSON.stringify;
 
@@ -29,7 +34,7 @@ rep("function trPool(){",
 "function explKey(s){return String(s||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-zäöüß0-9]+/g,' ').trim()}\n"+
 "function explFor(s){if(!EXPLI){EXPLI={};Object.keys(EXPL).forEach(function(k){EXPLI[explKey(k)]=EXPL[k]})}return EXPLI[explKey(s)]||''}\n"+
 "function explMd(t){\n"+
-"  function inl(x){return esc(x).replace(/\\*\\*(.+?)\\*\\*/g,'<b>$1</b>')}\n"+
+"  function inl(x){return esc(x).replace(/\\*\\*(.+?)\\*\\*/g,'<b>$1</b>').replace(/\\*([^*]+?)\\*/g,'<s class=\"exbad\">$1</s>')}\n"+
 "  return t.split(/\\n\\s*\\n/).map(function(p){var o='',li=null,pl=[];\n"+
 "    function endP(){if(pl.length){o+='<p>'+pl.join('<br>')+'</p>';pl=[]}}\n"+
 "    function endL(){if(li){o+='<ul>'+li.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';li=null}}\n"+
@@ -57,7 +62,7 @@ rep("  h+='</div><button class=\"btn wide\" data-a=\"cvnext\">'",
 // Toggle actions
 rep("  trnext:function(){", "  trexp:function(){var q=ui.tr;if(q){q.expI=q.expI===q.i?-1:q.i;render()}},\n  cvexp:function(){var q=ui.cv;if(q){q.expI=q.expI===q.i?-1:q.i;render()}},\n  trnext:function(){");
 // Styles
-rep("\n.gres{background", "\n.expl{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 16px 14px;margin-top:12px;line-height:1.5;font-size:16px}\n.expl p,.expl ul{margin:8px 0 0}\n.expl ul{padding-left:20px}\n.expl li{margin:4px 0}\n.expl .exh{font-weight:700;margin-top:14px}\n.expl .link{margin-top:10px}\n.exbtn{margin-top:12px}\n.gres{background");
+rep("\n.gres{background", "\n.expl{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 16px 14px;margin-top:12px;line-height:1.5;font-size:16px}\n.expl p,.expl ul{margin:8px 0 0}\n.expl ul{padding-left:20px}\n.expl li{margin:4px 0}\n.expl .exh{font-weight:700;margin-top:14px}\n.expl .link{margin-top:10px}\n.exbtn{margin-top:12px}\n.expl .exbad{color:var(--bad);text-decoration-thickness:1px}\n.gres{background");
 
 // UI strings
 var m=T.match(/\nvar ES=(LANG==='es'\?)(\{.*\})(:\{\});?\n/); if(!m) throw new Error('ES line');
