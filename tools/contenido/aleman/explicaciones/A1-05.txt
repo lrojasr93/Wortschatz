@@ -1,0 +1,836 @@
+@ Gemüse ist gesund.
+**Literal:** «Verdura es sana.»
+
+## Palabra por palabra
+- **das Gemüse** = la verdura / las verduras. **gesund** = sano, saludable.
+
+## Gramática
+- **Gemüse** es un sustantivo colectivo en **singular**: por eso **ist**, aunque en español digamos «las verduras son».
+- Sin artículo = verduras en general.
+
+## Ojo
+- Lo contrario de **gesund**: **ungesund**. También **gesund** = sano (persona): **Ich bin wieder gesund.**
+
+@ Ich kaufe Gemüse auf dem Markt.
+**Literal:** «Yo compro verdura en el mercado.»
+
+## Palabra por palabra
+- **auf dem Markt** = en el mercado (**der Markt**).
+
+## Gramática
+- Con **Markt** se usa **auf** (no **in**), porque originalmente es una plaza abierta: **auf dem Markt**.
+- **auf** + dativo para ubicación.
+
+## Ojo
+- Otros lugares con **auf**: **auf der Post**, **auf dem Land**, **auf der Bank** (en el banco, oficina).
+
+@ Kinder essen oft kein Gemüse.
+**Literal:** «Niños comen a menudo ninguna verdura.»
+
+## Palabra por palabra
+- **Kinder** = niños (plural). **oft** = a menudo. **kein** = ninguna.
+
+## Gramática
+- **Kinder** sin artículo = los niños en general.
+- **kein** niega el sustantivo sin artículo: **kein Gemüse** (neutro → kein).
+- **oft** va después del verbo, antes de la negación.
+
+## Ojo
+- Español usa «no… verduras»; alemán prefiere **kein** + sustantivo.
+
+@ Ich kaufe Obst auf dem Markt.
+**Literal:** «Yo compro fruta en el mercado.»
+
+## Palabra por palabra
+- **das Obst** = la fruta (colectivo).
+
+## Gramática
+- **Obst** es colectivo singular y neutro, como **Gemüse**.
+- **auf dem Markt**: **auf** + dativo.
+
+## Ojo
+- **die Frucht** = una fruta concreta, más técnico; en el día a día se dice **Obst**.
+
+@ Das Obst ist sehr frisch.
+**Literal:** «La fruta está muy fresca.»
+
+## Palabra por palabra
+- **frisch** = fresco.
+
+## Gramática
+- **Obst** neutro → **das**. Adjetivo sin terminación tras **sein**.
+
+## Ojo
+- **frisch** también para el aire: **frische Luft**.
+
+@ Ich esse jeden Tag Obst.
+**Literal:** «Yo como cada día fruta.»
+
+## Palabra por palabra
+- **jeden Tag** = todos los días.
+
+## Gramática
+- **jeden Tag**: acusativo de tiempo (**der Tag** → **jeden**).
+- Orden: tiempo antes que el objeto.
+
+## Ojo
+- «Todos los días» se dice **jeden Tag**, no *alle Tage*.
+
+@ Kannst du mir das Salz geben?
+**Literal:** «¿Puedes tú a mí la sal dar?»
+
+## Palabra por palabra
+- **mir** = a mí (dativo). **das Salz** = la sal. **geben** = dar.
+
+## Gramática
+- **geben** + dativo (a quién) + acusativo (qué): **mir** + **das Salz**.
+- Pronombre dativo (**mir**) antes del sustantivo acusativo (**das Salz**).
+- Modal **kannst** + infinitivo **geben** al final.
+
+## Ojo
+- **Salz** es neutro (en español femenino).
+
+@ Die Suppe braucht mehr Salz.
+**Literal:** «La sopa necesita más sal.»
+
+## Palabra por palabra
+- **die Suppe** = la sopa. **mehr** = más.
+
+## Gramática
+- La sopa es el sujeto: **Die Suppe braucht…** (más directo que el español «le falta»).
+- **mehr** no cambia nunca: **mehr Salz**, **mehr Zeit**.
+
+## Ojo
+- **mehr** (más) ≠ **das Meer** (el mar), suenan igual.
+
+@ Zu viel Salz ist ungesund.
+**Literal:** «Demasiada sal es insana.»
+
+## Palabra por palabra
+- **zu viel** = demasiado. **ungesund** = poco saludable.
+
+## Gramática
+- **zu viel** + sustantivo incontable, sin artículo.
+- **Zu viel Salz** es el sujeto (posición 1).
+- Prefijo **un-** = lo contrario.
+
+## Ojo
+- **zu viel** se escribe separado.
+
+@ Der Kuchen ist lecker.
+**Literal:** «El pastel está rico.»
+
+## Palabra por palabra
+- **der Kuchen** = el pastel, la torta. **lecker** = rico, sabroso.
+
+## Gramática
+- **Kuchen** masculino. Adjetivo sin terminación.
+
+## Ojo
+- **lecker** es la palabra típica para comida rica. Delante del sustantivo: **ein leckerer Kuchen**.
+
+@ Ich backe einen Kuchen.
+**Literal:** «Yo horneo un pastel.»
+
+## Palabra por palabra
+- **backe** = horneo, de **backen**.
+
+## Gramática
+- **backen** + acusativo: **einen Kuchen** (masculino).
+- Presente = «estoy haciendo».
+
+## Ojo
+- **der Bäcker** (panadero) viene de **backen**.
+
+@ Möchtest du noch ein Stück Kuchen?
+**Literal:** «¿Quisieras tú todavía un pedazo pastel?»
+
+## Palabra por palabra
+- **noch ein** = otro más. **das Stück** = el pedazo.
+
+## Gramática
+- **noch ein** = uno más: **noch ein Kaffee**, **noch ein Stück**.
+- Medida sin «de»: **ein Stück Kuchen**.
+- **das Stück** neutro → **ein**.
+
+## Ojo
+- Alemán no dice *ein anderes Stück* para «otro más»; eso sería «uno diferente».
+
+@ Das Frühstück ist um acht.
+**Literal:** «El desayuno es a las ocho.»
+
+## Palabra por palabra
+- **um acht** = a las ocho.
+
+## Gramática
+- **um** + hora.
+- **Frühstück** neutro.
+
+## Ojo
+- Se omite **Uhr** cuando está claro: **um acht (Uhr)**.
+
+@ Was isst du zum Frühstück?
+**Literal:** «¿Qué comes tú al desayuno?»
+
+## Palabra por palabra
+- **isst** = comes. **zum Frühstück** = en el desayuno.
+
+## Gramática
+- **du isst** (e → i).
+- **zum** = **zu dem**.
+
+## Ojo
+- **isst** (comes) vs. **ist** (es): ¡cuidado al escribir!
+
+@ Das Frühstück im Hotel ist inklusive.
+**Literal:** «El desayuno en el hotel está incluido.»
+
+## Palabra por palabra
+- **im Hotel** = en el hotel. **inklusive** = incluido.
+
+## Gramática
+- **Das Frühstück im Hotel** completo es el sujeto.
+- **inklusive** no cambia (adverbio).
+
+## Ojo
+- Pregunta típica: **Ist das Frühstück inklusive?** Lo contrario: **extra** o **nicht inbegriffen**.
+
+@ Was gibt es zum Mittagessen?
+**Literal:** «¿Qué da ello para el almuerzo?»
+
+## Palabra por palabra
+- **es gibt** = hay. **das Mittagessen** = el almuerzo.
+
+## Gramática
+- **es gibt** + acusativo = hay. En la pregunta: **Was gibt es…?**
+- **zum** = **zu dem**: **das Mittagessen** neutro.
+- **geben** e → i: **gibt**.
+
+## Ojo
+- «Hay» siempre **es gibt** (no *es ist*). El **es** nunca se omite.
+
+@ Wir treffen uns zum Mittagessen.
+**Literal:** «Nosotros nos encontramos para el almuerzo.»
+
+## Palabra por palabra
+- **treffen uns** = nos juntamos, de **sich treffen**.
+
+## Gramática
+- **sich treffen** (reflexivo) = juntarse, verse. **uns** es el reflexivo de **wir**.
+- **zum** indica el propósito: para almorzar.
+
+## Ojo
+- Sin **uns**: **Ich treffe Anna** (encuentro a Anna). Con **uns**: nos encontramos mutuamente.
+
+@ Das Mittagessen war sehr gut.
+**Literal:** «El almuerzo fue muy bueno.»
+
+## Palabra por palabra
+- **war** = fue/estuvo.
+
+## Gramática
+- **war** = Präteritum de **sein**, normal también al hablar.
+
+## Ojo
+- **Mittag** = mediodía + **Essen** = comida.
+
+@ Das Abendessen ist fertig.
+**Literal:** «La cena está lista.»
+
+## Palabra por palabra
+- **das Abendessen** = la cena. **fertig** = listo.
+
+## Gramática
+- Compuesto neutro por **das Essen**.
+
+## Ojo
+- Se llama a la mesa con: **Essen ist fertig!**
+
+@ Was gibt es zum Abendessen?
+**Literal:** «¿Qué hay para la cena?»
+
+## Palabra por palabra
+- **zum Abendessen** = de cena.
+
+## Gramática
+- **es gibt** + acusativo, pregunta con **was**.
+- **zum** = **zu dem**.
+
+## Ojo
+- En algunas regiones la cena se llama **das Abendbrot** (pan de la tarde), porque suele ser fría.
+
+@ Ich lade dich zum Abendessen ein.
+**Literal:** «Yo te invito a la cena.»
+
+## Palabra por palabra
+- **lade … ein** = invito, de **einladen**. **dich** = te.
+
+## Gramática
+- **einladen** separable: **ein** al final.
+- **einladen** + acusativo (**dich**) + **zu** + dativo (**zum Abendessen**).
+- En Alemania, **Ich lade dich ein** significa que tú pagas.
+
+## Ojo
+- **laden** cambia a → ä: du **lädst**, er **lädt … ein**.
+
+@ Das Restaurant ist voll.
+**Literal:** «El restaurante está lleno.»
+
+## Palabra por palabra
+- **das Restaurant** = el restaurante.
+
+## Gramática
+- **Restaurant** es neutro. Pronunciación francesa: «res-to-ráng».
+
+## Ojo
+- Plural: **die Restaurants**.
+
+@ Wir gehen heute ins Restaurant.
+**Literal:** «Nosotros vamos hoy al restaurante.»
+
+## Palabra por palabra
+- **ins** = **in das** (a).
+
+## Gramática
+- **in** + acusativo (movimiento): **ins Restaurant**.
+- Orden: tiempo (**heute**) antes que lugar.
+
+## Ojo
+- También **essen gehen**: **Wir gehen heute essen.** = salimos a comer.
+
+@ Das Restaurant macht um sechs auf.
+**Literal:** «El restaurante abre a las seis.»
+
+## Palabra por palabra
+- **macht … auf** = abre, de **aufmachen**.
+
+## Gramática
+- **aufmachen** separable: **auf** al final.
+- **um sechs** = a las seis.
+
+## Ojo
+- Sinónimo más formal: **öffnen**: **Das Restaurant öffnet um sechs.**
+
+@ Unsere Wohnung hat drei Zimmer.
+**Literal:** «Nuestro departamento tiene tres habitaciones.»
+
+## Palabra por palabra
+- **unsere** = nuestra (femenino). **drei Zimmer** = tres habitaciones.
+
+## Gramática
+- **die Wohnung** femenino → **unsere** (con -e).
+- **Zimmer** plural igual al singular.
+
+## Ojo
+- En anuncios alemanes, **3 Zimmer** incluye el living (sala), pero no cocina ni baño.
+
+@ Die Wohnung ist im dritten Stock.
+**Literal:** «El departamento está en el tercer piso.»
+
+## Palabra por palabra
+- **im dritten Stock** = en el tercer piso (**der Stock**).
+
+## Gramática
+- **im** = **in dem**. Ordinal tras **dem** → **-en**: **dritten**.
+- Ordinales: **erste**, **zweite**, **dritte** (irregular), **vierte**…
+
+## Ojo
+- En Alemania la planta baja es **das Erdgeschoss**; el «primer piso» alemán es el segundo chileno.
+
+@ Wir suchen eine neue Wohnung.
+**Literal:** «Nosotros buscamos un nuevo departamento.»
+
+## Palabra por palabra
+- **suchen** = buscar.
+
+## Gramática
+- **suchen** + acusativo directo (sin «por»).
+- Femenino con **eine** → **neue**.
+
+## Ojo
+- En Alemania buscar departamento es difícil: **die Wohnungssuche**.
+
+@ Das Bad ist rechts.
+**Literal:** «El baño está a la derecha.»
+
+## Palabra por palabra
+- **das Bad** = el baño. **rechts** = a la derecha.
+
+## Gramática
+- **rechts**/**links** son adverbios: no llevan preposición ni artículo.
+
+## Ojo
+- En lugares públicos se dice **die Toilette** o **das WC** («ve-tse»).
+
+@ Ich bin im Bad.
+**Literal:** «Yo estoy en el baño.»
+
+## Palabra por palabra
+- **im Bad** = en el baño.
+
+## Gramática
+- **im** = **in dem** (dativo, ubicación).
+
+## Ojo
+- Ir al baño: **ins Bad gehen** (acusativo).
+
+@ Das Bad hat eine Dusche.
+**Literal:** «El baño tiene una ducha.»
+
+## Palabra por palabra
+- **die Dusche** = la ducha.
+
+## Gramática
+- **haben** + acusativo; femenino → **eine**.
+
+## Ojo
+- Bañera: **die Badewanne**. Ducharse: **duschen**.
+
+@ Der Garten ist groß.
+**Literal:** «El jardín es grande.»
+
+## Palabra por palabra
+- **der Garten** = el jardín.
+
+## Gramática
+- Masculino, nominativo.
+
+## Ojo
+- **Kindergarten** = jardín de niños; la palabra pasó al español e inglés.
+
+@ Im Garten wachsen Tomaten.
+**Literal:** «En el jardín crecen tomates.»
+
+## Palabra por palabra
+- **wachsen** = crecen. **die Tomaten** = los tomates.
+
+## Gramática
+- Empieza con el lugar → verbo 2.º, sujeto (**Tomaten**) después.
+- Sujeto plural → **wachsen**.
+
+## Ojo
+- **Tomate** es femenino: **die Tomate**.
+
+@ Die Kinder spielen im Garten.
+**Literal:** «Los niños juegan en el jardín.»
+
+## Palabra por palabra
+- **spielen** = juegan.
+
+## Gramática
+- Plural → **spielen**.
+- **im** = **in dem** (dativo).
+
+## Ojo
+- **spielen** también es tocar un instrumento: **Gitarre spielen**.
+
+@ Die Teller sind im Schrank.
+**Literal:** «Los platos están en el armario.»
+
+## Palabra por palabra
+- **die Teller** = los platos (plural de **der Teller**). **der Schrank** = el armario.
+
+## Gramática
+- **Teller** (masculino en -er) no cambia en plural.
+- **im** = **in dem**.
+
+## Ojo
+- El artículo **die** indica aquí plural, no femenino.
+
+@ Der Schrank ist voll.
+**Literal:** «El armario está lleno.»
+
+## Palabra por palabra
+- **voll** = lleno.
+
+## Gramática
+- Masculino, nominativo; adjetivo sin terminación.
+
+## Ojo
+- Plural: **die Schränke**.
+
+@ Meine Jacke hängt im Schrank.
+**Literal:** «Mi chaqueta cuelga en el armario.»
+
+## Palabra por palabra
+- **hängt** = está colgada, de **hängen**.
+
+## Gramática
+- Verbo de posición **hängen** (estar colgado) en vez de «está».
+- **im** dativo (ubicación).
+
+## Ojo
+- Acción: **Ich hänge die Jacke in den Schrank.** (acusativo).
+
+@ Das Bild ist sehr schön.
+**Literal:** «El cuadro es muy bonito.»
+
+## Palabra por palabra
+- **das Bild** = el cuadro, la imagen, la foto.
+
+## Gramática
+- Neutro. Adjetivo sin terminación.
+
+## Ojo
+- Plural: **die Bilder**.
+
+@ Ich male ein Bild.
+**Literal:** «Yo pinto un cuadro.»
+
+## Palabra por palabra
+- **male** = pinto (arte), de **malen**.
+
+## Gramática
+- **malen** + acusativo; **ein Bild** neutro.
+
+## Ojo
+- Pintar una pared: **streichen**. Dibujar: **zeichnen**.
+
+@ Schau dir dieses Bild an!
+**Literal:** «¡Mírate esta imagen!»
+
+## Palabra por palabra
+- **schau … an** = mira, de **sich etwas anschauen**. **dir** = a ti (dativo reflexivo). **dieses** = esta.
+
+## Gramática
+- **sich (dativo) etwas anschauen** = mirar algo con atención. El **dir** es reflexivo en dativo.
+- Imperativo con du: **Schau!** Separable: **an** al final.
+- **dieses** (neutro acusativo) se declina como **das**.
+
+## Ojo
+- Más simple: **Schau mal dieses Bild an!**
+
+@ Das Glas ist leer.
+**Literal:** «El vaso está vacío.»
+
+## Palabra por palabra
+- **leer** = vacío.
+
+## Gramática
+- Neutro; adjetivo sin terminación.
+
+## Ojo
+- **leer** (vacío) no es «leer» del español. Lo contrario: **voll**.
+
+@ Ein Glas Saft, bitte.
+**Literal:** «Un vaso jugo, por favor.»
+
+## Palabra por palabra
+- **ein Glas Saft** = un vaso de jugo.
+
+## Gramática
+- Medida sin «de».
+
+## Ojo
+- Igual: **eine Tasse Tee**, **eine Flasche Wasser**.
+
+@ Vorsicht, das Glas ist zerbrochen.
+**Literal:** «Cuidado, el vaso está quebrado.»
+
+## Palabra por palabra
+- **Vorsicht** = cuidado. **zerbrochen** = roto, quebrado (participio de **zerbrechen**).
+
+## Gramática
+- **zer-** es un prefijo inseparable que indica destrucción: **zerbrechen** (romper en pedazos).
+- Participio usado como adjetivo de estado con **sein**.
+
+## Ojo
+- **Vorsicht!** es el aviso típico; también **Achtung!**
+
+@ Die Miete ist zu hoch.
+**Literal:** «El arriendo es demasiado alto.»
+
+## Palabra por palabra
+- **die Miete** = el arriendo. **hoch** = alto.
+
+## Gramática
+- **zu** + adjetivo = demasiado.
+- **hoch** pierde la **c** delante de terminación: **die hohe Miete**.
+
+## Ojo
+- **Kaltmiete** (sin gastos) / **Warmmiete** (con calefacción y gastos).
+
+@ Ich bezahle die Miete am Monatsanfang.
+**Literal:** «Yo pago el arriendo al inicio del mes.»
+
+## Palabra por palabra
+- **bezahle** = pago. **am Monatsanfang** = a principio de mes.
+
+## Gramática
+- **bezahlen** + acusativo: **die Miete**.
+- **Monatsanfang** = **Monat** + **s** + **Anfang** (masc.) → **am** (an dem).
+
+## Ojo
+- **bezahlen** (inseparable) → Perfekt **hat bezahlt** (sin ge-).
+
+@ Wie hoch ist die Miete?
+**Literal:** «¿Cuán alto es el arriendo?»
+
+## Palabra por palabra
+- **wie hoch** = qué tan alto, cuánto.
+
+## Gramática
+- Para montos como alquiler o sueldo se pregunta **Wie hoch ist…?**
+- W-Frage: **Wie hoch** (1) **ist** (2) **die Miete** (3).
+
+## Ojo
+- También: **Was kostet die Wohnung?**
+
+@ Das Auto ist neu.
+**Literal:** «El auto es nuevo.»
+
+## Palabra por palabra
+- **neu** = nuevo.
+
+## Gramática
+- Neutro, adjetivo sin terminación.
+
+## Ojo
+- Sinónimo coloquial: **der Wagen**.
+
+@ Wir fahren mit dem Auto nach Hamburg.
+**Literal:** «Nosotros vamos con el auto a Hamburgo.»
+
+## Palabra por palabra
+- **mit dem Auto** = en auto. **nach Hamburg** = a Hamburgo.
+
+## Gramática
+- **mit** + dativo con artículo para el medio de transporte.
+- **nach** + ciudad para el destino.
+- Orden: cómo (**mit dem Auto**) antes de adónde (**nach Hamburg**).
+
+## Ojo
+- El orden «modo antes de lugar» es la regla TeKaMoLo.
+
+@ Mein Auto ist in der Werkstatt.
+**Literal:** «Mi auto está en el taller.»
+
+## Palabra por palabra
+- **die Werkstatt** = el taller (mecánico).
+
+## Gramática
+- **in** + dativo: **die Werkstatt** → **der Werkstatt**.
+- **Werkstatt** = **Werk** (obra) + **Statt** (lugar), femenino.
+
+## Ojo
+- **Werkstatt** es femenino aunque termina en -tt.
+
+@ Ich fahre mit dem Fahrrad.
+**Literal:** «Yo viajo con la bicicleta.»
+
+## Palabra por palabra
+- **das Fahrrad** = la bicicleta.
+
+## Gramática
+- **mit dem Fahrrad**: **mit** + dativo, neutro → **dem**.
+- Con bicicleta se usa **fahren**.
+
+## Ojo
+- Coloquial: **das Rad**. **Fahrrad** es neutro (en español femenino).
+
+@ Mein Fahrrad ist kaputt.
+**Literal:** «Mi bicicleta está rota.»
+
+## Palabra por palabra
+- **kaputt** = roto, descompuesto.
+
+## Gramática
+- Neutro → **mein**.
+
+## Ojo
+- Pinchazo: **Ich habe einen Platten.**
+
+@ In Berlin fahren viele Leute Fahrrad.
+**Literal:** «En Berlín andan muchas personas bicicleta.»
+
+## Palabra por palabra
+- **viele Leute** = mucha gente. **Fahrrad fahren** = andar en bicicleta.
+
+## Gramática
+- **Leute** es siempre plural → verbo **fahren**.
+- **Fahrrad fahren** sin artículo = la actividad, como **Auto fahren**.
+- Empieza con el lugar → verbo 2.º.
+
+## Ojo
+- «La gente» = **die Leute** (plural), no singular como en español.
+
+@ Das Flugzeug landet um zehn.
+**Literal:** «El avión aterriza a las diez.»
+
+## Palabra por palabra
+- **das Flugzeug** = el avión. **landet** = aterriza.
+
+## Gramática
+- **landen**: raíz en -d → **landet** (con -e-).
+- **Flugzeug** neutro por **das Zeug**.
+
+## Ojo
+- Despegar: **starten** o **abfliegen**.
+
+@ Das Flugzeug hat Verspätung.
+**Literal:** «El avión tiene retraso.»
+
+## Palabra por palabra
+- **Verspätung haben** = estar atrasado.
+
+## Gramática
+- Expresión fija sin artículo.
+
+## Ojo
+- **Der Flug ist verspätet** también es correcto.
+
+@ Ich fliege mit dem Flugzeug nach Chile.
+**Literal:** «Yo vuelo con el avión a Chile.»
+
+## Palabra por palabra
+- **fliege** = vuelo, de **fliegen**.
+
+## Gramática
+- **mit** + dativo, **nach** + país.
+- **fliegen**: Perfekt con sein: **Ich bin geflogen.**
+
+## Ojo
+- **mit dem Flugzeug** es redundante con **fliegen**; basta **Ich fliege nach Chile.**
+
+@ Wir nehmen die U-Bahn.
+**Literal:** «Nosotros tomamos el metro.»
+
+## Palabra por palabra
+- **nehmen** = tomar. **die U-Bahn** = el metro (**Untergrundbahn**).
+
+## Gramática
+- **nehmen** + acusativo; femenino **die** no cambia.
+- **nehmen** cambia con du/er: du **nimmst**, er **nimmt**.
+
+## Ojo
+- **U-Bahn** (subterráneo) ≠ **S-Bahn** (tren urbano).
+
+@ Die U-Bahn fährt alle fünf Minuten.
+**Literal:** «El metro va todos cinco minutos.»
+
+## Palabra por palabra
+- **fährt** = circula, pasa. **alle fünf Minuten** = cada cinco minutos.
+
+## Gramática
+- **alle** + número + tiempo = cada X: **alle zehn Minuten**, **alle zwei Tage**.
+- **fahren** a → ä: er **fährt**.
+
+## Ojo
+- Para «cada» con uno se usa **jeden**: **jeden Tag**; con número, **alle**.
+
+@ Ich fahre mit der U-Bahn zur Uni.
+**Literal:** «Yo voy con el metro a la uni.»
+
+## Palabra por palabra
+- **mit der U-Bahn** = en metro. **zur Uni** = a la universidad.
+
+## Gramática
+- **mit** + dativo femenino → **der**.
+- **zur** = **zu der** (**die Uni** femenino).
+
+## Ojo
+- **Uni** = **Universität**, femenino.
+
+@ Ich rufe ein Taxi.
+**Literal:** «Yo llamo un taxi.»
+
+## Palabra por palabra
+- **rufe** = llamo (pido), de **rufen**. **das Taxi** = el taxi.
+
+## Gramática
+- **rufen** (sin **an**) = llamar a alguien para que venga, pedir un taxi.
+- **das Taxi** neutro → **ein**.
+
+## Ojo
+- **anrufen** es llamar por teléfono a alguien; **ein Taxi rufen** es pedir un taxi.
+
+@ Das Taxi wartet vor dem Hotel.
+**Literal:** «El taxi espera delante del hotel.»
+
+## Palabra por palabra
+- **vor dem Hotel** = frente al hotel.
+
+## Gramática
+- **vor** + dativo (ubicación): **das Hotel** → **dem Hotel**.
+- **vor** es preposición de doble caso: dativo (dónde) o acusativo (adónde).
+
+## Ojo
+- **vor** también significa «hace» con tiempo: **vor einer Stunde**.
+
+@ Wir nehmen ein Taxi zum Bahnhof.
+**Literal:** «Nosotros tomamos un taxi a la estación.»
+
+## Palabra por palabra
+- **zum Bahnhof** = a la estación.
+
+## Gramática
+- **zum** = **zu dem** (masculino).
+- **ein Taxi** acusativo neutro.
+
+## Ojo
+- **zu** para ir a un lugar/edificio; **nach** para ciudades y países.
+
+@ Die Haltestelle ist da vorne.
+**Literal:** «La parada está allá adelante.»
+
+## Palabra por palabra
+- **die Haltestelle** = la parada. **da vorne** = ahí adelante.
+
+## Gramática
+- **Haltestelle** = **halten** (parar) + **die Stelle** (lugar), femenino.
+- **da vorne** / **da hinten** (atrás) son adverbios de lugar.
+
+## Ojo
+- Parada de bus: **Bushaltestelle**.
+
+@ Wo ist die nächste Haltestelle?
+**Literal:** «¿Dónde está la más próxima parada?»
+
+## Palabra por palabra
+- **die nächste** = la más cercana, la próxima.
+
+## Gramática
+- **nächste** es el superlativo de **nah** (cerca): nah – näher – **am nächsten**.
+- Tras **die** (nominativo femenino) → adjetivo **-e**.
+
+## Ojo
+- **nächste** también es «próximo»: **nächste Woche** = la próxima semana.
+
+@ Ich warte an der Haltestelle.
+**Literal:** «Yo espero en la parada.»
+
+## Palabra por palabra
+- **an der Haltestelle** = en la parada.
+
+## Gramática
+- **an** + dativo: junto a algo (en el borde). **die Haltestelle** → **der**.
+- Con paradas, estaciones y ventanas se usa **an**.
+
+## Ojo
+- **an** = junto a; **in** = dentro; **auf** = sobre.
+
+@ Der Zug fährt von Gleis drei.
+**Literal:** «El tren sale de la vía tres.»
+
+## Palabra por palabra
+- **fährt** = sale. **von** = de, desde. **das Gleis** = la vía, el andén.
+
+## Gramática
+- **von** + dativo. Con número, sin artículo: **von Gleis drei**.
+
+## Ojo
+- También: **Der Zug fährt auf Gleis drei ab.** En los anuncios: **Gleis drei**.
+
+@ Auf welchem Gleis fährt der Zug?
+**Literal:** «¿En qué vía sale el tren?»
+
+## Palabra por palabra
+- **auf welchem Gleis** = en qué andén.
+
+## Gramática
+- **welcher** (cuál) se declina como **der**: dativo neutro → **welchem**.
+- **auf** + dativo (ubicación).
+- W-Frage: **Auf welchem Gleis** (1) **fährt** (2).
+
+## Ojo
+- También: **Von welchem Gleis fährt der Zug ab?**

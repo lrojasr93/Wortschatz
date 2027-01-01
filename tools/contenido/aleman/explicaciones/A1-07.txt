@@ -1,0 +1,828 @@
+@ Mein Kollege ist heute krank.
+**Literal:** «Mi colega está hoy enfermo.»
+
+## Palabra por palabra
+- **krank** = enfermo.
+
+## Gramática
+- Adjetivo sin terminación tras **sein**.
+- **heute** entre verbo y adjetivo.
+
+## Ojo
+- Lo contrario: **gesund**. Enfermarse: **krank werden**.
+
+@ Ich esse mit einem Kollegen zu Mittag.
+**Literal:** «Yo como con un colega al mediodía.»
+
+## Palabra por palabra
+- **zu Mittag essen** = almorzar. **mit einem Kollegen** = con un colega.
+
+## Gramática
+- **mit** + dativo: **einem**.
+- **Kollege** es un sustantivo **débil**: en todos los casos menos el nominativo agrega **-n**: **einem Kollegen**.
+- **zu Mittag essen** es una expresión fija; **zu Mittag** va al final.
+
+## Ojo
+- Otros sustantivos débiles: **der Junge**, **der Mensch**, **der Name**, **der Student**.
+
+@ Meine Kollegin kommt aus Wien.
+**Literal:** «Mi colega viene de Viena.»
+
+## Palabra por palabra
+- **die Kollegin** = la colega. **Wien** = Viena.
+
+## Gramática
+- Femenino → **meine**.
+- **aus** + ciudad.
+
+## Ojo
+- Alguien de Viena: **der Wiener**, **die Wienerin**.
+
+@ Meine Kollegin spricht vier Sprachen.
+**Literal:** «Mi colega habla cuatro idiomas.»
+
+## Palabra por palabra
+- **vier Sprachen** = cuatro idiomas (**die Sprache**).
+
+## Gramática
+- **sprechen** e → i: **spricht**.
+- **Sprache** femenino, plural **-n**.
+
+## Ojo
+- **die Sprache** = idioma y lenguaje.
+
+@ Die neue Kollegin ist sehr nett.
+**Literal:** «La nueva colega es muy simpática.»
+
+## Palabra por palabra
+- **die neue Kollegin** = la nueva colega.
+
+## Gramática
+- Tras **die** en nominativo → adjetivo **-e**.
+- Al final, **nett** sin terminación.
+
+## Ojo
+- Un adjetivo delante (declinado) y otro tras **sein** (sin terminación) en la misma frase.
+
+@ Wie ist Ihr Name?
+**Literal:** «¿Cómo es su nombre?»
+
+## Palabra por palabra
+- **Ihr Name** = su nombre (formal).
+
+## Gramática
+- En alemán se pregunta «¿**cómo** es su nombre?», no «¿cuál?»: **Wie ist Ihr Name?**
+- **der Name** masculino → **Ihr** sin terminación.
+
+## Ojo
+- Error típico por el español: *Was ist Ihr Name?* Se entiende, pero lo natural es **Wie**.
+
+@ Mein Name ist Luis Rojas.
+**Literal:** «Mi nombre es Luis Rojas.»
+
+## Palabra por palabra
+- **mein Name** = mi nombre.
+
+## Gramática
+- Nominativo masculino → **mein**.
+- Forma formal de presentarse.
+
+## Ojo
+- Informal: **Ich heiße Luis.** o **Ich bin Luis.**
+
+@ Schreiben Sie Ihren Namen hier.
+**Literal:** «Escriba usted su nombre aquí.»
+
+## Palabra por palabra
+- **schreiben Sie** = escriba. **Ihren Namen** = su nombre (acusativo).
+
+## Gramática
+- Imperativo formal.
+- **der Name** es débil: acusativo **den Namen** → con posesivo **Ihren Namen** (dos terminaciones -en).
+
+## Ojo
+- También: **Tragen Sie hier Ihren Namen ein.** (formularios).
+
+@ Mein Kopf tut weh.
+**Literal:** «Mi cabeza hace dolor.»
+
+## Palabra por palabra
+- **der Kopf** = la cabeza. **tut weh** = duele, de **wehtun**.
+
+## Gramática
+- **wehtun** separable: **tut … weh**.
+- La parte del cuerpo es el sujeto: **Mein Kopf tut weh.** Para decir a quién, dativo: **Mir tut der Kopf weh.**
+
+## Ojo
+- **Kopf** es masculino (en español femenino).
+
+@ Ich habe Kopfschmerzen.
+**Literal:** «Yo tengo dolores de cabeza.»
+
+## Palabra por palabra
+- **die Kopfschmerzen** = dolor de cabeza (**Kopf** + **Schmerzen**).
+
+## Gramática
+- Casi siempre en plural: **Kopfschmerzen**, **Bauchschmerzen**, **Rückenschmerzen**.
+- **haben** + plural sin artículo.
+
+## Ojo
+- «Dolor de X» = una sola palabra compuesta.
+
+@ Er schüttelt den Kopf.
+**Literal:** «Él sacude la cabeza.»
+
+## Palabra por palabra
+- **schüttelt** = sacude, de **schütteln**. **den Kopf** = la cabeza.
+
+## Gramática
+- **schütteln** + acusativo: **der Kopf** → **den Kopf**.
+- Partes del propio cuerpo llevan artículo definido (no posesivo): **den Kopf**.
+
+## Ojo
+- **den Kopf schütteln** = decir que no con la cabeza; **nicken** = decir sí.
+
+@ Ich bin heute krank.
+**Literal:** «Yo estoy hoy enfermo.»
+
+## Palabra por palabra
+- **krank** = enfermo.
+
+## Gramática
+- Tiempo entre verbo y adjetivo.
+
+## Ojo
+- **Ich fühle mich krank** = me siento enfermo.
+
+@ Mein Sohn ist krank und bleibt zu Hause.
+**Literal:** «Mi hijo está enfermo y queda en casa.»
+
+## Palabra por palabra
+- **bleibt** = se queda. **zu Hause** = en casa.
+
+## Gramática
+- **und** une dos verbos con el mismo sujeto.
+- **bleiben** no es reflexivo.
+- **zu Hause** = en casa (sin movimiento).
+
+## Ojo
+- Español «se queda» (reflexivo); alemán **bleibt** sin pronombre.
+
+@ Ich melde mich heute krank.
+**Literal:** «Yo me reporto hoy enfermo.»
+
+## Palabra por palabra
+- **sich krank melden** = avisar que uno está enfermo (en el trabajo).
+
+## Gramática
+- **sich melden** (reflexivo) = avisar, reportarse. **mich** reflexivo de ich.
+- **krank** al final completa la expresión.
+
+## Ojo
+- En Alemania se necesita un certificado: **die Krankmeldung** o **die AU** (Arbeitsunfähigkeitsbescheinigung).
+
+@ Die Uhr ist kaputt.
+**Literal:** «El reloj está roto.»
+
+## Palabra por palabra
+- **die Uhr** = el reloj.
+
+## Gramática
+- **Uhr** es femenino.
+
+## Ojo
+- **Uhr** = reloj y también «hora» en la hora exacta: **drei Uhr**.
+
+@ Wie viel Uhr ist es?
+**Literal:** «¿Cuánto reloj es?»
+
+## Palabra por palabra
+- **wie viel Uhr** = qué hora.
+
+## Gramática
+- Pregunta fija: **Wie viel Uhr ist es?** o **Wie spät ist es?**
+- **es** sujeto vacío.
+
+## Ojo
+- Respuesta: **Es ist drei Uhr.** / **Es ist halb vier** (3:30).
+
+@ Die Uhr an der Wand geht falsch.
+**Literal:** «El reloj en la pared va mal.»
+
+## Palabra por palabra
+- **an der Wand** = en la pared. **geht falsch** = está mal (atrasado/adelantado).
+
+## Gramática
+- **an** + dativo: algo en una superficie vertical (pared) → **an der Wand**.
+- Los relojes «van» (**gehen**): **Die Uhr geht richtig/falsch/vor/nach**.
+
+## Ojo
+- **auf dem Tisch** (superficie horizontal) vs. **an der Wand** (vertical).
+
+@ Einen schönen Tag noch!
+**Literal:** «¡Un bonito día todavía!»
+
+## Palabra por palabra
+- **einen schönen Tag** = un buen día. **noch** = (lo que) queda.
+
+## Gramática
+- Acusativo (se sobreentiende «te deseo»): **der Tag** → **einen schönen Tag**.
+- **noch** = «el resto del día».
+
+## Ojo
+- Se dice al despedirse en tiendas. Respuesta: **Danke, gleichfalls!** (igualmente).
+
+@ Heute ist ein schöner Tag.
+**Literal:** «Hoy es un bonito día.»
+
+## Palabra por palabra
+- **ein schöner Tag** = un día bonito.
+
+## Gramática
+- Con **sein** → nominativo: **ein schöner Tag** (-er porque **ein** no muestra masculino).
+- Inversión: **Heute** (1) **ist** (2).
+
+## Ojo
+- Compara con el acusativo: **Einen schönen Tag!** (deseo).
+
+@ Ich lerne jeden Tag Deutsch.
+**Literal:** «Yo aprendo cada día alemán.»
+
+## Palabra por palabra
+- **jeden Tag** = todos los días.
+
+## Gramática
+- Acusativo de tiempo. Tiempo antes del objeto.
+
+## Ojo
+- También: **täglich** = diariamente.
+
+@ Nächste Woche habe ich Urlaub.
+**Literal:** «Próxima semana tengo yo vacaciones.»
+
+## Palabra por palabra
+- **nächste Woche** = la próxima semana.
+
+## Gramática
+- Tiempo en acusativo sin preposición: **nächste Woche** (femenino).
+- Inversión: **Nächste Woche** (1) **habe** (2) **ich** (3).
+
+## Ojo
+- **Urlaub haben** = estar de vacaciones.
+
+@ Die Woche war sehr anstrengend.
+**Literal:** «La semana fue muy agotadora.»
+
+## Palabra por palabra
+- **anstrengend** = agotador, que cansa.
+
+## Gramática
+- **anstrengend** es participio presente (-end) usado como adjetivo.
+
+## Ojo
+- **anstrengend** (que cansa) ≠ **angestrengt** (esforzado).
+
+@ Ich gehe zweimal pro Woche schwimmen.
+**Literal:** «Yo voy dos veces por semana a nadar.»
+
+## Palabra por palabra
+- **zweimal** = dos veces. **pro Woche** = por semana. **schwimmen** = nadar.
+
+## Gramática
+- **gehen** + infinitivo: **schwimmen** va al final.
+- **-mal** = veces: **einmal**, **zweimal**, **dreimal** (juntos).
+- **pro** + sustantivo sin artículo.
+
+## Ojo
+- También: **zweimal in der Woche**.
+
+@ Der Monat hat dreißig Tage.
+**Literal:** «El mes tiene treinta días.»
+
+## Palabra por palabra
+- **der Monat** = el mes. **dreißig Tage** = treinta días.
+
+## Gramática
+- **Monat** masculino. Plural **Monate**.
+- **dreißig** con **ß**.
+
+## Ojo
+- **Tag** plural: **Tage**.
+
+@ Nächsten Monat ziehe ich um.
+**Literal:** «Próximo mes me mudo yo.»
+
+## Palabra por palabra
+- **nächsten Monat** = el próximo mes. **ziehe … um** = me mudo, de **umziehen**.
+
+## Gramática
+- Acusativo de tiempo masculino: **nächsten Monat** (-en).
+- **umziehen** separable: **um** al final.
+- Inversión tras el tiempo.
+
+## Ojo
+- **sich umziehen** (reflexivo) = cambiarse de ropa. Sin **sich** = mudarse.
+
+@ Ich bezahle jeden Monat die Miete.
+**Literal:** «Yo pago cada mes el arriendo.»
+
+## Palabra por palabra
+- **jeden Monat** = cada mes.
+
+## Gramática
+- Acusativo de tiempo; va antes del objeto.
+
+## Ojo
+- También: **monatlich** = mensualmente.
+
+@ Ich lerne seit einem Jahr Deutsch.
+**Literal:** «Yo aprendo desde un año alemán.»
+
+## Palabra por palabra
+- **seit einem Jahr** = desde hace un año.
+
+## Gramática
+- **seit** + dativo + **presente** (la acción continúa).
+- En español «llevo un año aprendiendo»: en alemán presente + **seit**.
+
+## Ojo
+- No uses Perfekt aquí: *Ich habe seit einem Jahr gelernt* suena a que ya no aprendes.
+
+@ Das Jahr hat zwölf Monate.
+**Literal:** «El año tiene doce meses.»
+
+## Palabra por palabra
+- **zwölf** = doce. **Monate** = meses.
+
+## Gramática
+- **das Jahr** neutro.
+
+## Ojo
+- **zwölf** con **ö**.
+
+@ Frohes neues Jahr!
+**Literal:** «¡Feliz nuevo año!»
+
+## Palabra por palabra
+- **froh** = feliz, alegre. **neu** = nuevo.
+
+## Gramática
+- Sin artículo, neutro acusativo → adjetivos **-es**: **frohes neues Jahr**.
+- Los dos adjetivos llevan la misma terminación.
+
+## Ojo
+- También: **Ein gutes neues Jahr!** o **Guten Rutsch!** (antes de Año Nuevo).
+
+@ Der Film dauert zwei Stunden.
+**Literal:** «La película dura dos horas.»
+
+## Palabra por palabra
+- **dauert** = dura, de **dauern**. **zwei Stunden** = dos horas.
+
+## Gramática
+- **dauern** + duración en acusativo.
+- **der Film** masculino (en español femenino).
+
+## Ojo
+- Pregunta: **Wie lange dauert der Film?**
+
+@ Ich warte schon eine Stunde.
+**Literal:** «Yo espero ya una hora.»
+
+## Palabra por palabra
+- **schon** = ya. **eine Stunde** = una hora.
+
+## Gramática
+- **schon** + presente = acción que empezó antes y sigue: «llevo una hora esperando».
+- Duración en acusativo.
+
+## Ojo
+- También: **seit einer Stunde** (dativo con seit).
+
+@ Der Kurs dauert eine Stunde.
+**Literal:** «El curso dura una hora.»
+
+## Palabra por palabra
+- **der Kurs** = el curso, la clase.
+
+## Gramática
+- **dauern** + acusativo.
+
+## Ojo
+- Clase en la escuela: **die Stunde** o **der Unterricht**.
+
+@ Warte eine Minute!
+**Literal:** «¡Espera un minuto!»
+
+## Palabra por palabra
+- **warte** = espera (imperativo de **warten**).
+
+## Gramática
+- Imperativo de du con raíz en -t: se conserva la **-e**: **Warte!** (no *Wart!*).
+- **eine Minute** en acusativo.
+
+## Ojo
+- Coloquial: **Moment mal!** o **Einen Moment!**
+
+@ Der Bus kommt in zehn Minuten.
+**Literal:** «El bus viene en diez minutos.»
+
+## Palabra por palabra
+- **in zehn Minuten** = dentro de diez minutos.
+
+## Gramática
+- **in** + dativo para el futuro.
+
+## Ojo
+- Pasado: **vor zehn Minuten**.
+
+@ Hast du eine Minute für mich?
+**Literal:** «¿Tienes tú un minuto para mí?»
+
+## Palabra por palabra
+- **für mich** = para mí.
+
+## Gramática
+- **für** + acusativo: **mich**.
+
+## Ojo
+- **für mich** (acusativo) — nunca *für mir*.
+
+@ Hast du Zeit?
+**Literal:** «¿Tienes tú tiempo?»
+
+## Palabra por palabra
+- **Zeit** = tiempo.
+
+## Gramática
+- Sin artículo en la expresión **Zeit haben**.
+
+## Ojo
+- Más específico: **Hast du morgen Zeit?**
+
+@ Ich habe heute keine Zeit.
+**Literal:** «Yo tengo hoy ningún tiempo.»
+
+## Palabra por palabra
+- **keine Zeit** = nada de tiempo.
+
+## Gramática
+- **kein** para negar sustantivos sin artículo; femenino → **keine**.
+- Tiempo antes del objeto.
+
+## Ojo
+- No *nicht Zeit*.
+
+@ Die Zeit vergeht so schnell.
+**Literal:** «El tiempo pasa tan rápido.»
+
+## Palabra por palabra
+- **vergeht** = pasa, de **vergehen**. **so** = tan.
+
+## Gramática
+- **vergehen** inseparable (**ver-**).
+- **die Zeit** femenino (en español masculino).
+
+## Ojo
+- Expresión: **Wie die Zeit vergeht!** = ¡cómo pasa el tiempo!
+
+@ Am Morgen trinke ich Kaffee.
+**Literal:** «En la mañana bebo yo café.»
+
+## Palabra por palabra
+- **am Morgen** = en la mañana.
+
+## Gramática
+- Partes del día con **am**: **am Morgen**, **am Abend** (excepto **in der Nacht**).
+- Inversión.
+
+## Ojo
+- También: **morgens** = por las mañanas (habitual).
+
+@ Der Morgen ist sonnig.
+**Literal:** «La mañana está soleada.»
+
+## Palabra por palabra
+- **sonnig** = soleado.
+
+## Gramática
+- **sonnig** = **Sonne** + **-ig**.
+- **der Morgen** masculino (en español femenino).
+
+## Ojo
+- **Es ist sonnig** = está soleado.
+
+@ Ich arbeite am liebsten am Morgen.
+**Literal:** «Yo trabajo lo más a gusto en la mañana.»
+
+## Palabra por palabra
+- **am liebsten** = preferentemente (superlativo de **gern**).
+
+## Gramática
+- **gern – lieber – am liebsten**: me gusta – prefiero – lo que más me gusta.
+- Va después del verbo.
+
+## Ojo
+- **Ich trinke lieber Tee** = prefiero té.
+
+@ Am Abend sehe ich fern.
+**Literal:** «En la tarde veo yo televisión.»
+
+## Palabra por palabra
+- **sehe … fern** = veo tele, de **fernsehen**.
+
+## Gramática
+- **fernsehen** separable e irregular (du **siehst fern**).
+- Inversión con **Am Abend**.
+
+## Ojo
+- **der Fernseher** = el televisor.
+
+@ Was machst du heute Abend?
+**Literal:** «¿Qué haces tú hoy tarde?»
+
+## Palabra por palabra
+- **heute Abend** = esta noche.
+
+## Gramática
+- **heute** + parte del día con mayúscula.
+
+## Ojo
+- Pregunta típica para invitar a alguien a salir.
+
+@ Am Abend gehe ich spazieren.
+**Literal:** «En la tarde voy yo a pasear.»
+
+## Palabra por palabra
+- **spazieren gehen** = salir a caminar.
+
+## Gramática
+- **gehen** conjugado en 2.º lugar, **spazieren** al final.
+
+## Ojo
+- También: **einen Spaziergang machen**.
+
+@ Die Nacht war kurz.
+**Literal:** «La noche fue corta.»
+
+## Palabra por palabra
+- **kurz** = corto.
+
+## Gramática
+- Präteritum **war**.
+
+## Ojo
+- Se dice cuando dormiste poco.
+
+@ Ich habe die ganze Nacht geschlafen.
+**Literal:** «Yo he la entera noche dormido.»
+
+## Palabra por palabra
+- **die ganze Nacht** = toda la noche. **geschlafen** = dormido.
+
+## Gramática
+- Perfekt: **habe … geschlafen**.
+- **die ganze Nacht**: duración en acusativo; femenino **die** + adjetivo **-e**.
+
+## Ojo
+- «Todo el día»: **den ganzen Tag** (masculino).
+
+@ In der Nacht ist es hier sehr ruhig.
+**Literal:** «En la noche es ello aquí muy tranquilo.»
+
+## Palabra por palabra
+- **in der Nacht** = en la noche. **es** = sujeto vacío.
+
+## Gramática
+- La noche lleva **in** (no **an**): **in der Nacht**.
+- **es ist ruhig** = está tranquilo (sujeto vacío necesario).
+- Inversión.
+
+## Ojo
+- **nachts** = por las noches.
+
+@ Schönes Wochenende!
+**Literal:** «¡Bonito fin de semana!»
+
+## Palabra por palabra
+- **schönes** = bonito (neutro).
+
+## Gramática
+- Acusativo neutro sin artículo → **-es**.
+
+## Ojo
+- Respuesta: **Danke, dir auch!**
+
+@ Am Wochenende schlafe ich lange.
+**Literal:** «El fin de semana duermo yo largo.»
+
+## Palabra por palabra
+- **lange** = mucho tiempo.
+
+## Gramática
+- **lange schlafen** = dormir hasta tarde.
+- **schlafe**: ich sin cambio de vocal.
+
+## Ojo
+- También: **ausschlafen** = dormir hasta hartarse.
+
+@ Was hast du am Wochenende gemacht?
+**Literal:** «¿Qué has tú el fin de semana hecho?»
+
+## Palabra por palabra
+- **gemacht** = hecho, participio de **machen**.
+
+## Gramática
+- Perfekt: **hast** (2.º) + **gemacht** (final).
+- Participio regular: **ge-mach-t**.
+
+## Ojo
+- Respuesta: **Ich habe Freunde besucht.**
+
+@ Am Montag arbeite ich.
+**Literal:** «El lunes trabajo yo.»
+
+## Palabra por palabra
+- **am Montag** = el lunes.
+
+## Gramática
+- Días con **am**. Inversión.
+
+## Ojo
+- Los días son masculinos: **der Montag**.
+
+@ Am Montag beginnt der Kurs.
+**Literal:** «El lunes comienza el curso.»
+
+## Palabra por palabra
+- **beginnt** = comienza.
+
+## Gramática
+- Inversión: sujeto **der Kurs** al final.
+
+## Ojo
+- **beginnen**: Perfekt **hat begonnen**.
+
+@ Montags gehe ich ins Fitnessstudio.
+**Literal:** «Los lunes voy yo al gimnasio.»
+
+## Palabra por palabra
+- **montags** = los lunes (habitualmente). **das Fitnessstudio** = el gimnasio.
+
+## Gramática
+- Día + **-s** en minúscula = costumbre: **montags**, **sonntags**.
+- **ins** = **in das** (movimiento).
+
+## Ojo
+- **das Gymnasium** NO es gimnasio: es el liceo/colegio secundario.
+
+@ Am Freitag gehen wir aus.
+**Literal:** «El viernes salimos nosotros.»
+
+## Palabra por palabra
+- **gehen … aus** = salimos (a divertirnos), de **ausgehen**.
+
+## Gramática
+- **ausgehen** separable.
+
+## Ojo
+- **ausgehen** también: **Das Licht geht aus** = la luz se apaga.
+
+@ Endlich ist Freitag!
+**Literal:** «¡Por fin es viernes!»
+
+## Palabra por palabra
+- **endlich** = por fin.
+
+## Gramática
+- Inversión: **Endlich** (1) **ist** (2) **Freitag** (3).
+- Sin artículo: **ist Freitag**.
+
+## Ojo
+- **endlich** ≠ **endlos** (sin fin).
+
+@ Am Freitag arbeite ich nur bis zwölf.
+**Literal:** «El viernes trabajo yo solo hasta doce.»
+
+## Palabra por palabra
+- **nur** = solo. **bis zwölf** = hasta las doce.
+
+## Gramática
+- **nur** antes de lo que limita.
+- **bis** + hora sin artículo.
+
+## Ojo
+- **nur** = solo (cantidad); **allein** = solo (sin compañía).
+
+@ Am Sonntag ist alles zu.
+**Literal:** «El domingo está todo cerrado.»
+
+## Palabra por palabra
+- **alles** = todo. **zu** = cerrado (coloquial).
+
+## Gramática
+- **zu** como adjetivo coloquial = cerrado (**geschlossen**). Lo contrario: **auf** (abierto).
+- Inversión.
+
+## Ojo
+- En Alemania las tiendas cierran los domingos por ley.
+
+@ Am Sonntag frühstücken wir lange.
+**Literal:** «El domingo desayunamos nosotros largo.»
+
+## Palabra por palabra
+- **frühstücken** = desayunar.
+
+## Gramática
+- **frühstücken** es un verbo regular no separable: wir frühstücken, Perfekt **hat gefrühstückt**.
+
+## Ojo
+- No se separa: *wir stücken früh* es incorrecto.
+
+@ Sonntags besuche ich meine Eltern.
+**Literal:** «Los domingos visito yo a mis padres.»
+
+## Palabra por palabra
+- **sonntags** = los domingos.
+
+## Gramática
+- Adverbio habitual en minúscula + inversión.
+- **meine Eltern** acusativo plural.
+
+## Ojo
+- **am Sonntag** = este domingo / un domingo; **sonntags** = todos los domingos.
+
+@ Im Sommer ist es heiß.
+**Literal:** «En el verano es ello caliente.»
+
+## Palabra por palabra
+- **heiß** = caluroso.
+
+## Gramática
+- Clima: **es ist** + adjetivo. **es** obligatorio.
+- **im** + estación.
+
+## Ojo
+- «Hace calor» = **Es ist heiß** (no «hacer»).
+
+@ Im Sommer fahren wir ans Meer.
+**Literal:** «En el verano vamos nosotros al mar.»
+
+## Palabra por palabra
+- **ans** = **an das**. **das Meer** = el mar.
+
+## Gramática
+- **an** + acusativo (movimiento hacia la orilla): **ans Meer**.
+- Estar en el mar: **am Meer** (dativo).
+
+## Ojo
+- Con playas, lagos y mar: **an**.
+
+@ Der Sommer war dieses Jahr sehr kurz.
+**Literal:** «El verano fue este año muy corto.»
+
+## Palabra por palabra
+- **dieses Jahr** = este año.
+
+## Gramática
+- Acusativo de tiempo neutro. Va entre verbo y adjetivo.
+
+## Ojo
+- **kurz** = corto; **knapp** = justo.
+
+@ Im Winter schneit es.
+**Literal:** «En el invierno nieva (ello).»
+
+## Palabra por palabra
+- **schneit** = nieva.
+
+## Gramática
+- **es** obligatorio con verbos de clima; tras la inversión va detrás del verbo.
+
+## Ojo
+- **der Schnee** = la nieve.
+
+@ Der Winter in Berlin ist lang.
+**Literal:** «El invierno en Berlín es largo.»
+
+## Palabra por palabra
+- **lang** = largo.
+
+## Gramática
+- **Der Winter in Berlin** es todo el sujeto.
+
+## Ojo
+- Estaciones son masculinas: **der Frühling, der Sommer, der Herbst, der Winter**.
+
+@ Im Winter trinke ich viel Tee.
+**Literal:** «En el invierno bebo yo mucho té.»
+
+## Palabra por palabra
+- **viel Tee** = mucho té.
+
+## Gramática
+- **viel** sin terminación con incontables.
+- Inversión.
+
+## Ojo
+- **viel** (mucho) vs. **viele** (muchos, contables).
